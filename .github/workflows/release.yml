@@ -87,7 +87,7 @@ jobs:
           fi
       - name: Sign in to optional GitHub Container Registry
         if: vars.PUBLISH_GHCR == 'true'
-        uses: docker/login-action@v3
+        uses: docker/login-action@v4
         with:
           registry: ghcr.io
           username: ${{ github.actor }}
