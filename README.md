@@ -1,6 +1,6 @@
 # miyami
 
-[![CI](https://github.com/ankushthakur2007/miyami-searxng/actions/workflows/ci.yml/badge.svg)](https://github.com/ankushthakur2007/miyami-searxng/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/ankushthakur2007/miyami-searxng)](https://github.com/ankushthakur2007/miyami-searxng/releases) [![License](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue)](LICENSE)
+[![CI](https://github.com/ankushthakur2007/miyami-searxng/actions/workflows/ci.yml/badge.svg)](https://github.com/ankushthakur2007/miyami-searxng/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/ankushthakur2007/miyami-searxng)](https://github.com/ankushthakur2007/miyami-searxng/releases) [![License](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue)](LICENSE) [![Code Security](https://github.com/ankushthakur2007/miyami-searxng/actions/workflows/security.yml/badge.svg)](https://github.com/ankushthakur2007/miyami-searxng/actions/workflows/security.yml)
 
 **A self-hosted metasearch engine written in Rust, with a SearXNG-compatible API and a responsive web interface.**
 

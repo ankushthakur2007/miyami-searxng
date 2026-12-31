@@ -3,3 +3,7 @@
 Please report security vulnerabilities privately using the repository's **Security → Report a vulnerability** feature. Include the affected version, reproducible steps and impact. Avoid publishing exploit details or credentials in public issues.
 
 Use a persistent randomly generated instance secret, keep rate limiting enabled on public instances, restrict trusted proxies and API keys, and apply dependency and container updates. The project uses locked dependency checks in CI and a non-root runtime image.
+
+## Automated scanning
+
+Advanced GitHub CodeQL analysis runs on Rust source, JavaScript and GitHub Actions workflows using the security-and-quality query suite. Trivy scans the repository for dependency vulnerabilities, configuration problems and embedded secrets and uploads results to GitHub code scanning. Scans run on pushes to main, pull requests, a weekly schedule and manual requests. GitHub secret scanning and push protection are enabled.
