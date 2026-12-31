@@ -71,7 +71,7 @@ jobs:
             gh release upload "$TAG" dist/* --clobber
           else
             args=()
-            case "$VERSION" in *-*) args+=(--prerelease);; esac
+            case "$VERSION" in *-*) args+=(--prerelease);; *) args+=(--latest);; esac
             gh release create "$TAG" dist/* --verify-tag --title "miyami $VERSION" --notes-file CHANGELOG.md "${args[@]}"
           fi
       - name: Sign in to optional GitHub Container Registry

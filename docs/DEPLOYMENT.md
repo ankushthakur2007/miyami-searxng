@@ -27,12 +27,12 @@ curl -fsS http://127.0.0.1:8081/healthz
 Download the Linux amd64 static binary or Docker archive and `SHA256SUMS` from the [releases page](https://github.com/ankushthakur2007/miyami-searxng/releases). Check the downloaded files against their SHA-256 digests before use.
 
 ```bash
-docker load -i miyami-1.0.0-rc.1-linux-amd64.tar
-MIYAMI_IMAGE=miyami:1.0.0-rc.1 docker compose up -d --no-build --wait
+docker load -i miyami-1.0.0-linux-amd64.tar
+MIYAMI_IMAGE=miyami:1.0.0 docker compose up -d --no-build --wait
 ```
 
 Keep the previous image tag and the existing `.env` and configuration when upgrading. Roll back by setting `MIYAMI_IMAGE` to that previous tag and recreating the service. Confirm health and search queries after upgrades.
 
-Alternatively, run `MIYAMI_IMAGE=miyami:1.0.0-rc.1 MIYAMI_PULL=0 ./install.sh` to install an already-loaded release image directly. The standalone installer validates settings, creates a protected secret file for fresh installs, and restores the previous container if startup or health checks fail. Configure `MIYAMI_PORT`, `MIYAMI_BIND_ADDRESS`, `MIYAMI_NAME`, `MIYAMI_SETTINGS`, and `MIYAMI_ENV_FILE` for an independent deployment.
+Alternatively, run `MIYAMI_IMAGE=miyami:1.0.0 MIYAMI_PULL=0 ./install.sh` to install an already-loaded release image directly. The standalone installer validates settings, creates a protected secret file for fresh installs, and restores the previous container if startup or health checks fail. Configure `MIYAMI_PORT`, `MIYAMI_BIND_ADDRESS`, `MIYAMI_NAME`, `MIYAMI_SETTINGS`, and `MIYAMI_ENV_FILE` for an independent deployment.
 
 For the static binary, create a dedicated service user, copy the provided sample settings to `/etc/searxng/settings.yml`, and put a generated `SEARXNG_SECRET` in a mode-0600 `/etc/searxng/miyami.env`. The example [systemd service](../deploy/searxng-rs.service) uses `/opt/searxng-rs/searxng-rs` and binds loopback. Validate configuration with `searxng-rs --settings /etc/searxng/settings.yml --check` using the environment file through your service manager.

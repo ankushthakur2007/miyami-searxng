@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.0
+
+First stable public release of miyami, the self-hosted Rust metasearch engine.
+
+- Versioned Linux amd64 binary and Docker image archives, with SHA-256 checksums.
+- SearXNG-compatible search API and configurable providers, localized web interface, and deployment documentation.
+- Automated quality gates, dependency updates, vulnerability reporting, and protected release workflow.
+
+The release preserves the search and configuration behavior of the release candidate.
+
 ## 1.0.0-rc.1
 
 First public release candidate of miyami, a self-hosted metasearch engine written in Rust.
