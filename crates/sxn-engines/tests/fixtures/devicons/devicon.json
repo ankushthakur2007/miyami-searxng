@@ -1,0 +1,188 @@
+[
+ {
+  "name": "go",
+  "altnames": [
+   "golang"
+  ],
+  "tags": [
+   "language"
+  ],
+  "versions": {
+   "svg": [
+    "original",
+    "original-wordmark",
+    "plain",
+    "line"
+   ],
+   "font": [
+    "original-wordmark",
+    "plain",
+    "line"
+   ]
+  },
+  "color": "#00acd7",
+  "aliases": [
+   {
+    "base": "original-wordmark",
+    "alias": "plain-wordmark"
+   }
+  ]
+ },
+ {
+  "name": "rust",
+  "altnames": [
+   "rustlang"
+  ],
+  "tags": [
+   "programming",
+   "language"
+  ],
+  "versions": {
+   "svg": [
+    "original",
+    "line"
+   ],
+   "font": [
+    "original",
+    "line"
+   ]
+  },
+  "color": "#000",
+  "aliases": [
+   {
+    "base": "original",
+    "alias": "plain"
+   }
+  ]
+ },
+ {
+  "name": "aarch64",
+  "altnames": [
+   "arm64"
+  ],
+  "tags": [
+   "architecture",
+   "programming",
+   "language",
+   "ARM"
+  ],
+  "versions": {
+   "svg": [
+    "original",
+    "plain",
+    "line"
+   ],
+   "font": [
+    "plain",
+    "line"
+   ]
+  },
+  "color": "#16358C",
+  "aliases": [
+   {
+    "base": "original",
+    "alias": "original-wordmark"
+   },
+   {
+    "base": "plain",
+    "alias": "plain-wordmark"
+   },
+   {
+    "base": "line",
+    "alias": "line-wordmark"
+   }
+  ]
+ },
+ {
+  "name": "adonisjs",
+  "altnames": [
+   "adonis"
+  ],
+  "tags": [
+   "nodejs",
+   "framework"
+  ],
+  "versions": {
+   "svg": [
+    "original",
+    "original-wordmark"
+   ],
+   "font": [
+    "original",
+    "original-wordmark"
+   ]
+  },
+  "color": "#5A45FF",
+  "aliases": [
+   {
+    "base": "original",
+    "alias": "plain"
+   },
+   {
+    "base": "original-wordmark",
+    "alias": "plain-wordmark"
+   }
+  ]
+ },
+ {
+  "name": "aerospike",
+  "altnames": [],
+  "tags": [
+   "data",
+   "database",
+   "nosql"
+  ],
+  "versions": {
+   "svg": [
+    "original",
+    "original-wordmark"
+   ],
+   "font": [
+    "original",
+    "original-wordmark"
+   ]
+  },
+  "color": "#c21417",
+  "aliases": [
+   {
+    "base": "original",
+    "alias": "plain"
+   },
+   {
+    "base": "original-wordmark",
+    "alias": "plain-wordmark"
+   }
+  ]
+ },
+ {
+  "name": "aframe",
+  "altnames": [
+   "a-frame"
+  ],
+  "tags": [
+   "framework",
+   "html",
+   "javascript",
+   "js",
+   "web"
+  ],
+  "versions": {
+   "svg": [
+    "original",
+    "original-wordmark",
+    "plain"
+   ],
+   "font": [
+    "original-wordmark",
+    "plain"
+   ]
+  },
+  "color": "#ee295f",
+  "aliases": [
+   {
+    "base": "original-wordmark",
+    "alias": "plain-wordmark"
+   }
+  ]
+ }
+]

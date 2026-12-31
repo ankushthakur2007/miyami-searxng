@@ -1,0 +1,431 @@
+# miyami's own interface texts in ro (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: ro\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < 20)) ? 1 : 2;\n"
+
+msgid "Skip to content"
+msgstr "Salt la conținut"
+
+msgid "Menu"
+msgstr "Meniu"
+
+msgid "Main"
+msgstr "Navigare principală"
+
+msgid "Switch theme"
+msgstr "Schimbă tema"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "un metamotor de căutare. Fără urmărire, fără profil, fără reclame."
+
+msgid "Footer"
+msgstr "Subsol"
+
+msgid "Search syntax"
+msgstr "Sintaxa căutării"
+
+msgid "Previous image"
+msgstr "Imaginea anterioară"
+
+msgid "Next image"
+msgstr "Imaginea următoare"
+
+msgid "Visit page"
+msgstr "Vizitează pagina"
+
+msgid "Open image"
+msgstr "Deschide imaginea"
+
+msgid "Remove {host}"
+msgstr "Elimină {host}"
+
+msgid "Loading more results…"
+msgstr "Se încarcă mai multe rezultate…"
+
+msgid "Page {n}"
+msgstr "Pagina {n}"
+
+msgid "Page {n} loaded"
+msgstr "Pagina {n} s-a încărcat"
+
+msgid "Retry"
+msgstr "Reîncearcă"
+
+msgid "loading…"
+msgstr "se încarcă…"
+
+msgid "no preview"
+msgstr "fără previzualizare"
+
+msgid "The original could not be loaded"
+msgstr "Originalul nu a putut fi încărcat"
+
+msgid "Error {status}"
+msgstr "Eroare {status}"
+
+msgid "Search the web."
+msgstr "Caută pe web."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} alege un motor"
+
+msgid "{bang} a category"
+msgstr "{bang} o categorie"
+
+msgid "{lang} a language"
+msgstr "{lang} o limbă"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} o limită de timp"
+
+msgid "Your feed"
+msgstr "Fluxul tău"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Adaugă un flux RSS sau Atom…"
+
+msgid "RSS or Atom feed URL"
+msgstr "URL-ul fluxului RSS sau Atom"
+
+msgid "Add"
+msgstr "Adaugă"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Niciun flux încă. Lipește adresa unui flux RSS sau Atom."
+
+msgid "Recent searches"
+msgstr "Căutări recente"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Scurtăturile motoarelor ({n})"
+
+msgid "Pages"
+msgstr "Pagini"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Instanțele publice SearXNG care sunt online chiar acum (lista provine de la {link}). Deschide una pentru a căuta acolo sau folosește {bang} aici pentru ca miyami să le întrebe în locul tău."
+
+msgid "Instance"
+msgstr "Instanță"
+
+msgid "{seconds} s"
+msgstr "{seconds} s"
+
+msgid "{n} %"
+msgstr "{n} %"
+
+msgid "Search there"
+msgstr "Caută acolo"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "Catalogul searx.space nu poate fi accesat acum. Încearcă din nou peste un minut."
+
+msgid "Categories"
+msgstr "Categorii"
+
+msgid "Show details"
+msgstr "Arată detaliile"
+
+msgid "More facts"
+msgstr "Mai multe date"
+
+msgid "Official website"
+msgstr "Site oficial"
+
+msgid "Found by"
+msgstr "Găsit de"
+
+msgid "Image results"
+msgstr "Rezultate imagini"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "View image: {title}"
+msgstr "Vezi imaginea: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Nicio imagine pentru „{query}”"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Motoarele de imagini nu au găsit nimic. Încearcă alte cuvinte sau caută în"
+
+msgid "Video results"
+msgstr "Rezultate video"
+
+msgid "Play {title}"
+msgstr "Redă {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Niciun videoclip pentru „{query}”"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Motoarele video nu au găsit nimic. Încearcă alte cuvinte sau caută în"
+
+msgid "Search query"
+msgstr "Textul căutării"
+
+msgid "Sections"
+msgstr "Secțiuni"
+
+msgid "Plugins"
+msgstr "Module"
+
+msgid "Preferences saved."
+msgstr "Preferințe salvate."
+
+msgid "The tab a search starts in"
+msgstr "Fila în care începe o căutare"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Deschide versiunea cu acces liber a unei lucrări, atunci când există"
+
+msgid "Limit the results by their age"
+msgstr "Limitează rezultatele după vechime"
+
+msgid "Behaviour"
+msgstr "Comportament"
+
+msgid "Leaks"
+msgstr "Scurgeri de date"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Un motor poate fi oprit într-o categorie și pornit în alta."
+
+msgid "Bangs"
+msgstr "Bang-uri"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} aleg motoarele pentru o singură căutare."
+
+msgid "pages"
+msgstr "pagini"
+
+msgid "{n} off"
+msgstr "{n} oprite"
+
+msgid "Supports"
+msgstr "Acceptă"
+
+msgid "{engine} in {category}"
+msgstr "{engine} în {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Mereu active: primul cuvânt al căutării le apelează."
+
+msgid "The same value, to paste below on another device"
+msgstr "Aceeași valoare, de lipit mai jos pe alt dispozitiv"
+
+msgid "Paste a copied hash, then save"
+msgstr "Lipește un hash copiat, apoi salvează"
+
+msgid "Data"
+msgstr "Date"
+
+msgid "Show all {n} rows"
+msgstr "Arată toate cele {n} rânduri"
+
+msgid "Coordinates"
+msgstr "Coordonate"
+
+msgid "Package"
+msgstr "Pachet"
+
+msgid "Results for “{query}”"
+msgstr "Rezultate pentru „{query}”"
+
+msgid "Filters"
+msgstr "Filtre"
+
+msgid "No engine answered"
+msgstr "Niciun motor nu a răspuns"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Motoarele de mai jos nu au răspuns la timp sau au returnat o eroare."
+
+msgid "Try again"
+msgstr "Încearcă din nou"
+
+msgid "Engine errors"
+msgstr "Erorile motoarelor"
+
+msgid "No results for “{query}”"
+msgstr "Niciun rezultat pentru „{query}”"
+
+msgid "Check the spelling."
+msgstr "Verifică ortografia."
+
+msgid "Search all engines for “{query}”"
+msgstr "Caută „{query}” în toate motoarele"
+
+msgid "Search in"
+msgstr "Caută în"
+
+msgid "Engines: {n} answered"
+msgstr "Motoare: {n} au răspuns"
+
+msgid "in {seconds} s"
+msgstr "în {seconds} s"
+
+msgid "{n} failed"
+msgstr "{n} au eșuat"
+
+msgid "Status"
+msgstr "Stare"
+
+msgid "ok"
+msgstr "ok"
+
+msgid "Page"
+msgstr "Pagina"
+
+msgid "Pagination"
+msgstr "Paginare"
+
+msgid "About this search"
+msgstr "Despre această căutare"
+
+msgid "Since the last restart of this instance."
+msgstr "De la ultima repornire a acestei instanțe."
+
+msgid "Searches"
+msgstr "Căutări"
+
+msgid "Success"
+msgstr "Reușite"
+
+msgid "Errors"
+msgstr "Erori"
+
+msgid "Empty"
+msgstr "Goale"
+
+msgid "Total time"
+msgstr "Timp total"
+
+msgid "Last call"
+msgstr "Ultimul apel"
+
+msgid "Last error"
+msgstr "Ultima eroare"
+
+msgid "{n} in a row"
+msgstr "{n} la rând"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Motoarele care au eșuat, sunt suspendate sau nu au găsit nimic de mai multe ori la rând în ultimele căutări."
+
+msgid "Empty in a row"
+msgstr "Goale la rând"
+
+msgid "No errors recorded since the last restart."
+msgstr "Nicio eroare înregistrată de la ultima repornire."
+
+msgid "{n} meanings"
+msgstr "{n} sensuri"
+
+msgid "Details"
+msgstr "Detalii"
+
+msgid "Forecast"
+msgstr "Prognoză"
+
+msgid "Time"
+msgstr "Ora"
+
+msgid "Random value generator"
+msgstr "Generator de valori aleatoare"
+
+msgid "Statistics functions"
+msgstr "Funcții statistice"
+
+msgid "books"
+msgstr "cărți"
+
+msgid "shopping"
+msgstr "cumpărături"
+
+msgid "Stars"
+msgstr "Stele"
+
+msgid "Downloads"
+msgstr "Descărcări"
+
+msgid "Duration"
+msgstr "Durată"
+
+msgid "Score"
+msgstr "Scor"
+
+msgid "This instance does not answer this request."
+msgstr "Această instanță nu răspunde la această cerere."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Adresa poate fi scrisă greșit sau pagina a fost mutată. Caută în schimb ceea ce voiai să găsești."
+
+msgid "Something went wrong"
+msgstr "Ceva nu a mers bine"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Instanța nu a putut crea această pagină. Încearcă din nou peste o clipă."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Această adresă a trimis mai multe căutări decât acceptă instanța. Încearcă din nou peste {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Cererile automate sunt limitate pentru ca motoarele de căutare să nu blocheze această instanță."
+
+msgid "RSS feed: “{query}”"
+msgstr "Flux RSS: „{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Adaugă această adresă într-un cititor de fluxuri pentru a urmări căutarea."
+
+msgid "Feed address"
+msgstr "Adresa fluxului"
+
+msgid "Open in {instance}"
+msgstr "Deschide în {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} motor"
+msgstr[1] "{n} motoare"
+msgstr[2] "{n} de motoare"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} instanță este online."
+msgstr[1] "{n} instanțe sunt online."
+msgstr[2] "{n} de instanțe sunt online."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} fișier"
+msgstr[1] "{n} fișiere"
+msgstr[2] "{n} de fișiere"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Aproximativ {n} rezultat"
+msgstr[1] "Aproximativ {n} rezultate"
+msgstr[2] "Aproximativ {n} de rezultate"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} motor a eșuat"
+msgstr[1] "{n} motoare au eșuat"
+msgstr[2] "{n} de motoare au eșuat"
+
+msgid "close"
+msgstr "închide"
+
+msgid "DOI Resolver"
+msgstr "Rezolvator DOI"
+
+msgid "Results"
+msgstr "Rezultate"

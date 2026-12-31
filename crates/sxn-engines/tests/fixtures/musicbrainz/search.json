@@ -1,0 +1,81 @@
+{
+ "created": "2026-12-12T06:50:31.739Z",
+ "count": 314,
+ "offset": 0,
+ "releases": [
+  {
+   "id": "d3300886-34e9-43af-b90b-da3c297ba8ed",
+   "score": 100,
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+   "artist-credit-id": "1debc6f1-ab9d-3bd0-91e5-588bfd951f53",
+   "count": 1,
+   "title": "Nevermind",
+   "status": "Official",
+   "packaging": "None",
+   "artist-credit": [
+    {
+     "name": "Dennis Lloyd",
+     "artist": {
+      "id": "026c1c22-8d1c-473c-a33f-a27fd02d6975",
+      "name": "Dennis Lloyd",
+      "sort-name": "Lloyd, Dennis"
+     }
+    }
+   ],
+   "barcode": "191061153504",
+   "track-count": 1
+  },
+  {
+   "id": "0fb1bdd3-1443-4569-943f-fc69c6424f99",
+   "score": 100,
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+   "artist-credit-id": "21861ceb-db10-3e6e-bab7-47a6e8a5492f",
+   "count": 1,
+   "title": "Nevermind",
+   "status": "Official",
+   "packaging": "Cardboard/Paper Sleeve",
+   "artist-credit": [
+    {
+     "name": "Nirvana",
+     "artist": {
+      "id": "5b11f4ce-a62d-471e-81fc-a69a8278c7da",
+      "name": "Nirvana",
+      "sort-name": "Nirvana",
+      "disambiguation": "1980s–1990s US grunge band"
+     }
+    }
+   ],
+   "date": "2009-11-03",
+   "country": "US",
+   "barcode": "093624969556",
+   "track-count": 12
+  },
+  {
+   "id": "52651940-788a-45bc-a8c0-ad52bf5ee058",
+   "score": 100,
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "packaging-id": "119eba76-b343-3e02-a292-f0f00644bb9b",
+   "artist-credit-id": "4dc3b217-47c5-377d-a5c1-563c723a5217",
+   "count": 1,
+   "title": "Nevermind",
+   "status": "Official",
+   "packaging": "None",
+   "artist-credit": [
+    {
+     "name": "teddybear",
+     "artist": {
+      "id": "3a358686-7a68-4980-bc02-7fcc6c357aaf",
+      "name": "teddybear",
+      "sort-name": "teddybear",
+      "disambiguation": "Canadian rapper"
+     }
+    }
+   ],
+   "date": "2018-07-02",
+   "country": "XW",
+   "track-count": 1
+  }
+ ]
+}

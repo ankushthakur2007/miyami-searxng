@@ -1,0 +1,423 @@
+# miyami's own interface texts in te (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: te\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Skip to content"
+msgstr "విషయానికి వెళ్ళండి"
+
+msgid "Menu"
+msgstr "మెనూ"
+
+msgid "Main"
+msgstr "ప్రధాన నావిగేషన్"
+
+msgid "Switch theme"
+msgstr "థీమ్ మార్చండి"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "ఒక మెటాసెర్చ్ యంత్రం. ట్రాకింగ్ లేదు, ప్రొఫైల్ లేదు, ప్రకటనలు లేవు."
+
+msgid "Footer"
+msgstr "ఫుటర్"
+
+msgid "Search syntax"
+msgstr "శోధన సింటాక్స్"
+
+msgid "Previous image"
+msgstr "మునుపటి చిత్రం"
+
+msgid "Next image"
+msgstr "తదుపరి చిత్రం"
+
+msgid "Visit page"
+msgstr "పేజీని చూడండి"
+
+msgid "Open image"
+msgstr "చిత్రాన్ని తెరవండి"
+
+msgid "Remove {host}"
+msgstr "{host} తీసివేయండి"
+
+msgid "Loading more results…"
+msgstr "మరిన్ని ఫలితాలు లోడ్ అవుతున్నాయి…"
+
+msgid "Page {n}"
+msgstr "పేజీ {n}"
+
+msgid "Page {n} loaded"
+msgstr "పేజీ {n} లోడ్ అయింది"
+
+msgid "Retry"
+msgstr "మళ్ళీ ప్రయత్నించు"
+
+msgid "loading…"
+msgstr "లోడ్ అవుతోంది…"
+
+msgid "no preview"
+msgstr "ప్రివ్యూ లేదు"
+
+msgid "The original could not be loaded"
+msgstr "అసలు చిత్రాన్ని లోడ్ చేయలేకపోయాము"
+
+msgid "Error {status}"
+msgstr "లోపం {status}"
+
+msgid "Search the web."
+msgstr "వెబ్‌లో వెతకండి."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} యంత్రాన్ని ఎంచుకుంటుంది"
+
+msgid "{bang} a category"
+msgstr "{bang} వర్గం"
+
+msgid "{lang} a language"
+msgstr "{lang} భాష"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} సమయ పరిమితి"
+
+msgid "Your feed"
+msgstr "మీ ఫీడ్"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "RSS లేదా Atom ఫీడ్‌ను జోడించండి…"
+
+msgid "RSS or Atom feed URL"
+msgstr "RSS లేదా Atom ఫీడ్ URL"
+
+msgid "Add"
+msgstr "జోడించు"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "ఇంకా ఫీడ్‌లు లేవు. RSS లేదా Atom ఫీడ్ చిరునామాను అతికించండి."
+
+msgid "Recent searches"
+msgstr "ఇటీవలి శోధనలు"
+
+msgid "Engine shortcuts ({n})"
+msgstr "యంత్రాల షార్ట్‌కట్‌లు ({n})"
+
+msgid "Pages"
+msgstr "పేజీలు"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "ప్రస్తుతం ఆన్‌లైన్‌లో ఉన్న పబ్లిక్ SearXNG సర్వర్లు (జాబితా {link} నుండి వస్తుంది). అక్కడ వెతకడానికి ఒకదాన్ని తెరవండి, లేదా ఇక్కడ {bang} వాడితే miyami మీ తరఫున వాటిని అడుగుతుంది."
+
+msgid "Instance"
+msgstr "సర్వర్"
+
+msgid "{seconds} s"
+msgstr "{seconds} సె"
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "అక్కడ వెతకండి"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "searx.space జాబితా ప్రస్తుతం అందుబాటులో లేదు. ఒక నిమిషం తర్వాత మళ్ళీ ప్రయత్నించండి."
+
+msgid "Categories"
+msgstr "వర్గాలు"
+
+msgid "Show details"
+msgstr "వివరాలు చూపించు"
+
+msgid "More facts"
+msgstr "మరిన్ని వివరాలు"
+
+msgid "Official website"
+msgstr "అధికారిక వెబ్‌సైట్"
+
+msgid "Found by"
+msgstr "కనుగొన్నవి"
+
+msgid "Image results"
+msgstr "చిత్ర ఫలితాలు"
+
+msgid "Format"
+msgstr "ఫార్మాట్"
+
+msgid "View image: {title}"
+msgstr "చిత్రాన్ని చూడండి: {title}"
+
+msgid "No images for “{query}”"
+msgstr "“{query}” కోసం చిత్రాలు లేవు"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "చిత్రాల యంత్రాలకు ఏమీ దొరకలేదు. వేరే పదాలు ప్రయత్నించండి, లేదా ఇక్కడ వెతకండి:"
+
+msgid "Video results"
+msgstr "వీడియో ఫలితాలు"
+
+msgid "Play {title}"
+msgstr "{title} ప్లే చేయండి"
+
+msgid "No videos for “{query}”"
+msgstr "“{query}” కోసం వీడియోలు లేవు"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "వీడియో యంత్రాలకు ఏమీ దొరకలేదు. వేరే పదాలు ప్రయత్నించండి, లేదా ఇక్కడ వెతకండి:"
+
+msgid "Search query"
+msgstr "శోధన పదం"
+
+msgid "Sections"
+msgstr "విభాగాలు"
+
+msgid "Plugins"
+msgstr "ప్లగిన్‌లు"
+
+msgid "Preferences saved."
+msgstr "అభిరుచులు భద్రపరచబడ్డాయి."
+
+msgid "The tab a search starts in"
+msgstr "శోధన మొదలయ్యే ట్యాబ్"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "పత్రానికి ఉచితంగా చదవగల ప్రతి ఉంటే దాన్ని తెరుస్తుంది"
+
+msgid "Limit the results by their age"
+msgstr "ఫలితాలను వాటి వయస్సు ఆధారంగా పరిమితం చేయండి"
+
+msgid "Behaviour"
+msgstr "ప్రవర్తన"
+
+msgid "Leaks"
+msgstr "డేటా లీకులు"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "ఒక యంత్రాన్ని ఒక వర్గంలో ఆపి, మరొక వర్గంలో కొనసాగించవచ్చు."
+
+msgid "Bangs"
+msgstr "బ్యాంగ్‌లు"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} ఒక శోధన కోసం యంత్రాలను ఎంచుకుంటాయి."
+
+msgid "pages"
+msgstr "పేజీలు"
+
+msgid "{n} off"
+msgstr "{n} ఆపబడ్డాయి"
+
+msgid "Supports"
+msgstr "మద్దతు"
+
+msgid "{engine} in {category}"
+msgstr "{category}లో {engine}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "ఎల్లప్పుడూ ఆన్: శోధనలోని మొదటి పదం వీటిని పిలుస్తుంది."
+
+msgid "The same value, to paste below on another device"
+msgstr "అదే విలువ, మరొక పరికరంలో కింద అతికించడానికి"
+
+msgid "Paste a copied hash, then save"
+msgstr "కాపీ చేసిన హ్యాష్‌ను అతికించి, భద్రపరచండి"
+
+msgid "Data"
+msgstr "డేటా"
+
+msgid "Show all {n} rows"
+msgstr "మొత్తం {n} వరుసలు చూపించు"
+
+msgid "Coordinates"
+msgstr "అక్షాంశ రేఖాంశాలు"
+
+msgid "Package"
+msgstr "ప్యాకేజీ"
+
+msgid "Results for “{query}”"
+msgstr "“{query}” కోసం ఫలితాలు"
+
+msgid "Filters"
+msgstr "ఫిల్టర్లు"
+
+msgid "No engine answered"
+msgstr "ఏ యంత్రమూ స్పందించలేదు"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "కింది యంత్రాలు సమయానికి స్పందించలేదు లేదా లోపాన్ని పంపాయి."
+
+msgid "Try again"
+msgstr "మళ్ళీ ప్రయత్నించండి"
+
+msgid "Engine errors"
+msgstr "యంత్రాల లోపాలు"
+
+msgid "No results for “{query}”"
+msgstr "“{query}” కోసం ఫలితాలు లేవు"
+
+msgid "Check the spelling."
+msgstr "అక్షరదోషాలు సరిచూడండి."
+
+msgid "Search all engines for “{query}”"
+msgstr "అన్ని యంత్రాల్లో “{query}” కోసం వెతకండి"
+
+msgid "Search in"
+msgstr "ఇక్కడ వెతకండి:"
+
+msgid "Engines: {n} answered"
+msgstr "యంత్రాలు: {n} స్పందించాయి"
+
+msgid "in {seconds} s"
+msgstr "{seconds} సెకన్లలో"
+
+msgid "{n} failed"
+msgstr "{n} విఫలం"
+
+msgid "Status"
+msgstr "స్థితి"
+
+msgid "ok"
+msgstr "సరే"
+
+msgid "Page"
+msgstr "పేజీ"
+
+msgid "Pagination"
+msgstr "పేజీల నావిగేషన్"
+
+msgid "About this search"
+msgstr "ఈ శోధన గురించి"
+
+msgid "Since the last restart of this instance."
+msgstr "ఈ సర్వర్ చివరిసారి పునఃప్రారంభమైనప్పటి నుండి."
+
+msgid "Searches"
+msgstr "శోధనలు"
+
+msgid "Success"
+msgstr "విజయవంతం"
+
+msgid "Errors"
+msgstr "లోపాలు"
+
+msgid "Empty"
+msgstr "ఖాళీ"
+
+msgid "Total time"
+msgstr "మొత్తం సమయం"
+
+msgid "Last call"
+msgstr "చివరి కాల్"
+
+msgid "Last error"
+msgstr "చివరి లోపం"
+
+msgid "{n} in a row"
+msgstr "వరుసగా {n}"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "ఇటీవలి శోధనల్లో విఫలమైన, నిలిపివేయబడిన లేదా వరుసగా చాలాసార్లు ఏమీ కనుగొనని యంత్రాలు."
+
+msgid "Empty in a row"
+msgstr "వరుసగా ఖాళీ"
+
+msgid "No errors recorded since the last restart."
+msgstr "చివరి పునఃప్రారంభం నుండి లోపాలు నమోదు కాలేదు."
+
+msgid "{n} meanings"
+msgstr "{n} అర్థాలు"
+
+msgid "Details"
+msgstr "వివరాలు"
+
+msgid "Forecast"
+msgstr "వాతావరణ సూచన"
+
+msgid "Time"
+msgstr "సమయం"
+
+msgid "Random value generator"
+msgstr "యాదృచ్ఛిక విలువల జనరేటర్"
+
+msgid "Statistics functions"
+msgstr "గణాంక ఫంక్షన్లు"
+
+msgid "books"
+msgstr "పుస్తకాలు"
+
+msgid "shopping"
+msgstr "షాపింగ్"
+
+msgid "Stars"
+msgstr "నక్షత్రాలు"
+
+msgid "Downloads"
+msgstr "డౌన్‌లోడ్‌లు"
+
+msgid "Duration"
+msgstr "వ్యవధి"
+
+msgid "Score"
+msgstr "స్కోరు"
+
+msgid "This instance does not answer this request."
+msgstr "ఈ సర్వర్ ఈ అభ్యర్థనకు స్పందించదు."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "చిరునామా తప్పుగా టైప్ చేసి ఉండవచ్చు, లేదా పేజీ తరలించబడి ఉండవచ్చు. బదులుగా మీరు వెతుకుతున్నదాన్ని శోధించండి."
+
+msgid "Something went wrong"
+msgstr "ఏదో తప్పు జరిగింది"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "సర్వర్ ఈ పేజీని తయారు చేయలేకపోయింది. కాసేపటి తర్వాత మళ్ళీ ప్రయత్నించండి."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "ఈ చిరునామా సర్వర్ స్పందించే దానికంటే ఎక్కువ శోధనలు పంపింది. {time} తర్వాత మళ్ళీ ప్రయత్నించండి."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "శోధన యంత్రాలు ఈ సర్వర్‌ను నిరోధించకుండా ఉండేందుకు ఆటోమేటిక్ అభ్యర్థనలు పరిమితం చేయబడ్డాయి."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS ఫీడ్: “{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "ఈ శోధనను అనుసరించడానికి ఈ చిరునామాను ఫీడ్ రీడర్‌కు జోడించండి."
+
+msgid "Feed address"
+msgstr "ఫీడ్ చిరునామా"
+
+msgid "Open in {instance}"
+msgstr "{instance}లో తెరవండి"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} యంత్రం"
+msgstr[1] "{n} యంత్రాలు"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} సర్వర్ ఆన్‌లైన్‌లో ఉంది."
+msgstr[1] "{n} సర్వర్లు ఆన్‌లైన్‌లో ఉన్నాయి."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} ఫైల్"
+msgstr[1] "{n} ఫైళ్ళు"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "సుమారు {n} ఫలితం"
+msgstr[1] "సుమారు {n} ఫలితాలు"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} యంత్రం విఫలం"
+msgstr[1] "{n} యంత్రాలు విఫలం"
+
+msgid "close"
+msgstr "మూసివేయి"
+
+msgid "Results"
+msgstr "ఫలితాలు"

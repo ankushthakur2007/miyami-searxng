@@ -1,0 +1,238 @@
+{% extends "base.html" %}
+{% import "partials/macros.html" as macros %}
+{% block title %}{% if preferences.query_in_title %}{{ query }} — {% endif %}{{ instance_name }}{% endblock title %}
+{% block nav_home %}aria-current="page"{% endblock nav_home %}
+{% block page_class %} page--serp{% endblock page_class %}
+
+{% block content %}
+{# Tera applies a filter to a whole concatenation: encode first #}
+{% set query_encoded = raw_query | urlencode %}
+{% set language_encoded = language | urlencode %}
+{% set search_base = "/search?q=" ~ query_encoded ~ "&amp;categories=" ~ categories_value %}
+{% set filter_base = search_base ~ "&amp;language=" ~ language_encoded %}
+{% set page_base = filter_base ~ "&amp;time_range=" ~ time_range ~ "&amp;safesearch=" ~ safesearch ~ timeout_page_data %}
+{% set current_page_base = page_base ~ current_page_data %}
+{% set next_page_base = page_base ~ next_page_data %}
+{% set failed = unresponsive_engines | length %}
+{% set filters_set = 0 %}{% if time_range %}{% set filters_set = filters_set + 1 %}{% endif %}{% if safesearch != preferences.safesearch %}{% set filters_set = filters_set + 1 %}{% endif %}
+<div class="serp{% if image_mode or video_mode %} serp--wide{% endif %}">
+<div class="serp__head">
+  <h1 class="sr-only">{{ t(s="Results for “{query}”", query=query) }}</h1>
+  {% include "partials/searchbar.html" %}
+  {{ macros::tabs(categories=categories, selected=selected_categories, query=query_encoded) }}
+  {% if operators %}
+  <div class="chips chips--operators">
+    {% for operator in operators %}
+    <span class="chip chip--operator"><code>{{ operator[0] }}{{ operator[1] }}</code></span>
+    {% endfor %}
+  </div>
+  {% endif %}
+</div>
+
+<div class="serp__main">
+<div class="toolbar">
+  {# each part keeps its words together; the separator of a part that
+     starts a line is clipped (style.css) #}
+  {% set seconds = "" %}{% if total_time >= 0.05 %}{% set seconds = t(s="{seconds} s", seconds=total_time | round(precision=1)) %}{% endif %}
+  <p class="toolbar__count">
+    {%- if total_results %}<span>{{ t(s="About {n} result", p="About {n} results", n=total_results) }}{% if seconds %} ({{ seconds }}){% endif %}</span>
+    {%- elif not answers %}<span>{{ t(s="No item found", en="No results") }}{% if seconds %} ({{ seconds }}){% endif %}</span>
+    {%- elif seconds %}<span>{{ seconds }}</span>{% endif %}
+    {%- if engines_used %} <span>{{ t(s="{n} engine", p="{n} engines", n=engines_used) }}</span>{% endif %}
+    {%- if failed %} <span><a class="toolbar__failed" href="#engine-status">{{ t(s="{n} engine failed", p="{n} engines failed", n=failed) }}</a></span>{% endif -%}
+  </p>
+  {# behind a button at every width (Google's "Tools"): the count and the
+     button share one row; open while a filter is set #}
+  <details class="filters"{% if filters_set %} open{% endif %}>
+    <summary>{{ t(s="Filters") }}{% if filters_set %} · {{ filters_set }}{% endif %}</summary>
+    <div class="filters__panel">
+      {{ macros::filter_groups(base=filter_base, safesearch=safesearch, time_range=time_range) }}
+    </div>
+  </details>
+</div>
+
+{# directly above the answer and the first result: one quiet line #}
+{% if corrections %}
+<div class="correction"><h2>{{ t(s="Try searching for:", en="Did you mean:") }}</h2>
+  {% for correction in corrections | slice(end=3) %}<a href="/search?q={{ correction.query | urlencode }}&amp;categories={{ categories_value }}&amp;language={{ language | urlencode }}&amp;time_range={{ time_range }}&amp;safesearch={{ safesearch }}">{{ correction.title }}</a>{% if not loop.last %}, {% endif %}{% endfor %}
+</div>
+{% endif %}
+
+{# a Wikipedia abstract (ddg definitions) is the text of the knowledge
+   panel when there is one (upstream merges them by URL), not an answer
+   above the results #}
+{% set_global shown_answers = [] %}{% set_global abstract = "" %}
+{% for answer in answers %}
+  {% set wikipedia_answer = answer.url | default(value="") | wikipedia_url %}
+  {% if infoboxes and not abstract and answer.template == "answer/legacy.html" and wikipedia_answer %}{% set_global abstract = answer %}
+  {% elif answer.template == "answer/legacy.html" and not answer.answer %}{# no text: nothing to show #}
+  {% else %}{% set_global shown_answers = shown_answers | concat(with=[answer]) %}{% endif %}
+{% endfor %}
+{% if shown_answers %}
+<section class="answers">
+  <h2 class="sr-only">{{ t(s="Answers", en="Answer") }}</h2>
+  {% for answer in shown_answers %}
+  {% if answer.template == "answer/translations.html" %}{% include "answer/translations.html" %}
+  {% elif answer.template == "answer/weather.html" %}{% include "answer/weather.html" %}
+  {% else %}{% include "answer/legacy.html" %}{% endif %}
+  {% endfor %}
+</section>
+{% endif %}
+
+{# below the desktop grid the infobox is a compact card before the results #}
+{% if infoboxes and not image_mode and not video_mode %}
+<div class="serp__inline">
+  {% for box in infoboxes %}{{ macros::infobox(box=box, compact=true, image_proxy=preferences.image_proxy, new_tab=results_on_new_tab, abstract=abstract) }}{% endfor %}
+</div>
+{% endif %}
+
+{% if image_mode %}
+{% include "partials/results_images.html" %}
+{% elif video_mode %}
+{% include "partials/results_videos.html" %}
+{% elif results %}
+<h2 class="sr-only">{{ t(s="Results", en="Web results") }}</h2>
+<ol class="results" data-highlight-query="{{ query }}">
+  {% for result in results %}
+  {% set kind = result.template | replace(from=".html", to="") %}
+  <li class="result result--{{ kind }}">
+    <div class="result__main">
+      <h3 class="result__title"><a href="{{ result.url }}"{% if results_on_new_tab %} target="_blank" rel="noopener noreferrer"{% endif %}>{{ result.title }}</a></h3>
+      <div class="result__url" title="{{ result.url }}">
+        {%- if favicons %}{% set favicon = result.url | favicon_url %}{% if favicon %}<img class="result__favicon" src="{{ favicon }}" alt="" width="16" height="16" loading="lazy" decoding="async">{% endif %}{% endif -%}
+        {%- if preferences.url_formatting == "full" %}<span class="result__host">{{ result.url }}</span>
+        {%- else %}<span class="result__host">{{ result.url | host }}</span>{% if preferences.url_formatting != "host" %}<span class="result__path">{{ result.url | prettypath }}</span>{% endif %}{% endif -%}
+      </div>
+      <div class="result__body">
+        {# the meta line: short metadata ("340 stars", a channel), then the date #}
+        {% set_global meta = [] %}
+        {% if kind == "default" and result.metadata %}{% for entry in result.metadata %}{% if entry[1] | length <= 32 %}{% set_global meta = meta | concat(with=[entry]) %}{% endif %}{% endfor %}{% endif %}
+        {% set dated = result.publishedDate and kind != "paper" and kind != "packages" %}
+        {% if meta or dated %}
+        <p class="result__meta">
+          {%- for entry in meta %}<span>{% if entry[1] is matching("^[0-9][0-9.,]*[kKM]?$") %}{{ entry[1] }} {{ entry[0] | meta_label }}{% else %}<span class="sr-only">{{ entry[0] | meta_label }}: </span>{{ entry[1] }}{% endif %}
+</span>{% endfor -%}
+          {%- if dated %}<span><time datetime="{{ result.publishedDate }}">{{ result.publishedDate | humandate }}</time></span>{% endif -%}
+        </p>
+        {% endif %}
+        {% if kind == "paper" %}{% include "result_templates/paper.html" %}
+        {% elif kind == "map" %}{% include "result_templates/map.html" %}
+        {% elif kind == "packages" %}{% include "result_templates/packages.html" %}
+        {% elif kind == "code" %}{% include "result_templates/code.html" %}
+        {% elif kind == "torrent" %}{% include "result_templates/torrent.html" %}
+        {% elif kind == "file" %}{% include "result_templates/file.html" %}
+        {% elif kind == "keyvalue" %}{% include "result_templates/keyvalue.html" %}
+        {% elif kind == "products" %}{% include "result_templates/products.html" %}
+        {% else %}{% include "result_templates/default.html" %}{% endif %}
+      </div>
+    </div>
+    {# upstream's default template: the thumbnail, else the image #}
+    {% if kind == "default" %}{% if result.thumbnail %}{% set thumb = result.thumbnail %}{% elif result.img_src %}{% set thumb = result.img_src %}{% else %}{% set thumb = "" %}{% endif %}
+    {% if thumb %}<img class="result__thumb" src="{{ thumb | image_proxify(on=preferences.image_proxy) }}" alt="" width="120" height="80" loading="lazy" decoding="async" referrerpolicy="no-referrer">{% endif %}{% endif %}
+    <div class="result__foot">
+      {{ macros::engines(list=result.engines) }}
+      {% set copy_label = t(s="Copy", en="Copy link", cap=true) %}
+      <button class="result__copy" type="button" data-copy="{{ result.url }}" aria-label="{{ copy_label }}" title="{{ copy_label }}">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="11" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M15.5 8.5V6.5a2 2 0 0 0-2-2h-7a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h2" stroke="currentColor" stroke-width="1.6"/></svg>
+      </button>
+    </div>
+  </li>
+  {% endfor %}
+</ol>
+{% elif not shown_answers %}
+{% if failed and not engines_answered %}
+<section class="empty">
+  <h2 class="empty__title">{{ t(s="No engine answered") }}</h2>
+  <p>{{ t(s="The engines below did not answer in time or returned an error.") }}</p>
+  <p class="empty__actions">
+    <a class="button button--primary" href="{{ current_page_base | safe }}&amp;pageno={{ pageno }}">{{ t(s="Try again") }}</a>
+    <a href="/stats/errors">{{ t(s="Engine errors") }}</a>
+  </p>
+</section>
+{% else %}
+<section class="empty">
+  <h2 class="empty__title">{{ t(s="No results for “{query}”", query=query) }}</h2>
+  <ul class="empty__tips">
+    <li>{{ t(s="Check the spelling.") }}</li>
+    <li>{{ t(s="Search for another query or select another category (above).", en="Use fewer or different words.") }}</li>
+    {% if query != raw_query and query %}<li><a href="/search?q={{ query | urlencode }}">{{ t(s="Search all engines for “{query}”", query=query) }}</a></li>{% endif %}
+    <li>{{ t(s="Search in") }}
+      <a href="/search?q={{ query_encoded }}&amp;categories=images">{{ "images" | category_label }}</a> ·
+      <a href="/search?q={{ query_encoded }}&amp;categories=news">{{ "news" | category_label }}</a> ·
+      <a href="/search?q={{ query_encoded }}&amp;categories=videos">{{ "videos" | category_label }}</a></li>
+  </ul>
+</section>
+{% endif %}
+{% endif %}
+
+{# below the desktop grid (and in the image and video modes) the related
+   searches follow the results #}
+<div class="serp__inline">
+  {% if image_mode or video_mode %}{% for box in infoboxes %}{{ macros::infobox(box=box, compact=false, image_proxy=preferences.image_proxy, new_tab=results_on_new_tab, abstract=abstract) }}{% endfor %}{% endif %}
+  {% set related_id = "related-inline" %}{% include "partials/related.html" %}
+</div>
+
+{# the target of the "N engines failed" link: there whenever an engine ran or failed #}
+{% if engines_used or failed %}
+<details class="engine-status" id="engine-status"{% if not results and not shown_answers or not engines_answered %} open{% endif %}>
+  <summary><h2>{{ t(s="Engines: {n} answered", n=engines_answered) }}{% if total_time >= 0.05 %} {{ t(s="in {seconds} s", seconds=total_time | round(precision=1)) }}{% endif %}{% if failed %}, {{ t(s="{n} failed", n=failed) }}{% endif %}</h2></summary>
+  <div class="table-scroll" role="region" aria-label="{{ t(s='Engines') }}" tabindex="0">
+  <table class="table">
+    <thead><tr><th>{{ t(s="Engine name", en="Engine") }}</th><th class="num">{{ t(s="Response time", en="Time") }}</th><th>{{ t(s="Status") }}</th></tr></thead>
+    <tbody>
+    {% for timing in timings %}
+      {% if timing[0] != "total" %}
+      {% set_global error = "" %}
+      {% for engine in unresponsive_engines %}{% if engine.name == timing[0] %}{% set_global error = engine.error | default(value=engine.status) | engine_error %}{% endif %}{% endfor %}
+      <tr>
+        <td><a href="/stats/errors">{{ timing[0] }}</a></td>
+        <td class="num">{{ t(s="{seconds} s", seconds=timing[1] | round(precision=2)) }}</td>
+        <td>{% if error %}<span class="status status--failed">{{ error }}</span>{% else %}{{ t(s="ok") }}{% endif %}</td>
+      </tr>
+      {% endif %}
+    {% endfor %}
+    {# a suspended engine was not called: it has no timing #}
+    {% for engine in unresponsive_engines %}
+      {% set_global ran = false %}
+      {% for timing in timings %}{% if timing[0] == engine.name %}{% set_global ran = true %}{% endif %}{% endfor %}
+      {% if not ran %}
+      <tr>
+        <td><a href="/stats/errors">{{ engine.name }}</a></td>
+        <td class="num">–</td>
+        <td><span class="status status--failed">{{ engine.error | default(value=engine.status) | engine_error }}</span></td>
+      </tr>
+      {% endif %}
+    {% endfor %}
+    </tbody>
+  </table>
+  </div>
+</details>
+{% endif %}
+
+{# Next while this page has results (upstream's rule); the numbers around
+   the current page #}
+{% if results %}
+{% set first_page = pageno - 2 %}{% if first_page < 1 %}{% set first_page = 1 %}{% endif %}
+{% set page_word = t(s="Page") %}
+<nav class="pagination" aria-label="{{ t(s='Pagination') }}"{% if infinite_scroll %} data-infinite-scroll{% endif %}>
+  {% if pageno > 1 %}<a class="button pagination__step" rel="prev" href="{{ page_base | safe }}&amp;pageno={{ pageno - 1 }}">{{ t(s="Previous page", en="Previous") }}</a>{% endif %}
+  <ul class="pagination__pages">
+    {% for page in range(start=first_page, end=pageno + 3) %}
+    <li>{% if page == pageno %}<a aria-current="page" href="{{ current_page_base | safe }}&amp;pageno={{ page }}"><span class="sr-only">{{ page_word }} </span>{{ page }}</a>{% else %}<a href="{% if page == pageno + 1 %}{{ next_page_base | safe }}{% else %}{{ page_base | safe }}{% endif %}&amp;pageno={{ page }}"><span class="sr-only">{{ page_word }} </span>{{ page }}</a>{% endif %}</li>
+    {% endfor %}
+  </ul>
+  <a class="button pagination__step" rel="next" href="{{ next_page_base | safe }}&amp;pageno={{ pageno + 1 }}">{{ t(s="Next page", en="Next") }}</a>
+</nav>
+{% endif %}
+
+<div class="serp__inline">{{ macros::downloads(base=search_base) }}</div>
+</div>
+
+<aside class="serp__aside" aria-label="{{ t(s='About this search') }}">
+
+  {% for box in infoboxes %}{{ macros::infobox(box=box, compact=false, image_proxy=preferences.image_proxy, new_tab=results_on_new_tab, abstract=abstract) }}{% endfor %}
+  {% set related_id = "related-aside" %}{% include "partials/related.html" %}
+  {{ macros::downloads(base=search_base) }}
+</aside>
+</div>
+{% endblock content %}

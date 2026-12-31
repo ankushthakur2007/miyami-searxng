@@ -1,0 +1,61 @@
+{
+  "onResponseReceivedCommands": [
+    {
+      "appendContinuationItemsAction": {
+        "continuationItems": [
+          {
+            "itemSectionRenderer": {
+              "contents": [
+                {
+                  "videoRenderer": {
+                    "videoId": "secondPageVideo",
+                    "title": {
+                      "runs": [
+                        {
+                          "text": "Second page video"
+                        }
+                      ]
+                    },
+                    "descriptionSnippet": {
+                      "runs": [
+                        {
+                          "text": "The continued search"
+                        }
+                      ]
+                    },
+                    "ownerText": {
+                      "runs": [
+                        {
+                          "text": "Demo channel"
+                        }
+                      ]
+                    },
+                    "lengthText": {
+                      "simpleText": "3:12"
+                    },
+                    "thumbnail": {
+                      "thumbnails": [
+                        {
+                          "url": "https://i.ytimg.com/vi/secondPageVideo/hqdefault.jpg"
+                        }
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          {
+            "continuationItemRenderer": {
+              "continuationEndpoint": {
+                "continuationCommand": {
+                  "token": "third-page-token"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

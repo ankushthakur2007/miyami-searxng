@@ -1,0 +1,436 @@
+# miyami's own interface texts in lt (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: lt\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=4; plural=(n % 10 == 1 && (n % 100 > 19 || n % 100 < 11) ? 0 : (n % 10 >= 2 && n % 10 <=9) && (n % 100 > 19 || n % 100 < 11) ? 1 : n % 1 != 0 ? 2: 3);\n"
+
+msgid "Skip to content"
+msgstr "Pereiti prie turinio"
+
+msgid "Menu"
+msgstr "Meniu"
+
+msgid "Main"
+msgstr "Pagrindinė navigacija"
+
+msgid "Switch theme"
+msgstr "Keisti apipavidalinimą"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "metapaieškos sistema. Jokio sekimo, jokio profilio, jokių reklamų."
+
+msgid "Footer"
+msgstr "Poraštė"
+
+msgid "Search syntax"
+msgstr "Paieškos sintaksė"
+
+msgid "Previous image"
+msgstr "Ankstesnis paveikslėlis"
+
+msgid "Next image"
+msgstr "Kitas paveikslėlis"
+
+msgid "Visit page"
+msgstr "Apsilankyti puslapyje"
+
+msgid "Open image"
+msgstr "Atverti paveikslėlį"
+
+msgid "Remove {host}"
+msgstr "Šalinti {host}"
+
+msgid "Loading more results…"
+msgstr "Įkeliama daugiau rezultatų…"
+
+msgid "Page {n}"
+msgstr "{n} puslapis"
+
+msgid "Page {n} loaded"
+msgstr "{n} puslapis įkeltas"
+
+msgid "Retry"
+msgstr "Bandyti dar kartą"
+
+msgid "loading…"
+msgstr "įkeliama…"
+
+msgid "no preview"
+msgstr "peržiūros nėra"
+
+msgid "The original could not be loaded"
+msgstr "Originalo įkelti nepavyko"
+
+msgid "Error {status}"
+msgstr "Klaida {status}"
+
+msgid "Search the web."
+msgstr "Ieškokite internete."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} parenka sistemą"
+
+msgid "{bang} a category"
+msgstr "{bang} kategoriją"
+
+msgid "{lang} a language"
+msgstr "{lang} kalbą"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} laiko limitą"
+
+msgid "Your feed"
+msgstr "Jūsų kanalas"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Pridėti RSS arba Atom kanalą…"
+
+msgid "RSS or Atom feed URL"
+msgstr "RSS arba Atom kanalo URL"
+
+msgid "Add"
+msgstr "Pridėti"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Kanalų dar nėra. Įklijuokite RSS arba Atom kanalo adresą."
+
+msgid "Recent searches"
+msgstr "Naujausios paieškos"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Sistemų trumpiniai ({n})"
+
+msgid "Pages"
+msgstr "Puslapiai"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Viešosios SearXNG instancijos, kurios dabar pasiekiamos (sąrašas gautas iš {link}). Atverkite vieną ir ieškokite ten arba čia naudokite {bang}, ir miyami jų paklaus už jus."
+
+msgid "Instance"
+msgstr "Instancija"
+
+msgid "{seconds} s"
+msgstr "{seconds} s"
+
+msgid "{n} %"
+msgstr "{n} %"
+
+msgid "Search there"
+msgstr "Ieškoti ten"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "Katalogas searx.space dabar nepasiekiamas. Bandykite dar kartą po minutės."
+
+msgid "Categories"
+msgstr "Kategorijos"
+
+msgid "Show details"
+msgstr "Rodyti išsamiau"
+
+msgid "More facts"
+msgstr "Daugiau faktų"
+
+msgid "Official website"
+msgstr "Oficiali svetainė"
+
+msgid "Found by"
+msgstr "Rado"
+
+msgid "Image results"
+msgstr "Paveikslėlių rezultatai"
+
+msgid "Format"
+msgstr "Formatas"
+
+msgid "View image: {title}"
+msgstr "Peržiūrėti paveikslėlį: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Paveikslėlių pagal „{query}“ nėra"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Paveikslėlių sistemos nieko nerado. Pabandykite kitus žodžius arba ieškokite kategorijoje"
+
+msgid "Video results"
+msgstr "Vaizdo įrašų rezultatai"
+
+msgid "Play {title}"
+msgstr "Leisti {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Vaizdo įrašų pagal „{query}“ nėra"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Vaizdo įrašų sistemos nieko nerado. Pabandykite kitus žodžius arba ieškokite kategorijoje"
+
+msgid "Search query"
+msgstr "Paieškos užklausa"
+
+msgid "Sections"
+msgstr "Skyriai"
+
+msgid "Plugins"
+msgstr "Įskiepiai"
+
+msgid "Preferences saved."
+msgstr "Nuostatos įrašytos."
+
+msgid "The tab a search starts in"
+msgstr "Kortelė, kurioje prasideda paieška"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Atveria laisvai prieinamą straipsnio versiją, jei tokia yra"
+
+msgid "Limit the results by their age"
+msgstr "Riboja rezultatus pagal jų senumą"
+
+msgid "Behaviour"
+msgstr "Elgsena"
+
+msgid "Leaks"
+msgstr "Duomenų nutekėjimas"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Sistema gali būti išjungta vienoje kategorijoje ir įjungta kitoje."
+
+msgid "Bangs"
+msgstr "Bangai"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} parenka sistemas vienai paieškai."
+
+msgid "pages"
+msgstr "puslapiai"
+
+msgid "{n} off"
+msgstr "išjungta: {n}"
+
+msgid "Supports"
+msgstr "Palaiko"
+
+msgid "{engine} in {category}"
+msgstr "{engine} kategorijoje {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Visada įjungta: juos iškviečia pirmasis užklausos žodis."
+
+msgid "The same value, to paste below on another device"
+msgstr "Ta pati reikšmė, kurią galite įklijuoti žemiau kitame įrenginyje"
+
+msgid "Paste a copied hash, then save"
+msgstr "Įklijuokite nukopijuotą maišą ir įrašykite"
+
+msgid "Data"
+msgstr "Duomenys"
+
+msgid "Show all {n} rows"
+msgstr "Rodyti visas eilutes ({n})"
+
+msgid "Coordinates"
+msgstr "Koordinatės"
+
+msgid "Package"
+msgstr "Paketas"
+
+msgid "Results for “{query}”"
+msgstr "Rezultatai pagal „{query}“"
+
+msgid "Filters"
+msgstr "Filtrai"
+
+msgid "No engine answered"
+msgstr "Neatsakė nė viena sistema"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Žemiau išvardytos sistemos laiku neatsakė arba grąžino klaidą."
+
+msgid "Try again"
+msgstr "Bandyti dar kartą"
+
+msgid "Engine errors"
+msgstr "Sistemų klaidos"
+
+msgid "No results for “{query}”"
+msgstr "Rezultatų pagal „{query}“ nėra"
+
+msgid "Check the spelling."
+msgstr "Patikrinkite rašybą."
+
+msgid "Search all engines for “{query}”"
+msgstr "Ieškoti „{query}“ visose sistemose"
+
+msgid "Search in"
+msgstr "Ieškoti kategorijoje"
+
+msgid "Engines: {n} answered"
+msgstr "Sistemos: atsakė {n}"
+
+msgid "in {seconds} s"
+msgstr "per {seconds} s"
+
+msgid "{n} failed"
+msgstr "nepavyko: {n}"
+
+msgid "Status"
+msgstr "Būsena"
+
+msgid "ok"
+msgstr "gerai"
+
+msgid "Page"
+msgstr "Puslapis"
+
+msgid "Pagination"
+msgstr "Puslapių naršymas"
+
+msgid "About this search"
+msgstr "Apie šią paiešką"
+
+msgid "Since the last restart of this instance."
+msgstr "Nuo paskutinio šios instancijos paleidimo."
+
+msgid "Searches"
+msgstr "Paieškos"
+
+msgid "Success"
+msgstr "Sėkmingos"
+
+msgid "Errors"
+msgstr "Klaidos"
+
+msgid "Empty"
+msgstr "Tuščios"
+
+msgid "Total time"
+msgstr "Bendras laikas"
+
+msgid "Last call"
+msgstr "Paskutinis kreipimasis"
+
+msgid "Last error"
+msgstr "Paskutinė klaida"
+
+msgid "{n} in a row"
+msgstr "{n} iš eilės"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Sistemos, kurios per paskutines paieškas patyrė klaidą, yra pristabdytos arba kelis kartus iš eilės nieko nerado."
+
+msgid "Empty in a row"
+msgstr "Tuščios iš eilės"
+
+msgid "No errors recorded since the last restart."
+msgstr "Nuo paskutinio paleidimo klaidų neužfiksuota."
+
+msgid "{n} meanings"
+msgstr "Reikšmės: {n}"
+
+msgid "Details"
+msgstr "Išsamiau"
+
+msgid "Forecast"
+msgstr "Prognozė"
+
+msgid "Time"
+msgstr "Laikas"
+
+msgid "Random value generator"
+msgstr "Atsitiktinių reikšmių generatorius"
+
+msgid "Statistics functions"
+msgstr "Statistinės funkcijos"
+
+msgid "books"
+msgstr "knygos"
+
+msgid "shopping"
+msgstr "apsipirkimas"
+
+msgid "Stars"
+msgstr "Žvaigždutės"
+
+msgid "Downloads"
+msgstr "Atsisiuntimai"
+
+msgid "Duration"
+msgstr "Trukmė"
+
+msgid "Score"
+msgstr "Įvertis"
+
+msgid "This instance does not answer this request."
+msgstr "Ši instancija į šią užklausą neatsako."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Galbūt adresas įvestas klaidingai arba puslapis perkeltas. Verčiau paieškokite to, ką norėjote rasti."
+
+msgid "Something went wrong"
+msgstr "Kažkas nepavyko"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Instancijai nepavyko sukurti šio puslapio. Netrukus bandykite dar kartą."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Iš šio adreso gauta daugiau paieškų, nei instancija aptarnauja. Bandykite dar kartą po {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Automatinės užklausos ribojamos, kad paieškos sistemos neužblokuotų šios instancijos."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS kanalas: „{query}“"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Pridėkite šį adresą prie kanalų skaityklės, kad sektumėte paiešką."
+
+msgid "Feed address"
+msgstr "Kanalo adresas"
+
+msgid "Open in {instance}"
+msgstr "Atverti {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} sistema"
+msgstr[1] "{n} sistemos"
+msgstr[2] "{n} sistemos"
+msgstr[3] "{n} sistemų"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} instancija pasiekiama."
+msgstr[1] "{n} instancijos pasiekiamos."
+msgstr[2] "{n} instancijos pasiekiama."
+msgstr[3] "{n} instancijų pasiekiama."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} failas"
+msgstr[1] "{n} failai"
+msgstr[2] "{n} failo"
+msgstr[3] "{n} failų"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Apie {n} rezultatą"
+msgstr[1] "Apie {n} rezultatus"
+msgstr[2] "Apie {n} rezultato"
+msgstr[3] "Apie {n} rezultatų"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} sistemos klaida"
+msgstr[1] "{n} sistemų klaidos"
+msgstr[2] "{n} sistemos klaidos"
+msgstr[3] "{n} sistemų klaidų"
+
+msgid "close"
+msgstr "užverti"
+
+msgid "DOI Resolver"
+msgstr "DOI sprendiklis"
+
+msgid "Results"
+msgstr "Rezultatai"

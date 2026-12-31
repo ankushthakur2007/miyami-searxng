@@ -1,0 +1,1493 @@
+# Vietnamese translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# dd721411 <dd721411@gmail.com>, 2018
+# Markus Heiser <markus.heiser@darmarit.de>, 2022.
+# nam000 <nam000gl@gmail.com>, 2023.
+# return42 <markus.heiser@darmarit.de>, 2023, 2024.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# vducong <vducong@users.noreply.translate.codeberg.org>, 2024, 2025.
+# tvminh19 <tvminh19@users.noreply.translate.codeberg.org>, 2024, 2025.
+# KhietVo <KhietVo@users.noreply.translate.codeberg.org>, 2024.
+# DiamondBrain113 <DiamondBrain113@users.noreply.translate.codeberg.org>,
+# 2024.
+# DiamondBrain113 <diamondbrain113@users.noreply.translate.codeberg.org>,
+# 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# KhietVo <khietvo@users.noreply.translate.codeberg.org>, 2025.
+# nam000 <nam000@users.noreply.translate.codeberg.org>, 2025.
+# buiducnhat <buiducnhat@noreply.codeberg.org>, 2025.
+# cduon010 <cduon010@noreply.codeberg.org>, 2025.
+# haderachhh <haderachhh@noreply.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+# nhthinh <nhthinh@noreply.codeberg.org>, 2025.
+# recreationalprogamer <recreationalprogamer@noreply.codeberg.org>, 2025.
+# namhv05 <namhv05@noreply.codeberg.org>, 2026.
+# Anonymous104 <anonymous104@noreply.codeberg.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version:  searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-06-28 18:07+0000\n"
+"Last-Translator: Anonymous104 <anonymous104@noreply.codeberg.org>\n"
+"Language: vi\n"
+"Language-Team: Vietnamese "
+"<https://translate.codeberg.org/projects/searxng/searxng/vi/>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "without further subgrouping"
+msgstr "mà không cần tách nhóm thêm"
+
+msgid "other"
+msgstr "khác"
+
+msgid "apps"
+msgstr "ứng dụng"
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr "từ điển"
+
+msgid "files"
+msgstr "tệp"
+
+msgid "general"
+msgstr "chung"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "ảnh"
+
+msgid "it"
+msgstr "cntt"
+
+msgid "lyrics"
+msgstr "lời bài hát"
+
+msgid "map"
+msgstr "bản đồ"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "nhạc"
+
+msgid "news"
+msgstr "tin tức"
+
+msgid "onions"
+msgstr "trang onion"
+
+msgid "packages"
+msgstr "gói"
+
+msgid "q&a"
+msgstr "hỏi đáp"
+
+msgid "radio"
+msgstr "radio"
+
+msgid "repos"
+msgstr "kho mã"
+
+msgid "science"
+msgstr "khoa học"
+
+msgid "scientific publications"
+msgstr "công bố khoa học"
+
+msgid "social media"
+msgstr "mạng xã hội"
+
+msgid "software wikis"
+msgstr "wiki về phần mềm"
+
+msgid "stock images"
+msgstr ""
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr "tv"
+
+msgid "videos"
+msgstr "video"
+
+msgid "weather"
+msgstr ""
+
+msgid "web"
+msgstr "mạng"
+
+msgid "auto"
+msgstr "tự động"
+
+msgid "light"
+msgstr "sáng"
+
+msgid "dark"
+msgstr "tối"
+
+msgid "black"
+msgstr "màu đen"
+
+msgid "Uptime"
+msgstr "Thời gian hoạt động liên tục"
+
+msgid "About"
+msgstr "Thông tin"
+
+msgid "Average temp."
+msgstr "Nhiệt độ trung bình."
+
+msgid "Cloud cover"
+msgstr "Mây che phủ"
+
+msgid "Condition"
+msgstr "Điều kiện"
+
+msgid "Current condition"
+msgstr "tình hình hiện tại"
+
+msgid "Evening"
+msgstr "Buổi chiều"
+
+msgid "Feels like"
+msgstr "Cảm thấy"
+
+msgid "Humidity"
+msgstr "Độ ẩm"
+
+msgid "Max temp."
+msgstr "Nhiệt độ tối đa"
+
+msgid "Min temp."
+msgstr "Nhiệt độ thấp nhất"
+
+msgid "Morning"
+msgstr "Buổi sáng"
+
+msgid "Night"
+msgstr "Buổi tối"
+
+msgid "Noon"
+msgstr "Buổi trưa"
+
+msgid "Pressure"
+msgstr "Áp suất"
+
+msgid "Sunrise"
+msgstr "Mặt trời mọc"
+
+msgid "Sunset"
+msgstr "mặt trời lặn"
+
+msgid "Temperature"
+msgstr "Nhiệt độ"
+
+msgid "UV index"
+msgstr "Chỉ số UV"
+
+msgid "Visibility"
+msgstr "Tầm nhìn"
+
+msgid "Wind"
+msgstr "Gió"
+
+msgid "Clear sky"
+msgstr "Trời quang"
+
+msgid "Partly cloudy"
+msgstr "Có mây rải rác"
+
+msgid "Cloudy"
+msgstr "Nhiều mây"
+
+msgid "Fair"
+msgstr "Thời tiết tốt"
+
+msgid "Fog"
+msgstr "Sương mù"
+
+msgid "Light rain and thunder"
+msgstr "Mưa nhẹ kèm theo sấm"
+
+msgid "Light rain showers and thunder"
+msgstr "Mưa rào nhẹ kèm theo sấm"
+
+msgid "Light rain showers"
+msgstr "Mưa rào nhẹ"
+
+msgid "Light rain"
+msgstr "Mưa nhẹ"
+
+msgid "Rain and thunder"
+msgstr "Mưa giông"
+
+msgid "Rain showers and thunder"
+msgstr "Mưa rào có sấm"
+
+msgid "Rain showers"
+msgstr "Mưa rào"
+
+msgid "Rain"
+msgstr "Mưa"
+
+msgid "Heavy rain and thunder"
+msgstr "Mưa to và sấm chớp"
+
+msgid "Heavy rain showers and thunder"
+msgstr "Mưa rào lớn và sấm chấp"
+
+msgid "Heavy rain showers"
+msgstr "Mưa rào lớn"
+
+msgid "Heavy rain"
+msgstr "Mưa lớn"
+
+msgid "Light sleet and thunder"
+msgstr "Mưa tuyết nhẹ kèm theo sấm"
+
+msgid "Light sleet showers and thunder"
+msgstr "Mưa tuyết nhẹ kèm theo sấm"
+
+msgid "Light sleet showers"
+msgstr "Mưa tuyết nhẹ"
+
+msgid "Light sleet"
+msgstr "Mưa tuyết nhẹ"
+
+msgid "Sleet and thunder"
+msgstr "Mưa tuyết kèm theo sấm"
+
+msgid "Sleet showers and thunder"
+msgstr "Mưa tuyết kèm theo sấm"
+
+msgid "Sleet showers"
+msgstr "Mưa tuyết"
+
+msgid "Sleet"
+msgstr "Mưa tuyết"
+
+msgid "Heavy sleet and thunder"
+msgstr "Mưa đá và sấm sét dữ dội"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "Mưa đá lớn và sấm chớp"
+
+msgid "Heavy sleet showers"
+msgstr "Mưa đá nặng hạt"
+
+msgid "Heavy sleet"
+msgstr "Mưa đá"
+
+msgid "Light snow and thunder"
+msgstr "Tuyết rơi nhẹ kèm sấm"
+
+msgid "Light snow showers and thunder"
+msgstr "Tuyết rơi nhẹ kèm sấm"
+
+msgid "Light snow showers"
+msgstr "Tuyết rơi nhẹ"
+
+msgid "Light snow"
+msgstr "Tuyết rơi nhẹ"
+
+msgid "Snow and thunder"
+msgstr "Tuyết rơi kèm sấm"
+
+msgid "Snow showers and thunder"
+msgstr "Tuyết rơi kèm sấm"
+
+msgid "Snow showers"
+msgstr "Tuyết rơi"
+
+msgid "Snow"
+msgstr "Tuyết rơi"
+
+msgid "Heavy snow and thunder"
+msgstr "Tuyết rơi dày kèm sấm"
+
+msgid "Heavy snow showers and thunder"
+msgstr "Tuyết rơi dày kèm sấm"
+
+msgid "Heavy snow showers"
+msgstr "Tuyết rơi dày"
+
+msgid "Heavy snow"
+msgstr "Tuyết rơi dày đặc"
+
+msgid "subscribers"
+msgstr "người đăng ký"
+
+msgid "posts"
+msgstr "bài đăng"
+
+msgid "active users"
+msgstr "người dùng hoạt động"
+
+msgid "comments"
+msgstr "bình luận"
+
+msgid "user"
+msgstr "người dùng"
+
+msgid "community"
+msgstr "cộng đồng"
+
+msgid "points"
+msgstr "điểm"
+
+msgid "title"
+msgstr "tiêu đề"
+
+msgid "author"
+msgstr "tác giả"
+
+msgid "open"
+msgstr "mở"
+
+msgid "closed"
+msgstr "đóng"
+
+msgid "answered"
+msgstr "đã trả lời"
+
+msgid "No item found"
+msgstr "Không tìm thấy gì"
+
+msgid "Source"
+msgstr "Nguồn"
+
+msgid "Error loading the next page"
+msgstr "Không thể tải trang kế tiếp"
+
+msgid "close"
+msgstr ""
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr ""
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr ""
+
+msgid "open search result"
+msgstr ""
+
+msgid "go to previous page"
+msgstr ""
+
+msgid "reload page from the server"
+msgstr ""
+
+msgid "open the result in a new tab"
+msgstr ""
+
+msgid "select previous search result"
+msgstr ""
+
+msgid "select next search result"
+msgstr ""
+
+msgid "scroll one page up"
+msgstr ""
+
+msgid "scroll half a page down"
+msgstr ""
+
+msgid "scroll one page down"
+msgstr ""
+
+msgid "scroll to the top of the page"
+msgstr ""
+
+msgid "scroll half a page up"
+msgstr ""
+
+msgid "scroll to the bottom of the page"
+msgstr ""
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Cài đặt không hợp lệ, xin xem lại tuỳ chỉnh"
+
+msgid "Invalid settings"
+msgstr "Cài đặt không hợp lệ"
+
+msgid "search error"
+msgstr "lỗi tìm kiếm"
+
+msgid "timeout"
+msgstr "hết thời gian"
+
+msgid "parsing error"
+msgstr "lỗi phân tích"
+
+msgid "HTTP protocol error"
+msgstr "Lỗi giao thức HTTP"
+
+msgid "network error"
+msgstr "lỗi mạng"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "Lỗi SSL: xác thực chứng chỉ không thành công"
+
+msgid "unexpected crash"
+msgstr "sập đột ngột"
+
+msgid "HTTP error"
+msgstr "Lỗi HTTP"
+
+msgid "HTTP connection error"
+msgstr "Lỗi kết nối HTTP"
+
+msgid "proxy error"
+msgstr "lỗi proxy"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "quá nhiều yêu cầu"
+
+msgid "access denied"
+msgstr "truy cập bị từ chối"
+
+msgid "server API error"
+msgstr "lỗi máy chủ API"
+
+msgid "Suspended"
+msgstr "Treo/gián đoạn/chặn"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} phút trước"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} giờ, {minutes} phút trước"
+
+msgid "Generate different random values"
+msgstr "Tạo các giá trị ngẫu nhiên khác nhau"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Tính toán {func} của các đối số"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "Đăng bởi {author}"
+
+msgid "Show route in map .."
+msgstr "Hiển thị đường đi trên bản đồ .."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (HẾT HẠN)"
+
+msgid "This entry has been superseded by"
+msgstr "Mục này đã được thay thế bằng"
+
+msgid "Channel"
+msgstr "Kênh"
+
+msgid "bitrate"
+msgstr "tốc độ bit"
+
+msgid "votes"
+msgstr "bình chọn"
+
+msgid "clicks"
+msgstr "nhấp chuột"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} nguồn trích dẫn từ năm {firstCitationVelocityYear} đến năm"
+" {lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Không thể đọc URL của hình ảnh. Đây có thể là do hình ảnh sử dụng định "
+"dạng không được hỗ trợ. TinEye chỉ hỗ trợ ảnh ở định dạng JPEG, PNG, GIF,"
+" BMP, TIFF hoặc WebP."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Hình ảnh này quá đơn giản để tìm ra kết quả. TinEye cần mức độ chi tiết "
+"hình ảnh cơ bản để tìm thấy kết quả thành công."
+
+msgid "The image could not be downloaded."
+msgstr "Không thể tải hình ảnh."
+
+msgid "Language"
+msgstr "Ngôn ngữ"
+
+msgid "Book rating"
+msgstr "Đánh giá của sách"
+
+msgid "File quality"
+msgstr "Chất lượng tệp"
+
+msgid "Ahmia blacklist"
+msgstr "Danh sách đen của Ahmia"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "Lọc các liên kết .onion xuất hiện trong danh sách đen của Ahmia."
+
+msgid "Calculator"
+msgstr "Máy tính cầm tay"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "Phân tích và giải các biểu thức toán học."
+
+msgid "Hash plugin"
+msgstr "Plugin băm"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"Chuyển đổi xâu thành các giá trị băm với các hàm hỗ trợ: md5, sha1, "
+"sha224, sha256, sha384, sha512."
+
+msgid "hash digest"
+msgstr "Giá trị băm"
+
+msgid "Hostnames plugin"
+msgstr "Tiện ích mở rộng cho tên miền"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr "Viết lại tên miền và loại bỏ hoặc ưu tiên kết quả dựa trên tên miền"
+
+msgid "Infinite scroll"
+msgstr "Cuộn liên tục"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr "Tự động tải trang tiếp theo khi cuộn xuống cuối trang hiện tại"
+
+msgid "Open Access DOI rewrite"
+msgstr "Viết lại DOI Truy Cập Miễn Phí"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Tránh việc trả phí bằng cách chuyển hướng đến các phiên bản truy cập miễn"
+" phí của ấn phẩm khi có thể"
+
+msgid "Self Information"
+msgstr "Thông Tin Cá Nhân"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Hiển thị IP của bạn nếu truy vấn là \"ip\" và user agent của bạn nếu truy"
+" vấn là \"user-agent\"."
+
+msgid "Your IP is: "
+msgstr "Địa chỉ IP của bạn: "
+
+msgid "Your user-agent is: "
+msgstr "Tác nhân người dùng của bạn là: "
+
+msgid "Timezones plugin"
+msgstr "Tiện ích múi giờ"
+
+msgid "Display the current time on different time zones."
+msgstr "Hiện thời gian hiện tại trong nhiều múi giờ khác nhau."
+
+msgid "Tor check plugin"
+msgstr "Plugin kiểm tra Tor"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"Plugin này kiểm tra xem địa chỉ của yêu cầu này có phải là một nút thoát "
+"của Tor hay không và sẽ báo cáo người dùng nếu đúng như vậy; giống như "
+"check.torproject.org, nhưng từ SearXNG."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Không thể tải xuống danh sách các nút thoát Tor từ"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Bạn đang sử dụng Tor và có vẻ bạn có địa chỉ IP bên ngoài"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Bạn đang không sử dụng Tor và bạn có địa chỉ IP bên ngoài"
+
+msgid "Tracker URL remover"
+msgstr "Trình loại bỏ URL theo dõi"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Loại bỏ các đối số theo dõi từ URL trả về"
+
+msgid "Unit converter plugin"
+msgstr "Tiện ích chuyển đổi đơn vị"
+
+msgid "Convert between units"
+msgstr "Chuyển đổi giữa các đơn vị"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Không tìm thấy trang"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Đi đến %(search_page)s."
+
+msgid "search page"
+msgstr "tìm kiếm trang"
+
+msgid "Donate"
+msgstr "Ủng hộ"
+
+msgid "Preferences"
+msgstr "Tuỳ chỉnh"
+
+msgid "Powered by"
+msgstr "Được cung cấp bởi"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "một siêu công cụ tìm kiếm mã nguồn mở và tôn trọng quyền riêng tư"
+
+msgid "Source code"
+msgstr "Mã nguồn"
+
+msgid "Issue tracker"
+msgstr "Trang theo dõi vấn đề"
+
+msgid "Engine stats"
+msgstr "Thông số về trình tìm kiếm"
+
+msgid "Public instances"
+msgstr "Những thực thể công khai"
+
+msgid "Privacy policy"
+msgstr "Chính sách bảo mật"
+
+msgid "Contact instance maintainer"
+msgstr "Liên hệ người bảo trì thực thể"
+
+msgid "Click on the magnifier to perform search"
+msgstr "Nhấp vào hình kính lúp để tiến hành tìm kiếm"
+
+msgid "Length"
+msgstr "Độ dài"
+
+msgid "Views"
+msgstr "Lượt xem"
+
+msgid "Author"
+msgstr "Tác giả"
+
+msgid "cached"
+msgstr "đã lưu cache"
+
+msgid "No HTTPS"
+msgstr "Không hỗ trợ HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "Xem nhật ký lỗi và đăng một bản báo cáo lỗi"
+
+msgid "!bang for this engine"
+msgstr "!bang cho công cụ tìm kiếm này"
+
+msgid "!bang for its categories"
+msgstr "!bang cho các danh mục của nó"
+
+msgid "Median"
+msgstr "Trung vị"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Số lỗi:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+"Đây là bản xem trước các cài đặt được sử dụng bởi 'URL tìm kiếm' mà bạn "
+"đã dùng để truy cập trang này."
+
+msgid "Press save to copy these preferences to your browser."
+msgstr "Nhấn lưu để sao chép các cài đặt này vào trình duyệt của bạn."
+
+msgid "Click here to view your browser preferences instead:"
+msgstr "Nhấp vào đây để xem cài đặt trình duyệt của bạn:"
+
+msgid "General"
+msgstr "Tổng quát"
+
+msgid "Default categories"
+msgstr "Các danh mục mặc định"
+
+msgid "User interface"
+msgstr "Giao diện người dùng"
+
+msgid "Privacy"
+msgstr "Quyền riêng tư"
+
+msgid "Engines"
+msgstr "Các trình tìm kiếm"
+
+msgid "Currently used search engines"
+msgstr "Các trình tìm kiếm đang được dùng"
+
+msgid "Special Queries"
+msgstr "Các truy vấn đặc biệt"
+
+msgid "Cookies"
+msgstr "Các cookie"
+
+msgid "Info"
+msgstr "Thông tin"
+
+msgid "Back to top"
+msgstr "Lên đầu trang"
+
+msgid "Previous page"
+msgstr "Trang trước"
+
+msgid "Next page"
+msgstr "Trang sau"
+
+msgid "Display the front page"
+msgstr "Hiển thị trang đầu"
+
+msgid "Search for..."
+msgstr "Tìm kiếm về..."
+
+msgid "clear"
+msgstr "Xoá"
+
+msgid "search"
+msgstr "tìm kiếm"
+
+msgid "There is currently no data available. "
+msgstr "Hiện không có dữ liệu nào."
+
+msgid "Engine name"
+msgstr "Tên trình tìm kiếm"
+
+msgid "Scores"
+msgstr "Điểm số"
+
+msgid "Result count"
+msgstr "Số lượng kết quả"
+
+msgid "Response time"
+msgstr "Thời gian phản hồi"
+
+msgid "Reliability"
+msgstr "Độ tin cậy"
+
+msgid "Total"
+msgstr "Tổng"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "Xử lý"
+
+msgid "Warnings"
+msgstr "Cảnh báo"
+
+msgid "Errors and exceptions"
+msgstr "Lỗi và ngoại lệ"
+
+msgid "Exception"
+msgstr "Ngoại lệ"
+
+msgid "Message"
+msgstr "Tin nhắn"
+
+msgid "Percentage"
+msgstr "Phần trăm"
+
+msgid "Parameter"
+msgstr "Tham số"
+
+msgid "Filename"
+msgstr "Tên tệp"
+
+msgid "Function"
+msgstr "Hàm"
+
+msgid "Code"
+msgstr "Mã nguồn"
+
+msgid "Examples"
+msgstr "Ví dụ"
+
+msgid "Definitions"
+msgstr "Định nghĩa"
+
+msgid "Synonyms"
+msgstr "Đồng nghĩa"
+
+msgid "Feels Like"
+msgstr "Cảm thấy"
+
+msgid "Answers"
+msgstr "Các đáp án"
+
+msgid "Download results"
+msgstr "Tải về các kết quả"
+
+msgid "Try searching for:"
+msgstr "Thử tìm kiếm:"
+
+msgid "Messages from the search engines"
+msgstr "Tin nhắn từ công cụ tìm kiếm"
+
+msgid "seconds"
+msgstr "giây"
+
+msgid "Search URL"
+msgstr "URL Tìm kiếm"
+
+msgid "Copied"
+msgstr "Đã sao chép"
+
+msgid "Copy"
+msgstr "Sao chép"
+
+msgid "Suggestions"
+msgstr "Gợi ý"
+
+msgid "Search language"
+msgstr "Ngôn ngữ tìm kiếm"
+
+msgid "Default language"
+msgstr "Ngôn ngữ mặc định"
+
+msgid "Auto-detect"
+msgstr "Tự động phát hiện"
+
+msgid "SafeSearch"
+msgstr "Tìm Kiếm An Toàn"
+
+msgid "Strict"
+msgstr "Nghiêm ngặt"
+
+msgid "Moderate"
+msgstr "Vừa phải"
+
+msgid "None"
+msgstr "Không"
+
+msgid "Time range"
+msgstr "Khoảng thời gian"
+
+msgid "Anytime"
+msgstr "Bất kỳ lúc nào"
+
+msgid "Last day"
+msgstr "Hôm trước"
+
+msgid "Last week"
+msgstr "Tuần trước"
+
+msgid "Last month"
+msgstr "Tháng trước"
+
+msgid "Last year"
+msgstr "Năm trước"
+
+msgid "Information!"
+msgstr "Thông tin!"
+
+msgid "currently, there are no cookies defined."
+msgstr "hiện tại không có cookie nào."
+
+msgid "Sorry!"
+msgstr "Xin lỗi!"
+
+msgid "No results were found. You can try to:"
+msgstr "Không tìm thấy kết quả. Bạn có thể thử:"
+
+msgid "There are no more results. You can try to:"
+msgstr "Không còn kết quả phù hợp. Bạn có thể thử:"
+
+msgid "Refresh the page."
+msgstr "Tải lại trang."
+
+msgid "Search for another query or select another category (above)."
+msgstr "Tìm kiếm truy vấn khác hoặc chọn danh mục khác (ở phía trên)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "Thay đổi công cụ tìm kiếm được dùng trong phần tùy chọn:"
+
+msgid "Switch to another instance:"
+msgstr "Đổi sang phiên bản khác:"
+
+msgid "Search for another query or select another category."
+msgstr "Tìm kiếm bằng truy vấn khác hoặc chọn mục khác."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "Quay lại trang trước bằng nút bấm trang trước"
+
+msgid "Allow"
+msgstr "Cho phép"
+
+msgid "Keywords (first word in query)"
+msgstr "Từ khoá (từ đầu tiên trong truy vấn)"
+
+msgid "Name"
+msgstr "Tên"
+
+msgid "Description"
+msgstr "Mô tả"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "Danh sách các mô-đun trả lời nhanh của SearXNG."
+
+msgid "This is the list of plugins."
+msgstr "Danh sách các plugin."
+
+msgid "Autocomplete"
+msgstr "Gợi ý tự động"
+
+msgid "Show possible queries as you type"
+msgstr "Gợi ý truy vấn khi đang nhập"
+
+msgid "Center Alignment"
+msgstr "Căn giữa"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Hiển thị kết quả ở giữa trang (bố cục Oscar)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"Danh sách tên và giá trị của những cookie mà SearXNG lưu trữ trên máy "
+"tính của bạn."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "Với danh sách này, bạn có thể đánh giá mức độ minh bạch của SearXNG."
+
+msgid "Cookie name"
+msgstr "Tên cookie"
+
+msgid "Value"
+msgstr "Giá trị"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "URL tìm kiếm của tuỳ chỉnh được lưu hiện tại"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Lưu ý: việc định rõ cài đặt cá nhân trong URL tìm kiếm có thể làm suy "
+"giảm mức độ riêng tư vì nó chuyển dữ liệu đến các trang kết quả được nhấp"
+" chọn."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "URL dùng để khôi phục những tuỳ chọn của bạn trong một trình duyệt khác"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"Một URL chứa các tùy chọn cá nhân của bạn. URL này có thể được sử dụng để"
+" khôi phục cài đặt của bạn trên thiết bị khác."
+
+msgid "Copy preferences hash"
+msgstr "Sao chép mã băm tuỳ chọn"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "Nhập mã băm của tùy chọn đã sao chép (không kèm URL) để khôi phục"
+
+msgid "Preferences hash"
+msgstr "Mã băm tuỳ chọn"
+
+msgid "DOI Resolver"
+msgstr ""
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Tab này không hiển thị trong giao diện, nhưng bạn vẫn có thể tìm kiếm "
+"bằng !bangs."
+
+msgid "Enable all"
+msgstr "Bật tất cả"
+
+msgid "Disable all"
+msgstr "Tắt tất cả"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "Tỉ trọng"
+
+msgid "Max time"
+msgstr "Thời gian tối đa"
+
+msgid "Favicon Resolver"
+msgstr "Bộ phân giải biểu tượng web"
+
+msgid "Display favicons near search results"
+msgstr "Hiển thị biểu tượng web gần kết quả tìm kiếm"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Các cài đặt này được lưu trong cookie của bạn. Điều này giúp chúng tôi "
+"không cần lưu trữ dữ liệu này về bạn."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Những cookie này chỉ phục vụ cho sự tiện lợi của bạn; chúng tôi không sử "
+"dụng chúng để theo dõi bạn."
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "Reset defaults"
+msgstr "Đưa về mặc định"
+
+msgid "Back"
+msgstr "Quay lại"
+
+msgid "Hotkeys"
+msgstr "Phím tắt"
+
+msgid "Vim-like"
+msgstr "Giống Vim"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Điều hướng kết quả tìm kiếm bằng phím tắt (yêu cầu JavaScript). Tại trang"
+" chủ hoặc tại trang tìm kiếm, nhấn phím \"h\" để nhận trợ giúp."
+
+msgid "Image proxy"
+msgstr "Proxy hình ảnh"
+
+msgid "Proxy image results through SearXNG"
+msgstr "Chuyển tiếp (proxy) kết quả hình ảnh thông qua SearXNG"
+
+msgid "What language do you prefer for search?"
+msgstr "Bạn muốn tìm kiếm bằng ngôn ngữ nào?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr "Chọn Tự đông phát hiện để SearXNG dò ra ngôn ngữ thuộc tìm kiếm của bạn."
+
+msgid "HTTP Method"
+msgstr "Phương thức HTTP"
+
+msgid "Change how forms are submitted"
+msgstr "Thay đổi cách gửi biểu mẫu"
+
+msgid "Query in the page's title"
+msgstr "Truy vấn đặt ở tiêu đề trang"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Nếu bật lên, truy vấn sẽ nằm ở tiêu đề của trang kết quả. Trình duyệt có "
+"thể ghi lại tiêu đề này"
+
+msgid "Results in new tabs"
+msgstr "Kết quả ở tab mới"
+
+msgid "Open result links in new browser tabs"
+msgstr "Mở các liên kết của kết quả trong tab trình duyệt mới"
+
+msgid "Filter content"
+msgstr "Lọc nội dung"
+
+msgid "Search on category select"
+msgstr "Tìm kiếm khi chọn danh mục đơn"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Thực hiện tìm kiếm ngay khi một danh mục được chọn. Tắt tùy chọn này để "
+"có thể chọn nhiều danh mục"
+
+msgid "Theme"
+msgstr "Chủ đề màu"
+
+msgid "Change the layout of SearXNG"
+msgstr "Thay đổi bố cục của SearXNG"
+
+msgid "Theme style"
+msgstr "Phong cách của chủ đề màu"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "Chọn tự động để tuân thủ cài đặt của trình duyệt"
+
+msgid "Engine tokens"
+msgstr "Mã truy cập của công cụ tìm kiếm"
+
+msgid "Access tokens for private engines"
+msgstr "Mã truy cập cho các công cụ tìm kiếm riêng tư"
+
+msgid "Interface language"
+msgstr "Ngôn ngữ giao diện"
+
+msgid "Change the language of the layout"
+msgstr "Thay đổi ngôn ngữ giao diện"
+
+msgid "URL formatting"
+msgstr "Định dạng URL"
+
+msgid "Pretty"
+msgstr "Đẹp"
+
+msgid "Full"
+msgstr "Đầy đủ"
+
+msgid "Host"
+msgstr "Máy chủ"
+
+msgid "Change result URL formatting"
+msgstr "Thay đổi định dạng URL kết quả"
+
+msgid "Repository"
+msgstr "Kho mã"
+
+msgid "show media"
+msgstr "hiện nội dung"
+
+msgid "hide media"
+msgstr "ẩn nội dung"
+
+msgid "This site did not provide any description."
+msgstr "Trang web này không cung cấp bất kỳ mô tả nào."
+
+msgid "Filesize"
+msgstr "Kích cỡ tệp"
+
+msgid "Date"
+msgstr "Ngày"
+
+msgid "Type"
+msgstr "Loại"
+
+msgid "Download"
+msgstr "Tải xuống"
+
+msgid "Resolution"
+msgstr "Độ phân giải"
+
+msgid "Image formats"
+msgstr "Các định dạng ảnh"
+
+msgid "original format"
+msgstr "định dạng gốc"
+
+msgid "View source"
+msgstr "Xem nguồn"
+
+msgid "address"
+msgstr "địa chỉ"
+
+msgid "show map"
+msgstr "hiện bản đồ"
+
+msgid "hide map"
+msgstr "ẩn bản đồ"
+
+msgid "Version"
+msgstr "Phiên bản"
+
+msgid "Maintainer"
+msgstr "Người bảo trì"
+
+msgid "Updated at"
+msgstr "Cập nhật lúc"
+
+msgid "Tags"
+msgstr "Thẻ"
+
+msgid "Popularity"
+msgstr "Độ phổ biến"
+
+msgid "License"
+msgstr "Giấy phép"
+
+msgid "Project"
+msgstr "Dự án"
+
+msgid "Project homepage"
+msgstr "Trang chủ dự án"
+
+msgid "Published date"
+msgstr "Ngày phát hành"
+
+msgid "Journal"
+msgstr "Tạp chí"
+
+msgid "Editor"
+msgstr "Người chỉnh sửa"
+
+msgid "Publisher"
+msgstr "Nhà xuất bản"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "liên kết magnet"
+
+msgid "torrent file"
+msgstr "tệp torrent"
+
+msgid "Seeder"
+msgstr "Seeder"
+
+msgid "Leecher"
+msgstr "Leecher"
+
+msgid "Number of Files"
+msgstr "Số lượng tệp"
+
+msgid "show video"
+msgstr "hiện video"
+
+msgid "hide video"
+msgstr "ẩn video"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

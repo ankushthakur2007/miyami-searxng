@@ -1,0 +1,1486 @@
+# Basque translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# beriain, 2018
+# beriain, 2018-2019
+# beriain, 2020-2021
+# Txopi <txopi@ikusimakusi.eus>, 2016
+# beriain <soila@disroot.org>, 2022.
+# Markus Heiser <markus.heiser@darmarit.de>, 2023.
+# return42 <markus.heiser@darmarit.de>, 2023, 2024.
+# alexgabi <alexgabi@disroot.org>, 2023, 2024.
+# alexgabi <alexgabi@users.noreply.translate.codeberg.org>, 2024, 2025.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# alexgabi <alexgabi@noreply.codeberg.org>, 2025, 2026.
+# return42 <return42@noreply.codeberg.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-10-26 23:27+0000\n"
+"Last-Translator: alexgabi <alexgabi@noreply.codeberg.org>\n"
+"Language: eu\n"
+"Language-Team: Basque <https://translate.codeberg.org/projects/searxng/"
+"searxng/eu/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Weblate 2026.10.1\n"
+
+msgid "without further subgrouping"
+msgstr "Itzuli"
+
+msgid "other"
+msgstr "beste bat"
+
+msgid "apps"
+msgstr "aplikazioak"
+
+msgid "blogs"
+msgstr "blogak"
+
+msgid "dictionaries"
+msgstr "hiztegiak"
+
+msgid "files"
+msgstr "fitxategiak"
+
+msgid "general"
+msgstr "orokorra"
+
+msgid "icons"
+msgstr "ikonoak"
+
+msgid "images"
+msgstr "irudiak"
+
+msgid "it"
+msgstr "informatika"
+
+msgid "lyrics"
+msgstr "letrak"
+
+msgid "map"
+msgstr "mapa"
+
+msgid "movies"
+msgstr "filmak"
+
+msgid "music"
+msgstr "musika"
+
+msgid "news"
+msgstr "berriak"
+
+msgid "onions"
+msgstr "tipulak"
+
+msgid "packages"
+msgstr "paketeak"
+
+msgid "q&a"
+msgstr "Galdera eta erantzunak"
+
+msgid "radio"
+msgstr "irratia"
+
+msgid "repos"
+msgstr "biltegiak"
+
+msgid "science"
+msgstr "zientzia"
+
+msgid "scientific publications"
+msgstr "argitalpen zientifikoak"
+
+msgid "social media"
+msgstr "sare sozialak"
+
+msgid "software wikis"
+msgstr "software wikiak"
+
+msgid "stock images"
+msgstr "artxiboko irudiak"
+
+msgid "translate"
+msgstr "itzuli"
+
+msgid "tv"
+msgstr "tb"
+
+msgid "videos"
+msgstr "bideoak"
+
+msgid "weather"
+msgstr "eguraldia"
+
+msgid "web"
+msgstr "web"
+
+msgid "auto"
+msgstr "automatikoa"
+
+msgid "light"
+msgstr "argia"
+
+msgid "dark"
+msgstr "iluna"
+
+msgid "black"
+msgstr "beltza"
+
+msgid "Uptime"
+msgstr "Epea"
+
+msgid "About"
+msgstr "Honi buruz"
+
+msgid "Average temp."
+msgstr "Batez besteko tenp."
+
+msgid "Cloud cover"
+msgstr "Lainotua"
+
+msgid "Condition"
+msgstr "Baldintza"
+
+msgid "Current condition"
+msgstr "Uneko baldintza"
+
+msgid "Evening"
+msgstr "Arratsaldean"
+
+msgid "Feels like"
+msgstr "Gustura sentitzen da"
+
+msgid "Humidity"
+msgstr "Hezetasuna"
+
+msgid "Max temp."
+msgstr "Gehienezko tenp."
+
+msgid "Min temp."
+msgstr "Gutxienezko tenp."
+
+msgid "Morning"
+msgstr "Goizean"
+
+msgid "Night"
+msgstr "Gauean"
+
+msgid "Noon"
+msgstr "Eguerdian"
+
+msgid "Pressure"
+msgstr "Presioa"
+
+msgid "Sunrise"
+msgstr "Egunsentia"
+
+msgid "Sunset"
+msgstr "Ilunabarra"
+
+msgid "Temperature"
+msgstr "Tenperatura"
+
+msgid "UV index"
+msgstr "UV indizea"
+
+msgid "Visibility"
+msgstr "Ikusgarritasuna"
+
+msgid "Wind"
+msgstr "Haizea"
+
+msgid "Clear sky"
+msgstr "Oskarbi"
+
+msgid "Partly cloudy"
+msgstr "Ostarteak"
+
+msgid "Cloudy"
+msgstr "Hodeitsu"
+
+msgid "Fair"
+msgstr "Ederra"
+
+msgid "Fog"
+msgstr "Lainoa"
+
+msgid "Light rain and thunder"
+msgstr "Euri arina eta trumoiak"
+
+msgid "Light rain showers and thunder"
+msgstr "Euri zaparrada arinak eta trumoiak"
+
+msgid "Light rain showers"
+msgstr "Euri zaparrada arinak"
+
+msgid "Light rain"
+msgstr "Euri arina"
+
+msgid "Rain and thunder"
+msgstr "Euria eta trumoiak"
+
+msgid "Rain showers and thunder"
+msgstr "Zaparradak eta trumoiak"
+
+msgid "Rain showers"
+msgstr "Euri zaparradak"
+
+msgid "Rain"
+msgstr "Euria"
+
+msgid "Heavy rain and thunder"
+msgstr "Zaparrada trumoitsua"
+
+msgid "Heavy rain showers and thunder"
+msgstr "Euri zaparradak eta trumoiak"
+
+msgid "Heavy rain showers"
+msgstr "Zaparradak"
+
+msgid "Heavy rain"
+msgstr "Euri trinkoa"
+
+msgid "Light sleet and thunder"
+msgstr "Elurbusti arina eta trumoiak"
+
+msgid "Light sleet showers and thunder"
+msgstr "Elurbusti arineko zaparradak eta trumoiak"
+
+msgid "Light sleet showers"
+msgstr "Elurbusti arineko zaparradak"
+
+msgid "Light sleet"
+msgstr "Elurbusti arina"
+
+msgid "Sleet and thunder"
+msgstr "Elur-bustia eta trumoiak"
+
+msgid "Sleet showers and thunder"
+msgstr "Elurbustiko zaparradak eta trumoiak"
+
+msgid "Sleet showers"
+msgstr "Elurbustiko zaparradak"
+
+msgid "Sleet"
+msgstr "Elurbustia"
+
+msgid "Heavy sleet and thunder"
+msgstr "Elurbustia eta trumoiak"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "Elur busti trinkoa eta trumoiak"
+
+msgid "Heavy sleet showers"
+msgstr "Elur-busti trinkoa"
+
+msgid "Heavy sleet"
+msgstr "Elurbusti trinkoa"
+
+msgid "Light snow and thunder"
+msgstr "Elur arina eta trumoiak"
+
+msgid "Light snow showers and thunder"
+msgstr "Elur arineko zaparradak eta trumoiak"
+
+msgid "Light snow showers"
+msgstr "Elur arineko zaparradak"
+
+msgid "Light snow"
+msgstr "Elur arina"
+
+msgid "Snow and thunder"
+msgstr "Elurra eta trumoiak"
+
+msgid "Snow showers and thunder"
+msgstr "Elur zaparradak eta trumoiak"
+
+msgid "Snow showers"
+msgstr "Elur zaparradak"
+
+msgid "Snow"
+msgstr "Elurra"
+
+msgid "Heavy snow and thunder"
+msgstr "Elur trinkoa eta trumoiak"
+
+msgid "Heavy snow showers and thunder"
+msgstr "Elur trinkoko zaparradak eta trumoiak"
+
+msgid "Heavy snow showers"
+msgstr "Elur trinkoko zaparradak"
+
+msgid "Heavy snow"
+msgstr "Elur trinkoa"
+
+msgid "subscribers"
+msgstr "harpidedunak"
+
+msgid "posts"
+msgstr "mezuak"
+
+msgid "active users"
+msgstr "erabiltzaile aktiboak"
+
+msgid "comments"
+msgstr "iruzkinak"
+
+msgid "user"
+msgstr "erabiltzailea"
+
+msgid "community"
+msgstr "komunitatea"
+
+msgid "points"
+msgstr "puntuak"
+
+msgid "title"
+msgstr "izenburua"
+
+msgid "author"
+msgstr "egilea"
+
+msgid "open"
+msgstr "ireki"
+
+msgid "closed"
+msgstr "itxita"
+
+msgid "answered"
+msgstr "erantzunda"
+
+msgid "No item found"
+msgstr "Ez da elementurik aurkitu"
+
+msgid "Source"
+msgstr "Iturria"
+
+msgid "Error loading the next page"
+msgstr "Errorea hurrengo orrialdea kargatzean"
+
+msgid "close"
+msgstr "itxi"
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr "Nola nabigatu SearXNG laster-teklen bidez"
+
+msgid "Control"
+msgstr "Kontrola"
+
+msgid "Results"
+msgstr "Emaitzak"
+
+msgid "Navigation"
+msgstr "Nabigazioa"
+
+msgid "Other"
+msgstr "Bestelakoak"
+
+msgid "remove focus from the focused input"
+msgstr "kendu fokua fokuratutako sarreratik"
+
+msgid "copy url of the selected result to the clipboard"
+msgstr "kopiatu hautatutako emaitzen url-a arbelean"
+
+msgid "toggle help window"
+msgstr "txandakatu laguntza leihoa"
+
+msgid "focus on the search input"
+msgstr "zentratu bilaketa-sarreran"
+
+msgid "go to next page"
+msgstr "joan hurrengo orrira"
+
+msgid "open search result"
+msgstr "ireki bilaketaren emaitza"
+
+msgid "go to previous page"
+msgstr "joan aurreko orrira"
+
+msgid "reload page from the server"
+msgstr "birkargatu orria zerbitzaritik"
+
+msgid "open the result in a new tab"
+msgstr "ireki emaitza fitxa berri batean"
+
+msgid "select previous search result"
+msgstr "hautatu aurreko bilaketaren emaitza"
+
+msgid "select next search result"
+msgstr "hautatu hurrengo bilaketaren emaitza"
+
+msgid "scroll one page up"
+msgstr "korritu orri bat gora"
+
+msgid "scroll half a page down"
+msgstr "korritu orri erdia behera"
+
+msgid "scroll one page down"
+msgstr "korritu orri bat behera"
+
+msgid "scroll to the top of the page"
+msgstr "korritu orriaren goiko aldera"
+
+msgid "scroll half a page up"
+msgstr "korritu orri erdia gora"
+
+msgid "scroll to the bottom of the page"
+msgstr "korritu orriaren bukaerara"
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Ezarpen baliogabeak, editatu zure hobespenak"
+
+msgid "Invalid settings"
+msgstr "Ezarpen baliogabeak"
+
+msgid "search error"
+msgstr "bilaketa akatsa"
+
+msgid "timeout"
+msgstr "itxarote-denbora"
+
+msgid "parsing error"
+msgstr "analizatze errorea"
+
+msgid "HTTP protocol error"
+msgstr "HTTP protokoloaren errorea"
+
+msgid "network error"
+msgstr "sareko errorea"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "SSL errorea: ziurtagiria baliozkotzeak huts egin du"
+
+msgid "unexpected crash"
+msgstr "ustekabeko kraskatzea"
+
+msgid "HTTP error"
+msgstr "HTTP errorea"
+
+msgid "HTTP connection error"
+msgstr "HTTP konexioaren errorea"
+
+msgid "proxy error"
+msgstr "proxy-aren errorea"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "eskaera gehiegi"
+
+msgid "access denied"
+msgstr "sarbidea ukatua"
+
+msgid "server API error"
+msgstr "API zerbitzariaren errorea"
+
+msgid "Suspended"
+msgstr "Etenda"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "duela {minutes} minutu"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "duela {hours} ordu eta {minutes} minutu"
+
+msgid "Generate different random values"
+msgstr "Ausazko balio ezberdinak sortu"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Kalkulatu argumentuen {func}"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "{author}-k argitaratuta"
+
+msgid "Show route in map .."
+msgstr "Erakutsi ibilbidea mapan..."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (ZAHARKITUA)"
+
+msgid "This entry has been superseded by"
+msgstr "Sarrera hau hurrengoarekin ordezkatu da"
+
+msgid "Channel"
+msgstr "Kanala"
+
+msgid "bitrate"
+msgstr "bit emaria"
+
+msgid "votes"
+msgstr "botoak"
+
+msgid "clicks"
+msgstr "klikak"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} aipamen {firstCitationVelocityYear} urtetik "
+"{lastCitationVelocityYear} bitartekoak"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Ezin izan da irudiaren URLa irakurri. Baliteke hori onartzen ez den "
+"fitxategi-formatu baten ondorioz izatea. TinEye-k JPEG, PNG, GIF, BMP, "
+"TIFF edo WebP diren irudiak soilik onartzen ditu."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Irudia sinpleegia da antzekoak aurkitzeko. TinEye-k oinarrizko xehetasun "
+"bisual bat behar du antzekoak ongi identifikatzeko."
+
+msgid "The image could not be downloaded."
+msgstr "Ezin izan da deskargatu irudia."
+
+msgid "Language"
+msgstr "Hizkuntza"
+
+msgid "Book rating"
+msgstr "Liburuaren balorazioa"
+
+msgid "File quality"
+msgstr "Fitxategiaren kalitatea"
+
+msgid "Ahmia blacklist"
+msgstr "Ahmia zerrenda beltza"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "Ahmiaren zerrenda beltzean agertzen diren tipula-emaitzak iragaztea."
+
+msgid "Calculator"
+msgstr "Kalkulagailua"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "Adierazpen matematikoak analizatzen eta ebazten ditu."
+
+msgid "Hash plugin"
+msgstr "Hash plugina"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"Kateak hash digitu desberdinetara bihurtzen ditu. Funtzio erabilgarriak: "
+"md5, sha1, sha224, sha256, sha384, sha512."
+
+msgid "hash digest"
+msgstr "traola laburpena"
+
+msgid "Hostnames plugin"
+msgstr "Hostnames plugina"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+"Berridatzi ostalari-izenak eta kendu edo lehenetsi emaitzak ostalari-"
+"izenaren arabera"
+
+msgid "Infinite scroll"
+msgstr "Korritze amaigabea"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"Automatikoki hurrengo orria kargatzen du uneko orriaren behealdera "
+"korritzean"
+
+msgid "Open Access DOI rewrite"
+msgstr "Berridatzi Open Access DOI"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Saihestu ordain-hormak argitalpenen sarbide irekiko bertsioetara "
+"birbideratuz, ahal denean"
+
+msgid "Self Information"
+msgstr "Norberaren informazioa"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Zure IPa bistaratzen du kontsulta \"ip\" bada eta zure erabiltzaile-"
+"agentea baldin eta \"erabiltzaile-agentea\" bada."
+
+msgid "Your IP is: "
+msgstr "zure IPa hau da: "
+
+msgid "Your user-agent is: "
+msgstr "Zure erabiltzaile-agentea hau da: "
+
+msgid "Timezones plugin"
+msgstr "Ordu-zonen plugina"
+
+msgid "Display the current time on different time zones."
+msgstr "Erakusten du uneko ordua hainbat ordu-zonatan."
+
+msgid "Tor check plugin"
+msgstr "Tor check plugina"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"Plugin honek eskaeraren helbidea Tor-eko irteera-nodo bat den egiaztatzen"
+" du eta hala ote den jakinarazten dio erabiltzaileari; "
+"check.torproject.org bezala, baina SearXNG-tik."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Ezin izan da Tor-en irteera-nodoen zerrenda deskargatu"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Tor erabiltzen ari zara eta badirudi kanpoko IP helbidea duzula"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Tor erabiltzen ari zara eta kanpoko IP helbidea duzula dirudi"
+
+msgid "Tracker URL remover"
+msgstr "URL aztarnariak kendu"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Aztarnarien argumentuak kendu itzulitako URLtik"
+
+msgid "Unit converter plugin"
+msgstr "Unitateak bihurtzeko plugina"
+
+msgid "Convert between units"
+msgstr "Bihurtu unitateak"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Orria ez da aurkitu"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "%(search_page)s(e)ra joan."
+
+msgid "search page"
+msgstr "bilaketa orria"
+
+msgid "Donate"
+msgstr "Lagundu diruz"
+
+msgid "Preferences"
+msgstr "Hobespenak"
+
+msgid "Powered by"
+msgstr "Garatzailea"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "pribatutasuna errespetatzen duen metabilatzaile irekia"
+
+msgid "Source code"
+msgstr "Iturburu-kodea"
+
+msgid "Issue tracker"
+msgstr "Arazoen jarraipena"
+
+msgid "Engine stats"
+msgstr "Bilatzaileen estatistikak"
+
+msgid "Public instances"
+msgstr "Instantzia publikoak"
+
+msgid "Privacy policy"
+msgstr "Pribatutasun politika"
+
+msgid "Contact instance maintainer"
+msgstr "Instantziaren mantentzailearekin harremanetan jarri"
+
+msgid "Click on the magnifier to perform search"
+msgstr "Lupan sakatu bilaketa egiteko"
+
+msgid "Length"
+msgstr "Luzera"
+
+msgid "Views"
+msgstr "Ikuspegiak"
+
+msgid "Author"
+msgstr "Egilea"
+
+msgid "cached"
+msgstr "cachean gordeta"
+
+msgid "No HTTPS"
+msgstr "HTTPS-rik ez"
+
+msgid "View error logs and submit a bug report"
+msgstr "Ikusi erroreen erregistroak eta bidali akatsen txostena"
+
+msgid "!bang for this engine"
+msgstr "!bang motor honetarako"
+
+msgid "!bang for its categories"
+msgstr "!bang bere kategorietarako"
+
+msgid "Median"
+msgstr "Tartekoa"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Erroreak:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr "Hona iristeko erabili duzun 'Bilatu URLa' ezarpenen aurrebista da hau."
+
+msgid "Press save to copy these preferences to your browser."
+msgstr "Sakatu 'gorde' kopiatzeko hobespen hauek zure nabigatzailean."
+
+msgid "Click here to view your browser preferences instead:"
+msgstr "Egin klik hemen zure nabigatzailearen hobespenak ikusteko:"
+
+msgid "General"
+msgstr "Orokorra"
+
+msgid "Default categories"
+msgstr "Lehenetsitako kategoriak"
+
+msgid "User interface"
+msgstr "Erabiltzailearen interfazea"
+
+msgid "Privacy"
+msgstr "Pribatutasuna"
+
+msgid "Engines"
+msgstr "Bilatzaileak"
+
+msgid "Currently used search engines"
+msgstr "Erabiltzen ari diren bilatzaileak"
+
+msgid "Special Queries"
+msgstr "Kontsulta bereziak"
+
+msgid "Cookies"
+msgstr "Cookieak"
+
+msgid "Info"
+msgstr "Informazioa"
+
+msgid "Back to top"
+msgstr "Gora bueltatu"
+
+msgid "Previous page"
+msgstr "Aurreko orria"
+
+msgid "Next page"
+msgstr "Hurrengo orria"
+
+msgid "Display the front page"
+msgstr "Erakutsi hasierako orria"
+
+msgid "Search for..."
+msgstr "Bilatu..."
+
+msgid "clear"
+msgstr "garbitu"
+
+msgid "search"
+msgstr "bilatu"
+
+msgid "There is currently no data available. "
+msgstr "Une honetan ez dago daturik eskuragarri."
+
+msgid "Engine name"
+msgstr "Bilatzailearen izena"
+
+msgid "Scores"
+msgstr "Balorazioak"
+
+msgid "Result count"
+msgstr "Emaitzen zenbaketa"
+
+msgid "Response time"
+msgstr "Erantzuteko denbora"
+
+msgid "Reliability"
+msgstr "Fidagarritasuna"
+
+msgid "Total"
+msgstr "Guztira"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "Prozesatzen"
+
+msgid "Warnings"
+msgstr "Abisuak"
+
+msgid "Errors and exceptions"
+msgstr "Errore eta salbuespenak"
+
+msgid "Exception"
+msgstr "Salbuespena"
+
+msgid "Message"
+msgstr "Mezua"
+
+msgid "Percentage"
+msgstr "Ehunekoa"
+
+msgid "Parameter"
+msgstr "Parametroa"
+
+msgid "Filename"
+msgstr "Fitxategiaren izena"
+
+msgid "Function"
+msgstr "Funtzioa"
+
+msgid "Code"
+msgstr "Kodea"
+
+msgid "Examples"
+msgstr "Adibideak"
+
+msgid "Definitions"
+msgstr "Definizioak"
+
+msgid "Synonyms"
+msgstr "Sinonimoak"
+
+msgid "Feels Like"
+msgstr "Gustatzen zait"
+
+msgid "Answers"
+msgstr "Erantzunak"
+
+msgid "Download results"
+msgstr "Deskargatu emaitzak"
+
+msgid "Try searching for:"
+msgstr "Saiatu hau bilatzen:"
+
+msgid "Messages from the search engines"
+msgstr "Bilatzaileen mezuak"
+
+msgid "seconds"
+msgstr "segundo"
+
+msgid "Search URL"
+msgstr "Bilaketaren URLa"
+
+msgid "Copied"
+msgstr "Kopiatuta"
+
+msgid "Copy"
+msgstr "Kopiatu"
+
+msgid "Suggestions"
+msgstr "Iradokizunak"
+
+msgid "Search language"
+msgstr "Bilaketaren hizkuntza"
+
+msgid "Default language"
+msgstr "Lehenetsitako hizkuntza"
+
+msgid "Auto-detect"
+msgstr "Auto-detektatu"
+
+msgid "SafeSearch"
+msgstr "Bilaketa segurua"
+
+msgid "Strict"
+msgstr "Zorrotza"
+
+msgid "Moderate"
+msgstr "Moderatua"
+
+msgid "None"
+msgstr "Bat ere ez"
+
+msgid "Time range"
+msgstr "Denbora tartea"
+
+msgid "Anytime"
+msgstr "Edonoiz"
+
+msgid "Last day"
+msgstr "Azken eguna"
+
+msgid "Last week"
+msgstr "Azken astea"
+
+msgid "Last month"
+msgstr "Azken hilabetea"
+
+msgid "Last year"
+msgstr "Azken urtea"
+
+msgid "Information!"
+msgstr "Informazioa!"
+
+msgid "currently, there are no cookies defined."
+msgstr "une honetan, ez dago cookierik definituta."
+
+msgid "Sorry!"
+msgstr "Barkatu!"
+
+msgid "No results were found. You can try to:"
+msgstr "Ez da emaitzarik aurkitu. Saia zaitezke:"
+
+msgid "There are no more results. You can try to:"
+msgstr "Ez dago emaitza gehiago. Saia zaitezke:"
+
+msgid "Refresh the page."
+msgstr "Eguneratu orrialdea."
+
+msgid "Search for another query or select another category (above)."
+msgstr "Bilatu beste kontsulta bat edo hautatu beste kategoria bat (goian)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "Aldatu hobespenetan erabilitako bilatzailea:"
+
+msgid "Switch to another instance:"
+msgstr "Aldatu beste instantzia batera:"
+
+msgid "Search for another query or select another category."
+msgstr "Bilatu beste kontsulta bat edo hautatu beste kategoria bat."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "Itzuli aurreko orrialdera aurreko orrialdeko botoia erabiliz."
+
+msgid "Allow"
+msgstr "Baimendu"
+
+msgid "Keywords (first word in query)"
+msgstr "Gako-hitzak (lehenengo hitza kontsultan)"
+
+msgid "Name"
+msgstr "Izena"
+
+msgid "Description"
+msgstr "Deskribapena"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "Hau da SearXNG-ren berehalako erantzuteko moduluen zerrenda."
+
+msgid "This is the list of plugins."
+msgstr "Hau da pluginen zerrenda."
+
+msgid "Autocomplete"
+msgstr "Osatze automatikoa"
+
+msgid "Show possible queries as you type"
+msgstr "Erakutsi kontsulta posibleak idatzi ahala"
+
+msgid "Center Alignment"
+msgstr "Erdiko Lerrokadura"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Erakutsi emaitzak orriaren erdian (Oscar diseinua)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"Hau da SearXNG zure ordenagailuan gordetzen ari den cookieen zerrenda eta"
+" haien balioak."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "Zerrenda honekin, SearXNG-ren gardentasuna baloratu dezakezu."
+
+msgid "Cookie name"
+msgstr "Cookiearen izena"
+
+msgid "Value"
+msgstr "Balioa"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "Bilatu une honetan gordetako hobespenen URLa"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Oharra: bilaketa URLan ezarpen pertsonalizatuak zehazteak pribatutasuna "
+"txikiagotu dezake klikatutako erantzun guneetara datuak emanez."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "Zure hobespenak beste arakatzaile batean leheneratzeko URLa"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"Zure lehentasunak biltzen dituen URLa. URL hau zure ezarpenak beste gailu"
+" batean berrezartzeko erabil daiteke."
+
+msgid "Copy preferences hash"
+msgstr "Kopiatu hobespenen hash"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "Txertatu kopiatutako hobespenen hash (URLrik gabe) leheneratzeko"
+
+msgid "Preferences hash"
+msgstr "Hobespenen hash"
+
+msgid "DOI Resolver"
+msgstr "DOI ebazlea"
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Fitxa hori ez da existitzen erabiltzaile-interfazean, baina motor "
+"horiekin bila dezakezu ¡Bangs bidez."
+
+msgid "Enable all"
+msgstr "Gaitu dena"
+
+msgid "Disable all"
+msgstr "Desgaitu dena"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "Pisua"
+
+msgid "Max time"
+msgstr "Gehienezko denbora"
+
+msgid "Favicon Resolver"
+msgstr "Favicon erabakitzailea"
+
+msgid "Display favicons near search results"
+msgstr "Erakutsi fabikonoak bilaketa-emaitzetatik gertu"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Ezarpen horiek zure cookie-etan gordetzen dira. Horrek aukera ematen digu"
+" zuri buruzko datu horiek ez gordetzeko."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Cookie hauek zure erosotasunerako soilik balio dute, ez ditugu zure "
+"jarraipena egiteko erabiltzen."
+
+msgid "Save"
+msgstr "Gorde"
+
+msgid "Reset defaults"
+msgstr "Berrezarri lehenetsiak"
+
+msgid "Back"
+msgstr "Atzera"
+
+msgid "Hotkeys"
+msgstr "teklatuko lasterbideak"
+
+msgid "Vim-like"
+msgstr "Vim bezala"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Arakatu bilaketa-emaitzak teklatuko lasterbideekin (JavaScript behar da)."
+" Sakatu \"h\" tekla orri nagusian edo emaitzen orrian laguntza lortzeko."
+
+msgid "Image proxy"
+msgstr "Irudien proxya"
+
+msgid "Proxy image results through SearXNG"
+msgstr "Proxy irudiaren emaitzak SearXNG bidez"
+
+msgid "What language do you prefer for search?"
+msgstr "Zein hizkuntzan egin nahi duzu bilaketa?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+"Aukeratu Auto-detektatu SearXNG-k zure kontsultaren hizkuntza "
+"detektatzeko."
+
+msgid "HTTP Method"
+msgstr "HTTP metodoa"
+
+msgid "Change how forms are submitted"
+msgstr "Aldatu inprimakiak nola bidaltzen diren"
+
+msgid "Query in the page's title"
+msgstr "Kontsulta orriaren izenburuan"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Gaituta dagoenean, emaitza orriaren izenburuak zure kontsulta dauka. Zure"
+" arakatzaileak izenburu hau graba dezake"
+
+msgid "Results in new tabs"
+msgstr "Emaitzak fitxa berrietan"
+
+msgid "Open result links in new browser tabs"
+msgstr "Ireki emaitzen estekak nabigatzailearen fitxa berrietan"
+
+msgid "Filter content"
+msgstr "Edukia iragazi"
+
+msgid "Search on category select"
+msgstr "Bilatu kategoria hautatzean"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Bilatu berehala kategoria bat hautatuta badago. Desgaitu hainbat "
+"kategoria hautatzeko"
+
+msgid "Theme"
+msgstr "Itxura"
+
+msgid "Change the layout of SearXNG"
+msgstr "Aldatu SearXNGren diseinua"
+
+msgid "Theme style"
+msgstr "Estiloa"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "Aukeratu automatikoa nabigatzailearen ezarpenak jarraitzeko"
+
+msgid "Engine tokens"
+msgstr "Bilatzaileen token-ak"
+
+msgid "Access tokens for private engines"
+msgstr "Sarbide token-ak bilatzaile pribatuetarako"
+
+msgid "Interface language"
+msgstr "Interfazearen hizkuntza"
+
+msgid "Change the language of the layout"
+msgstr "Aldatu interfazearen hizkuntza"
+
+msgid "URL formatting"
+msgstr "URL formatua"
+
+msgid "Pretty"
+msgstr "Polita"
+
+msgid "Full"
+msgstr "Osoa"
+
+msgid "Host"
+msgstr "Ostalaria"
+
+msgid "Change result URL formatting"
+msgstr "Aldatu emaitzaren URL formatua"
+
+msgid "Repository"
+msgstr "Biltegia"
+
+msgid "show media"
+msgstr "erakutsi multimediak"
+
+msgid "hide media"
+msgstr "ezkutatu multimediak"
+
+msgid "This site did not provide any description."
+msgstr "Gune honek ez du deskribapenik eman."
+
+msgid "Filesize"
+msgstr "Fitxategiaren tamaina"
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Type"
+msgstr "Mota"
+
+msgid "Download"
+msgstr "Deskargatu"
+
+msgid "Resolution"
+msgstr "Ebazpena"
+
+msgid "Image formats"
+msgstr "Irudi formatuak"
+
+msgid "original format"
+msgstr "jatorrizko formatua"
+
+msgid "View source"
+msgstr "Ikusi iturria"
+
+msgid "address"
+msgstr "helbidea"
+
+msgid "show map"
+msgstr "erakutsi mapa"
+
+msgid "hide map"
+msgstr "ezkutatu mapa"
+
+msgid "Version"
+msgstr "Bertsioa"
+
+msgid "Maintainer"
+msgstr "Mantentzailea"
+
+msgid "Updated at"
+msgstr "Une honetan eguneratua"
+
+msgid "Tags"
+msgstr "Etiketak"
+
+msgid "Popularity"
+msgstr "Ospea"
+
+msgid "License"
+msgstr "Lizentzia"
+
+msgid "Project"
+msgstr "Proiektua"
+
+msgid "Project homepage"
+msgstr "Proiektuaren hasiera orria"
+
+msgid "Published date"
+msgstr "Argitaratutako data"
+
+msgid "Journal"
+msgstr "Egunkaria"
+
+msgid "Editor"
+msgstr "Editorea"
+
+msgid "Publisher"
+msgstr "Argitaletxea"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "magnet lotura"
+
+msgid "torrent file"
+msgstr "torrent fitxategia"
+
+msgid "Seeder"
+msgstr "Ereilea"
+
+msgid "Leecher"
+msgstr "Leecher"
+
+msgid "Number of Files"
+msgstr "Fitxategi kopurua"
+
+msgid "show video"
+msgstr "erakutsi bideoa"
+
+msgid "hide video"
+msgstr "ezkutatu bideoa"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

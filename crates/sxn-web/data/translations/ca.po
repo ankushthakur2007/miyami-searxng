@@ -1,0 +1,1492 @@
+# Catalan translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# Calbasi <joan@calbasi.net>, 2018
+# Ecron <ecron_89@hotmail.com>, 2019
+# jmontane, 2018
+# Gerard Oliva Viñas <oliva3032001@gmail.com>, 2022.
+# adriadam10 <adriadam10@gmail.com>, 2022.
+# alexfs2015 <alex04fs@gmail.com>, 2022.
+# Joan Montané <joan@montane.cat>, 2022.
+# Markus Heiser <markus.heiser@darmarit.de>, 2022.
+# return42 <markus.heiser@darmarit.de>, 2023.
+# Ivan Gabaldon <admin@inetol.net>, 2023, 2025.
+# quenty_occitania <quentinantonin@free.fr>, 2023.
+# akwceles <abadcopovisamuel@gmail.com>, 2023.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# sserra <sserra@users.noreply.translate.codeberg.org>, 2024, 2025.
+# dansmachina <dansmachina@users.noreply.translate.codeberg.org>, 2024,
+# 2025.
+# xawos <xawos@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# akwceles <akwceles@users.noreply.translate.codeberg.org>, 2025.
+# dansmachina <dansmachina@noreply.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+# eudemo <eudemo@noreply.codeberg.org>, 2025.
+# dtalens <dtalens@noreply.codeberg.org>, 2025.
+# MaCl0wSt <macl0wst@noreply.codeberg.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version:  searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-09-19 15:25+0000\n"
+"Last-Translator: return42 <return42@noreply.codeberg.org>\n"
+"Language: ca\n"
+"Language-Team: Catalan "
+"<https://translate.codeberg.org/projects/searxng/searxng/ca/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "without further subgrouping"
+msgstr "sense agrupació"
+
+msgid "other"
+msgstr "altres"
+
+msgid "apps"
+msgstr "aplicacions"
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr "diccionaris"
+
+msgid "files"
+msgstr "fitxers"
+
+msgid "general"
+msgstr "general"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "imatges"
+
+msgid "it"
+msgstr "tic"
+
+msgid "lyrics"
+msgstr "lletres"
+
+msgid "map"
+msgstr "mapa"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "música"
+
+msgid "news"
+msgstr "notícies"
+
+msgid "onions"
+msgstr "cebes"
+
+msgid "packages"
+msgstr "paquets"
+
+msgid "q&a"
+msgstr "preguntes i respostes"
+
+msgid "radio"
+msgstr "radio"
+
+msgid "repos"
+msgstr "repositoris"
+
+msgid "science"
+msgstr "ciència"
+
+msgid "scientific publications"
+msgstr "articles científics"
+
+msgid "social media"
+msgstr "xarxes socials"
+
+msgid "software wikis"
+msgstr "wikis de programari"
+
+msgid "stock images"
+msgstr ""
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr "tv"
+
+msgid "videos"
+msgstr "vídeos"
+
+msgid "weather"
+msgstr ""
+
+msgid "web"
+msgstr "web"
+
+msgid "auto"
+msgstr "automàtic"
+
+msgid "light"
+msgstr "clar"
+
+msgid "dark"
+msgstr "fosc"
+
+msgid "black"
+msgstr "negre"
+
+msgid "Uptime"
+msgstr "Temps actiu"
+
+msgid "About"
+msgstr "Quant a"
+
+msgid "Average temp."
+msgstr "Temperatura mitjana"
+
+msgid "Cloud cover"
+msgstr "Ennuvolat"
+
+msgid "Condition"
+msgstr "condicions"
+
+msgid "Current condition"
+msgstr "Condicions actuals"
+
+msgid "Evening"
+msgstr "Vespre"
+
+msgid "Feels like"
+msgstr "Sensació tèrmica"
+
+msgid "Humidity"
+msgstr "Humitat"
+
+msgid "Max temp."
+msgstr "Temp. Max."
+
+msgid "Min temp."
+msgstr "Temp. Min."
+
+msgid "Morning"
+msgstr "Matí"
+
+msgid "Night"
+msgstr "Nit"
+
+msgid "Noon"
+msgstr "Migdia"
+
+msgid "Pressure"
+msgstr "Pressió"
+
+msgid "Sunrise"
+msgstr "Sortida de sol"
+
+msgid "Sunset"
+msgstr "Posta de sol"
+
+msgid "Temperature"
+msgstr "Temperatura"
+
+msgid "UV index"
+msgstr "Índex UV"
+
+msgid "Visibility"
+msgstr "Visibilitat"
+
+msgid "Wind"
+msgstr "Vent"
+
+msgid "Clear sky"
+msgstr "Cel buidat"
+
+msgid "Partly cloudy"
+msgstr "Parcialment ennuvolat"
+
+msgid "Cloudy"
+msgstr "Nuvolós"
+
+msgid "Fair"
+msgstr "Bo"
+
+msgid "Fog"
+msgstr "Boira"
+
+msgid "Light rain and thunder"
+msgstr "Pluja lleugera i trons"
+
+msgid "Light rain showers and thunder"
+msgstr "Ruixats lleugers i trons"
+
+msgid "Light rain showers"
+msgstr "Ruixats lleugers"
+
+msgid "Light rain"
+msgstr "Pluja lleugera"
+
+msgid "Rain and thunder"
+msgstr "Tempesta"
+
+msgid "Rain showers and thunder"
+msgstr "Ruixats i trons"
+
+msgid "Rain showers"
+msgstr "Ruixats"
+
+msgid "Rain"
+msgstr "Pluja"
+
+msgid "Heavy rain and thunder"
+msgstr "Molta pluja i llampecs"
+
+msgid "Heavy rain showers and thunder"
+msgstr "Pluja intensa i llampecs"
+
+msgid "Heavy rain showers"
+msgstr "Pluja intensa"
+
+msgid "Heavy rain"
+msgstr "Molta pluja"
+
+msgid "Light sleet and thunder"
+msgstr "Calamarsa lleugera i trons"
+
+msgid "Light sleet showers and thunder"
+msgstr "Calamarsada lleugera i trons"
+
+msgid "Light sleet showers"
+msgstr "Calamarsa lleugera"
+
+msgid "Light sleet"
+msgstr "Calamarsada lleugera"
+
+msgid "Sleet and thunder"
+msgstr "Calamarsa i trons"
+
+msgid "Sleet showers and thunder"
+msgstr "Calamarsada i trons"
+
+msgid "Sleet showers"
+msgstr "Calamarsada"
+
+msgid "Sleet"
+msgstr "Calamarsa"
+
+msgid "Heavy sleet and thunder"
+msgstr "Calamarsa intensa i trons"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "Forts ruixats de calamarsa i trons"
+
+msgid "Heavy sleet showers"
+msgstr "Forts ruixats de calamarsa"
+
+msgid "Heavy sleet"
+msgstr "Calamarsa Intensa"
+
+msgid "Light snow and thunder"
+msgstr ""
+
+msgid "Light snow showers and thunder"
+msgstr ""
+
+msgid "Light snow showers"
+msgstr ""
+
+msgid "Light snow"
+msgstr ""
+
+msgid "Snow and thunder"
+msgstr ""
+
+msgid "Snow showers and thunder"
+msgstr ""
+
+msgid "Snow showers"
+msgstr ""
+
+msgid "Snow"
+msgstr "Neu"
+
+msgid "Heavy snow and thunder"
+msgstr ""
+
+msgid "Heavy snow showers and thunder"
+msgstr ""
+
+msgid "Heavy snow showers"
+msgstr ""
+
+msgid "Heavy snow"
+msgstr ""
+
+msgid "subscribers"
+msgstr "subscriptors"
+
+msgid "posts"
+msgstr "entrades"
+
+msgid "active users"
+msgstr "usuaris actius"
+
+msgid "comments"
+msgstr "comentaris"
+
+msgid "user"
+msgstr "usuari"
+
+msgid "community"
+msgstr "comunitat"
+
+msgid "points"
+msgstr "punts"
+
+msgid "title"
+msgstr "títol"
+
+msgid "author"
+msgstr "autor"
+
+msgid "open"
+msgstr "obert"
+
+msgid "closed"
+msgstr "tancat"
+
+msgid "answered"
+msgstr "contestat"
+
+msgid "No item found"
+msgstr "No s'ha trobat cap element"
+
+msgid "Source"
+msgstr "Origen"
+
+msgid "Error loading the next page"
+msgstr "S'ha produït un error en carregar la següent pàgina"
+
+msgid "close"
+msgstr ""
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr ""
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr ""
+
+msgid "open search result"
+msgstr ""
+
+msgid "go to previous page"
+msgstr ""
+
+msgid "reload page from the server"
+msgstr ""
+
+msgid "open the result in a new tab"
+msgstr ""
+
+msgid "select previous search result"
+msgstr ""
+
+msgid "select next search result"
+msgstr ""
+
+msgid "scroll one page up"
+msgstr ""
+
+msgid "scroll half a page down"
+msgstr ""
+
+msgid "scroll one page down"
+msgstr ""
+
+msgid "scroll to the top of the page"
+msgstr ""
+
+msgid "scroll half a page up"
+msgstr ""
+
+msgid "scroll to the bottom of the page"
+msgstr ""
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "La configuració no és vàlida, editeu-la"
+
+msgid "Invalid settings"
+msgstr "La configuració no és vàlida"
+
+msgid "search error"
+msgstr "error de cerca"
+
+msgid "timeout"
+msgstr "expirat"
+
+msgid "parsing error"
+msgstr "error de processament"
+
+msgid "HTTP protocol error"
+msgstr "error del protocol HTTP"
+
+msgid "network error"
+msgstr "error de xarxa"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "error de SSL: la validació del certificat ha fallat"
+
+msgid "unexpected crash"
+msgstr "error inesperat"
+
+msgid "HTTP error"
+msgstr "error de HTTP"
+
+msgid "HTTP connection error"
+msgstr "error de connexió HTTP"
+
+msgid "proxy error"
+msgstr "error del servidor intermediari"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "masses peticions"
+
+msgid "access denied"
+msgstr "accés denegat"
+
+msgid "server API error"
+msgstr "error en l'API del servidor"
+
+msgid "Suspended"
+msgstr "Suspès"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "fa {minutes} minut(s)"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "fa {hours} hores i {minutes} minut(s)"
+
+msgid "Generate different random values"
+msgstr "Genera diferents valors aleatoris"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr ""
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr ""
+
+msgid "Show route in map .."
+msgstr ""
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (OBSOLET)"
+
+msgid "This entry has been superseded by"
+msgstr "Aquesta entrada ha estat substituïda per"
+
+msgid "Channel"
+msgstr "Canal"
+
+msgid "bitrate"
+msgstr "tasa de bits"
+
+msgid "votes"
+msgstr "vots"
+
+msgid "clicks"
+msgstr "clics"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} cites des de l'any {firstCitationVelocityYear} fins a "
+"{lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"No s'ha pogut llegir l'URL de la imatge. Això pot ser a causa d'un format"
+" de fitxer no compatible. TinEye només admet imatges en format JPEG, PNG,"
+" GIF, BMP, TIFF o WebP."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"La imatge és massa senzilla per trobar coincidències. TinEye requereix un"
+" mínim de complexitat visual per identificar amb èxit les coincidències."
+
+msgid "The image could not be downloaded."
+msgstr "No s'ha pogut baixar la imatge."
+
+msgid "Language"
+msgstr "Llengua"
+
+msgid "Book rating"
+msgstr "Valoració de llibre"
+
+msgid "File quality"
+msgstr "Qualitat del fitxer"
+
+msgid "Ahmia blacklist"
+msgstr ""
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr ""
+
+msgid "Calculator"
+msgstr "Calculadora"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "Analitza i resol expressions matemàtiques."
+
+msgid "Hash plugin"
+msgstr ""
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+
+msgid "hash digest"
+msgstr "resum del hash"
+
+msgid "Hostnames plugin"
+msgstr "Plugin de noms de host"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+
+msgid "Infinite scroll"
+msgstr "Desplaçament infinit"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"Carrega automàticament la pàgina següent en desplaçar-se al final de la "
+"pàgina actual"
+
+msgid "Open Access DOI rewrite"
+msgstr "Reescriptura de l'Open Access DOI"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Evita els llocs de pagament redirigint a versions d'accés obert de les "
+"publicacions quan estiguin disponibles"
+
+msgid "Self Information"
+msgstr "Informació pròpia"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+
+msgid "Your IP is: "
+msgstr "La teva IP és: "
+
+msgid "Your user-agent is: "
+msgstr "El teu agent d'usuari és: "
+
+msgid "Timezones plugin"
+msgstr "Plugin de zones horàries"
+
+msgid "Display the current time on different time zones."
+msgstr "Mostra l'hora actual en diferents zones horàries."
+
+msgid "Tor check plugin"
+msgstr "Plugin de comprovació de Tor"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"Aquest plugin comprova si l'adreça de la sol·licitud és un node de "
+"sortida TOR i informa a l'usuari si ho és, com check.torproject.org però "
+"des de SearXNG."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr ""
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr ""
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr ""
+
+msgid "Tracker URL remover"
+msgstr "Suprimeix l'URL de rastreig"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Suprimeix els arguments de rastreig dels URL retornats"
+
+msgid "Unit converter plugin"
+msgstr ""
+
+msgid "Convert between units"
+msgstr "Convertir entre unitats"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "No s'ha trobat la pàgina"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Ves a %(search_page)s."
+
+msgid "search page"
+msgstr "pàgina de cerca"
+
+msgid "Donate"
+msgstr "Donar"
+
+msgid "Preferences"
+msgstr "Preferències"
+
+msgid "Powered by"
+msgstr "Funciona amb"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "metacercador obert, que respecta la privacitat"
+
+msgid "Source code"
+msgstr "Codi font"
+
+msgid "Issue tracker"
+msgstr "Gestor d'incidències"
+
+msgid "Engine stats"
+msgstr "Estadístiques del cercador"
+
+msgid "Public instances"
+msgstr "Instàncies públiques"
+
+msgid "Privacy policy"
+msgstr "Política de privacitat"
+
+msgid "Contact instance maintainer"
+msgstr "Contacteu amb el mantenidor de la instància"
+
+msgid "Click on the magnifier to perform search"
+msgstr "Feu clic en la lupa per a executar la cerca"
+
+msgid "Length"
+msgstr "Longitud"
+
+msgid "Views"
+msgstr "Vistes"
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "cached"
+msgstr "en memòria cau"
+
+msgid "No HTTPS"
+msgstr "Sense HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "Mostra els informes d'error i envia una incidència"
+
+msgid "!bang for this engine"
+msgstr "!bang per a aquest motor de cerca"
+
+msgid "!bang for its categories"
+msgstr "!bang per a les seves categories"
+
+msgid "Median"
+msgstr "Mitjà"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Errors:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+
+msgid "Press save to copy these preferences to your browser."
+msgstr "Prem gravar per aquestes preferències al teu navegador."
+
+msgid "Click here to view your browser preferences instead:"
+msgstr "Clica aquí per veure en el seu lloc les preferències del navegador:"
+
+msgid "General"
+msgstr "General"
+
+msgid "Default categories"
+msgstr "Categories predeterminades"
+
+msgid "User interface"
+msgstr "Interfície de l'usuari"
+
+msgid "Privacy"
+msgstr "Privadesa"
+
+msgid "Engines"
+msgstr "Motors de cerca"
+
+msgid "Currently used search engines"
+msgstr "Cercadors usats actualment"
+
+msgid "Special Queries"
+msgstr "Consultes especials"
+
+msgid "Cookies"
+msgstr "Galetes"
+
+msgid "Info"
+msgstr "Informació"
+
+msgid "Back to top"
+msgstr "Torna al capdemunt"
+
+msgid "Previous page"
+msgstr "Pàgina anterior"
+
+msgid "Next page"
+msgstr "Pàgina següent"
+
+msgid "Display the front page"
+msgstr "Mostra la pàgina principal"
+
+msgid "Search for..."
+msgstr "Cerca..."
+
+msgid "clear"
+msgstr "buida"
+
+msgid "search"
+msgstr "cerca"
+
+msgid "There is currently no data available. "
+msgstr "Actualment no hi ha dades disponibles. "
+
+msgid "Engine name"
+msgstr "Nom del cercador"
+
+msgid "Scores"
+msgstr "Valoració"
+
+msgid "Result count"
+msgstr "Resultats"
+
+msgid "Response time"
+msgstr "Temps de resposta"
+
+msgid "Reliability"
+msgstr "Fiabilitat"
+
+msgid "Total"
+msgstr "Total"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "S'està processant"
+
+msgid "Warnings"
+msgstr "Avisos"
+
+msgid "Errors and exceptions"
+msgstr "Errors i excepcions"
+
+msgid "Exception"
+msgstr "Excepció"
+
+msgid "Message"
+msgstr "Missatge"
+
+msgid "Percentage"
+msgstr "Percentatge"
+
+msgid "Parameter"
+msgstr "Paràmetre"
+
+msgid "Filename"
+msgstr "Nom de fitxer"
+
+msgid "Function"
+msgstr "Funció"
+
+msgid "Code"
+msgstr "Codi"
+
+msgid "Examples"
+msgstr "Exemples"
+
+msgid "Definitions"
+msgstr ""
+
+msgid "Synonyms"
+msgstr "Sinònims"
+
+msgid "Feels Like"
+msgstr ""
+
+msgid "Answers"
+msgstr "Respostes"
+
+msgid "Download results"
+msgstr "Baixa els resultats"
+
+msgid "Try searching for:"
+msgstr "Proveu a cercar:"
+
+msgid "Messages from the search engines"
+msgstr "Missatges dels motors de cerca"
+
+msgid "seconds"
+msgstr "segons"
+
+msgid "Search URL"
+msgstr "URL de cerca"
+
+msgid "Copied"
+msgstr "Copiat"
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid "Suggestions"
+msgstr "Suggeriments"
+
+msgid "Search language"
+msgstr "Llengua de cerca"
+
+msgid "Default language"
+msgstr "Llengua predeterminada"
+
+msgid "Auto-detect"
+msgstr "Detecció automàtica"
+
+msgid "SafeSearch"
+msgstr "Cerca segura"
+
+msgid "Strict"
+msgstr "Estricta"
+
+msgid "Moderate"
+msgstr "Moderada"
+
+msgid "None"
+msgstr "Desactivat"
+
+msgid "Time range"
+msgstr "Interval de temps"
+
+msgid "Anytime"
+msgstr "Qualsevol moment"
+
+msgid "Last day"
+msgstr "Les 24 darreres hores"
+
+msgid "Last week"
+msgstr "La setmana passada"
+
+msgid "Last month"
+msgstr "El darrer mes"
+
+msgid "Last year"
+msgstr "El darrer any"
+
+msgid "Information!"
+msgstr "Informació!"
+
+msgid "currently, there are no cookies defined."
+msgstr "actualment, no hi ha definida cap galeta."
+
+msgid "Sorry!"
+msgstr "Disculpeu!"
+
+msgid "No results were found. You can try to:"
+msgstr "No s'han trobat resultats. Pots provar:"
+
+msgid "There are no more results. You can try to:"
+msgstr "No hi ha més resultats. Pots intentar:"
+
+msgid "Refresh the page."
+msgstr "Refresca la pestanya."
+
+msgid "Search for another query or select another category (above)."
+msgstr "Busca una altre consulta o selecciona una alte categoria (més amunt)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "Canvia el motor de cerca utilitzat a les preferències:"
+
+msgid "Switch to another instance:"
+msgstr "Canvia a una altra instància:"
+
+msgid "Search for another query or select another category."
+msgstr "Realitza una altra consulta o selecciona una altra categoria."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "Torna a la pàgina anterior usant el botó de pàgina anterior."
+
+msgid "Allow"
+msgstr "Permetre"
+
+msgid "Keywords (first word in query)"
+msgstr ""
+
+msgid "Name"
+msgstr "Nom"
+
+msgid "Description"
+msgstr "Descripció"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "Aquesta és la llista dels mòduls de resposta instantània de SearXNG."
+
+msgid "This is the list of plugins."
+msgstr "Aquest és el llistat de les extensions."
+
+msgid "Autocomplete"
+msgstr "Compleció automàtica"
+
+msgid "Show possible queries as you type"
+msgstr ""
+
+msgid "Center Alignment"
+msgstr "Centrat central"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr ""
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"Això és la llista de les galetes, i els seus valors, que el SearXNG "
+"emmagatzema en el vostre ordinador."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr ""
+
+msgid "Cookie name"
+msgstr "Nom de la galeta"
+
+msgid "Value"
+msgstr "Valor"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "URL de cerca de les preferències desades actualment"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Nota: si indiqueu configuracions personalitzades en l'URL de cerca, podeu"
+" reduir-ne la privadesa i filtrar dades, en fer clic en els llocs dels "
+"resultats."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "URL per a recuperar les preferències en un altre navegador"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"Un URL que conté les vostres preferències. Aquest URL es pot utilitzar "
+"per restaurar la configuració en un altre dispositiu."
+
+msgid "Copy preferences hash"
+msgstr "Copiar el hash de preferències"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "Inserta el hash de preferències copiat (sense URL) per restaurar"
+
+msgid "Preferences hash"
+msgstr "Hash de preferències"
+
+msgid "DOI Resolver"
+msgstr ""
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Aquesta pestanya no existeix a la interfície d'usuari, però podeu cercar "
+"amb aquests motors mitjançant !bangs."
+
+msgid "Enable all"
+msgstr "Habilitar tots"
+
+msgid "Disable all"
+msgstr "Deshabilitar tot"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "Pes"
+
+msgid "Max time"
+msgstr "Temps màxim"
+
+msgid "Favicon Resolver"
+msgstr "Resolvedor Favicon"
+
+msgid "Display favicons near search results"
+msgstr "Mostra els favicons a prop dels resultats de la cerca"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Aquesta configuració es desa en les galetes. Això ens permet no "
+"emmagatzemar les vostres dades."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Aquestes galetes només són per a la vostra comoditat. No les usem per a "
+"rastrejar-vos."
+
+msgid "Save"
+msgstr "Desa"
+
+msgid "Reset defaults"
+msgstr "Restaura els valors predeterminats"
+
+msgid "Back"
+msgstr "Enrere"
+
+msgid "Hotkeys"
+msgstr "Dreceres"
+
+msgid "Vim-like"
+msgstr "Com a Vim"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Navega pels resultats amb dreceres (requereix JavaScript). Prem la tecla "
+"\"h\" en una cerca per mostrar ajuda."
+
+msgid "Image proxy"
+msgstr "Servidor intermediari d'imatges"
+
+msgid "Proxy image results through SearXNG"
+msgstr "Les imatges es carreguen via un servidor intermediari SearXNG"
+
+msgid "What language do you prefer for search?"
+msgstr "En quina llengua preferiu cercar?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+"Selecciona Detecció automàtica per permetre que SearXNG detecti l'idioma "
+"de la teva cerca."
+
+msgid "HTTP Method"
+msgstr "Mètode HTTP"
+
+msgid "Change how forms are submitted"
+msgstr "Modifica la forma d'enviar les cerques"
+
+msgid "Query in the page's title"
+msgstr "Consulta en el títol de la pàgina"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Si està activat, el títol de la pàgina conté la consulta. El navegador "
+"pot enregistrar aquest títol"
+
+msgid "Results in new tabs"
+msgstr ""
+
+msgid "Open result links in new browser tabs"
+msgstr ""
+
+msgid "Filter content"
+msgstr "Filtra el contingut"
+
+msgid "Search on category select"
+msgstr "Cerca en la selecció de categories"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Buscar immediatament si s'ha seleccionat una categoria. Deshabilita per a"
+" seleccionar múltiples categories"
+
+msgid "Theme"
+msgstr "Tema"
+
+msgid "Change the layout of SearXNG"
+msgstr "Canvieu el disseny de SearXNG"
+
+msgid "Theme style"
+msgstr "Estil del tema"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "Seleccioneu automàtic per seguir la configuració del navegador"
+
+msgid "Engine tokens"
+msgstr "Claus de motors"
+
+msgid "Access tokens for private engines"
+msgstr "Claus d'accés per a motors privats"
+
+msgid "Interface language"
+msgstr "Idioma de la interfície"
+
+msgid "Change the language of the layout"
+msgstr "Canvia la llengua de la disposició"
+
+msgid "URL formatting"
+msgstr "Formatacio URL"
+
+msgid "Pretty"
+msgstr "Bonico"
+
+msgid "Full"
+msgstr "Ple"
+
+msgid "Host"
+msgstr "Amfitrio"
+
+msgid "Change result URL formatting"
+msgstr "Canvia el format de l'URL del resultat"
+
+msgid "Repository"
+msgstr "Repositori"
+
+msgid "show media"
+msgstr "mostra el contingut multimèdia"
+
+msgid "hide media"
+msgstr "oculta el contingut multimèdia"
+
+msgid "This site did not provide any description."
+msgstr "Aquest lloc no proporciona cap descripció."
+
+msgid "Filesize"
+msgstr "Mida del fitxer"
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Type"
+msgstr "Tipus"
+
+msgid "Download"
+msgstr "Baixa"
+
+msgid "Resolution"
+msgstr "Resolució"
+
+msgid "Image formats"
+msgstr ""
+
+msgid "original format"
+msgstr "format original"
+
+msgid "View source"
+msgstr "Veure el codi font"
+
+msgid "address"
+msgstr "adreça"
+
+msgid "show map"
+msgstr "mostra el mapa"
+
+msgid "hide map"
+msgstr "oculta el mapa"
+
+msgid "Version"
+msgstr "Versió"
+
+msgid "Maintainer"
+msgstr "Mantenidor"
+
+msgid "Updated at"
+msgstr "Actualitzat a"
+
+msgid "Tags"
+msgstr "Etiquetes"
+
+msgid "Popularity"
+msgstr "Popularitat"
+
+msgid "License"
+msgstr "Llicència"
+
+msgid "Project"
+msgstr "Projecte"
+
+msgid "Project homepage"
+msgstr "Pàgina principal del projecte"
+
+msgid "Published date"
+msgstr "Data de publicació"
+
+msgid "Journal"
+msgstr "Diari"
+
+msgid "Editor"
+msgstr "Redactor"
+
+msgid "Publisher"
+msgstr "Editor"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "enllaç magnet"
+
+msgid "torrent file"
+msgstr "fitxer torrent"
+
+msgid "Seeder"
+msgstr "Font"
+
+msgid "Leecher"
+msgstr "Descarregador"
+
+msgid "Number of Files"
+msgstr "Nombre de fiters"
+
+msgid "show video"
+msgstr "mostra el vídeo"
+
+msgid "hide video"
+msgstr "oculta el vídeo"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

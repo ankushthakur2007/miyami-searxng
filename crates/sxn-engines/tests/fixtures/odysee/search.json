@@ -1,0 +1,222 @@
+[
+  {
+    "channel": "@Commonwealth_Snow",
+    "channel_claim_id": "362af4b9d3c8b2750119d988979fd6a9d00e964b",
+    "claimId": "0e42a2e410c83acccdd435b9ccb799c41857ce12",
+    "description": "In this video, I talk about the recent news surrounding software development within the Linux kernel and AI. Linus Torvalds, the guy behind the existence of Linux, has flipped from being quite the AI skeptic to more of a stance of acceptance of it's ability to help in increasing productivity, as long as it is used as a tool, not as the main driver.\n\nSome maintainers however missed the memo, and a long standing maintainer who just so happens to be the developer behind the EXT4 file format submitted a 41,000 line long pull request during the exact time such a request would usually result in an immediate dismissal.\n\nThis did not happen, but it did reveal Linus' thoughts about following protocol when submitting pull requests to the Linux kernel.\n\nWhat do you think? Comment down below, like this Odysee video if you enjoyed it, follow the channel and thank you for watching!",
+    "duration": 403,
+    "name": "Linux-Founder-Drowns-in-AI-Coe",
+    "release_time": "2026-12-04T16:18:04Z",
+    "thumbnail_url": "https://thumbs.odycdn.com/be9ed87d2ca1295da74b78595f20c195.webp",
+    "title": "Linux Founder Drowns in AI Code Submissions"
+  },
+  {
+    "channel": "@AlphaNerd",
+    "channel_claim_id": "8d497e7e96c789364c56aea7a35827d2dc1eea65",
+    "claimId": "3eaba2ceee58d11cd44b719e7e74c53e8a5f0c28",
+    "description": "In this video I demonstrate the power and granular control of managing processes on Linux and compare it to the limited power that Windows 11 task manager and third party task managers like process explorer give you.\n\nMy merch is available at\nhttps://based.win/\n\nSubscribe to me on Odysee.com\nhttps://odysee.com/@AlphaNerd:8\n\n0:00 intro\n0:09 windows task manager\n0:43 tasklist in cmd\n2:05 process explorer on windows\n3:28 pkill on linux\n4:30 SIGKILL vs SIGTERM on linux\n7:55 SIGINT on linux\n9:09 htop on linux\n9:45 niceness on linux\n11:38 changing the scheduling policy of a process\n13:02 explaining tree, filter, search and setup in htop.\n\n₿💰💵💲Help Support the Channel by Donating Crypto💲💵💰₿\n\nMonero\n45F2bNHVcRzXVBsvZ5giyvKGAgm6LFhMsjUUVPTEtdgJJ5SNyxzSNUmFSBR5qCCWLpjiUjYMkmZoX9b3cChNjvxR7kvh436\n\nBitcoin\nbc1qdc32p8035ztyvtm8t97gdcyhc26jg6cte9qc8n\n\nEthereum\n0xeA4DA3F9BAb091Eb86921CA6E41712438f4E5079\n\nLitecoin\nMBfrxLJMuw26hbVi2MjCVDFkkExz8rYvUF\n...\nhttps://www.youtube.com/watch?v=QPLI-iWNTdw",
+    "duration": 884,
+    "name": "managing-processes-on-linux",
+    "release_time": "2026-11-21T00:00:00Z",
+    "thumbnail_url": "https://thumbnails.lbry.com/QPLI-iWNTdw",
+    "title": "Managing Processes On Linux"
+  },
+  {
+    "channel": "@libre-data",
+    "channel_claim_id": "6ae2f9f7095c4aed3cec36dbf5cd770679b6d0b2",
+    "claimId": "8511aef8d7251e1c3ad6e129c94f4726f6aa284e",
+    "description": "There are hundreds of Linux distributions out there, and choosing one can be surprisingly difficult. Debian, Ubuntu, Arch, Fedora, Kali, Mint... what's the difference, and which one should you actually use?\n\nIn this video, we're taking a look at 20 popular Linux distributions, explaining what makes each one unique, what they're used for, and who should consider using them.\n\nFrom beginner-friendly distros like Linux Mint and Zorin OS to powerful and customizable systems like Arch Linux, Gentoo, and NixOS, we'll explore the Linux ecosystem one distribution at a time.\n\n* Get yourself a Raspberry Pi here: https://amzn.to/4ux11AW\n\n---\n\n### ⏰ Timestamps\n\n- 00:00 - Debian\n- 00:28 - Ubuntu\n- 01:01 - Linux Mint\n- 01:31 - Kali Linux\n- 01:55 - Red Hat Enterprise Linux (RHEL)\n- 02:33 - Fedora\n- 03:06 - Arch Linux\n- 03:36 - CachyOS\n- 04:03 - EndeavourOS\n- 04:29 - Manjaro\n- 04:59 - Zorin OS\n- 05:40 - Pop!_OS\n- 06:06 - openSUSE\n- 06:40 - NixOS\n- 07:08 - Gentoo\n- 07:33 - Alpine Linux\n- 07:46 - Tails\n- 08:14 - Raspberry Pi OS\n- 08:36 - elementary OS\n- 09:07 - Conclusion\n\n---\n\n### 🧰 My Setup \u0026 Recommended Gear\n\nThis is the hardware I use for my Linux setup and daily workflow:\n\n* Laptop (Linux daily driver): https://amzn.to/4uewJn7\n* Mouse: https://amzn.to/42zu6jI\n* Keyboard: https://amzn.to/4uR5PS6\n\n---\n\n### ⚙️ Awsome Videos\n\n* https://youtu.be/KGy5tC7bZn4\n* https://youtu.be/piBSgHsv9SQ\n\n---\n\n### 💬 Socials \u0026 Support\n\n* Get yourself a nice looking Linux T-Shirt here: https://shop.libre-data.com\n* https://ko-fi.com/libre_data\n* https://libre-data.com\n\n---\n\n### 🛑 Disclaimer\n\nThis video is for educational purposes only. Always back up your data! This description may contain affiliate links, which means I may receive a small commission if you purchase through them (at no extra cost to you).\n\n---\n#Linux #LinuxDistros #ubuntu #Fedora #ArchLinux\n...\nhttps://www.youtube.com/watch?v=nS0oAL3AqZU",
+    "duration": 581,
+    "name": "every-linux-distro-explained",
+    "release_time": "2026-11-27T00:00:00Z",
+    "thumbnail_url": "https://thumbnails.lbry.com/nS0oAL3AqZU",
+    "title": "Every Linux Distro explained"
+  },
+  {
+    "channel": "@aveydotdev",
+    "channel_claim_id": "0116fbf7f6cf78f79356141f85bdd178086827ba",
+    "claimId": "2833de4577bc484db273e1b257d3e74da1fb23ea",
+    "description": "📝 I'm Starting a Newsletter\nhttps://avey.dev/newsletter\n\n🙏 Thanks for Watching!\n\nVoid Linux is Home and it's cozy and I always dreamed of coming home\n\nI was on Artix for a long time because it's pretty good too\n\nbut the madness of the void always calls me\n\n⚡️ Links\nhttps://voidlinux.org/\nhttps://github.com/xlibre-void/xlibre\nhttps://github.com/brave/brave-browser\nhttps://github.com/neovim/neovim\nhttps://github.com/zsh-users/zsh-autosuggestions\nhttps://github.com/zsh-users/zsh-syntax-highlighting\n",
+    "duration": 590,
+    "name": "void-linux-goat",
+    "release_time": "2026-12-03T18:00:00Z",
+    "thumbnail_url": "https://thumbs.odycdn.com/1976456d95973c99a67cdfe126712d0a.webp",
+    "title": "Void Linux is Goated"
+  },
+  {
+    "channel": "@BrodieRobertson",
+    "channel_claim_id": "56e86eb938c0b93beccde0fbaaead65755139a10",
+    "claimId": "b52901a5c2c36063896fe8c1f16d51426a8ef75b",
+    "description": "Linux Mint remains a popular Linux distro sitting at 4th place on the Steam Hardware Survey, but why, it's not a distro anyone usually recommends for gaming.\n\n==========Support The Channel==========\n► Patreon: https://brodierobertson.xyz/patreon\n► Paypal: https://brodierobertson.xyz/paypal\n► Liberapay: https://brodierobertson.xyz/liberapay\n► Amazon USA: https://brodierobertson.xyz/amazonusa\n\n==========Resources==========\nLinux Mint Website: https://linuxmint.com/\n\n=========Video Platforms==========\n🎥 React: https://www.youtube.com/@BrodieRobertsonReacts\n🎥 Podcast: https://techovertea.xyz/youtube\n🎮 Gaming: https://brodierobertson.xyz/gaming\n\n==========Social Media==========\n🎤 Discord: https://brodierobertson.xyz/discord\n🐦 Twitter: https://brodierobertson.xyz/twitter\n🌐 Mastodon: https://brodierobertson.xyz/mastodon\n🖥️ GitHub: https://brodierobertson.xyz/github\n\n==========Credits==========\n🎨 Channel Art:\nProfile Picture:\nhttps://www.instagram.com/supercozman_draws/\n\n🎵 Ending music\nTrack: Debris \u0026 Jonth - Game Time [NCS Release]\nMusic provided by NoCopyrightSounds.\nWatch:  https://www.youtube.com/watch?v=yDTvvOTie0w \nFree Download / Stream: http://ncs.io/GameTime\n\nDISCLOSURE: Wherever possible I use referral links, which means if you click one of the links in this video or description and make a purchase I may receive a small commission or other compensation.\n...\nhttps://www.youtube.com/watch?v=txm4wvxKeG0",
+    "duration": 696,
+    "name": "linux-mint-is-the-odd-one-out-of-gaming",
+    "release_time": "2026-11-26T00:00:00Z",
+    "thumbnail_url": "https://thumbnails.lbry.com/txm4wvxKeG0",
+    "title": "Linux Mint Is The Odd One Out Of Gaming Distros"
+  },
+  {
+    "channel": "@JacinthSamuel",
+    "channel_claim_id": "fe4010520ec448f36d837219c7ede39c85507aed",
+    "claimId": "21e1821856a3365e04a44d1976007c53c1dab839",
+    "description": "Peppermint OS has released a version of their Linux based Operating System based on Void Linux. It makes void linux beginner friendly.\n\nPepvoid Website: www.peppermintos.com\n\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCYDO-k10O2WiFZ7L2suQTEg/join\n\nAlso watch me on odysee: https://odysee.com/@JacinthSamuel:f\n\nEquipments used\nLenovo Thinkpad T480\nDigitek 9 feet light stand : https://link.amazon/B0h6ZH9q2\nPanasonic Lumix G7: https://link.amazon/B0c4B169W\nBlue Snowball Mcirophone: https://link.amazon/B03P8PIcY\n\nSocial accounts:\nMastodon: https://social.linux.pizza/web/@jacinthsamuel\nReddit: https://www.reddit.com/user/jacinthrebackal\n\nOnline presence:\nGitlab: https://gitlab.com/jacinthsamuel\n\nSupport me on:\nPatreon: https://www.patreon.com/jacinthsamuel\n\nFree(DOM) and open-source software I use in and for this video:\nkdenlive: https://kdenlive.org/\ngimp: https://www.gimp.org/\nkooha: https://github.com/seadve/kooha\ntenacity: https://github.com/tenacityteam/tenacity\nvirt-manager: https://virt-manager.org/\nbrave: https://brave.com/\ndoom emacs: https://github.com/doomemacs/core\nkitty terminal: https://sw.kovidgoyal.net/kitty/\npcmanfm: https://pcmanfm.com/\n\nMy daily driver\nArch Linux: www.archlinux.org",
+    "duration": 1026,
+    "name": "pepvoid",
+    "release_time": "2026-12-01T16:17:55Z",
+    "thumbnail_url": "https://thumbs.odycdn.com/37c799434f0c91aa8f5da676ee038d38.webp",
+    "title": "Pepvoid: Makes Void Linux Beginner Friendly"
+  },
+  {
+    "channel": "@Diversistemas",
+    "channel_claim_id": "46e5649d9d720afe3493d29b8b2cf49f2b5f9ac6",
+    "claimId": "605f228ff9c7705f0b7313fa37e0c78d6a928c35",
+    "description": "--Todo el mundo se lanzó en tromba a probar la beta de Adrien, nombre de la que será, en cuestión de días, la nueva edición estable de Linux Mint Ubuntu Edition, con número 27.0\nDesde aquí instalamos la actual edición estable, no tenemos prisa, porque  lo que los nuevos usuarios de GNU/Linux precisan es estabilidad y fiabilidad.\nAsí que instalamos la actual estable a fecha 1 de diciembre y en cuestión de unos días la actualizaremos.\nDistros fáciles que me quedan tras esta 2 más.\nSi quieres ver un vídeo sobre pruebas con la Beta 27.0 Adrien mira este del canal Salmorejo Geek:  https://youtu.be/eO9wVQOGiPA?si=C5NDevEVWCBReAm3\n\n00:01- Intro\n00:35- Bienvenida\n00:52- Sobre Linux Mint y vídeos anteriores (V90,V91 y V92)\n01:37- Sobre Winux, ser sencillo no tiene que ser una burda imitación\n02:49- Hoy Toca Linux Mint estable (22.3),aunque ya salió la beta de la 27\n02:57- Hemeroteca vídeos antiguos LMDE y Mint Ubuntu (V2,V13,V31,V43,V73)\n03:49- Descarga y arranque ISO Live Cinnammon, siempre estable para principiante\n04:46- Versiones Rolling Release y Testing no deben ser usadas por principiantes\n06:36- Disponible con 3 escritorios (Cinnammon,Mate y XFCE)Descargamos Cinnammon\n07:14- Live ISO, relación de aplicaciones y características de Linux Mint 22.3\n20:36- Instalación sistema mediante Ubiquity  6-7 min tras configuración\n25:40- Arranque y personalización del  sistema una vez instalado\n30:53- Crear imagen de sistema con Timeshift para revertir actualizaciones defectuosas\n33:00- Actualización con la Mint Store\n36:38- Conclusión final\n37:53- Despedida y cierre",
+    "duration": 2321,
+    "name": "VID93--Instalando-Linux-Mint-ESTABLE-antes-de-Adrien",
+    "release_time": "2026-12-03T00:35:11Z",
+    "thumbnail_url": "https://thumbs.odycdn.com/2f1e2afbe5a6f8948c6e7c3919e8e35e.webp",
+    "title": "VID93- Instalando Linux Mint ESTABLE antes de Adrien"
+  },
+  {
+    "channel": "@switchedtolinux",
+    "channel_claim_id": "0a60026345d27058f970d5918a7b7b23a8ca4c43",
+    "claimId": "01e7736c90165aa0292e534e92fe943460e37510",
+    "description": "I picked up a Lenovo Yoga Copilot+ PC, but the first step is to install Linux Mint on it so I can try out some software for the NPU.\n#linuxmint #copilotpc #windows \n\n-----------\nSupport Switched to Linux!\n👥 locals: https://switchedtolinux.locals.com\n👕 Merch: https://shop.switchedtolinux.com\n🛒 Amazon: http://tlm.li/amazon\n💰 Support: https://switchedtolinux.com/support\n🛒 Affiliates: https://switchedtolinux.com/support/affiliates\n💰 https://patreon.com/tomm\n💰 https://subscribestar.com/switchedtolinux\n-----------\nSocial Media:\n🐦 Twitter: @switchedtolinux\nReddit: /r/switchedtolinux\n-----------\n\nWe are a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for us to earn fees by linking to Amazon.com and affiliated sites.",
+    "duration": 1477,
+    "name": "testing-linux-mint-lenovo-yoga-copilot",
+    "release_time": "2026-11-24T14:00:00Z",
+    "thumbnail_url": "https://thumbs.odycdn.com/d0cb91fe1c1a02f85e660cf5de453404.webp",
+    "title": "Testing Linux Mint on a Lenovo Yoga Copilot + PC"
+  },
+  {
+    "channel": "@BrodieRobertson",
+    "channel_claim_id": "56e86eb938c0b93beccde0fbaaead65755139a10",
+    "claimId": "a2512841a827fed941a361f75b306d73f97396c1",
+    "description": "Epic Games Launcher, Fortnite and a new version of Easy Anti Cheat is so much bigger for Linux gaming than just those elements, this is a sign for others to take Linux seriously.\n\n==========Support The Channel==========\n► Patreon: https://brodierobertson.xyz/patreon\n► Paypal: https://brodierobertson.xyz/paypal\n► Liberapay: https://brodierobertson.xyz/liberapay\n► Amazon USA: https://brodierobertson.xyz/amazonusa\n\n==========Resources==========\nEpic Games Launcher: https://launcher.epicgames.com/\nBlog Post: https://store.epicgames.com/news/epic-games-launcher-preview\nEAC V2: https://onlineservices.epicgames.com/news/introducing-easy-anti-cheat-linux-v2\n\n=========Video Platforms==========\n🎥 React: https://www.youtube.com/@BrodieRobertsonReacts\n🎥 Podcast: https://techovertea.xyz/youtube\n🎮 Gaming: https://brodierobertson.xyz/gaming\n\n==========Social Media==========\n🎤 Discord: https://brodierobertson.xyz/discord\n🐦 Twitter: https://brodierobertson.xyz/twitter\n🌐 Mastodon: https://brodierobertson.xyz/mastodon\n🖥️ GitHub: https://brodierobertson.xyz/github\n\n==========Credits==========\n🎨 Channel Art:\nProfile Picture:\nhttps://www.instagram.com/supercozman_draws/\n\n#Linux #OpenSource #FOSS #LinuxGaming #GamingOnLinux\n\n🎵 Ending music\nTrack: Debris \u0026 Jonth - Game Time [NCS Release]\nMusic provided by NoCopyrightSounds.\nWatch:  https://www.youtube.com/watch?v=yDTvvOTie0w \nFree Download / Stream: http://ncs.io/GameTime\n\nDISCLOSURE: Wherever possible I use referral links, which means if you click one of the links in this video or description and make a purchase I may receive a small commission or other compensation.\n...\nhttps://www.youtube.com/watch?v=3Xi7m0CYk5s",
+    "duration": 1094,
+    "name": "fortnite-on-linux-changes-everything-for",
+    "release_time": "2026-10-20T00:00:00Z",
+    "thumbnail_url": "https://thumbnails.lbry.com/3Xi7m0CYk5s",
+    "title": "Fortnite On Linux Changes Everything For Linux Gaming"
+  },
+  {
+    "channel": "@RDJ_Anda",
+    "channel_claim_id": "4e443a9d893ed509a39e78b935c43a3dcb2c17d5",
+    "claimId": "e353cab7a627cea4e468959ddefa66bcdf907dc6",
+    "description": "Una pelea del Ikemen Go en mi linux mint xfce #linux #animegirl #girlsgame #opensource #retrogaming #videojuegos #waifu #fighting #fightinggame #variablegeo",
+    "duration": 222,
+    "name": "Ikemen-Go-pelea--1-LINUX-Mint-XFCE---RDJ-ANDA--opensource--linux--linux-mint",
+    "release_time": "2026-11-19T18:00:00Z",
+    "thumbnail_url": "https://thumbs.odycdn.com/95c00a8e752bd71922b39858f2d9a949.webp",
+    "title": "Ikemen Go pelea #1 LINUX Mint XFCE - RDJ ANDA #opensource #linux #linux mint"
+  },
+  {
+    "channel": "@LinuxHub",
+    "channel_claim_id": "6c94cb65ed53befe1590dfb683245b549bccf6c4",
+    "claimId": "de7a95c096ed143aefd0f12668834f92ac1d0c9d",
+    "description": "https://decaf-linux.sourceforge.io/#\n##### Support The Project #####\nhttps://paypal.me/dailyflix\nhttps://linuxhub.link/donate.php\n#########################\nDistroViews:\nhttps://distroviews.xyz/\nLinuxHub:\nhttps://linuxhub.link/\nLinuxHub Forum:\nhttps://forum.linuxhub.link/\nDistrowatch:\nhttps://distrowatch.com/table.php?distribution=linuxhub\nOdysee:\nhttps://odysee.com/@LinuxHub:6\nSourceCode:\nhttps://sourceforge.net/p/linuxhub-prime/prime/ci/master/tree/\nDaily/Weekly Builds:\nhttps://archive.org/details/linuxhub-prime-2026.03.28-v-3.1.5-x-86-64\n*****************************************",
+    "duration": 906,
+    "name": "Unscripted-Look-at-DeCaf-Linux",
+    "release_time": "2026-11-28T05:48:30Z",
+    "thumbnail_url": "https://thumbs.odycdn.com/013935a97ca8ace48200b0a632eba58d.webp",
+    "title": "Unscripted Look at DeCaf Linux"
+  },
+  {
+    "channel": "@JacinthSamuel",
+    "channel_claim_id": "fe4010520ec448f36d837219c7ede39c85507aed",
+    "claimId": "dfb19ebf8325d2752addb3fcc254f2fccc7c593c",
+    "description": "In this video, I have a look at fysh OS which is a linux distribution based on debian. The tools in fysh OS are all written in GO. It claims to be lightweight, but I did not find it so in my real world usage.\n\nJoin this channel to get access to perks:\nhttps://www.youtube.com/channel/UCYDO-k10O2WiFZ7L2suQTEg/join\n\nAlso watch me on odysee: https://odysee.com/@JacinthSamuel:f\n\nEquipment and Hardware used:\nDigitek 9 feet light stand : https://link.amazon/B06bCf95b\nPanasonic Lumix G7: https://link.amazon/B04KwLew3\nTVS Gold PRime Keyboard: https://link.amazon/B0cwOaUmm\nDigitek studio light: https://link.amazon/B0iyQHZUx\n\nSocial accounts:\nMastodon: https://social.linux.pizza/web/@jacinthsamuel\nReddit: https://www.reddit.com/user/jacinthrebackal\n\nOnline presence:\nGitlab: https://gitlab.com/jacinthsamuel\n\nSupport me on:\nPatreon: https://www.patreon.com/jacinthsamuel\n\nFree(DOM) and open-source software I use in and for this video:\nkdenlive: https://kdenlive.org/\ngimp: https://www.gimp.org/\nkooha: https://github.com/seadve/kooha\ntenacity: https://github.com/tenacityteam/tenacity\nvirt-manager: https://virt-manager.org/\nbrave: https://brave.com/\ndoom emacs: https://github.com/doomemacs/core\nkitty terminal: https://sw.kovidgoyal.net/kitty/\npcmanfm: https://pcmanfm.com/\n\nMy daily driver\nArch Linux: www.archlinux.org\nVoid Linux: www.voidlinux.org",
+    "duration": 1195,
+    "name": "fysh-os",
+    "release_time": "2026-12-05T11:04:46Z",
+    "thumbnail_url": "https://thumbs.odycdn.com/38c377f2b081c8480fc38e0057583d1b.webp",
+    "title": "Fysh OS: A Linux Distro built using GO"
+  },
+  {
+    "channel": "@BrodieRobertson",
+    "channel_claim_id": "56e86eb938c0b93beccde0fbaaead65755139a10",
+    "claimId": "2f653ff391a6c462ea56a2a912f75b376c546872",
+    "description": "This last year has been a massive year for discord upgrades on Linux and going forward we're going to be seeing even more come to the platform.\n\n==========Support The Channel==========\n► Patreon: https://brodierobertson.xyz/patreon\n► Paypal: https://brodierobertson.xyz/paypal\n► Liberapay: https://brodierobertson.xyz/liberapay\n► Amazon USA: https://brodierobertson.xyz/amazonusa\n\n==========Resources==========\nYear Of Linux Discord: https://discord.com/blog/discord-linux-a-year-of-upgrades\nDiscord Overlay: https://x.com/svishnevskiy/status/2121671429402005624\n\n=========Video Platforms==========\n🎥 React: https://www.youtube.com/@BrodieRobertsonReacts\n🎥 Podcast: https://techovertea.xyz/youtube\n🎮 Gaming: https://brodierobertson.xyz/gaming\n\n==========Social Media==========\n🎤 Discord: https://brodierobertson.xyz/discord\n🐦 Twitter: https://brodierobertson.xyz/twitter\n🌐 Mastodon: https://brodierobertson.xyz/mastodon\n🖥️ GitHub: https://brodierobertson.xyz/github\n\n==========Credits==========\n🎨 Channel Art:\nProfile Picture:\nhttps://www.instagram.com/supercozman_draws/\n\n#Linux #Discord #OpenSource #FOSS\n\n🎵 Ending music\nTrack: Debris \u0026 Jonth - Game Time [NCS Release]\nMusic provided by NoCopyrightSounds.\nWatch:  https://www.youtube.com/watch?v=yDTvvOTie0w \nFree Download / Stream: http://ncs.io/GameTime\n\nDISCLOSURE: Wherever possible I use referral links, which means if you click one of the links in this video or description and make a purchase I may receive a small commission or other compensation.\n...\nhttps://www.youtube.com/watch?v=9nerXzfnfQA",
+    "duration": 1173,
+    "name": "discord-on-linux-keeps-getting-better",
+    "release_time": "2026-11-17T00:00:00Z",
+    "thumbnail_url": "https://thumbnails.lbry.com/9nerXzfnfQA",
+    "title": "Discord On Linux Keeps Getting Better"
+  },
+  {
+    "channel": "@switchedtolinux",
+    "channel_claim_id": "0a60026345d27058f970d5918a7b7b23a8ca4c43",
+    "claimId": "864291658b95336bdadbd92190ce3172d8bf2342",
+    "description": "This video look at the new Spaced Linux based on Devuan with Sysvinit and flatpak for software.\n#linux #devuan #sysvinit\n\nhttps://spacedlinux.com/\n\n-----------\nSupport Switched to Linux!\n👥 locals: https://switchedtolinux.locals.com\n👕 Merch: https://shop.switchedtolinux.com\n🛒 Amazon: http://tlm.li/amazon\n💰 Support: https://switchedtolinux.com/support\n🛒 Affiliates: https://switchedtolinux.com/support/affiliates\n💰 https://patreon.com/tomm\n💰 https://subscribestar.com/switchedtolinux\n-----------\nSocial Media:\n🐦 Twitter: @switchedtolinux\nReddit: /r/switchedtolinux\n-----------\n\nWe are a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for us to earn fees by linking to Amazon.com and affiliated sites.\n...\nhttps://www.youtube.com/watch?v=4-TWyCz8DtA",
+    "duration": 619,
+    "name": "spaced-linux-systemd-free-linux",
+    "release_time": "2026-09-19T00:00:00Z",
+    "thumbnail_url": "https://thumbnails.lbry.com/4-TWyCz8DtA",
+    "title": "Spaced Linux - SystemD Free Linux"
+  },
+  {
+    "channel": "@libre-data",
+    "channel_claim_id": "6ae2f9f7095c4aed3cec36dbf5cd770679b6d0b2",
+    "claimId": "18087204582d676fff43d190f2a4a9a869259727",
+    "description": "Want to install Arch Linux but think it's too complicated? Not anymore! In this video, I'll show you how to go from a blank drive to a fully working Arch Linux desktop in just 8 minutes using the built-in archinstall installer.\n\nWe'll go through the entire installation process step by step, from downloading the Arch Linux ISO and creating a bootable USB to configuring your system, installing GNOME, and booting into your brand-new Arch Linux desktop.\n\n---\n\n### 🧰 My Setup \u0026 Recommended Gear\n\nThis is the hardware I use for my Linux setup and daily workflow:\n\n* Laptop (Linux daily driver): https://amzn.to/4uewJn7\n* Mouse: https://amzn.to/42zu6jI\n* Keyboard: https://amzn.to/4uR5PS6\n\n---\n\n### ⚙️ Awsome Videos\n\n* https://youtu.be/KGy5tC7bZn4\n* https://youtu.be/piBSgHsv9SQ\n\n---\n\n### 💬 Socials \u0026 Support\n\n* Get yourself a nice looking Linux T-Shirt here: https://shop.libre-data.com\n* https://ko-fi.com/libre_data\n* https://libre-data.com\n\n---\n\n### 🛑 Disclaimer\n\nThis video is for educational purposes only. Always back up your data! This description may contain affiliate links, which means I may receive a small commission if you purchase through them (at no extra cost to you).\n\n--- \n\n#archlinux  #Linux #ArchInstall #LinuxTutorial #GNOME\n...\nhttps://www.youtube.com/watch?v=bOxCTVSJ__0",
+    "duration": 436,
+    "name": "arch-linux-installation-for-beginners-no",
+    "release_time": "2026-12-02T00:00:00Z",
+    "thumbnail_url": "https://thumbnails.lbry.com/bOxCTVSJ__0",
+    "title": "Arch Linux Installation for Beginners: No More Complicated Setup!"
+  },
+  {
+    "channel": "@thelinuxcast",
+    "channel_claim_id": "4a0b6f26c6ad3bde17945439065fd531601f0358",
+    "claimId": "6f3aed6db624c2c2286879b4bd6d38f9d5168f4a",
+    "description": "The LUG returns. If you want to join in - https://meet.thelinuxcast.org/lug\n...\nhttps://www.youtube.com/watch?v=TcCdql91nFo",
+    "duration": 6859,
+    "name": "nixos-a-confusing-nightmare-or-the",
+    "release_time": "2026-11-27T01:28:55Z",
+    "thumbnail_url": "https://thumbnails.lbry.com/TcCdql91nFo",
+    "title": "NixOS: A Confusing NIghtmare or The Future? - Linux User Group"
+  },
+  {
+    "channel": "@rialbbetv",
+    "channel_claim_id": "9debe01bf4ccc892ba55a74690571de21da0263f",
+    "claimId": "77d3dbd65343d60587e031f58c2dbf828bfdce81",
+    "description": "Welcome back to the rialbbe tv \"OS Operating System\" series! 💻✨\n\nToday, we are taking a comprehensive first look at Linux Mint 22.3 (\"Zena\")—widely regarded as the gold standard for Windows switchers, everyday productivity, and \"it just works\" out-of-the-box reliability. Built on an Ubuntu LTS foundation with the iconic Cinnamon desktop environment, Linux Mint prioritizes familiarity, speed, and user control without forced telemetry or Snap bloat.\n\nInside this step-by-step chapter tour:\n\n   1. Website \u0026 DistroWatch Download: Visiting the official linuxmint.com website and DistroWatch to inspect editions (Cinnamon, MATE, Xfce) and download the live ISO.   \n   2. Live Boot \u0026 Installation: Booting into the live desktop environment, testing hardware compatibility, and running through the straightforward Ubiquity installer.\n   3. Initial Boot \u0026 Welcome Screen: Launching into the freshly installed system and walking through the Linux Mint Welcome app—setting up Timeshift system snapshots, Driver Manager, Update Manager, and desktop colors.\n   4. Desktop UI Tour (Cinnamon 6.6): Exploring the redesigned Cinnamon application menu (with favorites, places, and avatar sidebar), bottom panel, window list, and enhanced workspace switcher.\n   5. Appearance \u0026 Wallpapers: Customizing dark/light modes, Mint-Y accent themes, Night Light settings, and browsing Linux Mint’s curated photography wallpapers.\n   6. Default App Ecosystem: Inspecting out-of-the-box software including Nemo File Manager, LibreOffice, Firefox, Thunderbird, Celluloid, Pix, and the XApps suite.\n   7. Software Manager \u0026 App Management: Demonstrating how to browse and install .deb packages and verified Flatpaks seamlessly through Mint's fast Software Manager.\n   8. Conclusion \u0026 Final Remarks: Final thoughts on stability, low resource footprint, why Mint remains an unbeatable daily driver, plus a quick look ahead at the upcoming Linux Mint 27 \"Adrien\" release.\n   9. Shutting Down: Concluding the episode with a clean system power-down.\n\nTech Specs:\nBase: Ubuntu 24.04 LTS (Supported until 2029)\nRelease: Linux Mint 22.3 \"Zena\"   \nDesktop Environment: Cinnamon 6.6 (with X11 default \u0026 experimental Wayland session)\nPackage Management: APT (.deb), Flatpak (Flathub built-in), Update Manager \u0026 Timeshift Snapshots   \nKey Philosophy: Out-of-the-box readiness, KISS simplicity, zero Snap integration\n\n📥 Download Linux Mint: linuxmint.com\n💬 Do you agree that Linux Mint is still the best starting point for new Linux users, or do you prefer KDE/GNOME distros? Let me know in the comments below!\n\n👍 Like this video if you love detailed, hands-on Linux distro walkthroughs!\n🔔 SUBSCRIBE to rialbbe tv for more operating system deep dives, Linux app reviews, and global travel vlogs!\n\n#LinuxMint #LinuxMint22 #CinnamonDesktop #Linux #OSSeries #rialbbeTV #OpenSource #TechReview #LinuxDesktop #UbuntuLTS #DistroWatch",
+    "duration": 2019,
+    "name": "OS---Mint-22-3-Zena-Cinnamon-DE",
+    "release_time": "2026-11-25T02:00:00Z",
+    "thumbnail_url": "https://thumbs.odycdn.com/125d6c51adbf13d327ccf8f5eeb97f60.webp",
+    "title": "Linux Mint 22.3 \"Zena\" Cinnamon Edition: Still the King of Beginner \u0026 Daily-Driver Linux! 🍃💻"
+  },
+  {
+    "channel": "@switchedtolinux",
+    "channel_claim_id": "0a60026345d27058f970d5918a7b7b23a8ca4c43",
+    "claimId": "1782b23b5f8ed6fcc596c900076fe4f961cc8fd0",
+    "description": "The latest Linux Mint update gives us new upcoming features to the next Linux Mint release.\n#linuxmint #linux #computer \n\nhttps://blog.linuxmint.com/?p=5093\n\n-----------\nSupport Switched to Linux!\n👥 locals: https://switchedtolinux.locals.com\n👕 Merch: https://shop.switchedtolinux.com\n🛒 Amazon: http://tlm.li/amazon\n💰 Support: https://switchedtolinux.com/support\n🛒 Affiliates: https://switchedtolinux.com/support/affiliates\n💰 https://patreon.com/tomm\n💰 https://subscribestar.com/switchedtolinux\n-----------\nSocial Media:\n🐦 Twitter: @switchedtolinux\nReddit: /r/switchedtolinux\n-----------\n\nWe are a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for us to earn fees by linking to Amazon.com and affiliated sites.",
+    "duration": 636,
+    "name": "linux-mint-update-new-tools",
+    "release_time": "2026-11-02T14:00:00Z",
+    "thumbnail_url": "https://thumbs.odycdn.com/791808e34827b7ddcc0db3188365328d.webp",
+    "title": "Linux Mint Update: New Tools Incoming!"
+  },
+  {
+    "channel": "@techlore",
+    "channel_claim_id": "3818d442f75be9c3685b6ad58e5ceb8569ade5ee",
+    "claimId": "73852713e9adc84c0aba428c645ff7a6f027dfb6",
+    "description": "System76 creates premium Linux computers, but they also helped draft the open source exemption language for Colorado's age attestation bill. In this interview, System76 CEO Carl Richell explains how it happened, why open source is different, and what's next for Pop!_OS and COSMIC.\n\nThis episode is sponsored by SLNT. Check out their faraday bags and get 15% off + free shipping on qualifying orders: https://slnt.com/techlore\n\n🔗 SOURCES \u0026 LINKS\n• System76: https://system76.com\n\n🔎 RELATED VIDEOS\nhttps://youtu.be/oyQuwUJgPPY\nhttps://youtu.be/5iKvQk7drd4\n\n📨 Stay ahead of the news without doom-scrolling. Surveillance Report covers what matters in privacy, security, and digital rights. Weekly, free: https://techlore.tech/#/portal/signup\n\n🔐 MORE FROM TECHLORE\n• Test your privacy \u0026 security gaps: https://quiz.techlore.tech/\n• Close the gaps with the right tools: https://tools.techlore.tech/\n• Compare dozens of VPNs side by side: https://vpn.techlore.tech/\n• Learn everything from the ground up: https://techlore.tech/go-incognito-course/\n• Support Techlore, Join our Signal Group: https://techlore.tech/support/\n\n⏱️ TIMESTAMPS\n00:00 INTRO\n03:52 PRODUCT TIMELINE \u0026 EXPANSION\n08:45 SYSTEM76 CUSTOMERS\n10:24 SYSTEM76 PRODUCT LINEUP\n12:24 POLITICAL INVOLVEMENT\n18:58 SYSTEMD PULL REQUEST\n19:52 SPONSOR: SLNT\n20:47 HOW TO GET INVOLVED\n24:44 PROPRIETARY VS. OPEN SOURCE\n27:51 TOP TO BOTTOM INTEGRATION\n30:21 LTT LINUX CHALLENGE\n33:47 WHAT IS LINUX STILL LACKING?\n35:50 LINUX PHONES\n38:41 ARM SUPPORT\n40:28 AI\n44:28 MEMORY PRICES\n45:00 FUNDING\n45:32 WHAT'S NEXT?\n47:05 PICK A DISTRO\n47:56 HOW TO FOLLOW\n\n#linux #popos #system76\n...\nhttps://www.youtube.com/watch?v=MCeQen5TIgU",
+    "duration": 2928,
+    "name": "what's-still-holding-linux-back",
+    "release_time": "2026-11-07T00:00:00Z",
+    "thumbnail_url": "https://thumbnails.lbry.com/MCeQen5TIgU",
+    "title": "What's Still Holding Linux Back? (System76 Interview)"
+  },
+  {
+    "channel": "@RDJ_Anda",
+    "channel_claim_id": "4e443a9d893ed509a39e78b935c43a3dcb2c17d5",
+    "claimId": "335220f5ef3576d7958e288e743c28890c848d64",
+    "description": "Una prueba del Ikemen Go en mi linux mint xfce",
+    "duration": 142,
+    "name": "Ikemen-Go-watch--2-LINUX-Mint-XFCE---RDJ-ANDA--opensource--linux--linux-mint",
+    "release_time": "2026-11-02T22:45:09Z",
+    "thumbnail_url": "https://thumbs.odycdn.com/b1b63bffcb1b6ea7080be7a12f00c60b.webp",
+    "title": "Ikemen Go watch #2 LINUX Mint XFCE - RDJ ANDA #opensource #linux #linux mint"
+  }
+]

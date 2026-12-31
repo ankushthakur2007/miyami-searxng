@@ -1,0 +1,428 @@
+# miyami's own interface texts in lv (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: lv\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= 19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
+
+msgid "Skip to content"
+msgstr "Pāriet uz saturu"
+
+msgid "Menu"
+msgstr "Izvēlne"
+
+msgid "Main"
+msgstr "Galvenā navigācija"
+
+msgid "Switch theme"
+msgstr "Mainīt motīvu"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "metameklētājs. Bez izsekošanas, bez profila, bez reklāmām."
+
+msgid "Footer"
+msgstr "Kājene"
+
+msgid "Search syntax"
+msgstr "Meklēšanas sintakse"
+
+msgid "Previous image"
+msgstr "Iepriekšējais attēls"
+
+msgid "Next image"
+msgstr "Nākamais attēls"
+
+msgid "Visit page"
+msgstr "Apmeklēt lapu"
+
+msgid "Open image"
+msgstr "Atvērt attēlu"
+
+msgid "Remove {host}"
+msgstr "Noņemt {host}"
+
+msgid "Loading more results…"
+msgstr "Ielādē vairāk rezultātu…"
+
+msgid "Page {n}"
+msgstr "{n}. lapa"
+
+msgid "Page {n} loaded"
+msgstr "{n}. lapa ielādēta"
+
+msgid "Retry"
+msgstr "Mēģināt vēlreiz"
+
+msgid "loading…"
+msgstr "ielādē…"
+
+msgid "no preview"
+msgstr "nav priekšskatījuma"
+
+msgid "The original could not be loaded"
+msgstr "Oriģinālu neizdevās ielādēt"
+
+msgid "Error {status}"
+msgstr "Kļūda {status}"
+
+msgid "Search the web."
+msgstr "Meklējiet tīmeklī."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} izvēlas meklētāju"
+
+msgid "{bang} a category"
+msgstr "{bang} kategoriju"
+
+msgid "{lang} a language"
+msgstr "{lang} valodu"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} laika limitu"
+
+msgid "Your feed"
+msgstr "Jūsu plūsma"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Pievienot RSS vai Atom plūsmu…"
+
+msgid "RSS or Atom feed URL"
+msgstr "RSS vai Atom plūsmas URL"
+
+msgid "Add"
+msgstr "Pievienot"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Plūsmu vēl nav. Ielīmējiet RSS vai Atom plūsmas adresi."
+
+msgid "Recent searches"
+msgstr "Nesenie meklējumi"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Meklētāju saīsnes ({n})"
+
+msgid "Pages"
+msgstr "Lapas"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Publiskās SearXNG instances, kas pašlaik ir tiešsaistē (saraksts ņemts no {link}). Atveriet kādu un meklējiet tur vai izmantojiet šeit {bang}, un miyami pajautās tām jūsu vietā."
+
+msgid "Instance"
+msgstr "Instance"
+
+msgid "{seconds} s"
+msgstr "{seconds} s"
+
+msgid "{n} %"
+msgstr "{n} %"
+
+msgid "Search there"
+msgstr "Meklēt tur"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "Katalogs searx.space pašlaik nav sasniedzams. Mēģiniet vēlreiz pēc minūtes."
+
+msgid "Categories"
+msgstr "Kategorijas"
+
+msgid "Show details"
+msgstr "Rādīt informāciju"
+
+msgid "More facts"
+msgstr "Vairāk faktu"
+
+msgid "Official website"
+msgstr "Oficiālā vietne"
+
+msgid "Found by"
+msgstr "Atrada"
+
+msgid "Image results"
+msgstr "Attēlu rezultāti"
+
+msgid "Format"
+msgstr "Formāts"
+
+msgid "View image: {title}"
+msgstr "Skatīt attēlu: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Nav attēlu vaicājumam “{query}”"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Attēlu meklētāji neko neatrada. Izmēģiniet citus vārdus vai meklējiet kategorijā"
+
+msgid "Video results"
+msgstr "Video rezultāti"
+
+msgid "Play {title}"
+msgstr "Atskaņot {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Nav video vaicājumam “{query}”"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Video meklētāji neko neatrada. Izmēģiniet citus vārdus vai meklējiet kategorijā"
+
+msgid "Search query"
+msgstr "Meklēšanas vaicājums"
+
+msgid "Sections"
+msgstr "Sadaļas"
+
+msgid "Plugins"
+msgstr "Spraudņi"
+
+msgid "Preferences saved."
+msgstr "Iestatījumi saglabāti."
+
+msgid "The tab a search starts in"
+msgstr "Cilne, kurā sākas meklēšana"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Atver raksta brīvpieejas versiju, ja tāda ir"
+
+msgid "Limit the results by their age"
+msgstr "Ierobežo rezultātus pēc vecuma"
+
+msgid "Behaviour"
+msgstr "Darbība"
+
+msgid "Leaks"
+msgstr "Datu noplūdes"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Meklētājs var būt izslēgts vienā kategorijā un ieslēgts citā."
+
+msgid "Bangs"
+msgstr "Bangi"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} izvēlas meklētājus vienam meklējumam."
+
+msgid "pages"
+msgstr "lapas"
+
+msgid "{n} off"
+msgstr "izslēgti: {n}"
+
+msgid "Supports"
+msgstr "Atbalsta"
+
+msgid "{engine} in {category}"
+msgstr "{engine} kategorijā {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Vienmēr ieslēgti: tos izsauc vaicājuma pirmais vārds."
+
+msgid "The same value, to paste below on another device"
+msgstr "Tā pati vērtība, ko ielīmēt zemāk citā ierīcē"
+
+msgid "Paste a copied hash, then save"
+msgstr "Ielīmējiet nokopētu jaucējvērtību un saglabājiet"
+
+msgid "Data"
+msgstr "Dati"
+
+msgid "Show all {n} rows"
+msgstr "Rādīt visas rindas ({n})"
+
+msgid "Coordinates"
+msgstr "Koordinātas"
+
+msgid "Package"
+msgstr "Pakotne"
+
+msgid "Results for “{query}”"
+msgstr "Rezultāti vaicājumam “{query}”"
+
+msgid "Filters"
+msgstr "Filtri"
+
+msgid "No engine answered"
+msgstr "Neviens meklētājs neatbildēja"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Tālāk minētie meklētāji laikus neatbildēja vai atgrieza kļūdu."
+
+msgid "Try again"
+msgstr "Mēģināt vēlreiz"
+
+msgid "Engine errors"
+msgstr "Meklētāju kļūdas"
+
+msgid "No results for “{query}”"
+msgstr "Nav rezultātu vaicājumam “{query}”"
+
+msgid "Check the spelling."
+msgstr "Pārbaudiet pareizrakstību."
+
+msgid "Search all engines for “{query}”"
+msgstr "Meklēt “{query}” visos meklētājos"
+
+msgid "Search in"
+msgstr "Meklēt kategorijā"
+
+msgid "Engines: {n} answered"
+msgstr "Meklētāji: atbildēja {n}"
+
+msgid "in {seconds} s"
+msgstr "{seconds} s laikā"
+
+msgid "{n} failed"
+msgstr "neizdevās: {n}"
+
+msgid "Status"
+msgstr "Statuss"
+
+msgid "ok"
+msgstr "labi"
+
+msgid "Page"
+msgstr "Lapa"
+
+msgid "Pagination"
+msgstr "Lapošana"
+
+msgid "About this search"
+msgstr "Par šo meklējumu"
+
+msgid "Since the last restart of this instance."
+msgstr "Kopš šīs instances pēdējās palaišanas."
+
+msgid "Searches"
+msgstr "Meklējumi"
+
+msgid "Success"
+msgstr "Izdevās"
+
+msgid "Errors"
+msgstr "Kļūdas"
+
+msgid "Empty"
+msgstr "Tukši"
+
+msgid "Total time"
+msgstr "Kopējais laiks"
+
+msgid "Last call"
+msgstr "Pēdējais izsaukums"
+
+msgid "Last error"
+msgstr "Pēdējā kļūda"
+
+msgid "{n} in a row"
+msgstr "{n} pēc kārtas"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Meklētāji, kas pēdējos meklējumos neizdevās, ir apturēti vai vairākas reizes pēc kārtas neko neatrada."
+
+msgid "Empty in a row"
+msgstr "Tukši pēc kārtas"
+
+msgid "No errors recorded since the last restart."
+msgstr "Kopš pēdējās palaišanas kļūdu nav."
+
+msgid "{n} meanings"
+msgstr "Nozīmes: {n}"
+
+msgid "Details"
+msgstr "Informācija"
+
+msgid "Forecast"
+msgstr "Prognoze"
+
+msgid "Time"
+msgstr "Laiks"
+
+msgid "Random value generator"
+msgstr "Nejaušu vērtību ģenerators"
+
+msgid "Statistics functions"
+msgstr "Statistikas funkcijas"
+
+msgid "books"
+msgstr "grāmatas"
+
+msgid "shopping"
+msgstr "iepirkšanās"
+
+msgid "Stars"
+msgstr "Zvaigznes"
+
+msgid "Downloads"
+msgstr "Lejupielādes"
+
+msgid "Duration"
+msgstr "Ilgums"
+
+msgid "Score"
+msgstr "Vērtējums"
+
+msgid "This instance does not answer this request."
+msgstr "Šī instance uz šo pieprasījumu neatbild."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Iespējams, adrese ievadīta kļūdaini vai lapa ir pārvietota. Tā vietā pameklējiet to, ko gribējāt atrast."
+
+msgid "Something went wrong"
+msgstr "Kaut kas nogāja greizi"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Instance nevarēja izveidot šo lapu. Pēc brīža mēģiniet vēlreiz."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "No šīs adreses nosūtīts vairāk meklējumu, nekā instance apkalpo. Mēģiniet vēlreiz pēc {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Automātiskie pieprasījumi ir ierobežoti, lai meklētāji nebloķētu šo instanci."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS plūsma: “{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Pievienojiet šo adresi plūsmu lasītājam, lai sekotu meklējumam."
+
+msgid "Feed address"
+msgstr "Plūsmas adrese"
+
+msgid "Open in {instance}"
+msgstr "Atvērt {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} meklētāju"
+msgstr[1] "{n} meklētājs"
+msgstr[2] "{n} meklētāji"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} instanču ir tiešsaistē."
+msgstr[1] "{n} instance ir tiešsaistē."
+msgstr[2] "{n} instances ir tiešsaistē."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} failu"
+msgstr[1] "{n} fails"
+msgstr[2] "{n} faili"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Aptuveni {n} rezultātu"
+msgstr[1] "Aptuveni {n} rezultāts"
+msgstr[2] "Aptuveni {n} rezultāti"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} meklētāju neizdevās"
+msgstr[1] "{n} meklētājs neizdevās"
+msgstr[2] "{n} meklētāji neizdevās"
+
+msgid "close"
+msgstr "aizvērt"
+
+msgid "Results"
+msgstr "Rezultāti"

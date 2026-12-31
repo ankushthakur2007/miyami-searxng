@@ -1,0 +1,417 @@
+# miyami's own interface texts in et (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: et\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Skip to content"
+msgstr "Liigu sisu juurde"
+
+msgid "Menu"
+msgstr "Menüü"
+
+msgid "Main"
+msgstr "Põhinavigatsioon"
+
+msgid "Switch theme"
+msgstr "Vaheta teemat"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "metaotsingumootor. Ei jälitamist, ei profiili, ei reklaame."
+
+msgid "Footer"
+msgstr "Jalus"
+
+msgid "Search syntax"
+msgstr "Otsingu süntaks"
+
+msgid "Previous image"
+msgstr "Eelmine pilt"
+
+msgid "Next image"
+msgstr "Järgmine pilt"
+
+msgid "Visit page"
+msgstr "Külasta lehte"
+
+msgid "Open image"
+msgstr "Ava pilt"
+
+msgid "Remove {host}"
+msgstr "Eemalda {host}"
+
+msgid "Loading more results…"
+msgstr "Tulemuste laadimine…"
+
+msgid "Page {n}"
+msgstr "Lehekülg {n}"
+
+msgid "Page {n} loaded"
+msgstr "Lehekülg {n} on laaditud"
+
+msgid "Retry"
+msgstr "Proovi uuesti"
+
+msgid "loading…"
+msgstr "laadimine…"
+
+msgid "no preview"
+msgstr "eelvaadet pole"
+
+msgid "The original could not be loaded"
+msgstr "Originaali ei õnnestunud laadida"
+
+msgid "Error {status}"
+msgstr "Viga {status}"
+
+msgid "Search the web."
+msgstr "Otsi veebist."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} valib otsingumootori"
+
+msgid "{bang} a category"
+msgstr "{bang} kategooria"
+
+msgid "{lang} a language"
+msgstr "{lang} keele"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} ajapiirangu"
+
+msgid "Your feed"
+msgstr "Sinu uudisvoog"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Lisa RSS- või Atom-voog…"
+
+msgid "RSS or Atom feed URL"
+msgstr "RSS- või Atom-voo URL"
+
+msgid "Add"
+msgstr "Lisa"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Vooge veel pole. Kleebi RSS- või Atom-voo aadress."
+
+msgid "Recent searches"
+msgstr "Viimased otsingud"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Otsingumootorite lühendid ({n})"
+
+msgid "Pages"
+msgstr "Lehed"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Avalikud SearXNG serverid, mis on praegu võrgus (loend pärineb saidilt {link}). Ava mõni neist, et seal otsida, või kasuta siin käsku {bang} ja miyami küsib neilt sinu eest."
+
+msgid "Instance"
+msgstr "Server"
+
+msgid "{seconds} s"
+msgstr "{seconds} s"
+
+msgid "{n} %"
+msgstr "{n} %"
+
+msgid "Search there"
+msgstr "Otsi seal"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "Saidi searx.space kataloog pole praegu kättesaadav. Proovi minuti pärast uuesti."
+
+msgid "Categories"
+msgstr "Kategooriad"
+
+msgid "Show details"
+msgstr "Näita üksikasju"
+
+msgid "More facts"
+msgstr "Rohkem fakte"
+
+msgid "Official website"
+msgstr "Ametlik veebisait"
+
+msgid "Found by"
+msgstr "Leidis"
+
+msgid "Image results"
+msgstr "Pilditulemused"
+
+msgid "Format"
+msgstr "Vorming"
+
+msgid "View image: {title}"
+msgstr "Vaata pilti: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Päringule „{query}“ pilte ei leitud"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Pildiotsingumootorid ei leidnud midagi. Proovi teisi sõnu või otsi kategoorias"
+
+msgid "Video results"
+msgstr "Videotulemused"
+
+msgid "Play {title}"
+msgstr "Esita {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Päringule „{query}“ videoid ei leitud"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Videootsingumootorid ei leidnud midagi. Proovi teisi sõnu või otsi kategoorias"
+
+msgid "Search query"
+msgstr "Otsingupäring"
+
+msgid "Sections"
+msgstr "Jaotised"
+
+msgid "Plugins"
+msgstr "Pluginad"
+
+msgid "Preferences saved."
+msgstr "Eelistused on salvestatud."
+
+msgid "The tab a search starts in"
+msgstr "Vahekaart, millel otsing algab"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Avab artikli vabalt ligipääsetava versiooni, kui see on olemas"
+
+msgid "Limit the results by their age"
+msgstr "Piira tulemusi vanuse järgi"
+
+msgid "Behaviour"
+msgstr "Käitumine"
+
+msgid "Leaks"
+msgstr "Andmelekked"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Otsingumootor võib ühes kategoorias olla välja lülitatud ja teises sees."
+
+msgid "Bangs"
+msgstr "Bangid"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} valivad otsingumootorid üheks otsinguks."
+
+msgid "pages"
+msgstr "lehed"
+
+msgid "{n} off"
+msgstr "{n} väljas"
+
+msgid "Supports"
+msgstr "Toetab"
+
+msgid "{engine} in {category}"
+msgstr "{engine} kategoorias {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Alati sees: need kutsub välja päringu esimene sõna."
+
+msgid "The same value, to paste below on another device"
+msgstr "Sama väärtus, mille saad teises seadmes alla kleepida"
+
+msgid "Paste a copied hash, then save"
+msgstr "Kleebi kopeeritud räsi ja salvesta"
+
+msgid "Data"
+msgstr "Andmed"
+
+msgid "Show all {n} rows"
+msgstr "Näita kõiki {n} rida"
+
+msgid "Coordinates"
+msgstr "Koordinaadid"
+
+msgid "Package"
+msgstr "Pakett"
+
+msgid "Results for “{query}”"
+msgstr "Tulemused päringule „{query}“"
+
+msgid "Filters"
+msgstr "Filtrid"
+
+msgid "No engine answered"
+msgstr "Ükski otsingumootor ei vastanud"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Allolevad otsingumootorid ei vastanud õigel ajal või tagastasid vea."
+
+msgid "Try again"
+msgstr "Proovi uuesti"
+
+msgid "Engine errors"
+msgstr "Otsingumootorite vead"
+
+msgid "No results for “{query}”"
+msgstr "Päringule „{query}“ tulemusi ei leitud"
+
+msgid "Check the spelling."
+msgstr "Kontrolli õigekirja."
+
+msgid "Search all engines for “{query}”"
+msgstr "Otsi „{query}“ kõigist otsingumootoritest"
+
+msgid "Search in"
+msgstr "Otsi kategoorias"
+
+msgid "Engines: {n} answered"
+msgstr "Otsingumootorid: vastas {n}"
+
+msgid "in {seconds} s"
+msgstr "ajaga {seconds} s"
+
+msgid "{n} failed"
+msgstr "{n} ebaõnnestus"
+
+msgid "Status"
+msgstr "Olek"
+
+msgid "ok"
+msgstr "korras"
+
+msgid "Page"
+msgstr "Lehekülg"
+
+msgid "Pagination"
+msgstr "Lehekülgede navigatsioon"
+
+msgid "About this search"
+msgstr "Selle otsingu kohta"
+
+msgid "Since the last restart of this instance."
+msgstr "Alates selle serveri viimasest taaskäivitamisest."
+
+msgid "Searches"
+msgstr "Otsingud"
+
+msgid "Success"
+msgstr "Õnnestunud"
+
+msgid "Errors"
+msgstr "Vead"
+
+msgid "Empty"
+msgstr "Tühjad"
+
+msgid "Total time"
+msgstr "Koguaeg"
+
+msgid "Last call"
+msgstr "Viimane kutse"
+
+msgid "Last error"
+msgstr "Viimane viga"
+
+msgid "{n} in a row"
+msgstr "{n} järjest"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Otsingumootorid, mis viimaste otsingute ajal ebaõnnestusid, on peatatud või ei leidnud mitu korda järjest midagi."
+
+msgid "Empty in a row"
+msgstr "Tühjad järjest"
+
+msgid "No errors recorded since the last restart."
+msgstr "Pärast viimast taaskäivitamist pole vigu esinenud."
+
+msgid "{n} meanings"
+msgstr "{n} tähendust"
+
+msgid "Details"
+msgstr "Üksikasjad"
+
+msgid "Forecast"
+msgstr "Prognoos"
+
+msgid "Time"
+msgstr "Aeg"
+
+msgid "Random value generator"
+msgstr "Juhuväärtuste generaator"
+
+msgid "Statistics functions"
+msgstr "Statistikafunktsioonid"
+
+msgid "books"
+msgstr "raamatud"
+
+msgid "shopping"
+msgstr "ostlemine"
+
+msgid "Stars"
+msgstr "Tärnid"
+
+msgid "Downloads"
+msgstr "Allalaadimised"
+
+msgid "Duration"
+msgstr "Kestus"
+
+msgid "Score"
+msgstr "Skoor"
+
+msgid "This instance does not answer this request."
+msgstr "See server ei vasta sellele päringule."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Aadress võib olla valesti kirjutatud või on leht teisaldatud. Otsi hoopis seda, mida soovisid leida."
+
+msgid "Something went wrong"
+msgstr "Midagi läks valesti"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Server ei suutnud seda lehte luua. Proovi hetke pärast uuesti."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Sellelt aadressilt tuli rohkem otsinguid, kui server vastu võtab. Proovi uuesti {time} pärast."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Automaatsed päringud on piiratud, et otsingumootorid seda serverit ei blokeeriks."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS-voog: „{query}“"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Lisa see aadress voolugejasse, et otsingut jälgida."
+
+msgid "Feed address"
+msgstr "Voo aadress"
+
+msgid "Open in {instance}"
+msgstr "Ava: {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} otsingumootor"
+msgstr[1] "{n} otsingumootorit"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} server on võrgus."
+msgstr[1] "{n} serverit on võrgus."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} fail"
+msgstr[1] "{n} faili"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Umbes {n} tulemus"
+msgstr[1] "Umbes {n} tulemust"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} otsingumootor ebaõnnestus"
+msgstr[1] "{n} otsingumootorit ebaõnnestus"

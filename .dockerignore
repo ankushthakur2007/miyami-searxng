@@ -1,0 +1,41 @@
+# build artefacts
+target/
+**/target/
+# the upstream python sources are only a reference, they are not needed to build
+searxng-upstream/
+# tooling
+.git/
+.gitignore
+*.log
+# local agent state and worktrees
+.claude/
+# secrets of the deployment
+.env
+# standalone installer configuration and secret
+miyami-settings.yml
+miyami-settings.yml.env
+miyami-settings.yml.tmp.*
+
+# locally prepared distribution artifacts
+release-artifacts/
+
+# Private development documents and verification evidence
+PLAN.md
+AGENTS.md
+CLAUDE.md
+.progress.md
+.agents/
+.codex/
+docs/PARITY.md
+docs/PERFORMANCE.md
+docs/benchmark.md
+docs/RELEASE.md
+docs/screenshots/
+test-results/
+reports/
+coverage/
+
+dist/
+
+# Local environment overrides and keys
+.env.*

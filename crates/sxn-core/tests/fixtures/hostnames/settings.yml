@@ -1,0 +1,5 @@
+hostnames:
+  replace: rewrite.yml
+  remove: remove.yml
+  high_priority: ['^preferred\.example$']
+  low_priority: ['^low\.example$']

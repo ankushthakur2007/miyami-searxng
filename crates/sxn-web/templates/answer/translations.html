@@ -1,0 +1,20 @@
+{% if answer.translations %}
+<div class="answer answer--value">
+  <details class="answer__senses">
+    <summary><span class="answer__text">{{ answer.translations[0].text }}</span><span class="answer__toggle">{% if answer.translations | length > 1 %}{{ t(s="{n} meanings", n=answer.translations | length) }}{% else %}{{ t(s="Details") }}{% endif %}<svg viewBox="0 0 12 12" width="12" height="12" fill="none" aria-hidden="true"><path d="m3 4.5 3 3 3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></summary>
+    <dl class="result__attrs">
+      {% for item in answer.translations %}
+      <dt>{{ item.text }}</dt>
+      <dd>
+        {% if item.transliteration %}<div>{{ item.transliteration }}</div>{% endif %}
+        {% if item.definitions %}<p class="answer__label">{{ t(s="Definitions") }}</p><ul>{% for line in item.definitions %}<li>{{ line }}</li>{% endfor %}</ul>{% endif %}
+        {% if item.examples %}<p class="answer__label">{{ t(s="Examples") }}</p><ul>{% for line in item.examples %}<li>{{ line }}</li>{% endfor %}</ul>{% endif %}
+        {% if item.synonyms %}<p class="answer__label">{{ t(s="Synonyms") }}</p>
+<p>{{ item.synonyms | join(sep=", ") }}</p>{% endif %}
+      </dd>
+      {% endfor %}
+    </dl>
+  </details>
+  <p class="answer__source">{% if answer.url %}<a href="{{ answer.url }}" rel="noreferrer">{{ answer.url | host }}</a>{% else %}{{ answer.engine | capitalize }}{% endif %}</p>
+</div>
+{% endif %}

@@ -1,0 +1,26 @@
+<form class="searchbar{% if q %} has-value{% endif %}" action="/search" method="{% if preferences.method == "POST" %}post{% else %}get{% endif %}" role="search" data-search-form autocomplete="off"
+      data-provider="{{ autocomplete }}" data-autocomplete-min="{{ autocomplete_min }}">
+  <label class="sr-only" for="q">{{ t(s="Search query") }}</label>
+  <svg class="searchbar__icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <circle cx="10.5" cy="10.5" r="7" stroke="currentColor" stroke-width="2"/>
+    <path d="m16 16 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  <input class="searchbar__input" type="search" name="q" id="q" dir="auto" data-search-input
+         value="{{ q }}" role="combobox" aria-expanded="false" aria-controls="suggestions" aria-autocomplete="list"
+         placeholder="{{ t(s='Search for...', en='Search the web…') }}" spellcheck="false" {% if autofocus %}autofocus{% endif %}>
+  <button class="searchbar__clear" type="button" data-search-clear aria-label="{{ t(s='clear', en='Clear the query', cap=true) }}">
+    <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="m2.5 2.5 7 7m0-7-7 7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  </button>
+  <input type="hidden" name="categories" value="{{ categories_value }}">
+  <input type="hidden" name="language" value="{{ language }}">
+  <input type="hidden" name="safesearch" value="{{ safesearch }}">
+  <input type="hidden" name="time_range" value="{{ time_range }}">
+  <button class="searchbar__submit" type="submit">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="2.2"/>
+      <path d="m15.5 15.5 4.5 4.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+    </svg>
+    <span>{{ t(s="search", en="Search", cap=true) }}</span>
+  </button>
+  <ul class="suggestions" id="suggestions" data-suggestions role="listbox" aria-label="{{ t(s='Suggestions') }}" hidden></ul>
+</form>

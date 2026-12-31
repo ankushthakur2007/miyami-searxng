@@ -1,0 +1,14 @@
+{# the related searches: a list of queries (not destinations), one line
+   each; at most 8 (the API keeps all of them) #}
+{% if suggestions %}
+<section class="related" aria-labelledby="{{ related_id }}">
+  <h2 class="related__title" id="{{ related_id }}">{{ t(s="Suggestions", en="Related searches") }}</h2>
+  <ul class="related__list">
+    {% for suggestion in suggestions | slice(end=8) %}
+    <li><a href="/search?q={{ suggestion.query | urlencode }}&amp;categories={{ categories_value }}&amp;language={{ language | urlencode }}&amp;time_range={{ time_range }}&amp;safesearch={{ safesearch }}" title="{{ suggestion.title }}">
+      <svg viewBox="0 0 24 24" width="14" height="14" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>{{ suggestion.title }}</span></a></li>
+    {% endfor %}
+  </ul>
+</section>
+{% endif %}

@@ -1,0 +1,91 @@
+{% extends "info/search-syntax.html" %}
+{# the text of upstream's infopage/id/search-syntax.md where it has one;
+   the sections it lacks are machine translated, corrections are welcome #}
+{% block info %}
+<div class="page-head">
+  <h1>{{ t(s="Search syntax") }}</h1>
+  <p lang="id" dir="ltr">Sintaks pencarian memungkinkan Anda untuk mengubah kategori, mesin pencari, bahasa dan lainnya. Lihat <a href="/preferences">preferensi</a> untuk daftar mesin pencari, bang-nya dan bahasa.</p>
+</div>
+
+<div lang="id" dir="ltr">
+<section class="doc">
+  <h2><code>!</code> Pilih mesin pencari dan kategori</h2>
+  <p>Untuk menetapkan kategori dan mesin pencari gunakan awalan <code>!</code>:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%21wp+jakarta"><code>!wp jakarta</code></a> — cari di Wikipedia (singkatannya)</li>
+    <li><a href="/search?q=%21wikipedia+jakarta"><code>!wikipedia jakarta</code></a> — cari di Wikipedia (namanya)</li>
+    <li><a href="/search?q=%21map+jakarta"><code>!map jakarta</code></a> — cari dalam kategori peta</li>
+    <li><a href="/search?q=%21images+kucing"><code>!images kucing</code></a> — pencarian gambar</li>
+  </ul>
+  <p>Pengubah mesin dan kategori dapat dirangkai: <code>!map !ddg !wp jakarta</code> mencari dalam kategori peta, DuckDuckGo dan Wikipedia.</p>
+</section>
+
+<section class="doc">
+  <h2><code>:</code> Pilih bahasa</h2>
+  <p>Untuk memilih saringan bahasa gunakan awalan <code>:</code>:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%3Aen+%21wp+kucing"><code>:en !wp kucing</code></a> — cari di Wikipedia bahasa Inggris</li>
+  </ul>
+</section>
+
+<section class="doc">
+  <h2><code>&lt;</code> Batas waktu</h2>
+  <p>Waktu tunggu terlama untuk mesin pencari: <code>&lt;3</code> berarti tiga detik, <code>&lt;850</code> 850 milidetik.</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%3C2+rust+tutorial"><code>&lt;2 rust tutorial</code></a></li>
+  </ul>
+</section>
+
+<section class="doc">
+  <h2><code>!!&lt;bang&gt;</code> Bang eksternal</h2>
+  <p>Bang dari <a href="https://duckduckgo.com/bang" rel="noreferrer">DuckDuckGo</a> langsung melompat ke laman pencarian situs lain:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%21%21wen+kucing"><code>!!wen kucing</code></a> — Wikipedia bahasa Inggris</li>
+  </ul>
+  <p class="doc__note">Pencarian Anda akan dilakukan secara langsung di mesin pencari eksternal: instansi ini tidak dapat melindungi privasi Anda di sana.</p>
+</section>
+
+<section class="doc">
+  <h2><code>!!</code> Hasil pertama</h2>
+  <p>Jika <code>!!</code> ditulis dalam kueri, dipisahkan dengan spasi, Anda langsung dialihkan ke hasil pertama, seperti “Saya Lagi Beruntung”:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%21%21+kucing"><code>!! kucing</code></a></li>
+  </ul>
+  <p class="doc__note">Tidak ada yang memeriksa hasil yang Anda tuju; gunakan dengan risiko Anda sendiri.</p>
+</section>
+
+<section class="doc">
+  <h2>Operator</h2>
+  <p>Semua mesin pencari menerimanya: mesin yang mengenalnya mencari dengannya, dan hasil dari semua mesin disaring menurutnya.</p>
+  <div class="table-scroll" role="region" aria-label="Operator" tabindex="0">
+  <table class="table">
+    <tbody>
+      <tr><td><code>site:example.com</code></td><td>Hanya hasil dari situs itu</td></tr>
+      <tr><td><code>filetype:pdf</code></td><td>Hanya berkas berjenis itu</td></tr>
+      <tr><td><code>intitle:rust</code></td><td>Judulnya memuat kata itu</td></tr>
+      <tr><td><code>inurl:docs</code></td><td>URL-nya memuat kata itu</td></tr>
+      <tr><td><code>before:2024-01-01</code></td><td>Diterbitkan sebelum tanggal itu</td></tr>
+      <tr><td><code>after:2024-01-01</code></td><td>Diterbitkan setelah tanggal itu</td></tr>
+      <tr><td><code>-word</code></td><td>Hasilnya tidak memuat kata itu</td></tr>
+      <tr><td><code>"exact phrase"</code></td><td>Hasilnya memuat frasa yang persis sama</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul class="doc__examples">
+    <li><a href="/search?q=rust+site%3Adoc.rust-lang.org+-nightly"><code>rust site:doc.rust-lang.org -nightly</code></a></li>
+  </ul>
+</section>
+
+<section class="doc">
+  <h2>Kueri khusus</h2>
+  <p>Beberapa kueri dijawab oleh instansi ini sendiri:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=random+uuid"><code>random uuid</code></a> — buat sebuah UUID acak</li>
+    <li><a href="/search?q=avg+123+548+2.04+24.2"><code>avg 123 548 2.04 24.2</code></a> — temukan rata-rata</li>
+    <li><a href="/search?q=md5+lorem+ipsum"><code>md5 lorem ipsum</code></a> — ubah teks ke intisari hash</li>
+    <li><a href="/search?q=10+km+in+miles"><code>10 km in miles</code></a> — konversi satuan</li>
+  </ul>
+  <p>Plugin-pluginnya dapat dinyalakan dan dimatikan di <a href="/preferences#plugins">preferensi</a>.</p>
+</section>
+</div>
+{% endblock info %}

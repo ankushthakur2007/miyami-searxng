@@ -1,0 +1,423 @@
+# miyami's own interface texts in ml (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: ml\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Skip to content"
+msgstr "ഉള്ളടക്കത്തിലേക്ക് പോകുക"
+
+msgid "Menu"
+msgstr "മെനു"
+
+msgid "Main"
+msgstr "പ്രധാന നാവിഗേഷൻ"
+
+msgid "Switch theme"
+msgstr "തീം മാറ്റുക"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "ഒരു മെറ്റാസെർച്ച് എഞ്ചിൻ. ട്രാക്കിംഗ് ഇല്ല, പ്രൊഫൈൽ ഇല്ല, പരസ്യങ്ങൾ ഇല്ല."
+
+msgid "Footer"
+msgstr "അടിക്കുറിപ്പ്"
+
+msgid "Search syntax"
+msgstr "തിരയൽ വാക്യഘടന"
+
+msgid "Previous image"
+msgstr "മുമ്പത്തെ ചിത്രം"
+
+msgid "Next image"
+msgstr "അടുത്ത ചിത്രം"
+
+msgid "Visit page"
+msgstr "പേജ് സന്ദർശിക്കുക"
+
+msgid "Open image"
+msgstr "ചിത്രം തുറക്കുക"
+
+msgid "Remove {host}"
+msgstr "{host} നീക്കുക"
+
+msgid "Loading more results…"
+msgstr "കൂടുതൽ ഫലങ്ങൾ ലോഡ് ചെയ്യുന്നു…"
+
+msgid "Page {n}"
+msgstr "പേജ് {n}"
+
+msgid "Page {n} loaded"
+msgstr "പേജ് {n} ലോഡ് ചെയ്തു"
+
+msgid "Retry"
+msgstr "വീണ്ടും ശ്രമിക്കുക"
+
+msgid "loading…"
+msgstr "ലോഡ് ചെയ്യുന്നു…"
+
+msgid "no preview"
+msgstr "പ്രിവ്യൂ ഇല്ല"
+
+msgid "The original could not be loaded"
+msgstr "യഥാർത്ഥ ചിത്രം ലോഡ് ചെയ്യാനായില്ല"
+
+msgid "Error {status}"
+msgstr "പിശക് {status}"
+
+msgid "Search the web."
+msgstr "വെബിൽ തിരയുക."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} എഞ്ചിൻ തിരഞ്ഞെടുക്കുന്നു"
+
+msgid "{bang} a category"
+msgstr "{bang} വിഭാഗം"
+
+msgid "{lang} a language"
+msgstr "{lang} ഭാഷ"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} സമയപരിധി"
+
+msgid "Your feed"
+msgstr "നിങ്ങളുടെ ഫീഡ്"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "RSS അല്ലെങ്കിൽ Atom ഫീഡ് ചേർക്കുക…"
+
+msgid "RSS or Atom feed URL"
+msgstr "RSS അല്ലെങ്കിൽ Atom ഫീഡിന്റെ URL"
+
+msgid "Add"
+msgstr "ചേർക്കുക"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "ഇതുവരെ ഫീഡുകളില്ല. ഒരു RSS അല്ലെങ്കിൽ Atom ഫീഡിന്റെ വിലാസം ഒട്ടിക്കുക."
+
+msgid "Recent searches"
+msgstr "സമീപകാല തിരയലുകൾ"
+
+msgid "Engine shortcuts ({n})"
+msgstr "എഞ്ചിൻ കുറുക്കുവഴികൾ ({n})"
+
+msgid "Pages"
+msgstr "പേജുകൾ"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "ഇപ്പോൾ ഓൺലൈനിലുള്ള പൊതു SearXNG സെർവറുകൾ (പട്ടിക {link} ൽ നിന്ന്). അവിടെ തിരയാൻ ഒന്ന് തുറക്കുക, അല്ലെങ്കിൽ ഇവിടെ {bang} ഉപയോഗിച്ചാൽ miyami നിങ്ങൾക്കായി അവയോട് ചോദിക്കും."
+
+msgid "Instance"
+msgstr "സെർവർ"
+
+msgid "{seconds} s"
+msgstr "{seconds} സെ"
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "അവിടെ തിരയുക"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "searx.space പട്ടിക ഇപ്പോൾ ലഭ്യമല്ല. ഒരു മിനിറ്റിനുശേഷം വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Categories"
+msgstr "വിഭാഗങ്ങൾ"
+
+msgid "Show details"
+msgstr "വിശദാംശങ്ങൾ കാണിക്കുക"
+
+msgid "More facts"
+msgstr "കൂടുതൽ വിവരങ്ങൾ"
+
+msgid "Official website"
+msgstr "ഔദ്യോഗിക വെബ്സൈറ്റ്"
+
+msgid "Found by"
+msgstr "കണ്ടെത്തിയത്"
+
+msgid "Image results"
+msgstr "ചിത്ര ഫലങ്ങൾ"
+
+msgid "Format"
+msgstr "ഫോർമാറ്റ്"
+
+msgid "View image: {title}"
+msgstr "ചിത്രം കാണുക: {title}"
+
+msgid "No images for “{query}”"
+msgstr "“{query}” എന്നതിന് ചിത്രങ്ങളില്ല"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "ചിത്ര എഞ്ചിനുകൾ ഒന്നും കണ്ടെത്തിയില്ല. മറ്റു വാക്കുകൾ ശ്രമിക്കുക, അല്ലെങ്കിൽ ഇവിടെ തിരയുക:"
+
+msgid "Video results"
+msgstr "വീഡിയോ ഫലങ്ങൾ"
+
+msgid "Play {title}"
+msgstr "{title} പ്ലേ ചെയ്യുക"
+
+msgid "No videos for “{query}”"
+msgstr "“{query}” എന്നതിന് വീഡിയോകളില്ല"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "വീഡിയോ എഞ്ചിനുകൾ ഒന്നും കണ്ടെത്തിയില്ല. മറ്റു വാക്കുകൾ ശ്രമിക്കുക, അല്ലെങ്കിൽ ഇവിടെ തിരയുക:"
+
+msgid "Search query"
+msgstr "തിരയൽ പദം"
+
+msgid "Sections"
+msgstr "ഭാഗങ്ങൾ"
+
+msgid "Plugins"
+msgstr "പ്ലഗിനുകൾ"
+
+msgid "Preferences saved."
+msgstr "മുൻഗണനകൾ സംരക്ഷിച്ചു."
+
+msgid "The tab a search starts in"
+msgstr "തിരയൽ തുടങ്ങുന്ന ടാബ്"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "പ്രബന്ധത്തിന്റെ ഓപ്പൺ ആക്സസ് പതിപ്പുണ്ടെങ്കിൽ അത് തുറക്കുന്നു"
+
+msgid "Limit the results by their age"
+msgstr "ഫലങ്ങളെ അവയുടെ പഴക്കമനുസരിച്ച് പരിമിതപ്പെടുത്തുക"
+
+msgid "Behaviour"
+msgstr "പെരുമാറ്റം"
+
+msgid "Leaks"
+msgstr "ഡാറ്റ ചോർച്ച"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "ഒരു എഞ്ചിൻ ഒരു വിഭാഗത്തിൽ ഓഫാക്കി മറ്റൊന്നിൽ ഓണാക്കി വയ്ക്കാം."
+
+msgid "Bangs"
+msgstr "ബാങ്ങുകൾ"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} ഒരു തിരയലിനുള്ള എഞ്ചിനുകൾ തിരഞ്ഞെടുക്കുന്നു."
+
+msgid "pages"
+msgstr "പേജുകൾ"
+
+msgid "{n} off"
+msgstr "{n} ഓഫ്"
+
+msgid "Supports"
+msgstr "പിന്തുണ"
+
+msgid "{engine} in {category}"
+msgstr "{category} വിഭാഗത്തിൽ {engine}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "എപ്പോഴും ഓൺ: തിരയലിലെ ആദ്യ വാക്ക് ഇവയെ വിളിക്കുന്നു."
+
+msgid "The same value, to paste below on another device"
+msgstr "അതേ മൂല്യം, മറ്റൊരു ഉപകരണത്തിൽ താഴെ ഒട്ടിക്കാൻ"
+
+msgid "Paste a copied hash, then save"
+msgstr "പകർത്തിയ ഹാഷ് ഒട്ടിച്ച് സംരക്ഷിക്കുക"
+
+msgid "Data"
+msgstr "ഡാറ്റ"
+
+msgid "Show all {n} rows"
+msgstr "എല്ലാ {n} വരികളും കാണിക്കുക"
+
+msgid "Coordinates"
+msgstr "നിർദ്ദേശാങ്കങ്ങൾ"
+
+msgid "Package"
+msgstr "പാക്കേജ്"
+
+msgid "Results for “{query}”"
+msgstr "“{query}” എന്നതിന്റെ ഫലങ്ങൾ"
+
+msgid "Filters"
+msgstr "ഫിൽട്ടറുകൾ"
+
+msgid "No engine answered"
+msgstr "ഒരു എഞ്ചിനും മറുപടി നൽകിയില്ല"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "താഴെയുള്ള എഞ്ചിനുകൾ സമയത്ത് മറുപടി നൽകിയില്ല അല്ലെങ്കിൽ പിശക് നൽകി."
+
+msgid "Try again"
+msgstr "വീണ്ടും ശ്രമിക്കുക"
+
+msgid "Engine errors"
+msgstr "എഞ്ചിൻ പിശകുകൾ"
+
+msgid "No results for “{query}”"
+msgstr "“{query}” എന്നതിന് ഫലങ്ങളില്ല"
+
+msgid "Check the spelling."
+msgstr "അക്ഷരത്തെറ്റ് പരിശോധിക്കുക."
+
+msgid "Search all engines for “{query}”"
+msgstr "എല്ലാ എഞ്ചിനുകളിലും “{query}” തിരയുക"
+
+msgid "Search in"
+msgstr "ഇവിടെ തിരയുക:"
+
+msgid "Engines: {n} answered"
+msgstr "എഞ്ചിനുകൾ: {n} മറുപടി നൽകി"
+
+msgid "in {seconds} s"
+msgstr "{seconds} സെക്കൻഡിൽ"
+
+msgid "{n} failed"
+msgstr "{n} പരാജയപ്പെട്ടു"
+
+msgid "Status"
+msgstr "നില"
+
+msgid "ok"
+msgstr "ശരി"
+
+msgid "Page"
+msgstr "പേജ്"
+
+msgid "Pagination"
+msgstr "പേജ് നാവിഗേഷൻ"
+
+msgid "About this search"
+msgstr "ഈ തിരയലിനെക്കുറിച്ച്"
+
+msgid "Since the last restart of this instance."
+msgstr "ഈ സെർവർ അവസാനമായി പുനരാരംഭിച്ചതു മുതൽ."
+
+msgid "Searches"
+msgstr "തിരയലുകൾ"
+
+msgid "Success"
+msgstr "വിജയം"
+
+msgid "Errors"
+msgstr "പിശകുകൾ"
+
+msgid "Empty"
+msgstr "ശൂന്യം"
+
+msgid "Total time"
+msgstr "ആകെ സമയം"
+
+msgid "Last call"
+msgstr "അവസാന കോൾ"
+
+msgid "Last error"
+msgstr "അവസാന പിശക്"
+
+msgid "{n} in a row"
+msgstr "തുടർച്ചയായി {n}"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "സമീപകാല തിരയലുകളിൽ പരാജയപ്പെട്ടതോ താൽക്കാലികമായി നിർത്തിയതോ പലതവണ തുടർച്ചയായി ഒന്നും കണ്ടെത്താത്തതോ ആയ എഞ്ചിനുകൾ."
+
+msgid "Empty in a row"
+msgstr "തുടർച്ചയായി ശൂന്യം"
+
+msgid "No errors recorded since the last restart."
+msgstr "അവസാന പുനരാരംഭത്തിനുശേഷം പിശകുകളൊന്നും രേഖപ്പെടുത്തിയിട്ടില്ല."
+
+msgid "{n} meanings"
+msgstr "{n} അർത്ഥങ്ങൾ"
+
+msgid "Details"
+msgstr "വിശദാംശങ്ങൾ"
+
+msgid "Forecast"
+msgstr "പ്രവചനം"
+
+msgid "Time"
+msgstr "സമയം"
+
+msgid "Random value generator"
+msgstr "ക്രമരഹിത മൂല്യ ജനറേറ്റർ"
+
+msgid "Statistics functions"
+msgstr "സ്ഥിതിവിവര ഫംഗ്ഷനുകൾ"
+
+msgid "books"
+msgstr "പുസ്തകങ്ങൾ"
+
+msgid "shopping"
+msgstr "ഷോപ്പിംഗ്"
+
+msgid "Stars"
+msgstr "നക്ഷത്രങ്ങൾ"
+
+msgid "Downloads"
+msgstr "ഡൗൺലോഡുകൾ"
+
+msgid "Duration"
+msgstr "ദൈർഘ്യം"
+
+msgid "Score"
+msgstr "സ്കോർ"
+
+msgid "This instance does not answer this request."
+msgstr "ഈ സെർവർ ഈ അഭ്യർത്ഥനയ്ക്ക് മറുപടി നൽകുന്നില്ല."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "വിലാസം തെറ്റായി ടൈപ്പ് ചെയ്തതാകാം, അല്ലെങ്കിൽ പേജ് മാറ്റിയിരിക്കാം. പകരം നിങ്ങൾ അന്വേഷിച്ചത് തിരയുക."
+
+msgid "Something went wrong"
+msgstr "എന്തോ കുഴപ്പം സംഭവിച്ചു"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "സെർവറിന് ഈ പേജ് നിർമ്മിക്കാനായില്ല. അൽപ്പസമയത്തിനുശേഷം വീണ്ടും ശ്രമിക്കുക."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "സെർവർ അനുവദിക്കുന്നതിലും കൂടുതൽ തിരയലുകൾ ഈ വിലാസത്തിൽ നിന്ന് വന്നു. {time} കഴിഞ്ഞ് വീണ്ടും ശ്രമിക്കുക."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "തിരയൽ എഞ്ചിനുകൾ ഈ സെർവറിനെ തടയാതിരിക്കാൻ സ്വയമേവയുള്ള അഭ്യർത്ഥനകൾ പരിമിതപ്പെടുത്തിയിരിക്കുന്നു."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS ഫീഡ്: “{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "ഈ തിരയൽ പിന്തുടരാൻ ഈ വിലാസം ഒരു ഫീഡ് റീഡറിൽ ചേർക്കുക."
+
+msgid "Feed address"
+msgstr "ഫീഡ് വിലാസം"
+
+msgid "Open in {instance}"
+msgstr "{instance} ൽ തുറക്കുക"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} എഞ്ചിൻ"
+msgstr[1] "{n} എഞ്ചിനുകൾ"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} സെർവർ ഓൺലൈനിലുണ്ട്."
+msgstr[1] "{n} സെർവറുകൾ ഓൺലൈനിലുണ്ട്."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} ഫയൽ"
+msgstr[1] "{n} ഫയലുകൾ"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "ഏകദേശം {n} ഫലം"
+msgstr[1] "ഏകദേശം {n} ഫലങ്ങൾ"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} എഞ്ചിൻ പരാജയപ്പെട്ടു"
+msgstr[1] "{n} എഞ്ചിനുകൾ പരാജയപ്പെട്ടു"
+
+msgid "close"
+msgstr "അടയ്ക്കുക"
+
+msgid "Results"
+msgstr "ഫലങ്ങൾ"

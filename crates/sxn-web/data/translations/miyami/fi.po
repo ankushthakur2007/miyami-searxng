@@ -1,0 +1,417 @@
+# miyami's own interface texts in fi (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: fi\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Skip to content"
+msgstr "Siirry sisältöön"
+
+msgid "Menu"
+msgstr "Valikko"
+
+msgid "Main"
+msgstr "Päänavigointi"
+
+msgid "Switch theme"
+msgstr "Vaihda teemaa"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "metahakukone. Ei seurantaa, ei profiilia, ei mainoksia."
+
+msgid "Footer"
+msgstr "Alatunniste"
+
+msgid "Search syntax"
+msgstr "Hakusyntaksi"
+
+msgid "Previous image"
+msgstr "Edellinen kuva"
+
+msgid "Next image"
+msgstr "Seuraava kuva"
+
+msgid "Visit page"
+msgstr "Käy sivulla"
+
+msgid "Open image"
+msgstr "Avaa kuva"
+
+msgid "Remove {host}"
+msgstr "Poista {host}"
+
+msgid "Loading more results…"
+msgstr "Ladataan lisää tuloksia…"
+
+msgid "Page {n}"
+msgstr "Sivu {n}"
+
+msgid "Page {n} loaded"
+msgstr "Sivu {n} ladattu"
+
+msgid "Retry"
+msgstr "Yritä uudelleen"
+
+msgid "loading…"
+msgstr "ladataan…"
+
+msgid "no preview"
+msgstr "ei esikatselua"
+
+msgid "The original could not be loaded"
+msgstr "Alkuperäistä ei voitu ladata"
+
+msgid "Error {status}"
+msgstr "Virhe {status}"
+
+msgid "Search the web."
+msgstr "Hae verkosta."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} valitsee hakukoneen"
+
+msgid "{bang} a category"
+msgstr "{bang} luokan"
+
+msgid "{lang} a language"
+msgstr "{lang} kielen"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} aikarajan"
+
+msgid "Your feed"
+msgstr "Syötteesi"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Lisää RSS- tai Atom-syöte…"
+
+msgid "RSS or Atom feed URL"
+msgstr "RSS- tai Atom-syötteen URL"
+
+msgid "Add"
+msgstr "Lisää"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Ei vielä syötteitä. Liitä RSS- tai Atom-syötteen osoite."
+
+msgid "Recent searches"
+msgstr "Viimeisimmät haut"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Hakukoneiden pikakomennot ({n})"
+
+msgid "Pages"
+msgstr "Sivut"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Julkiset SearXNG-palvelimet, jotka ovat juuri nyt verkossa (luettelon lähde on {link}). Avaa jokin niistä hakeaksesi siellä tai käytä täällä komentoa {bang}, niin miyami kysyy niiltä puolestasi."
+
+msgid "Instance"
+msgstr "Palvelin"
+
+msgid "{seconds} s"
+msgstr "{seconds} s"
+
+msgid "{n} %"
+msgstr "{n} %"
+
+msgid "Search there"
+msgstr "Hae siellä"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "Sivuston searx.space luetteloon ei juuri nyt saada yhteyttä. Yritä uudelleen minuutin kuluttua."
+
+msgid "Categories"
+msgstr "Luokat"
+
+msgid "Show details"
+msgstr "Näytä tiedot"
+
+msgid "More facts"
+msgstr "Lisää tietoja"
+
+msgid "Official website"
+msgstr "Virallinen sivusto"
+
+msgid "Found by"
+msgstr "Löytäjä"
+
+msgid "Image results"
+msgstr "Kuvatulokset"
+
+msgid "Format"
+msgstr "Muoto"
+
+msgid "View image: {title}"
+msgstr "Näytä kuva: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Ei kuvia haulle ”{query}”"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Kuvahakukoneet eivät löytäneet mitään. Kokeile muita sanoja tai hae luokasta"
+
+msgid "Video results"
+msgstr "Videotulokset"
+
+msgid "Play {title}"
+msgstr "Toista {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Ei videoita haulle ”{query}”"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Videohakukoneet eivät löytäneet mitään. Kokeile muita sanoja tai hae luokasta"
+
+msgid "Search query"
+msgstr "Hakulauseke"
+
+msgid "Sections"
+msgstr "Osiot"
+
+msgid "Plugins"
+msgstr "Liitännäiset"
+
+msgid "Preferences saved."
+msgstr "Asetukset tallennettu."
+
+msgid "The tab a search starts in"
+msgstr "Välilehti, josta haku alkaa"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Avaa artikkelin avoimen version, jos sellainen on"
+
+msgid "Limit the results by their age"
+msgstr "Rajaa tuloksia iän mukaan"
+
+msgid "Behaviour"
+msgstr "Toiminta"
+
+msgid "Leaks"
+msgstr "Tietovuodot"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Hakukone voi olla pois käytöstä yhdessä luokassa ja käytössä toisessa."
+
+msgid "Bangs"
+msgstr "Bangit"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} valitsevat hakukoneet yhtä hakua varten."
+
+msgid "pages"
+msgstr "sivut"
+
+msgid "{n} off"
+msgstr "{n} pois käytöstä"
+
+msgid "Supports"
+msgstr "Tukee"
+
+msgid "{engine} in {category}"
+msgstr "{engine} luokassa {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Aina käytössä: haun ensimmäinen sana kutsuu niitä."
+
+msgid "The same value, to paste below on another device"
+msgstr "Sama arvo, jonka voit liittää alle toisella laitteella"
+
+msgid "Paste a copied hash, then save"
+msgstr "Liitä kopioitu tiiviste ja tallenna"
+
+msgid "Data"
+msgstr "Tiedot"
+
+msgid "Show all {n} rows"
+msgstr "Näytä kaikki {n} riviä"
+
+msgid "Coordinates"
+msgstr "Koordinaatit"
+
+msgid "Package"
+msgstr "Paketti"
+
+msgid "Results for “{query}”"
+msgstr "Tulokset haulle ”{query}”"
+
+msgid "Filters"
+msgstr "Suodattimet"
+
+msgid "No engine answered"
+msgstr "Yksikään hakukone ei vastannut"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Alla olevat hakukoneet eivät vastanneet ajoissa tai palauttivat virheen."
+
+msgid "Try again"
+msgstr "Yritä uudelleen"
+
+msgid "Engine errors"
+msgstr "Hakukoneiden virheet"
+
+msgid "No results for “{query}”"
+msgstr "Ei tuloksia haulle ”{query}”"
+
+msgid "Check the spelling."
+msgstr "Tarkista oikeinkirjoitus."
+
+msgid "Search all engines for “{query}”"
+msgstr "Hae ”{query}” kaikista hakukoneista"
+
+msgid "Search in"
+msgstr "Hae luokasta"
+
+msgid "Engines: {n} answered"
+msgstr "Hakukoneet: {n} vastasi"
+
+msgid "in {seconds} s"
+msgstr "ajassa {seconds} s"
+
+msgid "{n} failed"
+msgstr "{n} epäonnistui"
+
+msgid "Status"
+msgstr "Tila"
+
+msgid "ok"
+msgstr "ok"
+
+msgid "Page"
+msgstr "Sivu"
+
+msgid "Pagination"
+msgstr "Sivutus"
+
+msgid "About this search"
+msgstr "Tietoja tästä hausta"
+
+msgid "Since the last restart of this instance."
+msgstr "Palvelimen edellisen uudelleenkäynnistyksen jälkeen."
+
+msgid "Searches"
+msgstr "Haut"
+
+msgid "Success"
+msgstr "Onnistuneet"
+
+msgid "Errors"
+msgstr "Virheet"
+
+msgid "Empty"
+msgstr "Tyhjät"
+
+msgid "Total time"
+msgstr "Kokonaisaika"
+
+msgid "Last call"
+msgstr "Viimeisin kutsu"
+
+msgid "Last error"
+msgstr "Viimeisin virhe"
+
+msgid "{n} in a row"
+msgstr "{n} peräkkäin"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Hakukoneet, jotka viimeisimmissä hauissa epäonnistuivat, on keskeytetty tai jotka eivät monta kertaa peräkkäin löytäneet mitään."
+
+msgid "Empty in a row"
+msgstr "Tyhjät peräkkäin"
+
+msgid "No errors recorded since the last restart."
+msgstr "Ei virheitä edellisen uudelleenkäynnistyksen jälkeen."
+
+msgid "{n} meanings"
+msgstr "{n} merkitystä"
+
+msgid "Details"
+msgstr "Tiedot"
+
+msgid "Forecast"
+msgstr "Ennuste"
+
+msgid "Time"
+msgstr "Aika"
+
+msgid "Random value generator"
+msgstr "Satunnaisarvojen luonti"
+
+msgid "Statistics functions"
+msgstr "Tilastofunktiot"
+
+msgid "books"
+msgstr "kirjat"
+
+msgid "shopping"
+msgstr "ostokset"
+
+msgid "Stars"
+msgstr "Tähdet"
+
+msgid "Downloads"
+msgstr "Lataukset"
+
+msgid "Duration"
+msgstr "Kesto"
+
+msgid "Score"
+msgstr "Pisteet"
+
+msgid "This instance does not answer this request."
+msgstr "Tämä palvelin ei vastaa tähän pyyntöön."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Osoite voi olla kirjoitettu väärin, tai sivu on siirretty. Hae sen sijaan sitä, mitä olit etsimässä."
+
+msgid "Something went wrong"
+msgstr "Jokin meni pieleen"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Palvelin ei voinut luoda tätä sivua. Yritä hetken kuluttua uudelleen."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Tästä osoitteesta tuli enemmän hakuja kuin palvelin ottaa vastaan. Yritä uudelleen {time} kuluttua."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Automaattisia pyyntöjä rajoitetaan, jotta hakukoneet eivät estäisi tätä palvelinta."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS-syöte: ”{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Lisää tämä osoite syötteenlukijaan seurataksesi hakua."
+
+msgid "Feed address"
+msgstr "Syötteen osoite"
+
+msgid "Open in {instance}"
+msgstr "Avaa palvelussa {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} hakukone"
+msgstr[1] "{n} hakukonetta"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} palvelin on verkossa."
+msgstr[1] "{n} palvelinta on verkossa."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} tiedosto"
+msgstr[1] "{n} tiedostoa"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Noin {n} tulos"
+msgstr[1] "Noin {n} tulosta"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} hakukone epäonnistui"
+msgstr[1] "{n} hakukonetta epäonnistui"

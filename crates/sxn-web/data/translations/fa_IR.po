@@ -1,0 +1,1486 @@
+# Persian (Iran) translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# Aurora, 2018
+# d92c08ec808c392054abf37312c77481_5b152be
+# <f35b42cd6a58f8316d31e810229a558d_657277>, 2017
+# Mostafa Ahangarha <ahangarha@riseup.net>, 2018
+# Noémi Ványi <sitbackandwait@gmail.com>, 2020
+# Markus Heiser <markus.heiser@darmarit.de>, 2022, 2023.
+# Babak Ahari <babak.ahari@gmail.com>, 2022.
+# Parsa Ranjbar <parsa@disr.it>, 2023.
+# return42 <markus.heiser@darmarit.de>, 2023, 2024.
+# arashe22 <arashe22@proton.me>, 2023.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# tegcope <tegcope@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Thecode764 <Thecode764@users.noreply.translate.codeberg.org>, 2024.
+# MPBDev <MPBDev@users.noreply.translate.codeberg.org>, 2024.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# MPBDev <mpbdev@users.noreply.translate.codeberg.org>, 2025.
+# Thecode764 <thecode764@users.noreply.translate.codeberg.org>, 2025.
+# Parsa Ranjbar <parsa@users.noreply.translate.codeberg.org>, 2025.
+# arashe22 <arashe22@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+# ehsanrs2 <ehsanrs2@noreply.codeberg.org>, 2025.
+# Artiman <artiman@noreply.codeberg.org>, 2025.
+# mvtbh <mvtbh@noreply.codeberg.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-11-02 02:27+0000\n"
+"Last-Translator: mvtbh <mvtbh@noreply.codeberg.org>\n"
+"Language: fa_IR\n"
+"Language-Team: Persian <https://translate.codeberg.org/projects/searxng/"
+"searxng/fa/>\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Weblate 2026.10.1\n"
+
+msgid "without further subgrouping"
+msgstr "بدون زیر گروه بندی بیشتر"
+
+msgid "other"
+msgstr "دیگر"
+
+msgid "apps"
+msgstr "برنامه ها"
+
+msgid "blogs"
+msgstr "وبلاگ ها"
+
+msgid "dictionaries"
+msgstr "لغت نامه ها"
+
+msgid "files"
+msgstr "فایل‌ها"
+
+msgid "general"
+msgstr "عمومی"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "تصاویر"
+
+msgid "it"
+msgstr "فناوری اطلاعات"
+
+msgid "lyrics"
+msgstr "متن ترانه"
+
+msgid "map"
+msgstr "نقشه"
+
+msgid "movies"
+msgstr "فیلم ها"
+
+msgid "music"
+msgstr "موسیقی"
+
+msgid "news"
+msgstr "اخبار"
+
+msgid "onions"
+msgstr "پیازها"
+
+msgid "packages"
+msgstr "بسته‌ها"
+
+msgid "q&a"
+msgstr "پرسش و پاسخ"
+
+msgid "radio"
+msgstr "رادیو"
+
+msgid "repos"
+msgstr "مخازن"
+
+msgid "science"
+msgstr "علم"
+
+msgid "scientific publications"
+msgstr "انتشارات علمی"
+
+msgid "social media"
+msgstr "شبکهٔ اجتماعی"
+
+msgid "software wikis"
+msgstr "ویکی‌های نرم‌افزارها"
+
+msgid "stock images"
+msgstr "تصاویر آماده"
+
+msgid "translate"
+msgstr "ترجمه"
+
+msgid "tv"
+msgstr "تلویزیون"
+
+msgid "videos"
+msgstr "ویدیوها"
+
+msgid "weather"
+msgstr "آب و هوا"
+
+msgid "web"
+msgstr "وب"
+
+msgid "auto"
+msgstr "خودکار"
+
+msgid "light"
+msgstr "روشن"
+
+msgid "dark"
+msgstr "تاریک"
+
+msgid "black"
+msgstr "سیاه"
+
+msgid "Uptime"
+msgstr "زمان به کار سرور"
+
+msgid "About"
+msgstr "درباره"
+
+msgid "Average temp."
+msgstr "میانگین دما"
+
+msgid "Cloud cover"
+msgstr "‍پوشش ابری"
+
+msgid "Condition"
+msgstr "وضعت"
+
+msgid "Current condition"
+msgstr "وضع کنونی"
+
+msgid "Evening"
+msgstr "عصر"
+
+msgid "Feels like"
+msgstr "حس می‌دهد مانند"
+
+msgid "Humidity"
+msgstr "رطوبت"
+
+msgid "Max temp."
+msgstr "نهایت دما"
+
+msgid "Min temp."
+msgstr "حداقل دما"
+
+msgid "Morning"
+msgstr "صبح"
+
+msgid "Night"
+msgstr "شب"
+
+msgid "Noon"
+msgstr "ظهر"
+
+msgid "Pressure"
+msgstr "فشار"
+
+msgid "Sunrise"
+msgstr "طلوع"
+
+msgid "Sunset"
+msgstr "غروب"
+
+msgid "Temperature"
+msgstr "دما"
+
+msgid "UV index"
+msgstr "مقدار اشعه UV"
+
+msgid "Visibility"
+msgstr "دید"
+
+msgid "Wind"
+msgstr "باد"
+
+msgid "Clear sky"
+msgstr "آسمان روشن"
+
+msgid "Partly cloudy"
+msgstr "نیمه ابری"
+
+msgid "Cloudy"
+msgstr "ابری"
+
+msgid "Fair"
+msgstr "منصفانه"
+
+msgid "Fog"
+msgstr "مه"
+
+msgid "Light rain and thunder"
+msgstr "باران و رعد و برق"
+
+msgid "Light rain showers and thunder"
+msgstr "بارش باران و رعد و برق"
+
+msgid "Light rain showers"
+msgstr "بارش باران پایین"
+
+msgid "Light rain"
+msgstr "باران ضعیف"
+
+msgid "Rain and thunder"
+msgstr "باران و رعد"
+
+msgid "Rain showers and thunder"
+msgstr "بارش باران و رعد و برق"
+
+msgid "Rain showers"
+msgstr "بارش باران"
+
+msgid "Rain"
+msgstr "بارانی"
+
+msgid "Heavy rain and thunder"
+msgstr "باران سنگین و رعد و برق"
+
+msgid "Heavy rain showers and thunder"
+msgstr "بارش باران سنگین و رعد و برق"
+
+msgid "Heavy rain showers"
+msgstr "بارش باران سنگین"
+
+msgid "Heavy rain"
+msgstr "باران سنگین"
+
+msgid "Light sleet and thunder"
+msgstr ""
+
+msgid "Light sleet showers and thunder"
+msgstr ""
+
+msgid "Light sleet showers"
+msgstr ""
+
+msgid "Light sleet"
+msgstr ""
+
+msgid "Sleet and thunder"
+msgstr ""
+
+msgid "Sleet showers and thunder"
+msgstr ""
+
+msgid "Sleet showers"
+msgstr ""
+
+msgid "Sleet"
+msgstr ""
+
+msgid "Heavy sleet and thunder"
+msgstr ""
+
+msgid "Heavy sleet showers and thunder"
+msgstr ""
+
+msgid "Heavy sleet showers"
+msgstr ""
+
+msgid "Heavy sleet"
+msgstr ""
+
+msgid "Light snow and thunder"
+msgstr ""
+
+msgid "Light snow showers and thunder"
+msgstr ""
+
+msgid "Light snow showers"
+msgstr ""
+
+msgid "Light snow"
+msgstr "برف خفیف"
+
+msgid "Snow and thunder"
+msgstr "برف و رعد و برق"
+
+msgid "Snow showers and thunder"
+msgstr "رگبار برف و رعد و برق"
+
+msgid "Snow showers"
+msgstr "رگبار برف"
+
+msgid "Snow"
+msgstr "برف"
+
+msgid "Heavy snow and thunder"
+msgstr "برف سنگین و رعد و برق"
+
+msgid "Heavy snow showers and thunder"
+msgstr "رگبار برف سنگین و رعد و برق"
+
+msgid "Heavy snow showers"
+msgstr "رگبار شدید برف"
+
+msgid "Heavy snow"
+msgstr "برف سنگین"
+
+msgid "subscribers"
+msgstr "دنبال کننده‌ها"
+
+msgid "posts"
+msgstr "پست ها"
+
+msgid "active users"
+msgstr "کاربران فعال"
+
+msgid "comments"
+msgstr "نظر ها"
+
+msgid "user"
+msgstr "کاربر"
+
+msgid "community"
+msgstr "جمعیت"
+
+msgid "points"
+msgstr "امتیاز‌ات"
+
+msgid "title"
+msgstr "تیتر"
+
+msgid "author"
+msgstr "نگارنده"
+
+msgid "open"
+msgstr "باز"
+
+msgid "closed"
+msgstr "بسته شده"
+
+msgid "answered"
+msgstr "جواب داده شده"
+
+msgid "No item found"
+msgstr "چیزی پیدا نشد"
+
+msgid "Source"
+msgstr "منبع"
+
+msgid "Error loading the next page"
+msgstr "خطا در بارگزاری صفحه جدید"
+
+msgid "close"
+msgstr ""
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr ""
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr ""
+
+msgid "open search result"
+msgstr ""
+
+msgid "go to previous page"
+msgstr ""
+
+msgid "reload page from the server"
+msgstr ""
+
+msgid "open the result in a new tab"
+msgstr ""
+
+msgid "select previous search result"
+msgstr ""
+
+msgid "select next search result"
+msgstr ""
+
+msgid "scroll one page up"
+msgstr ""
+
+msgid "scroll half a page down"
+msgstr ""
+
+msgid "scroll one page down"
+msgstr ""
+
+msgid "scroll to the top of the page"
+msgstr ""
+
+msgid "scroll half a page up"
+msgstr ""
+
+msgid "scroll to the bottom of the page"
+msgstr ""
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "تنظیمات نادرست است، لطفا تنظیمات جستجو را تغییر دهید"
+
+msgid "Invalid settings"
+msgstr "تنظیمات نادرست"
+
+msgid "search error"
+msgstr "خطای جست‌وجو"
+
+msgid "timeout"
+msgstr "مهلت پاسخ‌دهی به پایان رسید"
+
+msgid "parsing error"
+msgstr "خطای تجزیه"
+
+msgid "HTTP protocol error"
+msgstr "خطای پروتکل HTTP"
+
+msgid "network error"
+msgstr "خطای شبکه"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "ارور SSL:اعتبار سنجی گواهی امنیتی SSL ناموفق بود"
+
+msgid "unexpected crash"
+msgstr "مشکل غیرمنتظره"
+
+msgid "HTTP error"
+msgstr "خطای HTTP"
+
+msgid "HTTP connection error"
+msgstr "خطای اتصال HTTP"
+
+msgid "proxy error"
+msgstr "خطای پروکسی"
+
+msgid "CAPTCHA"
+msgstr "کپچا"
+
+msgid "too many requests"
+msgstr "درخواست‌های زیاد"
+
+msgid "access denied"
+msgstr "دسترسی مجاز نیست"
+
+msgid "server API error"
+msgstr "خطای API سرور"
+
+msgid "Suspended"
+msgstr "تعلیق‌شده"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} دقیقه پیش"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} ساعت و {minutes} دقیقه پیش"
+
+msgid "Generate different random values"
+msgstr "ایجاد مقادیر تصادفی متفاوت"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Compute {func} of the arguments"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr ""
+
+msgid "Show route in map .."
+msgstr "دیدن مسیر در نقشه"
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (منسوخ شده)"
+
+msgid "This entry has been superseded by"
+msgstr "این ورودی معلق شده است، توسط"
+
+msgid "Channel"
+msgstr "کانال"
+
+msgid "bitrate"
+msgstr "بیت ریت"
+
+msgid "votes"
+msgstr "رای ها"
+
+msgid "clicks"
+msgstr "کلیک ها"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} نقل قول از سال {firstCitationVelocityYear} تا "
+"{lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"نمی‌توان آدرسِ ‎URL‎ تصویر را خواند. این ممکن است به دلیل فرمت فایل "
+"پشتیبانی نشده ای باشد. TinEye فقط تصویر های با فرمت JPEG، PNG، GIF، BMP، "
+"TIFF یا WebP را پشتیبانی می‌کند."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"تصویر برای یافتن موارد منطبق بسیار ساده است. TinEye برای شناسایی موفق به "
+"سطح اولیه جزئیات بصری نیاز دارد."
+
+msgid "The image could not be downloaded."
+msgstr "تصویر نمیتواند دانلود شود."
+
+msgid "Language"
+msgstr "زبان"
+
+msgid "Book rating"
+msgstr "رتبه بندی کتاب"
+
+msgid "File quality"
+msgstr "کیفیت فایل"
+
+msgid "Ahmia blacklist"
+msgstr "لیست سیاه Ahmia"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "نتایج onion که در لیست سیاه Ahmia ظاهر می‌شوند را فیلتر کنید."
+
+msgid "Calculator"
+msgstr ""
+
+msgid "Parses and solves mathematical expressions."
+msgstr ""
+
+msgid "Hash plugin"
+msgstr "پلاگین هَش"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+
+msgid "hash digest"
+msgstr "چکیدهٔ هش"
+
+msgid "Hostnames plugin"
+msgstr "افزونه های نام دامنه"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+
+msgid "Infinite scroll"
+msgstr "پایین رفتن بی‌پایان"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr "هنگام پیمایش به پایین صفحه فعلی، صفحه بعدی به صورت خودکار بارگیری می شود"
+
+msgid "Open Access DOI rewrite"
+msgstr "بازنویسی DOI Access را باز کنید"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"با هدایت مجدد به نسخه‌های دسترسی آزاد انتشارات در صورت وجود، از دیوارهای "
+"پرداخت اجتناب کنید"
+
+msgid "Self Information"
+msgstr "اطلاعات شخصی"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"اگر درخواست «ip» باشد، IP شما را نمایش می‌دهد و user agent را نمایش "
+"می‌دهد اگر درخواست «user-agent» باشد."
+
+msgid "Your IP is: "
+msgstr "آی‌پی شما: "
+
+msgid "Your user-agent is: "
+msgstr "یوزر-ایجنت شما: "
+
+msgid "Timezones plugin"
+msgstr ""
+
+msgid "Display the current time on different time zones."
+msgstr ""
+
+msgid "Tor check plugin"
+msgstr "افزونه بررسی Tor"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"این افزونه بررسی می کند که آیا آدرس درخواست یک گره خروجی Tor است یا خیر، "
+"و در صورت وجود آن به کاربر اطلاع می دهد. مانند check.torproject.org، اما "
+"از SearXNG."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "نتوانستم لیست گره‌های خروجی Tor را از اینجا دانلود کنم"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "شما در حال استفاده از تور هستید و به نظر می‌رسد آی‌پی خارجی دارید"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "شما از تور استفاده نمی‌کنید و آی‌پی خارجی دارید"
+
+msgid "Tracker URL remover"
+msgstr "حذف کننده URL ردیاب"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "آرگومان های ردیاب ها را از URL برگشتی حذف کنید"
+
+msgid "Unit converter plugin"
+msgstr "افزونه تبدیل واحد"
+
+msgid "Convert between units"
+msgstr "تبدیل بین واحد‌ها"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "صفحه پیدا نشد"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "برو به ‎%(search_page)s‎."
+
+msgid "search page"
+msgstr "صفحهٔ جست‌وجو"
+
+msgid "Donate"
+msgstr "اهداء کردن"
+
+msgid "Preferences"
+msgstr "تنظیمات"
+
+msgid "Powered by"
+msgstr "قدرت گرفته از<br>"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "یک موتور فراجستجوی آزاد که به حریم خصوصی احترام می گذارد"
+
+msgid "Source code"
+msgstr "کد منبع"
+
+msgid "Issue tracker"
+msgstr "ردیاب مشکل"
+
+msgid "Engine stats"
+msgstr "وضعیت موتور"
+
+msgid "Public instances"
+msgstr "نمونه‌های عمومی"
+
+msgid "Privacy policy"
+msgstr "سیاست حفظ حریم خصوصی"
+
+msgid "Contact instance maintainer"
+msgstr "تماس با نگهدارنده نمونه"
+
+msgid "Click on the magnifier to perform search"
+msgstr "برای انجام جست‌وجو روی ذره‌بین کلیک کنید"
+
+msgid "Length"
+msgstr "طول"
+
+msgid "Views"
+msgstr "بازدید‌ها"
+
+msgid "Author"
+msgstr "نویسنده"
+
+msgid "cached"
+msgstr "جاسازی‌شده"
+
+msgid "No HTTPS"
+msgstr "بدون HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "مشاهدهٔ رخدادهای خطا و ثبت یک گزارش اشکال"
+
+msgid "!bang for this engine"
+msgstr "!بنگ برای این موتور"
+
+msgid "!bang for its categories"
+msgstr "!بنگ برای دسته های آن"
+
+msgid "Median"
+msgstr "میانه"
+
+msgid "P80"
+msgstr "پی۸۰"
+
+msgid "P95"
+msgstr "پی۹۵"
+
+msgid "Errors:"
+msgstr "خطاها:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+
+msgid "Press save to copy these preferences to your browser."
+msgstr ""
+
+msgid "Click here to view your browser preferences instead:"
+msgstr ""
+
+msgid "General"
+msgstr "کلی"
+
+msgid "Default categories"
+msgstr "دسته‌بندی‌های پیش‌گزیده"
+
+msgid "User interface"
+msgstr "رابط کاربری"
+
+msgid "Privacy"
+msgstr "حریم شخصی"
+
+msgid "Engines"
+msgstr "موتورها"
+
+msgid "Currently used search engines"
+msgstr "موتور جستجو های در حال استفاده"
+
+msgid "Special Queries"
+msgstr "مقدارهای ویژه"
+
+msgid "Cookies"
+msgstr "کلوچک‌ها"
+
+msgid "Info"
+msgstr "اطلاعات"
+
+msgid "Back to top"
+msgstr "برگشتن با بالا"
+
+msgid "Previous page"
+msgstr "صفحهٔ پیشین"
+
+msgid "Next page"
+msgstr "صفحهٔ بعدی"
+
+msgid "Display the front page"
+msgstr "نمایش صفحه جلویی"
+
+msgid "Search for..."
+msgstr "جست‌وجو برای..."
+
+msgid "clear"
+msgstr "پاک‌سازی"
+
+msgid "search"
+msgstr "جست‌وجو"
+
+msgid "There is currently no data available. "
+msgstr "در حال حاضر هیچ داده‌ای در دسترس نیست."
+
+msgid "Engine name"
+msgstr "نام موتور"
+
+msgid "Scores"
+msgstr "نمره‌ها"
+
+msgid "Result count"
+msgstr "تعداد نتیجه ها"
+
+msgid "Response time"
+msgstr "زمان پاسخ‌دهی"
+
+msgid "Reliability"
+msgstr "اعتمادپذیری"
+
+msgid "Total"
+msgstr "همه"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "در حال پردازش"
+
+msgid "Warnings"
+msgstr "اخطارها"
+
+msgid "Errors and exceptions"
+msgstr "خطاها و استثناها"
+
+msgid "Exception"
+msgstr "استثنا"
+
+msgid "Message"
+msgstr "پیام"
+
+msgid "Percentage"
+msgstr "درصد"
+
+msgid "Parameter"
+msgstr "شاخص"
+
+msgid "Filename"
+msgstr "نام پرونده"
+
+msgid "Function"
+msgstr "تابع"
+
+msgid "Code"
+msgstr "کد"
+
+msgid "Examples"
+msgstr "مثال‌ها"
+
+msgid "Definitions"
+msgstr "تعریف‌ها"
+
+msgid "Synonyms"
+msgstr "مترادف‌ها"
+
+msgid "Feels Like"
+msgstr ""
+
+msgid "Answers"
+msgstr "پاسخ‌ها"
+
+msgid "Download results"
+msgstr "نتایج بارگیری"
+
+msgid "Try searching for:"
+msgstr "برای این جست‌وجو تلاش کنید:"
+
+msgid "Messages from the search engines"
+msgstr "پیام های موتور جستجوها"
+
+msgid "seconds"
+msgstr "ثانیه‌ها"
+
+msgid "Search URL"
+msgstr "URL جست‌وجو"
+
+msgid "Copied"
+msgstr "کپی شد"
+
+msgid "Copy"
+msgstr "رونوشت"
+
+msgid "Suggestions"
+msgstr "پیشنهادها"
+
+msgid "Search language"
+msgstr "زبان جست‌وجو"
+
+msgid "Default language"
+msgstr "زبان پیش‌گزیده"
+
+msgid "Auto-detect"
+msgstr "انتخاب خودکار"
+
+msgid "SafeSearch"
+msgstr "جست‌وجوی امن"
+
+msgid "Strict"
+msgstr "سخت‌گیر"
+
+msgid "Moderate"
+msgstr "متعادل"
+
+msgid "None"
+msgstr "هیچ"
+
+msgid "Time range"
+msgstr "بازهٔ زمانی"
+
+msgid "Anytime"
+msgstr "هر زمان"
+
+msgid "Last day"
+msgstr "روز گذشته"
+
+msgid "Last week"
+msgstr "هفتهٔ گذشته"
+
+msgid "Last month"
+msgstr "ماه گذشته"
+
+msgid "Last year"
+msgstr "سال گذشته"
+
+msgid "Information!"
+msgstr "دانستنی‌ها!"
+
+msgid "currently, there are no cookies defined."
+msgstr "در حال حاضر کلوچکی تعریف نشده است."
+
+msgid "Sorry!"
+msgstr "متاسف!"
+
+msgid "No results were found. You can try to:"
+msgstr "نتیجه‌ای یافت نشد. می‌توانید موارد زیر را امتحان کنید:"
+
+msgid "There are no more results. You can try to:"
+msgstr "نتیجه دیگری یافت نشد. میتونی امتحان کنی:"
+
+msgid "Refresh the page."
+msgstr "صفحه را تازه کنید."
+
+msgid "Search for another query or select another category (above)."
+msgstr "جست‌وجو برای ورودی دیگر یا انتخاب دسته بندی دیگر(در بالا)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "موتور جست‌وجو رو در تنظیمات تغییر دهید:"
+
+msgid "Switch to another instance:"
+msgstr "تغییر به نمونه ای دیگر:"
+
+msgid "Search for another query or select another category."
+msgstr "جست‌وجو برای ورودی دیگر یا انتخاب دسته بندی دیگر."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "برو به سفحه قبل، با استفاده از کلید رفتن به صفحه قبل."
+
+msgid "Allow"
+msgstr "اجازه"
+
+msgid "Keywords (first word in query)"
+msgstr "کلمات کلیدی (اولین کلمه در درخواست)"
+
+msgid "Name"
+msgstr "نام"
+
+msgid "Description"
+msgstr "توصیف"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "این فهرست ماژول‌های پاسخ‌گوی فوری SearXNG است."
+
+msgid "This is the list of plugins."
+msgstr "این فهرست افزونه‌هاست."
+
+msgid "Autocomplete"
+msgstr "تکمیل خودکار"
+
+msgid "Show possible queries as you type"
+msgstr ""
+
+msgid "Center Alignment"
+msgstr "وسط چین"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr ""
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr "این فهرست کلوچک‌ها و مقدارهایی است که SearXNG در رایانهٔ شما نگه می‌دارد."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr ""
+
+msgid "Cookie name"
+msgstr "نام کلوچک"
+
+msgid "Value"
+msgstr "مقدار"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "URL جست‌وجوی تنظیمات ذخیره‌شدهٔ کنونی"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"توجه: تعیین تنظیمات سفارشی در URL جستجو می‌تواند حریم خصوصی را با نشت "
+"داده‌ها به سایت‌های نتیجه کلیک شده کاهش دهد."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "URL برای بازیابی تنظیمات مورد نظر خود در مرورگر دیگری"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"یک URL حاوی تنظیمات برگزیده شما. از این URL می‌توان برای بازیابی تنظیمات "
+"شما در دستگاه دیگری استفاده کرد."
+
+msgid "Copy preferences hash"
+msgstr "کپی هش تنظیمات"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "هش تنظیمات کپی شده را وارد کنید(بدون URL) برای بازیابی"
+
+msgid "Preferences hash"
+msgstr "هش تنظیمات"
+
+msgid "DOI Resolver"
+msgstr ""
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"این تب در رابط کاربری وجود ندارد، اما می توانید در این موتورها با !بنگ "
+"های آن جستجو کنید."
+
+msgid "Enable all"
+msgstr "فعال‌سازی همه"
+
+msgid "Disable all"
+msgstr "غیرفعال‌سازی همه"
+
+msgid "!bang"
+msgstr "!بنگ"
+
+msgid "Weight"
+msgstr "وزن"
+
+msgid "Max time"
+msgstr "زمان بیشینه"
+
+msgid "Favicon Resolver"
+msgstr "حل کننده فاویکون"
+
+msgid "Display favicons near search results"
+msgstr ""
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"این تنظیمات در کلوچک‌های شما ذخیره می‌شوند و به ما توانایی ذخیرهٔ این "
+"دادهٔ مربوط به شما را نداریم."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"این کلوچک‌ها تنها برای آسودگی شما هستند و ما از این کلوچک‌ها برای ردیابی "
+"شما استفاده نمی‌کنیم."
+
+msgid "Save"
+msgstr "ذخیره"
+
+msgid "Reset defaults"
+msgstr "بازنشانی پیش‌فرض‌ها"
+
+msgid "Back"
+msgstr "بازگشت"
+
+msgid "Hotkeys"
+msgstr "کلید های میانبر"
+
+msgid "Vim-like"
+msgstr "مانند-‎Vim‎"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"هدایت نتایج جست‌وجو با کلید های میانبر (نیازمند ‎JavaScript‎). برای "
+"راهنمایی، کلید «h» را در صفحه اصلی یا صفحه نتایج فشار دهید."
+
+msgid "Image proxy"
+msgstr "پروکسی تصویر"
+
+msgid "Proxy image results through SearXNG"
+msgstr "گذر تصویر از پروکسی به‌وسیلهٔ SearXNG"
+
+msgid "What language do you prefer for search?"
+msgstr "چه زبانی را برای جست‌وجو می‌پسندید؟"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr "تشخیص خودکار را انتخاب کنید تا SearXNG زبان شما را تشخیص دهد."
+
+msgid "HTTP Method"
+msgstr "روش HTTP"
+
+msgid "Change how forms are submitted"
+msgstr "نحوه ارسال فرم ها را تغییر دهید"
+
+msgid "Query in the page's title"
+msgstr "ورودی در عنوان صفحه"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"هنگام فعال بودن، عنوان صفحهٔ نتیجه، ورودی شما را در بر می‌گیرد. مرورگر "
+"شما می‌تواند این عنوان را ذخیره کند"
+
+msgid "Results in new tabs"
+msgstr ""
+
+msgid "Open result links in new browser tabs"
+msgstr ""
+
+msgid "Filter content"
+msgstr "فیلتر کردن محتوا"
+
+msgid "Search on category select"
+msgstr "جست‌وجو در انتخاب دسته بندی"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"انجام دادن جست‌وجو درجا درصورت انتخاب یک دسته بندی. برای انتخاب بیش از یک"
+" دسته بندی غیر فعال کنید"
+
+msgid "Theme"
+msgstr "پوسته"
+
+msgid "Change the layout of SearXNG"
+msgstr ""
+
+msgid "Theme style"
+msgstr "شیوهٔ پوسته"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "برای پیروی از تنظیمات مرورگرتان خودکار را انتخاب کنید"
+
+msgid "Engine tokens"
+msgstr "توکن‌های موتور"
+
+msgid "Access tokens for private engines"
+msgstr "توکن‌های دسترسی برای موتورهای خصوصی"
+
+msgid "Interface language"
+msgstr "زبان رابط کاربری"
+
+msgid "Change the language of the layout"
+msgstr "تغییر زبان رابط کاربری"
+
+msgid "URL formatting"
+msgstr "فرمت URL"
+
+msgid "Pretty"
+msgstr "قشنگ"
+
+msgid "Full"
+msgstr "کامل"
+
+msgid "Host"
+msgstr "هاست"
+
+msgid "Change result URL formatting"
+msgstr "تغییر فرمت URL نتایج"
+
+msgid "Repository"
+msgstr "مخزن"
+
+msgid "show media"
+msgstr "نمایش رسانه"
+
+msgid "hide media"
+msgstr "پنهان‌سازی رسانه"
+
+msgid "This site did not provide any description."
+msgstr "این سایت هیچ توصیفی ندارد."
+
+msgid "Filesize"
+msgstr "اندازهٔ پرونده"
+
+msgid "Date"
+msgstr "تاریخ"
+
+msgid "Type"
+msgstr "نوع"
+
+msgid "Download"
+msgstr ""
+
+msgid "Resolution"
+msgstr "رزولیشن"
+
+msgid "Image formats"
+msgstr ""
+
+msgid "original format"
+msgstr ""
+
+msgid "View source"
+msgstr "نمایش منبع"
+
+msgid "address"
+msgstr "نشانی"
+
+msgid "show map"
+msgstr "نمایش نقشه"
+
+msgid "hide map"
+msgstr "پنهان‌سازی نقشه"
+
+msgid "Version"
+msgstr "ورژن"
+
+msgid "Maintainer"
+msgstr "مسئول‌نگهداری"
+
+msgid "Updated at"
+msgstr "بارگذاری‌شده در"
+
+msgid "Tags"
+msgstr "تگ ها"
+
+msgid "Popularity"
+msgstr "محبوبیت"
+
+msgid "License"
+msgstr "لایسنس"
+
+msgid "Project"
+msgstr "پروژه"
+
+msgid "Project homepage"
+msgstr "صفحه خانه پروژه"
+
+msgid "Published date"
+msgstr "تاریخ انتشار"
+
+msgid "Journal"
+msgstr "مجله"
+
+msgid "Editor"
+msgstr "ویرایشگر"
+
+msgid "Publisher"
+msgstr "ناشر"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "پیوند مگنت"
+
+msgid "torrent file"
+msgstr "پروندهٔ تورنت"
+
+msgid "Seeder"
+msgstr "بذرپاش"
+
+msgid "Leecher"
+msgstr "مکنده"
+
+msgid "Number of Files"
+msgstr "تعداد پرونده‌ها"
+
+msgid "show video"
+msgstr "نمایش ویدئو"
+
+msgid "hide video"
+msgstr "پنهان‌سازی ویدئو"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

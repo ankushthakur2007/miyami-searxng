@@ -1,0 +1,1369 @@
+# Irish translations for PROJECT.
+# Copyright (C) 2024 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2024.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2025.
+# aindriu80 <aindriu80@noreply.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025.
+# Aindriú Mac Giolla Eoin <aindriu80@noreply.codeberg.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-10-24 14:27+0000\n"
+"Last-Translator: Aindriú Mac Giolla Eoin <aindriu80@noreply.codeberg.org>\n"
+"Language: ga\n"
+"Language-Team: Irish <https://translate.codeberg.org/projects/searxng/"
+"searxng/ga/>\n"
+"Plural-Forms: nplurals=5; plural=n==1 ? 0 : n==2 ? 1 : (n>2 && n<7) ? 2 :(n>"
+"6 && n<11) ? 3 : 4;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Weblate 2026.10.1\n"
+
+msgid "without further subgrouping"
+msgstr "gan foghrúpáil bhreise"
+
+msgid "other"
+msgstr "eile"
+
+msgid "apps"
+msgstr "aipeanna"
+
+msgid "blogs"
+msgstr "blaganna"
+
+msgid "dictionaries"
+msgstr "foclóirí"
+
+msgid "files"
+msgstr "comhaid"
+
+msgid "general"
+msgstr "ginearálta"
+
+msgid "icons"
+msgstr "deilbhíní"
+
+msgid "images"
+msgstr "íomhánna"
+
+msgid "it"
+msgstr "IT"
+
+msgid "lyrics"
+msgstr "liricí"
+
+msgid "map"
+msgstr "léarscáil"
+
+msgid "movies"
+msgstr "scannáin"
+
+msgid "music"
+msgstr "ceol"
+
+msgid "news"
+msgstr "nuacht"
+
+msgid "onions"
+msgstr "oinniúin"
+
+msgid "packages"
+msgstr "pacáistí"
+
+msgid "q&a"
+msgstr "q&a"
+
+msgid "radio"
+msgstr "raidió"
+
+msgid "repos"
+msgstr "stórais"
+
+msgid "science"
+msgstr "eolaíocht"
+
+msgid "scientific publications"
+msgstr "foilseacháin eol"
+
+msgid "social media"
+msgstr "meáin shóisialta"
+
+msgid "software wikis"
+msgstr "bogearraí wikis"
+
+msgid "stock images"
+msgstr "íomhánna stoic"
+
+msgid "translate"
+msgstr "aistrigh"
+
+msgid "tv"
+msgstr "teilifíse"
+
+msgid "videos"
+msgstr "físeáin"
+
+msgid "weather"
+msgstr "aimsir"
+
+msgid "web"
+msgstr "gréasáin"
+
+msgid "auto"
+msgstr "uath"
+
+msgid "light"
+msgstr "solas"
+
+msgid "dark"
+msgstr "dorcha"
+
+msgid "black"
+msgstr "dubh"
+
+msgid "Uptime"
+msgstr "Aga fónaimh"
+
+msgid "About"
+msgstr "Maidir"
+
+msgid "Average temp."
+msgstr "Meán-teocht."
+
+msgid "Cloud cover"
+msgstr "Clúdach scamall"
+
+msgid "Condition"
+msgstr "Coinníoll"
+
+msgid "Current condition"
+msgstr "Coinníoll reatha"
+
+msgid "Evening"
+msgstr "Tráthnóna"
+
+msgid "Feels like"
+msgstr "Mothaíonn sé"
+
+msgid "Humidity"
+msgstr "Bogthaise"
+
+msgid "Max temp."
+msgstr "Teocht uasta."
+
+msgid "Min temp."
+msgstr "Teocht íosta."
+
+msgid "Morning"
+msgstr "Maidin"
+
+msgid "Night"
+msgstr "Oíche"
+
+msgid "Noon"
+msgstr "Meán lae"
+
+msgid "Pressure"
+msgstr "Brú"
+
+msgid "Sunrise"
+msgstr "Éirí na gréine"
+
+msgid "Sunset"
+msgstr "Luí na gréine"
+
+msgid "Temperature"
+msgstr "Teocht"
+
+msgid "UV index"
+msgstr "Innéacs UV"
+
+msgid "Visibility"
+msgstr "Infheictheacht"
+
+msgid "Wind"
+msgstr "Gaoth"
+
+msgid "Clear sky"
+msgstr "Spéir shoiléir"
+
+msgid "Partly cloudy"
+msgstr "Scamallach go páirteach"
+
+msgid "Cloudy"
+msgstr "Scamallach"
+
+msgid "Fair"
+msgstr "Breá"
+
+msgid "Fog"
+msgstr "Ceo"
+
+msgid "Light rain and thunder"
+msgstr "Báisteach éadrom agus toirneach"
+
+msgid "Light rain showers and thunder"
+msgstr "Cithfholcadáin éadroma báistí agus toirneach"
+
+msgid "Light rain showers"
+msgstr "Cithfholcadáin bháistí éadroma"
+
+msgid "Light rain"
+msgstr "Báisteach éadrom"
+
+msgid "Rain and thunder"
+msgstr "Báisteach agus toirneach"
+
+msgid "Rain showers and thunder"
+msgstr "Cithfholcadáin agus toirneach"
+
+msgid "Rain showers"
+msgstr "Cithfholcadáin báistí"
+
+msgid "Rain"
+msgstr "Báisteach"
+
+msgid "Heavy rain and thunder"
+msgstr "Báisteach throm agus toirneach"
+
+msgid "Heavy rain showers and thunder"
+msgstr "Cithfholcadáin throma báistí agus toirneach"
+
+msgid "Heavy rain showers"
+msgstr "Cithfholcadáin throma báistí"
+
+msgid "Heavy rain"
+msgstr "Báisteach throm"
+
+msgid "Light sleet and thunder"
+msgstr "Fliuchshneachta agus toirneach éadrom"
+
+msgid "Light sleet showers and thunder"
+msgstr "Cithfholcadáin éadroma agus toirneach"
+
+msgid "Light sleet showers"
+msgstr "Cithfholcadáin éadroma"
+
+msgid "Light sleet"
+msgstr "Fliuchshneachta éadrom"
+
+msgid "Sleet and thunder"
+msgstr "Fliuchshneachta agus toirneach"
+
+msgid "Sleet showers and thunder"
+msgstr "Cithfholcadáin flichshneachta agus toirneach"
+
+msgid "Sleet showers"
+msgstr "Cithfholcadáin shneachta"
+
+msgid "Sleet"
+msgstr "Fliuchshneachta"
+
+msgid "Heavy sleet and thunder"
+msgstr "Fliuchshneachta agus toirneach trom"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "Cithfholcadáin throma sneachta agus toirneach"
+
+msgid "Heavy sleet showers"
+msgstr "Cithfholcadáin throma sneachta"
+
+msgid "Heavy sleet"
+msgstr "Fliuchshneachta trom"
+
+msgid "Light snow and thunder"
+msgstr "Sneachta éadrom agus toirneach"
+
+msgid "Light snow showers and thunder"
+msgstr "Cithfholcadáin sneachta éadroma agus toirneach"
+
+msgid "Light snow showers"
+msgstr "Cithfholcadáin sneachta éadroma"
+
+msgid "Light snow"
+msgstr "Sneachta éadrom"
+
+msgid "Snow and thunder"
+msgstr "Sneachta agus toirneach"
+
+msgid "Snow showers and thunder"
+msgstr "Cithfholcadáin sneachta agus toirneach"
+
+msgid "Snow showers"
+msgstr "Cithfholcadáin sneachta"
+
+msgid "Snow"
+msgstr "Sneachta"
+
+msgid "Heavy snow and thunder"
+msgstr "Sneachta trom agus toirneach"
+
+msgid "Heavy snow showers and thunder"
+msgstr "Cithfholcadáin sneachta trom agus toirneach"
+
+msgid "Heavy snow showers"
+msgstr "Cithfholcadáin sneachta troma"
+
+msgid "Heavy snow"
+msgstr "Sneachta trom"
+
+msgid "subscribers"
+msgstr "síntiúsóirí"
+
+msgid "posts"
+msgstr "poist"
+
+msgid "active users"
+msgstr "úsáideoirí gníomhacha"
+
+msgid "comments"
+msgstr "tráchtanna"
+
+msgid "user"
+msgstr "úsáideoir"
+
+msgid "community"
+msgstr "pobal"
+
+msgid "points"
+msgstr "pointí"
+
+msgid "title"
+msgstr "teideal"
+
+msgid "author"
+msgstr "údar"
+
+msgid "open"
+msgstr "oscailte"
+
+msgid "closed"
+msgstr "dúnta"
+
+msgid "answered"
+msgstr "freagraí"
+
+msgid "No item found"
+msgstr "Níor aimsíodh aon rud"
+
+msgid "Source"
+msgstr "Foinse"
+
+msgid "Error loading the next page"
+msgstr "Earráid ag luchtú an chéad leathanach eile"
+
+msgid "close"
+msgstr "dún"
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr "Conas nascleanúint a dhéanamh i SearXNG le heochracha aicearra"
+
+msgid "Control"
+msgstr "Rialú"
+
+msgid "Results"
+msgstr "Torthaí"
+
+msgid "Navigation"
+msgstr "Nascleanúint"
+
+msgid "Other"
+msgstr "Eile"
+
+msgid "remove focus from the focused input"
+msgstr "bain an fócas den ionchur atá dírithe"
+
+msgid "copy url of the selected result to the clipboard"
+msgstr "cóipeáil url an toraidh roghnaithe chuig an ngearrthaisce"
+
+msgid "toggle help window"
+msgstr "scoránaigh an fhuinneog chabhrach"
+
+msgid "focus on the search input"
+msgstr "dírigh ar an ionchur cuardaigh"
+
+msgid "go to next page"
+msgstr "téigh go dtí an chéad leathanach eile"
+
+msgid "open search result"
+msgstr "oscail toradh cuardaigh"
+
+msgid "go to previous page"
+msgstr "téigh go dtí an leathanach roimhe seo"
+
+msgid "reload page from the server"
+msgstr "athlódáil an leathanach ón bhfreastalaí"
+
+msgid "open the result in a new tab"
+msgstr "Oscail an toradh i gcluaisín nua"
+
+msgid "select previous search result"
+msgstr "roghnaigh an toradh cuardaigh roimhe seo"
+
+msgid "select next search result"
+msgstr "roghnaigh an chéad toradh cuardaigh eile"
+
+msgid "scroll one page up"
+msgstr "scrollaigh suas leathanach amháin"
+
+msgid "scroll half a page down"
+msgstr "scrollaigh síos leathleathanach"
+
+msgid "scroll one page down"
+msgstr "scrollaigh síos leathanach amháin"
+
+msgid "scroll to the top of the page"
+msgstr "scrollaigh go barr an leathanaigh"
+
+msgid "scroll half a page up"
+msgstr "scrollaigh leathleathanach suas"
+
+msgid "scroll to the bottom of the page"
+msgstr "scrollaigh go bun an leathanaigh"
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Socruithe neamhbhailí, cuir do chuid roghanna in"
+
+msgid "Invalid settings"
+msgstr "Socruithe neamhbhaintí"
+
+msgid "search error"
+msgstr "earráid cuardaigh"
+
+msgid "timeout"
+msgstr "amuigh"
+
+msgid "parsing error"
+msgstr "earráid parsála"
+
+msgid "HTTP protocol error"
+msgstr "Earráid prótacal HTTP"
+
+msgid "network error"
+msgstr "earráid líonra"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "Earráid SSL: theip ar bhailíochtú teastais"
+
+msgid "unexpected crash"
+msgstr "timpiste gan choinne"
+
+msgid "HTTP error"
+msgstr "Earráid HTTP"
+
+msgid "HTTP connection error"
+msgstr "Earráid nasc HTTP"
+
+msgid "proxy error"
+msgstr "earráid seachfhá"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "an iomarca iarratais"
+
+msgid "access denied"
+msgstr "rochtain diúltaithe"
+
+msgid "server API error"
+msgstr "earráid API freastalaí"
+
+msgid "Suspended"
+msgstr "Ar fionraí"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} nóiméad ó shin"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} uair(eanta), {minutes} nóiméad ó shin"
+
+msgid "Generate different random values"
+msgstr "Cruthaigh luachanna randamacha éag"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Ríomh {func} na n-argóintí"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "Arna chur suas ag {author}"
+
+msgid "Show route in map .."
+msgstr "Taispeáin an bealach ar an léarscáil .."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (ÚSÁIDEACH)"
+
+msgid "This entry has been superseded by"
+msgstr "Cuireadh an iontráil seo in ionad ag"
+
+msgid "Channel"
+msgstr "Cainéal"
+
+msgid "bitrate"
+msgstr "ráta giotán"
+
+msgid "votes"
+msgstr "vótaí"
+
+msgid "clicks"
+msgstr "cliceáil"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} lua ón mbliain {firstCitationVelocityYear} go "
+"{lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Ní fhéadfaí an url íomhá sin a léamh. D'fhéadfadh sé seo a bheith mar "
+"gheall ar fhormáid comhaid gan tacaíocht. Ní thacaíonn TinEye ach le "
+"híomhánna atá JPEG, PNG, GIF, BMP, TIFF nó WebP."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Tá an íomhá ró-simplí chun cluichí a aimsiú. Éilíonn TinEye leibhéal "
+"bunúsach sonraí amhairc chun cluichí a aithint go rathúil."
+
+msgid "The image could not be downloaded."
+msgstr "Ní fhéadfaí an íomhá a íoslódáil."
+
+msgid "Language"
+msgstr "Teanga"
+
+msgid "Book rating"
+msgstr "Rátáil leabhar"
+
+msgid "File quality"
+msgstr "Cáilíocht comhad"
+
+msgid "Ahmia blacklist"
+msgstr "Liosta dubh Ahmia"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "Scag amach torthaí oinniún atá le feiceáil ar liosta dubh Ahmia."
+
+msgid "Calculator"
+msgstr "Áireamhán"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "Déanann sé nathanna matamaiticiúla a pharsáil agus a réiteach."
+
+msgid "Hash plugin"
+msgstr "Breiseán hais"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"Tiontaíonn sé teaghráin go díleácha haise éagsúla. Feidhmeanna atá ar "
+"fáil: md5, sha1, sha224, sha256, sha384, sha512."
+
+msgid "hash digest"
+msgstr "díleá hash"
+
+msgid "Hostnames plugin"
+msgstr "Breiseán Óstainmneacha"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+"Athscríobh ainmneacha óstach agus bain nó cuir tús áite do thorthaí "
+"bunaithe ar an ainm óstach"
+
+msgid "Infinite scroll"
+msgstr "Scroll gan teorainn"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"Luchtaíonn sé an chéad leathanach eile go huathoibríoch nuair a "
+"scrollaíonn tú go bun an leathanaigh reatha"
+
+msgid "Open Access DOI rewrite"
+msgstr "Athscríobh DOI Rochtana Oscailte"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Seachain ballaí pá trí athreorú chuig leaganacha rochtana oscailte de "
+"fhoilseacháin"
+
+msgid "Self Information"
+msgstr "Féin-fhaisnéis"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Taispeáin do IP más \"ip\" an cheist agus do ghníomhaire úsáideora más "
+"\"úsáideoir-gníomhaire\" an cheist."
+
+msgid "Your IP is: "
+msgstr "Is é do IP: "
+
+msgid "Your user-agent is: "
+msgstr "Is é do ghníomhaire úsáideora: "
+
+msgid "Timezones plugin"
+msgstr "Breiseán criosanna ama"
+
+msgid "Display the current time on different time zones."
+msgstr "Taispeáin an t-am reatha ar chriosanna ama éagsúla."
+
+msgid "Tor check plugin"
+msgstr "Breiseán seiceála Tor"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"Seiceálann an breiseán seo an nód amach Tor é seoladh an iarratais, agus "
+"cuireann sé in iúl don úsáideoir más é; cosúil le check.torproject.org, "
+"ach ó SearxNG."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Níorbh fhéidir liosta na nóid scoir Tor a íoslódáil ó"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr ""
+"Tá tú ag úsáid Tor agus tá an chuma ar an scéal go bhfuil an seoladh IP "
+"seachtrach agat"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Níl tú ag úsáid Tor agus tá an seoladh IP seachtrach agat"
+
+msgid "Tracker URL remover"
+msgstr "Aistritheoir URL rianaithe"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Bain argóintí rianaithe ón URL ar ais"
+
+msgid "Unit converter plugin"
+msgstr "Breiseán tiontaire aonad"
+
+msgid "Convert between units"
+msgstr "Tiontaigh idir aonaid"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Níor aimsíodh an leathanach"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Téigh chuig %(search_page)s."
+
+msgid "search page"
+msgstr "leathanach cuardaigh"
+
+msgid "Donate"
+msgstr "Deontas"
+
+msgid "Preferences"
+msgstr "Roghanna"
+
+msgid "Powered by"
+msgstr "Cumhachtaithe ag"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "inneall metaschuardaigh oscailte a bhfuil meas ar phríobháideacht"
+
+msgid "Source code"
+msgstr "Cód foinse"
+
+msgid "Issue tracker"
+msgstr "Rianóir saincheisteanna"
+
+msgid "Engine stats"
+msgstr "Staitisticí innill"
+
+msgid "Public instances"
+msgstr "Cásanna poiblí"
+
+msgid "Privacy policy"
+msgstr "Beartas príobháideachta"
+
+msgid "Contact instance maintainer"
+msgstr "Déan teagmháil le cothabhálaí sampla"
+
+msgid "Click on the magnifier to perform search"
+msgstr "Cliceáil ar an mhéadaitheoir chun cuardach a dhéanamh"
+
+msgid "Length"
+msgstr "Fad"
+
+msgid "Views"
+msgstr "Amharcanna"
+
+msgid "Author"
+msgstr "Údar"
+
+msgid "cached"
+msgstr "taisceáilte"
+
+msgid "No HTTPS"
+msgstr "Gan HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "Féach ar logaí earráide agus cuir isteach tuarascáil fabht"
+
+msgid "!bang for this engine"
+msgstr "!bang don inneall seo"
+
+msgid "!bang for its categories"
+msgstr "!bang dá chatagóirí"
+
+msgid "Median"
+msgstr "Meánmhéid"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Earráidí:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+"Seo réamhamharc ar na socruithe a úsáideann an 'URL Cuardaigh' a d'úsáid "
+"tú chun teacht anseo."
+
+msgid "Press save to copy these preferences to your browser."
+msgstr "Brúigh sábháil chun na roghanna seo a chóipeáil chuig do bhrabhsálaí."
+
+msgid "Click here to view your browser preferences instead:"
+msgstr "Cliceáil anseo chun roghanna do bhrabhsálaí a fheiceáil ina ionad:"
+
+msgid "General"
+msgstr "Ginearálta"
+
+msgid "Default categories"
+msgstr "Catagóirí réamhshoc"
+
+msgid "User interface"
+msgstr "Comhéadan úsáideora"
+
+msgid "Privacy"
+msgstr "Príobháideacht"
+
+msgid "Engines"
+msgstr "Innill"
+
+msgid "Currently used search engines"
+msgstr "Innill chuardaigh á n-úsáidtear"
+
+msgid "Special Queries"
+msgstr "Ceisteanna Speisialta"
+
+msgid "Cookies"
+msgstr "Fianáin"
+
+msgid "Info"
+msgstr "Eolas"
+
+msgid "Back to top"
+msgstr "Ar ais go dtí an barr"
+
+msgid "Previous page"
+msgstr "Leathanach roimhe seo"
+
+msgid "Next page"
+msgstr "An chéad leathanach eile"
+
+msgid "Display the front page"
+msgstr "Taispeáin an leathanach tosaigh"
+
+msgid "Search for..."
+msgstr "Cuardaigh do..."
+
+msgid "clear"
+msgstr "soiléir"
+
+msgid "search"
+msgstr "cuardaigh"
+
+msgid "There is currently no data available. "
+msgstr "Níl aon sonraí ar fáil faoi láthair. "
+
+msgid "Engine name"
+msgstr "Ainm an innill"
+
+msgid "Scores"
+msgstr "Scóir"
+
+msgid "Result count"
+msgstr "Comhaireamh torthaí"
+
+msgid "Response time"
+msgstr "Am freagartha"
+
+msgid "Reliability"
+msgstr "Iontaofacht"
+
+msgid "Total"
+msgstr "Iomlán"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "Próiseáil"
+
+msgid "Warnings"
+msgstr "Rabhadh"
+
+msgid "Errors and exceptions"
+msgstr "Earráidí agus eisceachtaí"
+
+msgid "Exception"
+msgstr "Eisceacht"
+
+msgid "Message"
+msgstr "Teachtaireacht"
+
+msgid "Percentage"
+msgstr "Céatadán"
+
+msgid "Parameter"
+msgstr "Paraiméadar"
+
+msgid "Filename"
+msgstr "Ainm comhaid"
+
+msgid "Function"
+msgstr "Feidhm"
+
+msgid "Code"
+msgstr "Cód"
+
+msgid "Examples"
+msgstr "Samplaí"
+
+msgid "Definitions"
+msgstr "Sainmhínithe"
+
+msgid "Synonyms"
+msgstr "Comhchiallaigh"
+
+msgid "Feels Like"
+msgstr "Mothaíonn Cosúil"
+
+msgid "Answers"
+msgstr "Freagraí"
+
+msgid "Download results"
+msgstr "Íoslódáil torthaí"
+
+msgid "Try searching for:"
+msgstr "Bain triail as cuardach a dhéanamh:"
+
+msgid "Messages from the search engines"
+msgstr "Teachtaireachtaí ó na hinnill chuardaigh"
+
+msgid "seconds"
+msgstr "soicind"
+
+msgid "Search URL"
+msgstr "Cuardaigh URL"
+
+msgid "Copied"
+msgstr "Cóipeáladh"
+
+msgid "Copy"
+msgstr "Cóipeáil"
+
+msgid "Suggestions"
+msgstr "Moltaí"
+
+msgid "Search language"
+msgstr "Teanga cuardaigh"
+
+msgid "Default language"
+msgstr "Teanga réamhshocraithe"
+
+msgid "Auto-detect"
+msgstr "Uathoibríoch"
+
+msgid "SafeSearch"
+msgstr "Cuardach Sábháilte"
+
+msgid "Strict"
+msgstr "Docht"
+
+msgid "Moderate"
+msgstr "Measartha"
+
+msgid "None"
+msgstr "Níl aon"
+
+msgid "Time range"
+msgstr "Raon ama"
+
+msgid "Anytime"
+msgstr "Am ar bith"
+
+msgid "Last day"
+msgstr "An lá deireanach"
+
+msgid "Last week"
+msgstr "An tseachtain seo caite"
+
+msgid "Last month"
+msgstr "An mhí seo caite"
+
+msgid "Last year"
+msgstr "An bhliain seo caite"
+
+msgid "Information!"
+msgstr "Eolas!"
+
+msgid "currently, there are no cookies defined."
+msgstr "faoi láthair, níl aon fhianáin sainmhínithe ann."
+
+msgid "Sorry!"
+msgstr "Tá brón orm!"
+
+msgid "No results were found. You can try to:"
+msgstr "Níor aimsíodh aon torthaí. Is féidir leat iarracht a dhéanamh:"
+
+msgid "There are no more results. You can try to:"
+msgstr "Níl aon torthaí níos mó ann. Is féidir leat iarracht a dhéanamh:"
+
+msgid "Refresh the page."
+msgstr "Athnuachan an leathanach."
+
+msgid "Search for another query or select another category (above)."
+msgstr "Cuardaigh ceist eile nó roghnaigh catagóir eile (thuas)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "Athraigh an t-inneall cuardaigh a úsáidtear sna roghanna:"
+
+msgid "Switch to another instance:"
+msgstr "Athraigh go cás eile:"
+
+msgid "Search for another query or select another category."
+msgstr "Cuardaigh ceist eile nó roghnaigh catagóir eile."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr ""
+"Téigh ar ais go dtí an leathanach roimhe seo ag baint úsáide as an "
+"gcnaipe leathanach roimhe seo."
+
+msgid "Allow"
+msgstr "Ceadaigh"
+
+msgid "Keywords (first word in query)"
+msgstr "Eochairfhocail (an chéad fhocal sa cheist)"
+
+msgid "Name"
+msgstr "Ainm"
+
+msgid "Description"
+msgstr "Cur síos"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "Seo an liosta de mhodúil freagartha láithreach SearxNG."
+
+msgid "This is the list of plugins."
+msgstr "Seo liosta na mbreiseáin."
+
+msgid "Autocomplete"
+msgstr "Uathchomhlánú"
+
+msgid "Show possible queries as you type"
+msgstr "Taispeáin ceisteanna féideartha agus tú ag clóscríobh"
+
+msgid "Center Alignment"
+msgstr "Ailíniú Ionaid"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Taispeáin na torthaí i lár an leathanaigh (leagan amach Oscar)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"Seo an liosta fianáin agus a luachanna atá ag stóráil SearxNG ar do "
+"ríomhaire."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "Leis an liosta seo, is féidir leat trédhearcacht SearXNG a mheas."
+
+msgid "Cookie name"
+msgstr "Ainm fianán"
+
+msgid "Value"
+msgstr "Luach"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "Cuardaigh URL na roghanna atá sábháilte faoi láthair"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Tabhair faoi deara: má shonraítear socruithe saincheaptha sa URL "
+"cuardaigh is féidir an phríobháideachas a laghdú trí shonraí a sceitheadh"
+" chuig na suíomhanna toraidh a chliceáiltear."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "URL chun do roghanna a athbhunú i mbrabhsálaí eile"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"URL ina bhfuil do shainroghanna. Is féidir an URL seo a úsáid chun do "
+"shocruithe a chur ar ais ar ghléas eile."
+
+msgid "Copy preferences hash"
+msgstr "Cóipeáil roghanna hash"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "Cuir isteach hash roghanna cóipeáilte (gan URL) chun athbhunú"
+
+msgid "Preferences hash"
+msgstr "Roghanna hais"
+
+msgid "DOI Resolver"
+msgstr "Réiteoir DOI"
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Níl an cluaisín seo ann sa chomhéadan úsáideora, ach is féidir leat "
+"cuardach a dhéanamh leis na hinnill seo trí !bangs."
+
+msgid "Enable all"
+msgstr "Cumasaigh gach duine"
+
+msgid "Disable all"
+msgstr "Díchumasaigh gach"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "Meáchan"
+
+msgid "Max time"
+msgstr "Uasmhéid ama"
+
+msgid "Favicon Resolver"
+msgstr "Réiteach Favicon"
+
+msgid "Display favicons near search results"
+msgstr "Taispeáin favicons in aice le torthaí cuardaigh"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Stóráiltear na socruithe seo i do chuid fianán. Fágann sé sin nach féidir"
+" linn na sonraí seo fút a stóráil."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Is chun do chaoithiúlachta féin amháin atá na fianáin seo; ní úsáidimid "
+"iad chun tú a rianú."
+
+msgid "Save"
+msgstr "Sábháil"
+
+msgid "Reset defaults"
+msgstr "Athshocraigh réamhshocruithe"
+
+msgid "Back"
+msgstr "Ar ais"
+
+msgid "Hotkeys"
+msgstr "Eochracha te"
+
+msgid "Vim-like"
+msgstr "Vim-cosúil"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Nascleanúint a dhéanamh ar thorthaí cuardaigh le hotkeys (JavaScript ag "
+"teastáil). Brúigh eochair “h” ar an bpríomh-leathanach nó ar leathanach "
+"torthaí chun cabhair a fháil."
+
+msgid "Image proxy"
+msgstr "Proxy íomhá"
+
+msgid "Proxy image results through SearXNG"
+msgstr "Torthaí íomhá seachfhreastalaí trí SearXNG"
+
+msgid "What language do you prefer for search?"
+msgstr "Cén teanga is fearr leat le haghaidh cuardaigh?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+"Roghnaigh Auto-bhrath chun ligean do SearXNG teanga d'fhiosrúcháin a "
+"bhrath."
+
+msgid "HTTP Method"
+msgstr "Modh HTTP"
+
+msgid "Change how forms are submitted"
+msgstr "Athraigh conas a chuirtear foirmeacha"
+
+msgid "Query in the page's title"
+msgstr "Fiosrú i dteideal an leathanaigh"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Nuair a bheidh sé cumasaithe, beidh do cheist i dteideal leathanach an "
+"toraidh. Is féidir le do bhrabhsálaí an teideal seo a thaifeadadh"
+
+msgid "Results in new tabs"
+msgstr "Torthaí i gcluaisíní nua"
+
+msgid "Open result links in new browser tabs"
+msgstr "Oscail naisc torthaí i gcluaisíní brabhsálaí nua"
+
+msgid "Filter content"
+msgstr "Ábhar scagaire"
+
+msgid "Search on category select"
+msgstr "Cuardaigh ar roghnaigh catagóir"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Déan cuardach láithreach má roghnaítear catagóir. Díchumasaigh chun "
+"ilchatagóirí a roghnú"
+
+msgid "Theme"
+msgstr "Téama"
+
+msgid "Change the layout of SearXNG"
+msgstr "Athraigh leagan amach SearXNG"
+
+msgid "Theme style"
+msgstr "Stíl téama"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "Roghnaigh uathoibríoch chun socruithe do bhra"
+
+msgid "Engine tokens"
+msgstr "Comharthaí innill"
+
+msgid "Access tokens for private engines"
+msgstr "Comharthaí rochtana d’innill phríobháideacha"
+
+msgid "Interface language"
+msgstr "Teanga comhéadain"
+
+msgid "Change the language of the layout"
+msgstr "Athraigh teanga an leagan amach"
+
+msgid "URL formatting"
+msgstr "Formáidiú URL"
+
+msgid "Pretty"
+msgstr "Deas"
+
+msgid "Full"
+msgstr "Lán"
+
+msgid "Host"
+msgstr "Óstach"
+
+msgid "Change result URL formatting"
+msgstr "Athraigh formáidiú URL torthaí"
+
+msgid "Repository"
+msgstr "Stóras"
+
+msgid "show media"
+msgstr "meáin taispeána"
+
+msgid "hide media"
+msgstr "na meáin a cheilt"
+
+msgid "This site did not provide any description."
+msgstr "Níor thug an suíomh seo aon tuairisc ar fáil."
+
+msgid "Filesize"
+msgstr "Méid na Comhad"
+
+msgid "Date"
+msgstr "Dáta"
+
+msgid "Type"
+msgstr "Cineál"
+
+msgid "Download"
+msgstr "Íoslódáil"
+
+msgid "Resolution"
+msgstr "Réiteach"
+
+msgid "Image formats"
+msgstr "Formáidí íomhá"
+
+msgid "original format"
+msgstr "formáid bhunaidh"
+
+msgid "View source"
+msgstr "Féach foinse"
+
+msgid "address"
+msgstr "seoladh"
+
+msgid "show map"
+msgstr "taispeáin léarscáil"
+
+msgid "hide map"
+msgstr "folaigh léarscáil"
+
+msgid "Version"
+msgstr "Leagan"
+
+msgid "Maintainer"
+msgstr "Cothabhálaí"
+
+msgid "Updated at"
+msgstr "Nuashonraithe ag"
+
+msgid "Tags"
+msgstr "Clibeanna"
+
+msgid "Popularity"
+msgstr "Coitianta"
+
+msgid "License"
+msgstr "Ceadúnas"
+
+msgid "Project"
+msgstr "Tionscadal"
+
+msgid "Project homepage"
+msgstr "Leathanach baile tionscad"
+
+msgid "Published date"
+msgstr "Dáta foilsithe"
+
+msgid "Journal"
+msgstr "Dialann"
+
+msgid "Editor"
+msgstr "Eagarthóir"
+
+msgid "Publisher"
+msgstr "Foilsitheoir"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "nasc maighnéad"
+
+msgid "torrent file"
+msgstr "comhad torrent"
+
+msgid "Seeder"
+msgstr "Síoltóir"
+
+msgid "Leecher"
+msgstr "Leecher"
+
+msgid "Number of Files"
+msgstr "Líon na gComhaid"
+
+msgid "show video"
+msgstr "taispeáin físeán"
+
+msgid "hide video"
+msgstr "físeán a cheilt"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

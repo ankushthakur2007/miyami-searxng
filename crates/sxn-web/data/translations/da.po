@@ -1,0 +1,1489 @@
+# Danish translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# Mikkel Kirkgaard Nielsen <memb_transifex@mikini.dk>, 2018
+# Morten Krogh Andersen <spam1@krogh.net>, 2017
+# Markus Heiser <markus.heiser@darmarit.de>, 2022.
+# return42 <markus.heiser@darmarit.de>, 2023.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# lolmeOzzi <lolmeOzzi@users.noreply.translate.codeberg.org>, 2024.
+# AndersNordh <AndersNordh@users.noreply.translate.codeberg.org>, 2024.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# lolmeOzzi <lolmeozzi@users.noreply.translate.codeberg.org>, 2025.
+# AndersNordh <andersnordh@users.noreply.translate.codeberg.org>, 2025.
+# AndersNordh <andersnordh@noreply.codeberg.org>, 2025, 2026.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version:  searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-06-16 07:07+0000\n"
+"Last-Translator: AndersNordh <andersnordh@noreply.codeberg.org>\n"
+"Language: da\n"
+"Language-Team: Danish "
+"<https://translate.codeberg.org/projects/searxng/searxng/da/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "without further subgrouping"
+msgstr "uden yderligere undergruppering"
+
+msgid "other"
+msgstr "andre"
+
+msgid "apps"
+msgstr "applikationer"
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr "ordbøger"
+
+msgid "files"
+msgstr "filer"
+
+msgid "general"
+msgstr "generelt"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "billeder"
+
+msgid "it"
+msgstr "it"
+
+msgid "lyrics"
+msgstr "sangtekster"
+
+msgid "map"
+msgstr "kort"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "musik"
+
+msgid "news"
+msgstr "nyheder"
+
+msgid "onions"
+msgstr "onion-links"
+
+msgid "packages"
+msgstr "pakker"
+
+msgid "q&a"
+msgstr "spørgsmål og svar"
+
+msgid "radio"
+msgstr "Radio"
+
+msgid "repos"
+msgstr "depot"
+
+msgid "science"
+msgstr "videnskab"
+
+msgid "scientific publications"
+msgstr "videnskabelige publikationer"
+
+msgid "social media"
+msgstr "sociale medier"
+
+msgid "software wikis"
+msgstr "software-wikier"
+
+msgid "stock images"
+msgstr ""
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr "tv"
+
+msgid "videos"
+msgstr "videoer"
+
+msgid "weather"
+msgstr ""
+
+msgid "web"
+msgstr "web"
+
+msgid "auto"
+msgstr "automatisk"
+
+msgid "light"
+msgstr "lys"
+
+msgid "dark"
+msgstr "mørk"
+
+msgid "black"
+msgstr "sort"
+
+msgid "Uptime"
+msgstr "Oppetid"
+
+msgid "About"
+msgstr "Om"
+
+msgid "Average temp."
+msgstr "Gennemsnitlig temp."
+
+msgid "Cloud cover"
+msgstr "Skydække"
+
+msgid "Condition"
+msgstr "Forhold"
+
+msgid "Current condition"
+msgstr "Nuværende forhold"
+
+msgid "Evening"
+msgstr "Aften"
+
+msgid "Feels like"
+msgstr "Føles som"
+
+msgid "Humidity"
+msgstr "Luftfugtighed"
+
+msgid "Max temp."
+msgstr "Maks. temp."
+
+msgid "Min temp."
+msgstr "Min. temp."
+
+msgid "Morning"
+msgstr "Morgen"
+
+msgid "Night"
+msgstr "Nat"
+
+msgid "Noon"
+msgstr "Middag"
+
+msgid "Pressure"
+msgstr "Lufttryk"
+
+msgid "Sunrise"
+msgstr "Solopgang"
+
+msgid "Sunset"
+msgstr "Solnedgang"
+
+msgid "Temperature"
+msgstr "Temperatur"
+
+msgid "UV index"
+msgstr "UV index"
+
+msgid "Visibility"
+msgstr "Sigtbarhed"
+
+msgid "Wind"
+msgstr "Vind"
+
+msgid "Clear sky"
+msgstr "Klar himmel"
+
+msgid "Partly cloudy"
+msgstr "Delvis skyet"
+
+msgid "Cloudy"
+msgstr "Overskyet"
+
+msgid "Fair"
+msgstr "Godt"
+
+msgid "Fog"
+msgstr "Tåge"
+
+msgid "Light rain and thunder"
+msgstr "Let regn og torden"
+
+msgid "Light rain showers and thunder"
+msgstr "Lette regnbyger og torden"
+
+msgid "Light rain showers"
+msgstr "Lette regnbyger"
+
+msgid "Light rain"
+msgstr "Let regn"
+
+msgid "Rain and thunder"
+msgstr "Regn og torden"
+
+msgid "Rain showers and thunder"
+msgstr "Regnbyger og torden"
+
+msgid "Rain showers"
+msgstr "Regnbyger"
+
+msgid "Rain"
+msgstr "Regn"
+
+msgid "Heavy rain and thunder"
+msgstr "Kraftig regn og torden"
+
+msgid "Heavy rain showers and thunder"
+msgstr "Kraftige regnbyger og torden"
+
+msgid "Heavy rain showers"
+msgstr "Kraftige regnbyger"
+
+msgid "Heavy rain"
+msgstr "Kraftig regn"
+
+msgid "Light sleet and thunder"
+msgstr "Let slud og torden"
+
+msgid "Light sleet showers and thunder"
+msgstr "Lette sludbyger og torden"
+
+msgid "Light sleet showers"
+msgstr "Lette sludbyger"
+
+msgid "Light sleet"
+msgstr "Let slud"
+
+msgid "Sleet and thunder"
+msgstr "Slud og torden"
+
+msgid "Sleet showers and thunder"
+msgstr "Sludbyger og torden"
+
+msgid "Sleet showers"
+msgstr "Sludbyger"
+
+msgid "Sleet"
+msgstr "Slud"
+
+msgid "Heavy sleet and thunder"
+msgstr "Kraftig slud og torden"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "Kraftige sludbyger og torden"
+
+msgid "Heavy sleet showers"
+msgstr "Kraftige sludbyger"
+
+msgid "Heavy sleet"
+msgstr "Kraftig slud"
+
+msgid "Light snow and thunder"
+msgstr "Let sne og torden"
+
+msgid "Light snow showers and thunder"
+msgstr "Lette snebyger og torden"
+
+msgid "Light snow showers"
+msgstr "Lette snebyger"
+
+msgid "Light snow"
+msgstr "Let sne"
+
+msgid "Snow and thunder"
+msgstr "Sne og torden"
+
+msgid "Snow showers and thunder"
+msgstr "Snebyger og torden"
+
+msgid "Snow showers"
+msgstr "Snebyger"
+
+msgid "Snow"
+msgstr "Sne"
+
+msgid "Heavy snow and thunder"
+msgstr "Kraftig sne og torden"
+
+msgid "Heavy snow showers and thunder"
+msgstr "Kraftige snebyger og torden"
+
+msgid "Heavy snow showers"
+msgstr "Kraftige snebyger"
+
+msgid "Heavy snow"
+msgstr "Kraftig sne"
+
+msgid "subscribers"
+msgstr "abonnenter"
+
+msgid "posts"
+msgstr "opslag"
+
+msgid "active users"
+msgstr "aktive brugere"
+
+msgid "comments"
+msgstr "kommentare"
+
+msgid "user"
+msgstr "bruger"
+
+msgid "community"
+msgstr "fællesskab"
+
+msgid "points"
+msgstr "point"
+
+msgid "title"
+msgstr "titel"
+
+msgid "author"
+msgstr "forfatter"
+
+msgid "open"
+msgstr "Åbn"
+
+msgid "closed"
+msgstr "lukket"
+
+msgid "answered"
+msgstr "svaret"
+
+msgid "No item found"
+msgstr "Intet fundet"
+
+msgid "Source"
+msgstr "Kilde"
+
+msgid "Error loading the next page"
+msgstr "Fejl ved indlæsning af den næste side"
+
+msgid "close"
+msgstr ""
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr ""
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr ""
+
+msgid "open search result"
+msgstr ""
+
+msgid "go to previous page"
+msgstr ""
+
+msgid "reload page from the server"
+msgstr ""
+
+msgid "open the result in a new tab"
+msgstr ""
+
+msgid "select previous search result"
+msgstr ""
+
+msgid "select next search result"
+msgstr ""
+
+msgid "scroll one page up"
+msgstr ""
+
+msgid "scroll half a page down"
+msgstr ""
+
+msgid "scroll one page down"
+msgstr ""
+
+msgid "scroll to the top of the page"
+msgstr ""
+
+msgid "scroll half a page up"
+msgstr ""
+
+msgid "scroll to the bottom of the page"
+msgstr ""
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Ugyldige indstillinger, redigér venligst dine valg"
+
+msgid "Invalid settings"
+msgstr "Ugyldig indstilling"
+
+msgid "search error"
+msgstr "søgefejl"
+
+msgid "timeout"
+msgstr "udløbstid"
+
+msgid "parsing error"
+msgstr "fortolkningsfejl"
+
+msgid "HTTP protocol error"
+msgstr "HTTP-protokolfejl"
+
+msgid "network error"
+msgstr "netværksfejl"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "SSL-fejl: certifikatvalidering mislykkedes"
+
+msgid "unexpected crash"
+msgstr "uventet nedbrud"
+
+msgid "HTTP error"
+msgstr "HTTP-fejl"
+
+msgid "HTTP connection error"
+msgstr "HTTP-tilkoblingsfejl"
+
+msgid "proxy error"
+msgstr "proxyfejl"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "for mange forespørgsler"
+
+msgid "access denied"
+msgstr "adgang nægtet"
+
+msgid "server API error"
+msgstr "server-API-fejl"
+
+msgid "Suspended"
+msgstr "Suspenderet"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "for {minutes} minut(ter) siden"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "for {hours} time(r) og {minutes} minut(ter) siden"
+
+msgid "Generate different random values"
+msgstr "Generér forskellige tilfældige værdier"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Beregn {func} af argumenterne"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "Indsendt af {author}"
+
+msgid "Show route in map .."
+msgstr "Vis rute på kort .."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (FORÆLDET)"
+
+msgid "This entry has been superseded by"
+msgstr "Denne værdi er blevet overskrevet af"
+
+msgid "Channel"
+msgstr "Kanal"
+
+msgid "bitrate"
+msgstr "Bitrate"
+
+msgid "votes"
+msgstr "Stemmer"
+
+msgid "clicks"
+msgstr "Klik"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} citater fra år {firstCitationVelocityYear} til "
+"{lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Kunne ikke læse den specificerede billed-url. Dette kan skyldes et ikke-"
+"understøttet filformat. TinEye understøtter kun billeder, der er i JPEG, "
+"PNG, GIF, BMP, TIFF eller WebP format."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Billedet er for simpel til at finde matchene billeder. TinEye kræver et "
+"grundlæggende niveau af visuelle detaljer for at kunne identificere "
+"matchene billeder."
+
+msgid "The image could not be downloaded."
+msgstr "Dette billede kunne ikke downloades."
+
+msgid "Language"
+msgstr "Sprog"
+
+msgid "Book rating"
+msgstr "Bogbedømmelse"
+
+msgid "File quality"
+msgstr "Filkvalitet"
+
+msgid "Ahmia blacklist"
+msgstr "Ahmia sortliste"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "Filtrer onionresultater fra, der vises på Ahmias sortliste."
+
+msgid "Calculator"
+msgstr "Lommeregner"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "Fortolker og løser matematiske udtryk."
+
+msgid "Hash plugin"
+msgstr "Hash plugin"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"Konverterer strenge til forskellige hash-fordøjelser. Tilgængelige "
+"funktioner: md5, sha1, sha224, sha256, sha384, sha512."
+
+msgid "hash digest"
+msgstr "hash-digest"
+
+msgid "Hostnames plugin"
+msgstr "Værtsnavne plugin"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+"Omskriv værtsnavne og fjern eller prioritér resultater baseret på "
+"værtsnavnet"
+
+msgid "Infinite scroll"
+msgstr "Uendelig rulning"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"ndlæser automatisk næste side, når du scroller til bunden af den aktuelle"
+" side"
+
+msgid "Open Access DOI rewrite"
+msgstr "Open Access DOI-omskrivning"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Undgå betalingsmure ved at viderestille til en åbent tilgængelig version,"
+" hvis en sådan findes"
+
+msgid "Self Information"
+msgstr "Selv information"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Viser din IP, hvis forespørgslen er \"ip\", og din brugeragent, hvis "
+"forespørgslen er \"user-agent\"."
+
+msgid "Your IP is: "
+msgstr "Din IP er: "
+
+msgid "Your user-agent is: "
+msgstr "Din brugeragent er: "
+
+msgid "Timezones plugin"
+msgstr "Tidszoner plugin"
+
+msgid "Display the current time on different time zones."
+msgstr "Vis den aktuelle tid i forskellige tidszoner."
+
+msgid "Tor check plugin"
+msgstr "Tor undersøg plugin"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"Dette plugin tjekker, om adressen på anmodningen er en TOR-exit-node, og "
+"informerer brugeren, hvis den er, som check.torproject.org, men fra "
+"SearXNG i stedet."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Kunne ikke downloade listen over Tor-udgangsnoder fra"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Du bruger Tor, og det ser ud til, at du har den eksterne IP-adresse"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Du bruger ikke Tor, og du har den eksterne IP-adresse"
+
+msgid "Tracker URL remover"
+msgstr "Fjernelse af tracker URL"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Fjern trackeres parametre fra den returnerede URL"
+
+msgid "Unit converter plugin"
+msgstr "Enhed konverter plugin"
+
+msgid "Convert between units"
+msgstr "Konverter mellem enheder"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Side ikke fundet"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Gå til 1%(search_page)s."
+
+msgid "search page"
+msgstr "søgeside"
+
+msgid "Donate"
+msgstr "Donere"
+
+msgid "Preferences"
+msgstr "Indstillinger"
+
+msgid "Powered by"
+msgstr "Drevet af"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "en åben metasøgemaskine, der respekterer privatlivet"
+
+msgid "Source code"
+msgstr "Kildekode"
+
+msgid "Issue tracker"
+msgstr "Problemsporer"
+
+msgid "Engine stats"
+msgstr "Søgemaskine-statistik"
+
+msgid "Public instances"
+msgstr "Offentlige instanser"
+
+msgid "Privacy policy"
+msgstr "Privatlivspolitik"
+
+msgid "Contact instance maintainer"
+msgstr "Kontakt tilbyderen af instansen"
+
+msgid "Click on the magnifier to perform search"
+msgstr "Klik på forstørrelsesglasset for at udføre søgning"
+
+msgid "Length"
+msgstr "Længde"
+
+msgid "Views"
+msgstr "Visninger"
+
+msgid "Author"
+msgstr "Forfatter"
+
+msgid "cached"
+msgstr "cachet"
+
+msgid "No HTTPS"
+msgstr "Ingen HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "Vis fejllogger og send en fejlrapport ind"
+
+msgid "!bang for this engine"
+msgstr "!bang for denne søgemaskine"
+
+msgid "!bang for its categories"
+msgstr "!bang for dens kategorier"
+
+msgid "Median"
+msgstr "Median"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Fejl:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+"Dette er en forhåndsvisning af de indstillinger, der bruges af den 'Søge-"
+"URL', du brugte til at komme hertil."
+
+msgid "Press save to copy these preferences to your browser."
+msgstr "Tryk på Gem for at kopiere disse præferencer til din browser."
+
+msgid "Click here to view your browser preferences instead:"
+msgstr "Klik her for at se dine browserindstillinger i stedet:"
+
+msgid "General"
+msgstr "Generelt"
+
+msgid "Default categories"
+msgstr "Standardkategorier"
+
+msgid "User interface"
+msgstr "Brugerinterface"
+
+msgid "Privacy"
+msgstr "Privatliv"
+
+msgid "Engines"
+msgstr "Søgemaskiner"
+
+msgid "Currently used search engines"
+msgstr "Pt. anvendte søgemaskiner"
+
+msgid "Special Queries"
+msgstr "Specielle Søgetermer"
+
+msgid "Cookies"
+msgstr "Cookies"
+
+msgid "Info"
+msgstr "Info"
+
+msgid "Back to top"
+msgstr "Tilbage til toppen"
+
+msgid "Previous page"
+msgstr "Forrige side"
+
+msgid "Next page"
+msgstr "Næste side"
+
+msgid "Display the front page"
+msgstr "Vis forsiden"
+
+msgid "Search for..."
+msgstr "Søg efter..."
+
+msgid "clear"
+msgstr "ryd"
+
+msgid "search"
+msgstr "søg"
+
+msgid "There is currently no data available. "
+msgstr "Der er pt. ingen tilgængelige data. "
+
+msgid "Engine name"
+msgstr "Søgemaskinenavn"
+
+msgid "Scores"
+msgstr "Vægtninger"
+
+msgid "Result count"
+msgstr "Antal resultater"
+
+msgid "Response time"
+msgstr "Svartid"
+
+msgid "Reliability"
+msgstr "Driftsikkerhed"
+
+msgid "Total"
+msgstr "Total"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "Behandler"
+
+msgid "Warnings"
+msgstr "Advarsler"
+
+msgid "Errors and exceptions"
+msgstr "Fejl og undtagelser"
+
+msgid "Exception"
+msgstr "Undtagelser"
+
+msgid "Message"
+msgstr "Besked"
+
+msgid "Percentage"
+msgstr "Procentdel"
+
+msgid "Parameter"
+msgstr "Parameter"
+
+msgid "Filename"
+msgstr "Filnavn"
+
+msgid "Function"
+msgstr "Funktion"
+
+msgid "Code"
+msgstr "Kode"
+
+msgid "Examples"
+msgstr "Eksempler"
+
+msgid "Definitions"
+msgstr "Definitioner"
+
+msgid "Synonyms"
+msgstr "Synonymer"
+
+msgid "Feels Like"
+msgstr "Føles som"
+
+msgid "Answers"
+msgstr "Svar"
+
+msgid "Download results"
+msgstr "Hent resultater"
+
+msgid "Try searching for:"
+msgstr "Prøv at søge efter:"
+
+msgid "Messages from the search engines"
+msgstr "Beskeder fra søgemaskinerne"
+
+msgid "seconds"
+msgstr "s"
+
+msgid "Search URL"
+msgstr "Søge-URL"
+
+msgid "Copied"
+msgstr "Kopieret"
+
+msgid "Copy"
+msgstr "Kopiér"
+
+msgid "Suggestions"
+msgstr "Forslag"
+
+msgid "Search language"
+msgstr "Søgesprog"
+
+msgid "Default language"
+msgstr "Standardsprog"
+
+msgid "Auto-detect"
+msgstr "Automatisk registrering"
+
+msgid "SafeSearch"
+msgstr "Sikker Søgning"
+
+msgid "Strict"
+msgstr "Stringent"
+
+msgid "Moderate"
+msgstr "Moderat"
+
+msgid "None"
+msgstr "Ingen"
+
+msgid "Time range"
+msgstr "Tidsinterval"
+
+msgid "Anytime"
+msgstr "Når som helst"
+
+msgid "Last day"
+msgstr "Det seneste døgn"
+
+msgid "Last week"
+msgstr "Den seneste uge"
+
+msgid "Last month"
+msgstr "Den seneste måned"
+
+msgid "Last year"
+msgstr "Det sidste år"
+
+msgid "Information!"
+msgstr "Information!"
+
+msgid "currently, there are no cookies defined."
+msgstr "der er pt. ingen cookies defineret."
+
+msgid "Sorry!"
+msgstr "Beklager!"
+
+msgid "No results were found. You can try to:"
+msgstr "Ingen resultater fundet. Du kan prøve at:"
+
+msgid "There are no more results. You can try to:"
+msgstr "Der er ikke flere resultater. Prøv:"
+
+msgid "Refresh the page."
+msgstr "Genindlæs siden."
+
+msgid "Search for another query or select another category (above)."
+msgstr "Søg efter en noget andet aller vælg en kategori (ovenover)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "Vælg din ønskede søgemaskine i preferencer:"
+
+msgid "Switch to another instance:"
+msgstr "Skift til en anden instans:"
+
+msgid "Search for another query or select another category."
+msgstr "Brug en anden søgestreng eller vælg en anden kategori."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "Gå til den forrige side med Forrige-side-knappen."
+
+msgid "Allow"
+msgstr "Tillad"
+
+msgid "Keywords (first word in query)"
+msgstr "Nøgleord (første ord i forespørgslen)"
+
+msgid "Name"
+msgstr "Navn"
+
+msgid "Description"
+msgstr "Beskrivelse"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "Dette er en liste over SearXNG's hurtig-svar moduler."
+
+msgid "This is the list of plugins."
+msgstr "Dette er listen over plugins."
+
+msgid "Autocomplete"
+msgstr "Automatisk fuldførelse"
+
+msgid "Show possible queries as you type"
+msgstr "Vis mulige forespørgsler mens du skriver"
+
+msgid "Center Alignment"
+msgstr "Centeret"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Vis resultater midt på siden (Oscar-layout)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"Dette er listen over de cookies og deres værdier, som SearXNG gemmer på "
+"din computer."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "Med denne liste kan du vurdere SearXNGs gennemsigtighed."
+
+msgid "Cookie name"
+msgstr "Cookie-navn"
+
+msgid "Value"
+msgstr "Værdi"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "Søge-URL for den nuværende gemte indstilling"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Bemærk: brugertilpassede indstillinger i søge-URL kan reducere niveauet "
+"af beskyttelse ved at lække data til de sider der klikkes på i "
+"resultatet."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "URL til at restaurere dine præferencer i en anden browser"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"En URL, der indeholder dine præferencer. Denne URL kan bruges til at "
+"gendanne dine indstillinger på en anden enhed."
+
+msgid "Copy preferences hash"
+msgstr "Kopier indstillinger-hash"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "Indsæt kopieret indstillinger-hash (uden URL) for at gendanne"
+
+msgid "Preferences hash"
+msgstr "Præference hash"
+
+msgid "DOI Resolver"
+msgstr ""
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Denne fane findes ikke i brugergrænsefladen, men du kan søge med disse "
+"søgemaskiner via !bangs."
+
+msgid "Enable all"
+msgstr "Aktiver alle"
+
+msgid "Disable all"
+msgstr "Deaktiver alle"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "Vægt"
+
+msgid "Max time"
+msgstr "Maks-tid"
+
+msgid "Favicon Resolver"
+msgstr "Favicon resolver"
+
+msgid "Display favicons near search results"
+msgstr "Vis favicons i nærheden af søgeresultater"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Disse indstillinger gemmes i dine cookies. Dette giver os mulighed for "
+"ikke at gemme disse data om dig."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Disse cookies tjener udelukkende din bekvemmelighed; vi bruger dem ikke "
+"til at spore dig."
+
+msgid "Save"
+msgstr "Gem"
+
+msgid "Reset defaults"
+msgstr "Nustil til standard"
+
+msgid "Back"
+msgstr "Tilbage"
+
+msgid "Hotkeys"
+msgstr "Genvejstaster"
+
+msgid "Vim-like"
+msgstr "Vim-lignende"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Naviger søgeresultater med genvejstaster (kræver Javascript). Tryk \"h\" "
+"tasten på hoved- eller resultatsiden for hjælp."
+
+msgid "Image proxy"
+msgstr "Billede-proxy"
+
+msgid "Proxy image results through SearXNG"
+msgstr "Proxy billedresultater via SearXNG"
+
+msgid "What language do you prefer for search?"
+msgstr "Hvilket sprog foretrækker du til søgninger?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+"Vælg automatisk registrering for at lade SearXNG registrere sproget af "
+"din forespørgsel."
+
+msgid "HTTP Method"
+msgstr "HTTP-metode"
+
+msgid "Change how forms are submitted"
+msgstr "Skift hvordan formularer bliver sendt"
+
+msgid "Query in the page's title"
+msgstr "Søgeterm i sidens titel"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Når denne er aktiveret, indeholder titlen på resultatsiden dit søgeterm. "
+"Din browser kan registrere denne titel"
+
+msgid "Results in new tabs"
+msgstr "Resultater i nye faner"
+
+msgid "Open result links in new browser tabs"
+msgstr "Åbn resultatlinks i nye browserfaner"
+
+msgid "Filter content"
+msgstr "Filtrér indhold"
+
+msgid "Search on category select"
+msgstr "Søg på kategori i stedet"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Udfør en søgning med det samme, hvis en kategori er valgt. Deaktiver for "
+"at vælge flere kategorier"
+
+msgid "Theme"
+msgstr "Tema"
+
+msgid "Change the layout of SearXNG"
+msgstr "Ændr layoutet af SearXNG"
+
+msgid "Theme style"
+msgstr "Tema stil"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "Vælg auto for at følge dine browserindstillinger"
+
+msgid "Engine tokens"
+msgstr "Maskinmærker"
+
+msgid "Access tokens for private engines"
+msgstr "Adgangstokens til private søgemaskiner"
+
+msgid "Interface language"
+msgstr "Sprog i brugergrænsefladen"
+
+msgid "Change the language of the layout"
+msgstr "Ændring af layout-sproget"
+
+msgid "URL formatting"
+msgstr "URL-formatering"
+
+msgid "Pretty"
+msgstr "Fin"
+
+msgid "Full"
+msgstr "Fuld"
+
+msgid "Host"
+msgstr "Vært"
+
+msgid "Change result URL formatting"
+msgstr "Skift resultat af URL-formatering"
+
+msgid "Repository"
+msgstr "Repository"
+
+msgid "show media"
+msgstr "vis media"
+
+msgid "hide media"
+msgstr "skjul media"
+
+msgid "This site did not provide any description."
+msgstr "Denne side gav ikke nogen beskrivelse."
+
+msgid "Filesize"
+msgstr "Filstørrelse"
+
+msgid "Date"
+msgstr "Dato"
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Download"
+msgstr "Download"
+
+msgid "Resolution"
+msgstr "Opløsning"
+
+msgid "Image formats"
+msgstr "Billedformater"
+
+msgid "original format"
+msgstr "originalt format"
+
+msgid "View source"
+msgstr "Vis kilde"
+
+msgid "address"
+msgstr "adresse"
+
+msgid "show map"
+msgstr "vis kort"
+
+msgid "hide map"
+msgstr "skjul kort"
+
+msgid "Version"
+msgstr "Version"
+
+msgid "Maintainer"
+msgstr "Vedligeholder"
+
+msgid "Updated at"
+msgstr "Opdateret ved"
+
+msgid "Tags"
+msgstr "Tags"
+
+msgid "Popularity"
+msgstr "Popularitet"
+
+msgid "License"
+msgstr "Licens"
+
+msgid "Project"
+msgstr "Projekt"
+
+msgid "Project homepage"
+msgstr "Projekt hjemmeside"
+
+msgid "Published date"
+msgstr "Dato publiceret"
+
+msgid "Journal"
+msgstr "Tidsskrift"
+
+msgid "Editor"
+msgstr "Redaktør"
+
+msgid "Publisher"
+msgstr "Forlægger"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "magnet-link"
+
+msgid "torrent file"
+msgstr "torrent-fil"
+
+msgid "Seeder"
+msgstr "Afsender"
+
+msgid "Leecher"
+msgstr "Henter"
+
+msgid "Number of Files"
+msgstr "Antal filer"
+
+msgid "show video"
+msgstr "vis video"
+
+msgid "hide video"
+msgstr "skjul video"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

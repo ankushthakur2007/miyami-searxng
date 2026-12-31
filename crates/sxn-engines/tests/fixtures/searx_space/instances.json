@@ -1,0 +1,45 @@
+{
+ "instances": {
+  "https://anonsearch.win/": {
+   "network_type": "normal",
+   "version": "2026.12.6+410179429",
+   "http": {
+    "status_code": 200
+   },
+   "timing": {
+    "search": {
+     "success_percentage": 0.0,
+     "all": {
+      "median": null
+     }
+    }
+   },
+   "error": null
+  },
+  "https://baresearch.org/": {
+   "network_type": "normal",
+   "version": "2026.12.11+810901eb5",
+   "http": {
+    "status_code": 200
+   },
+   "timing": {
+    "search": {
+     "success_percentage": 100.0,
+     "all": {
+      "median": 1.111
+     }
+    }
+   },
+   "error": null
+  },
+  "https://broken.example.org/": {
+   "network_type": "normal",
+   "version": "2024.1.1",
+   "http": {
+    "status_code": 403
+   },
+   "timing": {},
+   "error": "HTTP status code 403"
+  }
+ }
+}

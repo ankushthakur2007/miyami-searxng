@@ -1,0 +1,379 @@
+# Example settings for miyami, based on upstream SearXNG configuration.
+# Add or remove public engines according to provider availability and your needs.
+use_default_settings:
+  engines:
+    keep_only:
+    - duckduckgo
+    - ddg definitions
+    - bing
+    - brave
+    - wikipedia
+    - wikidata
+    - mwmbl
+    - right dao
+    - wiby
+    - public instances
+    - products
+    - seznam
+    - yahoo
+    - duckduckgo images
+    - bing images
+    - brave.images
+    - brave.videos
+    - brave.news
+    - google news
+    - duckduckgo news
+    - bing news
+    - duckduckgo videos
+    - youtube
+    - arxiv
+    - crossref
+    - github
+    - stackoverflow
+    - openalex
+    - openlibrary
+    - openstreetmap
+    - musicbrainz
+    - internet archive
+    - wikicommons.images
+    - openverse
+    - crates.io
+    - docker hub
+    - pubmed
+    - europepmc
+    - packagist
+    - rubygems
+    - nuget
+    - hex
+    - maven
+    - hackernews
+    - currency
+    - mymemory translated
+    - wordnik
+    - google cse
+    - google cse images
+    - gentoo
+    - wikinews
+    - wiktionary
+    - pdbe
+    - photon
+    - wttr.in
+    - chefkoch
+    - 500px
+    - pexels
+    - pinterest
+    - shopify stock
+    - stocksnap
+    - unsplash
+    - bing videos
+    - dailymotion
+    - sepiasearch
+    - genius
+    - mixcloud
+    - soundcloud
+    - radio browser
+    - piratebay
+    - lemmy communities
+    - lemmy users
+    - lemmy posts
+    - lemmy comments
+    - mastodon users
+    - mastodon hashtags
+    - tootfinder
+
+# Internal counters remain available; configure open_metrics to expose metrics.
+general:
+  instance_name: miyami
+  enable_metrics: true
+  open_metrics: false
+
+# Set the instance secret through SEARXNG_SECRET. Keep proxy allowlists explicit.
+server:
+  port: 8080
+  bind_address: 0.0.0.0
+  limiter: true
+  rate_limit: 120
+  pass_ip: []
+  api_keys: []
+  public_instance: false
+  secret_key: change-me-in-production
+  image_proxy: true
+  method: GET
+
+search:
+  safe_search: 0
+  autocomplete: duckduckgo
+  default_lang: auto
+  formats:
+  - html
+  - json
+  - csv
+  - rss
+categories_as_tabs:
+  general: null
+  images: null
+  videos: null
+  news: null
+  maps: null
+  music: null
+  it: null
+  science: null
+  files: null
+  books: null
+  shopping: null
+  social media: null
+
+# Bound network concurrency and requests to external providers.
+outgoing:
+  request_timeout: 3.0
+  max_request_timeout: 10.0
+  pool_connections: 100
+  pool_maxsize: 20
+  enable_http2: true
+  retries: 1
+# Engine-specific overrides; adjust the curated list for your network.
+engines:
+- name: duckduckgo
+  engine: duckduckgo
+  shortcut: ddg
+  categories:
+  - general
+  trust: 1.1
+- name: ddg definitions
+  engine: duckduckgo instant answer
+  shortcut: ddd
+  categories:
+  - general
+  disabled: false
+  weight: 1
+- name: bing
+  engine: bing
+  shortcut: bi
+  categories:
+  - general
+  disabled: false
+  weight: 0.6
+- name: brave
+  engine: brave
+  shortcut: br
+  categories:
+  - general
+  disabled: true
+- name: wikipedia
+  engine: wikipedia
+  shortcut: wp
+  categories:
+  - general
+  weight: 0.6
+- name: wikidata
+  engine: wikidata
+  shortcut: wd
+  categories:
+  - general
+  weight: 0.5
+- name: mwmbl
+  engine: mwmbl
+  shortcut: mw
+  categories:
+  - general
+  disabled: false
+  weight: 0.6
+- name: right dao
+  engine: right_dao
+  shortcut: rd
+  categories:
+  - general
+- name: wiby
+  engine: wiby
+  shortcut: wb
+  categories:
+  - general
+  disabled: false
+  weight: 0.3
+- name: public instances
+  engine: searxng instances
+  shortcut: si
+  categories:
+  - general
+  disabled: true
+- name: products
+  engine: open food facts
+  shortcut: pr
+  categories:
+  - shopping
+- name: seznam
+  engine: seznam
+  shortcut: sz
+  categories:
+  - general
+  disabled: false
+  weight: 0.5
+- name: yahoo
+  engine: yahoo
+  shortcut: yh
+  categories:
+  - general
+  disabled: true
+- name: duckduckgo images
+  engine: duckduckgo images
+  shortcut: ddi
+  categories:
+  - images
+- name: bing images
+  engine: bing images
+  shortcut: bii
+  categories:
+  - images
+- name: google news
+  engine: google news
+  shortcut: gon
+  categories:
+  - news
+- name: duckduckgo news
+  engine: duckduckgo news
+  shortcut: ddn
+  categories:
+  - news
+- name: bing news
+  engine: bing news
+  shortcut: bin
+  categories:
+  - news
+- name: duckduckgo videos
+  engine: duckduckgo videos
+  shortcut: ddv
+  categories:
+  - videos
+- name: youtube
+  engine: youtube
+  shortcut: yt
+  categories:
+  - videos
+- name: arxiv
+  engine: arxiv
+  shortcut: ax
+  categories:
+  - science
+- name: crossref
+  engine: crossref
+  timeout: 3.0
+  shortcut: cr
+  categories:
+  - science
+  disabled: false
+- name: github
+  engine: github
+  shortcut: gh
+  categories:
+  - it
+- name: stackoverflow
+  engine: stackoverflow
+  shortcut: so
+  categories:
+  - it
+- name: openalex
+  engine: openalex
+  timeout: 3.0
+  shortcut: oa
+  categories:
+  - science
+  disabled: false
+- name: openlibrary
+  engine: books
+  timeout: 3.0
+  shortcut: bk
+  categories:
+  - books
+  disabled: false
+- name: openstreetmap
+  engine: maps
+  shortcut: osm
+  categories:
+  - maps
+- name: photon
+  categories:
+  - maps
+- name: musicbrainz
+  engine: musicbrainz
+  shortcut: mb
+  categories:
+  - music
+- name: internet archive
+  engine: archive.org
+  shortcut: ia
+  categories:
+  - general
+  weight: 0.3
+- name: wikicommons.images
+  engine: commons
+  shortcut: com
+  categories:
+  - images
+- name: openverse
+  engine: openverse
+  shortcut: ov
+  categories:
+  - images
+  disabled: false
+- name: crates.io
+  engine: crates.io
+  timeout: 3.0
+  shortcut: crates
+  categories:
+  - it
+  disabled: false
+- name: docker hub
+  engine: docker hub
+  shortcut: dh
+  categories:
+  - it
+- name: pubmed
+  engine: pubmed
+  shortcut: pm
+  categories:
+  - science
+- name: europepmc
+  engine: europepmc
+  shortcut: ep
+  categories:
+  - science
+- name: packagist
+  engine: packagist
+  timeout: 3.0
+  shortcut: pk
+  categories:
+  - it
+  disabled: false
+- name: rubygems
+  engine: rubygems
+  shortcut: rg
+  categories:
+  - it
+  disabled: false
+- name: nuget
+  engine: nuget
+  shortcut: nu
+  categories:
+  - it
+  disabled: false
+- name: hex
+  engine: hex.pm
+  shortcut: hx
+  categories:
+  - it
+  disabled: false
+- name: maven
+  engine: maven
+  shortcut: mv
+  categories:
+  - it
+- name: gentoo
+  timeout: 3.0
+- name: hackernews
+  engine: hackernews
+  shortcut: hn
+  categories:
+  - social media
+  disabled: false
+- name: google cse
+  weight: 1.1

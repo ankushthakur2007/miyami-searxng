@@ -1,0 +1,36 @@
+{% if results %}
+{# justified rows: a tile grows with its aspect ratio; the details of an
+   image open in a dialog (app.js), without JS the tile opens the page #}
+<h2 class="sr-only">{{ t(s="Image results") }}</h2>
+<div class="gallery" data-gallery>
+  {% for result in results %}
+  {# a missing field is null, not undefined: `default` would not replace it #}
+  {% if result.thumbnail %}{% set preview = result.thumbnail | image_proxify(on=preferences.image_proxy) %}{% elif result.img_src %}{% set preview = result.img_src | image_proxify(on=preferences.image_proxy) %}{% else %}{% set preview = "" %}{% endif %}
+  {% if result.img_src %}{% set original = result.img_src | image_proxify(on=preferences.image_proxy) %}{% elif result.thumbnail %}{% set original = result.thumbnail | image_proxify(on=preferences.image_proxy) %}{% else %}{% set original = "" %}{% endif %}
+  {% if result.resolution %}{% set ratio = result.resolution | aspect %}{% else %}{% set ratio = result.metadata | aspect %}{% endif %}
+  <figure class="gallery__item" style="--aspect: {{ ratio }}">
+    <a class="gallery__frame"
+       href="{{ result.url }}"
+       data-lightbox="{{ original }}"
+       data-caption="{{ result.title }}"
+       data-host="{{ result.url | host }}"
+       data-details="{% if result.resolution %}{{ t(s='Resolution') }}|{{ result.resolution }}|{% endif %}{% if result.img_format %}{{ t(s='Format') }}|{{ result.img_format }}|{% endif %}{% if result.filesize %}{{ t(s='Filesize', en='Size') }}|{{ result.filesize }}|{% endif %}{% if result.author %}{{ t(s='Author') }}|{{ result.author }}|{% endif %}{% if result.source %}{{ t(s='Source') }}|{{ result.source }}|{% endif %}{{ t(s='Engines') }}|{{ result.engines | join(sep=", ") }}"
+       target="_blank" rel="noopener noreferrer" aria-label="{{ t(s='View image: {title}', title=result.title) }}">
+      {% if preview %}<img src="{{ preview }}" alt="{{ result.title }}" loading="lazy" referrerpolicy="no-referrer">{% endif %}
+      <span class="gallery__fallback" aria-hidden="true">{{ result.title }}</span>
+    </a>
+    <figcaption class="gallery__caption">
+      {% if result.price or result.merchant %}<span class="gallery__price">{{ result.price }}{% if result.price and result.merchant %} · {% endif %}{{ result.merchant }}</span>{% endif %}
+      <a href="{{ result.url }}" target="_blank" rel="noopener noreferrer" dir="auto">{{ result.title }}</a>
+      <span class="gallery__host">{{ result.url | host }}</span>
+    </figcaption>
+  </figure>
+  {% endfor %}
+</div>
+{% else %}
+<section class="empty">
+  <h2 class="empty__title">{{ t(s="No images for “{query}”", query=query) }}</h2>
+  <p>{{ t(s="The image engines found nothing. Try other words, or search in") }} <a href="/search?q={{ query | urlencode }}&amp;categories=general">{{ "general" | category_label }}</a>.</p>
+
+</section>
+{% endif %}

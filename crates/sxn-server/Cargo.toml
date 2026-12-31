@@ -1,0 +1,24 @@
+[package]
+name = "sxn-server"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+publish = false
+description = "searxng-rs server binary"
+
+[[bin]]
+name = "searxng-rs"
+path = "src/main.rs"
+
+[dependencies]
+sxn-core.workspace = true
+sxn-engines.workspace = true
+sxn-web.workspace = true
+anyhow.workspace = true
+axum.workspace = true
+clap.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true

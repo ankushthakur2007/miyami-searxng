@@ -1,0 +1,34 @@
+{# now: the temperature large, the condition and the place; the forecast
+   behind the disclosure, in a scroller of its own #}
+{% set now = answer.current %}
+<div class="answer answer--weather">
+  <details class="answer__senses">
+    <summary>
+      <span class="answer__text">{{ now.temperature.val | round(precision=1) }} {{ now.temperature.unit }}</span>
+      <span class="answer__condition">{{ t(s=now.condition | capitalize, en=now.condition) }}{% if now.location and now.location.name %} · {{ now.location.name }}{% endif %}</span>
+      <span class="answer__toggle">{{ t(s="Forecast") }}<svg viewBox="0 0 12 12" width="12" height="12" fill="none" aria-hidden="true"><path d="m3 4.5 3 3 3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </summary>
+    <div class="table-scroll" role="region" aria-label="{{ t(s='Forecast') }}" tabindex="0">
+    <table class="table">
+      <thead>
+        <tr><th>{{ t(s="Time") }}</th><th class="num">{{ t(s="Temperature") }}</th><th class="num">{{ t(s="Feels like") }}</th><th>{{ t(s="Wind") }}</th><th class="num">{{ t(s="Humidity") }}</th><th class="num">{{ t(s="Pressure") }}</th><th>{{ t(s="Condition", en="Sky") }}</th></tr>
+      </thead>
+      <tbody>
+        {% for item in [answer.current] | concat(with=answer.forecasts) %}
+        <tr>
+          <td>{% if item.datetime %}<time>{{ item.datetime | shortdate }}</time>{% else %}{{ t(s="Current condition", en="Now") }}{% endif %}</td>
+          <td class="num">{{ item.temperature.val | round(precision=1) }} {{ item.temperature.unit }}</td>
+          <td class="num">{% if item.feels_like %}{{ item.feels_like.val | round(precision=1) }} {{ item.feels_like.unit }}{% endif %}</td>
+          <td>{% if item.wind_speed %}{{ item.wind_speed.val | round(precision=1) }} {{ item.wind_speed.unit }}{% endif %}{% if item.wind_from %} · {{ item.wind_from.val | round }}{{ item.wind_from.unit }}{% endif %}</td>
+          <td class="num">{% if item.humidity %}{{ item.humidity.val | round }} %{% endif %}</td>
+          <td class="num">{% if item.pressure %}{{ item.pressure.val | round }} {{ item.pressure.unit }}{% endif %}</td>
+          <td>{{ t(s=item.condition | capitalize, en=item.condition) }}</td>
+
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+    </div>
+  </details>
+  <p class="answer__source">{% if answer.url %}<a href="{{ answer.url }}" rel="noreferrer">{{ answer.url | host }}</a>{% elif answer.service %}{{ answer.service }}{% else %}{{ answer.engine }}{% endif %}</p>
+</div>

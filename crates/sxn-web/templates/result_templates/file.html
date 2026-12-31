@@ -1,0 +1,12 @@
+{% if result.content %}<p class="result__snippet">{{ result.content }}</p>{% endif %}
+{% if result.author or result.filename or result.size or result.time or result.mimetype or result.mtype %}
+<dl class="result__attrs">
+  {% if result.author %}<dt>{{ t(s="Author") }}</dt><dd>{{ result.author }}</dd>{% endif %}
+  {% if result.filename %}<dt>{{ t(s="Filename", en="File") }}</dt><dd class="mono">{{ result.filename }}</dd>{% endif %}
+  {% if result.size %}<dt>{{ t(s="Filesize", en="Size") }}</dt><dd>{{ result.size }}</dd>{% endif %}
+  {% if result.time %}<dt>{{ t(s="Date") }}</dt><dd><time>{{ result.time | humandate }}</time></dd>{% endif %}
+  {% if result.mimetype %}<dt>{{ t(s="Type") }}</dt><dd>{{ result.mimetype }}</dd>{% elif result.mtype %}<dt>{{ t(s="Type") }}</dt><dd>{{ result.mtype }}</dd>{% endif %}
+
+</dl>
+{% endif %}
+{% if result.embedded %}<audio class="result__player" controls preload="none" src="{{ result.embedded }}"></audio>{% endif %}

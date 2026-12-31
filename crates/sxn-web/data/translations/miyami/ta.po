@@ -1,0 +1,417 @@
+# miyami's own interface texts in ta (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: ta\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Skip to content"
+msgstr "உள்ளடக்கத்திற்குச் செல்"
+
+msgid "Menu"
+msgstr "பட்டி"
+
+msgid "Main"
+msgstr "முதன்மை வழிசெலுத்தல்"
+
+msgid "Switch theme"
+msgstr "கருப்பொருளை மாற்று"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "ஒரு மீத்தேடல் எந்திரம். கண்காணிப்பு இல்லை, சுயவிவரம் இல்லை, விளம்பரம் இல்லை."
+
+msgid "Footer"
+msgstr "அடிக்குறிப்பு"
+
+msgid "Search syntax"
+msgstr "தேடல் தொடரியல்"
+
+msgid "Previous image"
+msgstr "முந்தைய படம்"
+
+msgid "Next image"
+msgstr "அடுத்த படம்"
+
+msgid "Visit page"
+msgstr "பக்கத்திற்குச் செல்"
+
+msgid "Open image"
+msgstr "படத்தைத் திற"
+
+msgid "Remove {host}"
+msgstr "{host} ஐ நீக்கு"
+
+msgid "Loading more results…"
+msgstr "மேலும் முடிவுகள் ஏற்றப்படுகின்றன…"
+
+msgid "Page {n}"
+msgstr "பக்கம் {n}"
+
+msgid "Page {n} loaded"
+msgstr "பக்கம் {n} ஏற்றப்பட்டது"
+
+msgid "Retry"
+msgstr "மீண்டும் முயல்"
+
+msgid "loading…"
+msgstr "ஏற்றுகிறது…"
+
+msgid "no preview"
+msgstr "முன்னோட்டம் இல்லை"
+
+msgid "The original could not be loaded"
+msgstr "மூலப் படத்தை ஏற்ற முடியவில்லை"
+
+msgid "Error {status}"
+msgstr "பிழை {status}"
+
+msgid "Search the web."
+msgstr "இணையத்தில் தேடுங்கள்."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} எந்திரத்தைத் தேர்வு செய்யும்"
+
+msgid "{bang} a category"
+msgstr "{bang} வகை"
+
+msgid "{lang} a language"
+msgstr "{lang} மொழி"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} நேர வரம்பு"
+
+msgid "Your feed"
+msgstr "உங்கள் ஓடை"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "RSS அல்லது Atom ஓடையைச் சேர்…"
+
+msgid "RSS or Atom feed URL"
+msgstr "RSS அல்லது Atom ஓடையின் URL"
+
+msgid "Add"
+msgstr "சேர்"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "இன்னும் ஓடைகள் இல்லை. ஒரு RSS அல்லது Atom ஓடையின் முகவரியை ஒட்டவும்."
+
+msgid "Recent searches"
+msgstr "அண்மைத் தேடல்கள்"
+
+msgid "Engine shortcuts ({n})"
+msgstr "எந்திரக் குறுக்குவழிகள் ({n})"
+
+msgid "Pages"
+msgstr "பக்கங்கள்"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "இப்போது இணைப்பில் உள்ள பொது SearXNG நிகழ்வுகள் (பட்டியல் {link} இலிருந்து வருகிறது). அங்கே தேட ஒன்றைத் திறக்கவும், அல்லது இங்கே {bang} ஐப் பயன்படுத்தினால் miyami உங்களுக்காக அவற்றைக் கேட்கும்."
+
+msgid "Instance"
+msgstr "நிகழ்வு"
+
+msgid "{seconds} s"
+msgstr "{seconds} வி"
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "அங்கே தேடு"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "searx.space பட்டியலை இப்போது அணுக முடியவில்லை. ஒரு நிமிடத்தில் மீண்டும் முயலவும்."
+
+msgid "Categories"
+msgstr "வகைகள்"
+
+msgid "Show details"
+msgstr "விவரங்களைக் காட்டு"
+
+msgid "More facts"
+msgstr "மேலும் தகவல்கள்"
+
+msgid "Official website"
+msgstr "அதிகாரப்பூர்வ இணையதளம்"
+
+msgid "Found by"
+msgstr "கண்டறிந்தவை"
+
+msgid "Image results"
+msgstr "பட முடிவுகள்"
+
+msgid "Format"
+msgstr "வடிவம்"
+
+msgid "View image: {title}"
+msgstr "படத்தைக் காண்: {title}"
+
+msgid "No images for “{query}”"
+msgstr "“{query}” க்குப் படங்கள் இல்லை"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "பட எந்திரங்கள் எதையும் கண்டறியவில்லை. வேறு சொற்களை முயலவும், அல்லது இதில் தேடவும்:"
+
+msgid "Video results"
+msgstr "காணொளி முடிவுகள்"
+
+msgid "Play {title}"
+msgstr "{title} ஐ இயக்கு"
+
+msgid "No videos for “{query}”"
+msgstr "“{query}” க்குக் காணொளிகள் இல்லை"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "காணொளி எந்திரங்கள் எதையும் கண்டறியவில்லை. வேறு சொற்களை முயலவும், அல்லது இதில் தேடவும்:"
+
+msgid "Search query"
+msgstr "தேடல் சொல்"
+
+msgid "Sections"
+msgstr "பிரிவுகள்"
+
+msgid "Plugins"
+msgstr "செருகுநிரல்கள்"
+
+msgid "Preferences saved."
+msgstr "விருப்பங்கள் சேமிக்கப்பட்டன."
+
+msgid "The tab a search starts in"
+msgstr "தேடல் தொடங்கும் தாவல்"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "ஆய்வுக் கட்டுரையின் திறந்த அணுகல் பதிப்பு இருந்தால் அதைத் திறக்கும்"
+
+msgid "Limit the results by their age"
+msgstr "முடிவுகளை அவற்றின் காலத்தால் வரம்பிடு"
+
+msgid "Behaviour"
+msgstr "நடத்தை"
+
+msgid "Leaks"
+msgstr "தரவுக் கசிவுகள்"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "ஓர் எந்திரத்தை ஒரு வகையில் அணைத்து, மற்றொன்றில் இயக்கத்தில் வைக்கலாம்."
+
+msgid "Bangs"
+msgstr "பேங்குகள்"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} ஒரு தேடலுக்கான எந்திரங்களைத் தேர்வு செய்யும்."
+
+msgid "pages"
+msgstr "பக்கங்கள்"
+
+msgid "{n} off"
+msgstr "{n} அணைக்கப்பட்டவை"
+
+msgid "Supports"
+msgstr "ஆதரிப்பவை"
+
+msgid "{engine} in {category}"
+msgstr "{category} இல் {engine}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "எப்போதும் இயக்கத்தில்: தேடலின் முதல் சொல் இவற்றை அழைக்கும்."
+
+msgid "The same value, to paste below on another device"
+msgstr "அதே மதிப்பு, வேறொரு சாதனத்தில் கீழே ஒட்டுவதற்கு"
+
+msgid "Paste a copied hash, then save"
+msgstr "நகலெடுத்த ஹாஷை ஒட்டி, பிறகு சேமிக்கவும்"
+
+msgid "Data"
+msgstr "தரவு"
+
+msgid "Show all {n} rows"
+msgstr "{n} வரிசைகளையும் காட்டு"
+
+msgid "Coordinates"
+msgstr "ஆயத்தொலைவுகள்"
+
+msgid "Package"
+msgstr "தொகுப்பு"
+
+msgid "Results for “{query}”"
+msgstr "“{query}” க்கான முடிவுகள்"
+
+msgid "Filters"
+msgstr "வடிகட்டிகள்"
+
+msgid "No engine answered"
+msgstr "எந்த எந்திரமும் பதிலளிக்கவில்லை"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "கீழேயுள்ள எந்திரங்கள் சரியான நேரத்தில் பதிலளிக்கவில்லை அல்லது பிழையைத் தந்தன."
+
+msgid "Try again"
+msgstr "மீண்டும் முயலவும்"
+
+msgid "Engine errors"
+msgstr "எந்திரப் பிழைகள்"
+
+msgid "No results for “{query}”"
+msgstr "“{query}” க்கு முடிவுகள் இல்லை"
+
+msgid "Check the spelling."
+msgstr "எழுத்துப்பிழையைச் சரிபார்க்கவும்."
+
+msgid "Search all engines for “{query}”"
+msgstr "எல்லா எந்திரங்களிலும் “{query}” ஐத் தேடு"
+
+msgid "Search in"
+msgstr "இதில் தேடு:"
+
+msgid "Engines: {n} answered"
+msgstr "எந்திரங்கள்: {n} பதிலளித்தன"
+
+msgid "in {seconds} s"
+msgstr "{seconds} விநாடிகளில்"
+
+msgid "{n} failed"
+msgstr "{n} தோல்வி"
+
+msgid "Status"
+msgstr "நிலை"
+
+msgid "ok"
+msgstr "சரி"
+
+msgid "Page"
+msgstr "பக்கம்"
+
+msgid "Pagination"
+msgstr "பக்க வழிசெலுத்தல்"
+
+msgid "About this search"
+msgstr "இந்தத் தேடலைப் பற்றி"
+
+msgid "Since the last restart of this instance."
+msgstr "இந்த நிகழ்வு கடைசியாக மறுதொடக்கம் செய்யப்பட்டதிலிருந்து."
+
+msgid "Searches"
+msgstr "தேடல்கள்"
+
+msgid "Success"
+msgstr "வெற்றி"
+
+msgid "Errors"
+msgstr "பிழைகள்"
+
+msgid "Empty"
+msgstr "வெற்று"
+
+msgid "Total time"
+msgstr "மொத்த நேரம்"
+
+msgid "Last call"
+msgstr "கடைசி அழைப்பு"
+
+msgid "Last error"
+msgstr "கடைசிப் பிழை"
+
+msgid "{n} in a row"
+msgstr "தொடர்ச்சியாக {n}"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "அண்மைத் தேடல்களில் தோல்வியடைந்த, இடைநிறுத்தப்பட்ட அல்லது பலமுறை தொடர்ச்சியாக எதையும் கண்டறியாத எந்திரங்கள்."
+
+msgid "Empty in a row"
+msgstr "தொடர்ச்சியாக வெற்று"
+
+msgid "No errors recorded since the last restart."
+msgstr "கடைசி மறுதொடக்கத்திலிருந்து பிழைகள் எதுவும் பதிவாகவில்லை."
+
+msgid "{n} meanings"
+msgstr "{n} பொருள்கள்"
+
+msgid "Details"
+msgstr "விவரங்கள்"
+
+msgid "Forecast"
+msgstr "முன்னறிவிப்பு"
+
+msgid "Time"
+msgstr "நேரம்"
+
+msgid "Random value generator"
+msgstr "சீரற்ற மதிப்பு உருவாக்கி"
+
+msgid "Statistics functions"
+msgstr "புள்ளியியல் செயற்பாடுகள்"
+
+msgid "books"
+msgstr "புத்தகங்கள்"
+
+msgid "shopping"
+msgstr "பொருள் வாங்கல்"
+
+msgid "Stars"
+msgstr "விண்மீன்கள்"
+
+msgid "Downloads"
+msgstr "பதிவிறக்கங்கள்"
+
+msgid "Duration"
+msgstr "கால அளவு"
+
+msgid "Score"
+msgstr "மதிப்பெண்"
+
+msgid "This instance does not answer this request."
+msgstr "இந்த நிகழ்வு இந்தக் கோரிக்கைக்குப் பதிலளிக்காது."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "முகவரி தவறாக உள்ளிடப்பட்டிருக்கலாம், அல்லது பக்கம் நகர்த்தப்பட்டிருக்கலாம். அதற்குப் பதிலாக நீங்கள் தேடியதைத் தேடிப் பார்க்கவும்."
+
+msgid "Something went wrong"
+msgstr "ஏதோ தவறு நேர்ந்தது"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "நிகழ்வால் இந்தப் பக்கத்தை உருவாக்க முடியவில்லை. சிறிது நேரத்தில் மீண்டும் முயலவும்."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "இந்த முகவரி நிகழ்வு பதிலளிப்பதை விட அதிகமான தேடல்களை அனுப்பியது. {time} கழித்து மீண்டும் முயலவும்."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "தேடல் எந்திரங்கள் இந்த நிகழ்வைத் தடுக்காமல் இருக்க, தானியங்கிக் கோரிக்கைகள் வரம்பிடப்பட்டுள்ளன."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS ஓடை: “{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "தேடலைப் பின்தொடர இந்த முகவரியை ஓர் ஓடை வாசிப்பானில் சேர்க்கவும்."
+
+msgid "Feed address"
+msgstr "ஓடை முகவரி"
+
+msgid "Open in {instance}"
+msgstr "{instance} இல் திற"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} எந்திரம்"
+msgstr[1] "{n} எந்திரங்கள்"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} நிகழ்வு இணைப்பில் உள்ளது."
+msgstr[1] "{n} நிகழ்வுகள் இணைப்பில் உள்ளன."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} கோப்பு"
+msgstr[1] "{n} கோப்புகள்"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "சுமார் {n} முடிவு"
+msgstr[1] "சுமார் {n} முடிவுகள்"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} எந்திரம் தோல்வி"
+msgstr[1] "{n} எந்திரங்கள் தோல்வி"

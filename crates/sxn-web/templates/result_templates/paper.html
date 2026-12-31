@@ -1,0 +1,27 @@
+{% if result.authors or result.journal or result.publishedDate %}
+<p class="result__byline">
+  {%- if result.authors %}<span>{{ result.authors | slice(end=6) | join(sep=", ") }}{% if result.authors | length > 6 %} et al.{% endif %}</span>{% endif -%}
+  {%- if result.journal %}<span><i>{{ result.journal }}</i>{% if result.volume %} {{ result.volume }}{% if result.number %}({{ result.number }}){% endif %}{% endif %}{% if result.pages %}, {{ result.pages }}{% endif %}</span>{% endif -%}
+  {%- if result.publishedDate %}<span>{{ result.publishedDate | truncate(length=4, end="") }}</span>{% endif -%}
+</p>
+{% endif %}
+{% if result.content %}<p class="result__snippet">{{ result.content }}</p>{% endif %}
+{% if result.comments %}<p class="result__comments">{{ result.comments }}</p>{% endif %}
+{% if result.publisher or result.editor or result.type or result.tags or result.issn or result.isbn %}
+<dl class="result__attrs">
+  {% if result.publisher %}<dt>{{ t(s="Publisher") }}</dt><dd>{{ result.publisher }}</dd>{% endif %}
+  {% if result.editor %}<dt>{{ t(s="Editor") }}</dt><dd>{{ result.editor }}</dd>{% endif %}
+  {% if result.type %}<dt>{{ t(s="Type") }}</dt><dd>{{ result.type }}</dd>{% endif %}
+  {% if result.tags %}<dt>{{ t(s="Tags") }}</dt>
+<dd>{{ result.tags | slice(end=8) | join(sep=", ") }}</dd>{% endif %}
+  {% if result.issn %}<dt>ISSN</dt><dd>{{ result.issn | join(sep=", ") }}</dd>{% endif %}
+  {% if result.isbn %}<dt>ISBN</dt><dd>{{ result.isbn | join(sep=", ") }}</dd>{% endif %}
+</dl>
+{% endif %}
+{% if result.doi or result.pdf_url or result.html_url %}
+<p class="result__links">
+  {% if result.pdf_url %}<a class="button button--small" href="{{ result.pdf_url }}" rel="noreferrer">PDF</a>{% endif %}
+  {% if result.html_url and result.html_url != result.url %}<a class="button button--small" href="{{ result.html_url }}" rel="noreferrer">HTML</a>{% endif %}
+  {% if result.doi %}<a class="result__doi" href="{{ doi_resolver }}{{ result.doi }}" rel="noreferrer" title="{{ result.doi }}">DOI <span>{{ result.doi }}</span></a>{% endif %}
+</p>
+{% endif %}

@@ -1,0 +1,432 @@
+# miyami's own interface texts in ga (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: ga\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=5; plural=n==1 ? 0 : n==2 ? 1 : (n>2 && n<7) ? 2 :(n>6 && n<11) ? 3 : 4;\n"
+
+msgid "Skip to content"
+msgstr "Léim go dtí an t-ábhar"
+
+msgid "Menu"
+msgstr "Roghchlár"
+
+msgid "Main"
+msgstr "Príomhnascleanúint"
+
+msgid "Switch theme"
+msgstr "Athraigh an téama"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "meitea-inneall cuardaigh. Gan rianú, gan phróifíl, gan fhógraí."
+
+msgid "Footer"
+msgstr "Buntásc"
+
+msgid "Search syntax"
+msgstr "Comhréir chuardaigh"
+
+msgid "Previous image"
+msgstr "An íomhá roimhe"
+
+msgid "Next image"
+msgstr "An chéad íomhá eile"
+
+msgid "Visit page"
+msgstr "Tabhair cuairt ar an leathanach"
+
+msgid "Open image"
+msgstr "Oscail an íomhá"
+
+msgid "Remove {host}"
+msgstr "Bain {host}"
+
+msgid "Loading more results…"
+msgstr "Tuilleadh torthaí á lódáil…"
+
+msgid "Page {n}"
+msgstr "Leathanach {n}"
+
+msgid "Page {n} loaded"
+msgstr "Lódáladh leathanach {n}"
+
+msgid "Retry"
+msgstr "Atriail"
+
+msgid "loading…"
+msgstr "á lódáil…"
+
+msgid "no preview"
+msgstr "gan réamhamharc"
+
+msgid "The original could not be loaded"
+msgstr "Níorbh fhéidir an bunleagan a lódáil"
+
+msgid "Error {status}"
+msgstr "Earráid {status}"
+
+msgid "Search the web."
+msgstr "Cuardaigh an gréasán."
+
+msgid "{bang} picks an engine"
+msgstr "Roghnaíonn {bang} inneall"
+
+msgid "{bang} a category"
+msgstr "{bang} catagóir"
+
+msgid "{lang} a language"
+msgstr "{lang} teanga"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} teorainn ama"
+
+msgid "Your feed"
+msgstr "D'fhotha"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Cuir fotha RSS nó Atom leis…"
+
+msgid "RSS or Atom feed URL"
+msgstr "URL fhotha RSS nó Atom"
+
+msgid "Add"
+msgstr "Cuir leis"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Níl aon fhotha ann fós. Greamaigh seoladh fhotha RSS nó Atom."
+
+msgid "Recent searches"
+msgstr "Cuardaigh le déanaí"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Aicearraí na n-inneall ({n})"
+
+msgid "Pages"
+msgstr "Leathanaigh"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Na háisc phoiblí SearXNG atá ar líne faoi láthair (is ó {link} a thagann an liosta). Oscail ceann acu chun cuardach a dhéanamh ann, nó úsáid {bang} anseo chun go gcuirfidh miyami ceist orthu ar do shon."
+
+msgid "Instance"
+msgstr "Ásc"
+
+msgid "{seconds} s"
+msgstr "{seconds} s"
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "Cuardaigh ansin"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "Ní féidir teacht ar chatalóg searx.space faoi láthair. Bain triail eile as i gceann nóiméid."
+
+msgid "Categories"
+msgstr "Catagóirí"
+
+msgid "Show details"
+msgstr "Taispeáin na sonraí"
+
+msgid "More facts"
+msgstr "Tuilleadh fíricí"
+
+msgid "Official website"
+msgstr "Suíomh gréasáin oifigiúil"
+
+msgid "Found by"
+msgstr "Aimsithe ag"
+
+msgid "Image results"
+msgstr "Torthaí íomhánna"
+
+msgid "Format"
+msgstr "Formáid"
+
+msgid "View image: {title}"
+msgstr "Féach ar an íomhá: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Níl aon íomhá ann do “{query}”"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Níor aimsigh na hinnill íomhánna aon rud. Bain triail as focail eile, nó cuardaigh in"
+
+msgid "Video results"
+msgstr "Torthaí físe"
+
+msgid "Play {title}"
+msgstr "Seinn {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Níl aon fhíseán ann do “{query}”"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Níor aimsigh na hinnill físeán aon rud. Bain triail as focail eile, nó cuardaigh in"
+
+msgid "Search query"
+msgstr "Iarratas cuardaigh"
+
+msgid "Sections"
+msgstr "Rannóga"
+
+msgid "Plugins"
+msgstr "Breiseáin"
+
+msgid "Preferences saved."
+msgstr "Sábháladh na roghanna."
+
+msgid "The tab a search starts in"
+msgstr "An cluaisín ina dtosaíonn cuardach"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Osclaíonn sé an leagan rochtana oscailte de pháipéar nuair atá ceann ann"
+
+msgid "Limit the results by their age"
+msgstr "Teorannaigh na torthaí de réir aoise"
+
+msgid "Behaviour"
+msgstr "Iompar"
+
+msgid "Leaks"
+msgstr "Sceitheadh sonraí"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Is féidir inneall a mhúchadh i gcatagóir amháin agus é a fhágáil ar siúl i gcatagóir eile."
+
+msgid "Bangs"
+msgstr "Bangs"
+
+msgid "{bangs} pick engines for one search."
+msgstr "Roghnaíonn {bangs} innill do chuardach amháin."
+
+msgid "pages"
+msgstr "leathanaigh"
+
+msgid "{n} off"
+msgstr "{n} múchta"
+
+msgid "Supports"
+msgstr "Tacaíonn le"
+
+msgid "{engine} in {category}"
+msgstr "{engine} in {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Ar siúl i gcónaí: glaonn an chéad fhocal den iarratas orthu."
+
+msgid "The same value, to paste below on another device"
+msgstr "An luach céanna, le greamú thíos ar ghléas eile"
+
+msgid "Paste a copied hash, then save"
+msgstr "Greamaigh hais chóipeáilte, agus sábháil ansin"
+
+msgid "Data"
+msgstr "Sonraí"
+
+msgid "Show all {n} rows"
+msgstr "Taispeáin gach ceann de na {n} ró"
+
+msgid "Coordinates"
+msgstr "Comhordanáidí"
+
+msgid "Package"
+msgstr "Pacáiste"
+
+msgid "Results for “{query}”"
+msgstr "Torthaí do “{query}”"
+
+msgid "Filters"
+msgstr "Scagairí"
+
+msgid "No engine answered"
+msgstr "Níor fhreagair aon inneall"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Níor fhreagair na hinnill thíos in am, nó thug siad earráid ar ais."
+
+msgid "Try again"
+msgstr "Bain triail eile as"
+
+msgid "Engine errors"
+msgstr "Earráidí na n-inneall"
+
+msgid "No results for “{query}”"
+msgstr "Níl aon toradh ann do “{query}”"
+
+msgid "Check the spelling."
+msgstr "Seiceáil an litriú."
+
+msgid "Search all engines for “{query}”"
+msgstr "Cuardaigh “{query}” i ngach inneall"
+
+msgid "Search in"
+msgstr "Cuardaigh in"
+
+msgid "Engines: {n} answered"
+msgstr "Innill: d'fhreagair {n}"
+
+msgid "in {seconds} s"
+msgstr "i {seconds} s"
+
+msgid "{n} failed"
+msgstr "theip ar {n}"
+
+msgid "Status"
+msgstr "Stádas"
+
+msgid "ok"
+msgstr "ceart go leor"
+
+msgid "Page"
+msgstr "Leathanach"
+
+msgid "Pagination"
+msgstr "Uimhriú leathanach"
+
+msgid "About this search"
+msgstr "Maidir leis an gcuardach seo"
+
+msgid "Since the last restart of this instance."
+msgstr "Ón uair dheireanach a atosaíodh an t-ásc seo."
+
+msgid "Searches"
+msgstr "Cuardaigh"
+
+msgid "Success"
+msgstr "D'éirigh leo"
+
+msgid "Errors"
+msgstr "Earráidí"
+
+msgid "Empty"
+msgstr "Folamh"
+
+msgid "Total time"
+msgstr "Am iomlán"
+
+msgid "Last call"
+msgstr "An glao deireanach"
+
+msgid "Last error"
+msgstr "An earráid dheireanach"
+
+msgid "{n} in a row"
+msgstr "{n} as a chéile"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Innill ar theip orthu, atá ar fionraí nó nár aimsigh aon rud roinnt uaireanta as a chéile le linn na gcuardach deireanach."
+
+msgid "Empty in a row"
+msgstr "Folamh as a chéile"
+
+msgid "No errors recorded since the last restart."
+msgstr "Níor taifeadadh aon earráid ón atosú deireanach."
+
+msgid "{n} meanings"
+msgstr "{n} brí"
+
+msgid "Details"
+msgstr "Sonraí"
+
+msgid "Forecast"
+msgstr "Réamhaisnéis"
+
+msgid "Time"
+msgstr "Am"
+
+msgid "Random value generator"
+msgstr "Gineadóir luachanna randamacha"
+
+msgid "Statistics functions"
+msgstr "Feidhmeanna staitisticiúla"
+
+msgid "books"
+msgstr "leabhair"
+
+msgid "shopping"
+msgstr "siopadóireacht"
+
+msgid "Stars"
+msgstr "Réaltaí"
+
+msgid "Downloads"
+msgstr "Íoslódálacha"
+
+msgid "Duration"
+msgstr "Fad"
+
+msgid "Score"
+msgstr "Scór"
+
+msgid "This instance does not answer this request."
+msgstr "Ní fhreagraíonn an t-ásc seo an t-iarratas seo."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "B'fhéidir go bhfuil an seoladh clóscríofa go mícheart, nó gur bogadh an leathanach. Cuardaigh an rud a bhí uait ina ionad sin."
+
+msgid "Something went wrong"
+msgstr "Chuaigh rud éigin amú"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Níorbh fhéidir leis an ásc an leathanach seo a chruthú. Bain triail eile as i gceann nóiméid."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Sheol an seoladh seo níos mó cuardach ná mar a fhreagraíonn an t-ásc. Bain triail eile as i gceann {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Cuirtear teorainn le hiarratais uathoibrithe ionas nach gcuirfidh na hinnill chuardaigh bac ar an ásc seo."
+
+msgid "RSS feed: “{query}”"
+msgstr "Fotha RSS: “{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Cuir an seoladh seo le léitheoir fothaí chun an cuardach a leanúint."
+
+msgid "Feed address"
+msgstr "Seoladh an fhotha"
+
+msgid "Open in {instance}"
+msgstr "Oscail in {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} inneall"
+msgstr[1] "{n} inneall"
+msgstr[2] "{n} inneall"
+msgstr[3] "{n} n-inneall"
+msgstr[4] "{n} inneall"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "Tá {n} ásc ar líne."
+msgstr[1] "Tá {n} ásc ar líne."
+msgstr[2] "Tá {n} ásc ar líne."
+msgstr[3] "Tá {n} n-ásc ar líne."
+msgstr[4] "Tá {n} ásc ar líne."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} chomhad"
+msgstr[1] "{n} chomhad"
+msgstr[2] "{n} chomhad"
+msgstr[3] "{n} gcomhad"
+msgstr[4] "{n} comhad"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Thart ar {n} toradh"
+msgstr[1] "Thart ar {n} thoradh"
+msgstr[2] "Thart ar {n} thoradh"
+msgstr[3] "Thart ar {n} dtoradh"
+msgstr[4] "Thart ar {n} toradh"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "Theip ar {n} inneall"
+msgstr[1] "Theip ar {n} inneall"
+msgstr[2] "Theip ar {n} inneall"
+msgstr[3] "Theip ar {n} n-inneall"
+msgstr[4] "Theip ar {n} inneall"

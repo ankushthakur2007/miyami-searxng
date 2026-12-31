@@ -1,0 +1,417 @@
+# miyami's own interface texts in fil (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: fil\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=(n == 1 || n==2 || n==3) || (n % 10 != 4 || n % 10 != 6 || n % 10 != 9);\n"
+
+msgid "Skip to content"
+msgstr "Lumaktaw sa nilalaman"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Main"
+msgstr "Pangunahing nabigasyon"
+
+msgid "Switch theme"
+msgstr "Palitan ang tema"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "isang metasearch engine. Walang pagsubaybay, walang profile, walang patalastas."
+
+msgid "Footer"
+msgstr "Talababa"
+
+msgid "Search syntax"
+msgstr "Palaugnayan ng paghahanap"
+
+msgid "Previous image"
+msgstr "Nakaraang larawan"
+
+msgid "Next image"
+msgstr "Susunod na larawan"
+
+msgid "Visit page"
+msgstr "Bisitahin ang pahina"
+
+msgid "Open image"
+msgstr "Buksan ang larawan"
+
+msgid "Remove {host}"
+msgstr "Alisin ang {host}"
+
+msgid "Loading more results…"
+msgstr "Naglo-load ng iba pang resulta…"
+
+msgid "Page {n}"
+msgstr "Pahina {n}"
+
+msgid "Page {n} loaded"
+msgstr "Na-load na ang pahina {n}"
+
+msgid "Retry"
+msgstr "Subukan muli"
+
+msgid "loading…"
+msgstr "naglo-load…"
+
+msgid "no preview"
+msgstr "walang preview"
+
+msgid "The original could not be loaded"
+msgstr "Hindi ma-load ang orihinal"
+
+msgid "Error {status}"
+msgstr "Error {status}"
+
+msgid "Search the web."
+msgstr "Maghanap sa web."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} para pumili ng engine"
+
+msgid "{bang} a category"
+msgstr "{bang} ng kategorya"
+
+msgid "{lang} a language"
+msgstr "{lang} ng wika"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} ng timeout"
+
+msgid "Your feed"
+msgstr "Ang iyong feed"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Magdagdag ng RSS o Atom feed…"
+
+msgid "RSS or Atom feed URL"
+msgstr "URL ng RSS o Atom feed"
+
+msgid "Add"
+msgstr "Idagdag"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Wala pang feed. I-paste ang address ng isang RSS o Atom feed."
+
+msgid "Recent searches"
+msgstr "Mga kamakailang paghahanap"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Mga shortcut ng engine ({n})"
+
+msgid "Pages"
+msgstr "Mga pahina"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Ang mga pampublikong instance ng SearXNG na online ngayon (galing sa {link} ang listahan). Magbukas ng isa para doon maghanap, o gamitin ang {bang} dito para si miyami ang magtanong para sa iyo."
+
+msgid "Instance"
+msgstr "Instance"
+
+msgid "{seconds} s"
+msgstr "{seconds} s"
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "Doon maghanap"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "Hindi maabot ang katalogo ng searx.space ngayon. Subukan muli pagkalipas ng isang minuto."
+
+msgid "Categories"
+msgstr "Mga kategorya"
+
+msgid "Show details"
+msgstr "Ipakita ang mga detalye"
+
+msgid "More facts"
+msgstr "Iba pang impormasyon"
+
+msgid "Official website"
+msgstr "Opisyal na website"
+
+msgid "Found by"
+msgstr "Nahanap ng"
+
+msgid "Image results"
+msgstr "Mga resultang larawan"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "View image: {title}"
+msgstr "Tingnan ang larawan: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Walang larawan para sa “{query}”"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Walang nahanap ang mga image engine. Sumubok ng ibang salita, o maghanap sa"
+
+msgid "Video results"
+msgstr "Mga resultang video"
+
+msgid "Play {title}"
+msgstr "I-play ang {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Walang video para sa “{query}”"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Walang nahanap ang mga video engine. Sumubok ng ibang salita, o maghanap sa"
+
+msgid "Search query"
+msgstr "Hinahanap"
+
+msgid "Sections"
+msgstr "Mga seksiyon"
+
+msgid "Plugins"
+msgstr "Mga plugin"
+
+msgid "Preferences saved."
+msgstr "Na-save na ang mga kagustuhan."
+
+msgid "The tab a search starts in"
+msgstr "Ang tab kung saan nagsisimula ang paghahanap"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Binubuksan ang open-access na bersiyon ng papel kapag mayroon"
+
+msgid "Limit the results by their age"
+msgstr "Limitahan ang mga resulta ayon sa tagal"
+
+msgid "Behaviour"
+msgstr "Paggawi"
+
+msgid "Leaks"
+msgstr "Pagtagas ng datos"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Maaaring nakapatay ang isang engine sa isang kategorya at nakabukas sa iba."
+
+msgid "Bangs"
+msgstr "Mga bang"
+
+msgid "{bangs} pick engines for one search."
+msgstr "Pinipili ng {bangs} ang mga engine para sa isang paghahanap."
+
+msgid "pages"
+msgstr "mga pahina"
+
+msgid "{n} off"
+msgstr "{n} nakapatay"
+
+msgid "Supports"
+msgstr "Sinusuportahan"
+
+msgid "{engine} in {category}"
+msgstr "{engine} sa {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Laging nakabukas: tinatawag sila ng unang salita ng hinahanap."
+
+msgid "The same value, to paste below on another device"
+msgstr "Ang parehong halaga, na ipe-paste sa ibaba sa ibang device"
+
+msgid "Paste a copied hash, then save"
+msgstr "I-paste ang kinopyang hash, pagkatapos ay i-save"
+
+msgid "Data"
+msgstr "Datos"
+
+msgid "Show all {n} rows"
+msgstr "Ipakita ang lahat ng {n} hanay"
+
+msgid "Coordinates"
+msgstr "Mga koordinado"
+
+msgid "Package"
+msgstr "Pakete"
+
+msgid "Results for “{query}”"
+msgstr "Mga resulta para sa “{query}”"
+
+msgid "Filters"
+msgstr "Mga filter"
+
+msgid "No engine answered"
+msgstr "Walang engine na sumagot"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Hindi sumagot sa oras o nagbalik ng error ang mga engine sa ibaba."
+
+msgid "Try again"
+msgstr "Subukan muli"
+
+msgid "Engine errors"
+msgstr "Mga error ng engine"
+
+msgid "No results for “{query}”"
+msgstr "Walang resulta para sa “{query}”"
+
+msgid "Check the spelling."
+msgstr "Suriin ang baybay."
+
+msgid "Search all engines for “{query}”"
+msgstr "Hanapin ang “{query}” sa lahat ng engine"
+
+msgid "Search in"
+msgstr "Maghanap sa"
+
+msgid "Engines: {n} answered"
+msgstr "Mga engine: {n} ang sumagot"
+
+msgid "in {seconds} s"
+msgstr "sa loob ng {seconds} s"
+
+msgid "{n} failed"
+msgstr "{n} ang nabigo"
+
+msgid "Status"
+msgstr "Katayuan"
+
+msgid "ok"
+msgstr "ok"
+
+msgid "Page"
+msgstr "Pahina"
+
+msgid "Pagination"
+msgstr "Paghahati sa pahina"
+
+msgid "About this search"
+msgstr "Tungkol sa paghahanap na ito"
+
+msgid "Since the last restart of this instance."
+msgstr "Mula noong huling pag-restart ng instance na ito."
+
+msgid "Searches"
+msgstr "Mga paghahanap"
+
+msgid "Success"
+msgstr "Tagumpay"
+
+msgid "Errors"
+msgstr "Mga error"
+
+msgid "Empty"
+msgstr "Walang laman"
+
+msgid "Total time"
+msgstr "Kabuuang oras"
+
+msgid "Last call"
+msgstr "Huling tawag"
+
+msgid "Last error"
+msgstr "Huling error"
+
+msgid "{n} in a row"
+msgstr "{n} na magkakasunod"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Mga engine na nabigo, suspendido, o ilang ulit na magkakasunod na walang nahanap sa mga huling paghahanap."
+
+msgid "Empty in a row"
+msgstr "Magkakasunod na walang laman"
+
+msgid "No errors recorded since the last restart."
+msgstr "Walang naitalang error mula noong huling pag-restart."
+
+msgid "{n} meanings"
+msgstr "{n} kahulugan"
+
+msgid "Details"
+msgstr "Mga detalye"
+
+msgid "Forecast"
+msgstr "Taya ng panahon"
+
+msgid "Time"
+msgstr "Oras"
+
+msgid "Random value generator"
+msgstr "Tagabuo ng random na halaga"
+
+msgid "Statistics functions"
+msgstr "Mga gamit pang-estadistika"
+
+msgid "books"
+msgstr "mga aklat"
+
+msgid "shopping"
+msgstr "pamimili"
+
+msgid "Stars"
+msgstr "Mga bituin"
+
+msgid "Downloads"
+msgstr "Mga download"
+
+msgid "Duration"
+msgstr "Tagal"
+
+msgid "Score"
+msgstr "Iskor"
+
+msgid "This instance does not answer this request."
+msgstr "Hindi sinasagot ng instance na ito ang kahilingang ito."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Maaaring mali ang pagkaka-type ng address, o nailipat na ang pahina. Hanapin na lang ang iyong hinahanap."
+
+msgid "Something went wrong"
+msgstr "May nangyaring mali"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Hindi nabuo ng instance ang pahinang ito. Subukan muli maya-maya."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Mas marami ang ipinadalang paghahanap ng address na ito kaysa sa sinasagot ng instance. Subukan muli pagkalipas ng {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Nililimitahan ang mga awtomatikong kahilingan para hindi harangin ng mga search engine ang instance na ito."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS feed: “{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Idagdag ang address na ito sa isang feed reader para masundan ang paghahanap."
+
+msgid "Feed address"
+msgstr "Address ng feed"
+
+msgid "Open in {instance}"
+msgstr "Buksan sa {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} engine"
+msgstr[1] "{n} engine"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "Online ang {n} instance."
+msgstr[1] "Online ang {n} instance."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} file"
+msgstr[1] "{n} file"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Mga {n} resulta"
+msgstr[1] "Mga {n} resulta"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} engine ang nabigo"
+msgstr[1] "{n} engine ang nabigo"

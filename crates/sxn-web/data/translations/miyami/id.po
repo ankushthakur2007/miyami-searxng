@@ -1,0 +1,412 @@
+# miyami's own interface texts in id (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: id\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Skip to content"
+msgstr "Lewati ke konten"
+
+msgid "Menu"
+msgstr "Menu"
+
+msgid "Main"
+msgstr "Navigasi utama"
+
+msgid "Switch theme"
+msgstr "Ganti tema"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "sebuah mesin metapencari. Tanpa pelacakan, tanpa profil, tanpa iklan."
+
+msgid "Footer"
+msgstr "Catatan kaki"
+
+msgid "Search syntax"
+msgstr "Sintaks pencarian"
+
+msgid "Previous image"
+msgstr "Gambar sebelumnya"
+
+msgid "Next image"
+msgstr "Gambar berikutnya"
+
+msgid "Visit page"
+msgstr "Kunjungi halaman"
+
+msgid "Open image"
+msgstr "Buka gambar"
+
+msgid "Remove {host}"
+msgstr "Hapus {host}"
+
+msgid "Loading more results…"
+msgstr "Memuat hasil lainnya…"
+
+msgid "Page {n}"
+msgstr "Halaman {n}"
+
+msgid "Page {n} loaded"
+msgstr "Halaman {n} dimuat"
+
+msgid "Retry"
+msgstr "Coba lagi"
+
+msgid "loading…"
+msgstr "memuat…"
+
+msgid "no preview"
+msgstr "tidak ada pratinjau"
+
+msgid "The original could not be loaded"
+msgstr "Gambar asli tidak dapat dimuat"
+
+msgid "Error {status}"
+msgstr "Galat {status}"
+
+msgid "Search the web."
+msgstr "Cari di web."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} memilih mesin"
+
+msgid "{bang} a category"
+msgstr "{bang} kategori"
+
+msgid "{lang} a language"
+msgstr "{lang} bahasa"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} batas waktu"
+
+msgid "Your feed"
+msgstr "Umpan Anda"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Tambahkan umpan RSS atau Atom…"
+
+msgid "RSS or Atom feed URL"
+msgstr "URL umpan RSS atau Atom"
+
+msgid "Add"
+msgstr "Tambah"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Belum ada umpan. Tempelkan alamat umpan RSS atau Atom."
+
+msgid "Recent searches"
+msgstr "Pencarian terbaru"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Pintasan mesin ({n})"
+
+msgid "Pages"
+msgstr "Halaman"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Instansi SearXNG umum yang sedang daring saat ini (daftarnya berasal dari {link}). Buka salah satu untuk mencari di sana, atau gunakan {bang} di sini agar miyami bertanya untuk Anda."
+
+msgid "Instance"
+msgstr "Instansi"
+
+msgid "{seconds} s"
+msgstr "{seconds} dtk"
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "Cari di sana"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "Katalog searx.space saat ini tidak dapat dijangkau. Coba lagi dalam satu menit."
+
+msgid "Categories"
+msgstr "Kategori"
+
+msgid "Show details"
+msgstr "Tampilkan detail"
+
+msgid "More facts"
+msgstr "Fakta lainnya"
+
+msgid "Official website"
+msgstr "Situs web resmi"
+
+msgid "Found by"
+msgstr "Ditemukan oleh"
+
+msgid "Image results"
+msgstr "Hasil gambar"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "View image: {title}"
+msgstr "Lihat gambar: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Tidak ada gambar untuk “{query}”"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Mesin gambar tidak menemukan apa pun. Coba kata lain, atau cari di"
+
+msgid "Video results"
+msgstr "Hasil video"
+
+msgid "Play {title}"
+msgstr "Putar {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Tidak ada video untuk “{query}”"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Mesin video tidak menemukan apa pun. Coba kata lain, atau cari di"
+
+msgid "Search query"
+msgstr "Kueri pencarian"
+
+msgid "Sections"
+msgstr "Bagian"
+
+msgid "Plugins"
+msgstr "Plugin"
+
+msgid "Preferences saved."
+msgstr "Preferensi disimpan."
+
+msgid "The tab a search starts in"
+msgstr "Tab tempat pencarian dimulai"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Membuka versi akses terbuka suatu makalah jika ada"
+
+msgid "Limit the results by their age"
+msgstr "Batasi hasil menurut usianya"
+
+msgid "Behaviour"
+msgstr "Perilaku"
+
+msgid "Leaks"
+msgstr "Kebocoran data"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Sebuah mesin dapat dimatikan di satu kategori dan tetap aktif di kategori lain."
+
+msgid "Bangs"
+msgstr "Bang"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} memilih mesin untuk satu pencarian."
+
+msgid "pages"
+msgstr "halaman"
+
+msgid "{n} off"
+msgstr "{n} mati"
+
+msgid "Supports"
+msgstr "Mendukung"
+
+msgid "{engine} in {category}"
+msgstr "{engine} di {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Selalu aktif: kata pertama kueri memanggilnya."
+
+msgid "The same value, to paste below on another device"
+msgstr "Nilai yang sama, untuk ditempel di bawah pada perangkat lain"
+
+msgid "Paste a copied hash, then save"
+msgstr "Tempelkan hash yang disalin, lalu simpan"
+
+msgid "Data"
+msgstr "Data"
+
+msgid "Show all {n} rows"
+msgstr "Tampilkan semua {n} baris"
+
+msgid "Coordinates"
+msgstr "Koordinat"
+
+msgid "Package"
+msgstr "Paket"
+
+msgid "Results for “{query}”"
+msgstr "Hasil untuk “{query}”"
+
+msgid "Filters"
+msgstr "Filter"
+
+msgid "No engine answered"
+msgstr "Tidak ada mesin yang menjawab"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Mesin di bawah ini tidak menjawab tepat waktu atau mengembalikan galat."
+
+msgid "Try again"
+msgstr "Coba lagi"
+
+msgid "Engine errors"
+msgstr "Galat mesin"
+
+msgid "No results for “{query}”"
+msgstr "Tidak ada hasil untuk “{query}”"
+
+msgid "Check the spelling."
+msgstr "Periksa ejaannya."
+
+msgid "Search all engines for “{query}”"
+msgstr "Cari “{query}” di semua mesin"
+
+msgid "Search in"
+msgstr "Cari di"
+
+msgid "Engines: {n} answered"
+msgstr "Mesin: {n} menjawab"
+
+msgid "in {seconds} s"
+msgstr "dalam {seconds} dtk"
+
+msgid "{n} failed"
+msgstr "{n} gagal"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "ok"
+msgstr "oke"
+
+msgid "Page"
+msgstr "Halaman"
+
+msgid "Pagination"
+msgstr "Penomoran halaman"
+
+msgid "About this search"
+msgstr "Tentang pencarian ini"
+
+msgid "Since the last restart of this instance."
+msgstr "Sejak instansi ini terakhir dimulai ulang."
+
+msgid "Searches"
+msgstr "Pencarian"
+
+msgid "Success"
+msgstr "Berhasil"
+
+msgid "Errors"
+msgstr "Galat"
+
+msgid "Empty"
+msgstr "Kosong"
+
+msgid "Total time"
+msgstr "Total waktu"
+
+msgid "Last call"
+msgstr "Panggilan terakhir"
+
+msgid "Last error"
+msgstr "Galat terakhir"
+
+msgid "{n} in a row"
+msgstr "{n} berturut-turut"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Mesin yang gagal, ditangguhkan, atau beberapa kali berturut-turut tidak menemukan apa pun dalam pencarian terakhir."
+
+msgid "Empty in a row"
+msgstr "Kosong berturut-turut"
+
+msgid "No errors recorded since the last restart."
+msgstr "Tidak ada galat tercatat sejak terakhir dimulai ulang."
+
+msgid "{n} meanings"
+msgstr "{n} arti"
+
+msgid "Details"
+msgstr "Detail"
+
+msgid "Forecast"
+msgstr "Prakiraan"
+
+msgid "Time"
+msgstr "Waktu"
+
+msgid "Random value generator"
+msgstr "Pembuat nilai acak"
+
+msgid "Statistics functions"
+msgstr "Fungsi statistik"
+
+msgid "books"
+msgstr "buku"
+
+msgid "shopping"
+msgstr "belanja"
+
+msgid "Stars"
+msgstr "Bintang"
+
+msgid "Downloads"
+msgstr "Unduhan"
+
+msgid "Duration"
+msgstr "Durasi"
+
+msgid "Score"
+msgstr "Skor"
+
+msgid "This instance does not answer this request."
+msgstr "Instansi ini tidak menjawab permintaan ini."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Alamatnya mungkin salah ketik, atau halamannya telah dipindahkan. Sebagai gantinya, cari apa yang ingin Anda temukan."
+
+msgid "Something went wrong"
+msgstr "Terjadi kesalahan"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Instansi tidak dapat membuat halaman ini. Coba lagi sebentar lagi."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Alamat ini mengirim lebih banyak pencarian daripada yang dijawab instansi. Coba lagi dalam {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Permintaan otomatis dibatasi agar mesin pencari tidak memblokir instansi ini."
+
+msgid "RSS feed: “{query}”"
+msgstr "Umpan RSS: “{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Tambahkan alamat ini ke pembaca umpan untuk mengikuti pencarian."
+
+msgid "Feed address"
+msgstr "Alamat umpan"
+
+msgid "Open in {instance}"
+msgstr "Buka di {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} mesin"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} instansi sedang daring."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} berkas"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Sekitar {n} hasil"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} mesin gagal"

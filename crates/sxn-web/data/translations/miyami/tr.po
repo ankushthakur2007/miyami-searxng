@@ -1,0 +1,417 @@
+# miyami's own interface texts in tr (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: tr\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Skip to content"
+msgstr "İçeriğe geç"
+
+msgid "Menu"
+msgstr "Menü"
+
+msgid "Main"
+msgstr "Ana gezinme"
+
+msgid "Switch theme"
+msgstr "Temayı değiştir"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "bir meta arama motoru. İzleme yok, profil yok, reklam yok."
+
+msgid "Footer"
+msgstr "Alt bilgi"
+
+msgid "Search syntax"
+msgstr "Arama söz dizimi"
+
+msgid "Previous image"
+msgstr "Önceki görsel"
+
+msgid "Next image"
+msgstr "Sonraki görsel"
+
+msgid "Visit page"
+msgstr "Sayfaya git"
+
+msgid "Open image"
+msgstr "Görseli aç"
+
+msgid "Remove {host}"
+msgstr "Kaldır: {host}"
+
+msgid "Loading more results…"
+msgstr "Daha fazla sonuç yükleniyor…"
+
+msgid "Page {n}"
+msgstr "Sayfa {n}"
+
+msgid "Page {n} loaded"
+msgstr "Sayfa {n} yüklendi"
+
+msgid "Retry"
+msgstr "Yeniden dene"
+
+msgid "loading…"
+msgstr "yükleniyor…"
+
+msgid "no preview"
+msgstr "önizleme yok"
+
+msgid "The original could not be loaded"
+msgstr "Asıl görsel yüklenemedi"
+
+msgid "Error {status}"
+msgstr "Hata {status}"
+
+msgid "Search the web."
+msgstr "Web'de arayın."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} bir motor seçer"
+
+msgid "{bang} a category"
+msgstr "{bang} bir kategori"
+
+msgid "{lang} a language"
+msgstr "{lang} bir dil"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} bir süre sınırı"
+
+msgid "Your feed"
+msgstr "Akışınız"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "RSS veya Atom akışı ekleyin…"
+
+msgid "RSS or Atom feed URL"
+msgstr "RSS veya Atom akışı URL'si"
+
+msgid "Add"
+msgstr "Ekle"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Henüz akış yok. Bir RSS veya Atom akışının adresini yapıştırın."
+
+msgid "Recent searches"
+msgstr "Son aramalar"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Motor kısayolları ({n})"
+
+msgid "Pages"
+msgstr "Sayfalar"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Şu anda çevrim içi olan açık SearXNG sunucuları (liste {link} kaynağından gelir). Birini açıp orada arayın ya da burada {bang} kullanın, miyami sizin yerinize onlara sorsun."
+
+msgid "Instance"
+msgstr "Sunucu"
+
+msgid "{seconds} s"
+msgstr "{seconds} sn"
+
+msgid "{n} %"
+msgstr "%{n}"
+
+msgid "Search there"
+msgstr "Orada ara"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "searx.space kataloğuna şu anda ulaşılamıyor. Bir dakika sonra yeniden deneyin."
+
+msgid "Categories"
+msgstr "Kategoriler"
+
+msgid "Show details"
+msgstr "Ayrıntıları göster"
+
+msgid "More facts"
+msgstr "Daha fazla bilgi"
+
+msgid "Official website"
+msgstr "Resmî web sitesi"
+
+msgid "Found by"
+msgstr "Bulan:"
+
+msgid "Image results"
+msgstr "Görsel sonuçları"
+
+msgid "Format"
+msgstr "Biçim"
+
+msgid "View image: {title}"
+msgstr "Görseli görüntüle: {title}"
+
+msgid "No images for “{query}”"
+msgstr "“{query}” için görsel yok"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Görsel motorları bir şey bulamadı. Başka sözcükler deneyin ya da şurada arayın:"
+
+msgid "Video results"
+msgstr "Video sonuçları"
+
+msgid "Play {title}"
+msgstr "Oynat: {title}"
+
+msgid "No videos for “{query}”"
+msgstr "“{query}” için video yok"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Video motorları bir şey bulamadı. Başka sözcükler deneyin ya da şurada arayın:"
+
+msgid "Search query"
+msgstr "Arama sorgusu"
+
+msgid "Sections"
+msgstr "Bölümler"
+
+msgid "Plugins"
+msgstr "Eklentiler"
+
+msgid "Preferences saved."
+msgstr "Tercihler kaydedildi."
+
+msgid "The tab a search starts in"
+msgstr "Aramanın başladığı sekme"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Varsa makalenin açık erişimli sürümünü açar"
+
+msgid "Limit the results by their age"
+msgstr "Sonuçları yaşına göre sınırlar"
+
+msgid "Behaviour"
+msgstr "Davranış"
+
+msgid "Leaks"
+msgstr "Veri sızıntıları"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Bir motor bir kategoride kapalı, başka bir kategoride açık olabilir."
+
+msgid "Bangs"
+msgstr "Bang'ler"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} tek bir arama için motor seçer."
+
+msgid "pages"
+msgstr "sayfalar"
+
+msgid "{n} off"
+msgstr "{n} kapalı"
+
+msgid "Supports"
+msgstr "Destekler"
+
+msgid "{engine} in {category}"
+msgstr "{category} kategorisinde {engine}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Her zaman açık: sorgunun ilk sözcüğü onları çağırır."
+
+msgid "The same value, to paste below on another device"
+msgstr "Aynı değer; başka bir cihazda aşağıya yapıştırmak için"
+
+msgid "Paste a copied hash, then save"
+msgstr "Kopyalanmış bir karmayı yapıştırın, sonra kaydedin"
+
+msgid "Data"
+msgstr "Veri"
+
+msgid "Show all {n} rows"
+msgstr "{n} satırın tümünü göster"
+
+msgid "Coordinates"
+msgstr "Koordinatlar"
+
+msgid "Package"
+msgstr "Paket"
+
+msgid "Results for “{query}”"
+msgstr "“{query}” için sonuçlar"
+
+msgid "Filters"
+msgstr "Filtreler"
+
+msgid "No engine answered"
+msgstr "Hiçbir motor yanıt vermedi"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Aşağıdaki motorlar zamanında yanıt vermedi ya da hata döndürdü."
+
+msgid "Try again"
+msgstr "Yeniden dene"
+
+msgid "Engine errors"
+msgstr "Motor hataları"
+
+msgid "No results for “{query}”"
+msgstr "“{query}” için sonuç yok"
+
+msgid "Check the spelling."
+msgstr "Yazımı denetleyin."
+
+msgid "Search all engines for “{query}”"
+msgstr "“{query}” için tüm motorlarda ara"
+
+msgid "Search in"
+msgstr "Şurada ara:"
+
+msgid "Engines: {n} answered"
+msgstr "Motorlar: {n} yanıt verdi"
+
+msgid "in {seconds} s"
+msgstr "{seconds} sn içinde"
+
+msgid "{n} failed"
+msgstr "{n} başarısız"
+
+msgid "Status"
+msgstr "Durum"
+
+msgid "ok"
+msgstr "tamam"
+
+msgid "Page"
+msgstr "Sayfa"
+
+msgid "Pagination"
+msgstr "Sayfalama"
+
+msgid "About this search"
+msgstr "Bu arama hakkında"
+
+msgid "Since the last restart of this instance."
+msgstr "Bu sunucunun son yeniden başlatılmasından beri."
+
+msgid "Searches"
+msgstr "Aramalar"
+
+msgid "Success"
+msgstr "Başarılı"
+
+msgid "Errors"
+msgstr "Hatalar"
+
+msgid "Empty"
+msgstr "Boş"
+
+msgid "Total time"
+msgstr "Toplam süre"
+
+msgid "Last call"
+msgstr "Son çağrı"
+
+msgid "Last error"
+msgstr "Son hata"
+
+msgid "{n} in a row"
+msgstr "art arda {n}"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Son aramalarda başarısız olan, askıya alınan veya art arda birkaç kez bir şey bulamayan motorlar."
+
+msgid "Empty in a row"
+msgstr "Art arda boş"
+
+msgid "No errors recorded since the last restart."
+msgstr "Son yeniden başlatmadan beri hata kaydedilmedi."
+
+msgid "{n} meanings"
+msgstr "{n} anlam"
+
+msgid "Details"
+msgstr "Ayrıntılar"
+
+msgid "Forecast"
+msgstr "Tahmin"
+
+msgid "Time"
+msgstr "Saat"
+
+msgid "Random value generator"
+msgstr "Rastgele değer üreteci"
+
+msgid "Statistics functions"
+msgstr "İstatistik işlevleri"
+
+msgid "books"
+msgstr "kitaplar"
+
+msgid "shopping"
+msgstr "alışveriş"
+
+msgid "Stars"
+msgstr "Yıldız"
+
+msgid "Downloads"
+msgstr "İndirme"
+
+msgid "Duration"
+msgstr "Süre"
+
+msgid "Score"
+msgstr "Puan"
+
+msgid "This instance does not answer this request."
+msgstr "Bu sunucu bu isteği yanıtlamıyor."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Adres yanlış yazılmış veya sayfa taşınmış olabilir. Bunun yerine bulmak istediğiniz şeyi arayın."
+
+msgid "Something went wrong"
+msgstr "Bir şeyler ters gitti"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Sunucu bu sayfayı oluşturamadı. Biraz sonra yeniden deneyin."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Bu adres, sunucunun yanıtladığından daha çok arama gönderdi. {time} sonra yeniden deneyin."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Arama motorlarının bu sunucuyu engellememesi için otomatik istekler sınırlandırılır."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS akışı: “{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Aramayı izlemek için bu adresi bir akış okuyucuya ekleyin."
+
+msgid "Feed address"
+msgstr "Akış adresi"
+
+msgid "Open in {instance}"
+msgstr "{instance} içinde aç"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} motor"
+msgstr[1] "{n} motor"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} sunucu çevrim içi."
+msgstr[1] "{n} sunucu çevrim içi."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} dosya"
+msgstr[1] "{n} dosya"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Yaklaşık {n} sonuç"
+msgstr[1] "Yaklaşık {n} sonuç"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} motor başarısız"
+msgstr[1] "{n} motor başarısız"

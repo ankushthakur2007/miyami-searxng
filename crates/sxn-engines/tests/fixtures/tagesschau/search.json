@@ -1,0 +1,75 @@
+{
+ "searchResults": [
+  {
+   "sophoraId": "wdr-trendiges-wintergemuese-gruenkohl-macht-karriere-100",
+   "title": "Trendiges Wintergemüse: Grünkohl macht Karriere",
+   "date": "2026-12-05T06:02:00.000+01:00",
+   "teaserImage": {
+    "imageVariants": {
+     "16x9-256": "https://images.tagesschau.de/image/0cdd2114-3fa4-4449-9a2b-80ff6f848256/AAABokXP2Jo/AAABnSSvh0M/16x9-256.jpg"
+    }
+   },
+   "firstSentence": "Mit Mettwurst und Kassler kennt ihn jeder.",
+   "detailsweb": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-trendiges-wintergemuese-gruenkohl-macht-karriere-100.html",
+   "shareURL": "https://www1.wdr.de/nrw/sauerland-siegerland/kreis-soest/gruenkohl-kale-trend-soest-110.html",
+   "type": "story"
+  },
+  {
+   "sophoraId": "wdr-weihnachtsbaeume-am-niederrhein-gross-gruen--und-knapp-100",
+   "title": "Weihnachtsbäume am Niederrhein: Groß, grün – und knapp",
+   "date": "2026-12-04T19:40:00.000+01:00",
+   "teaserImage": {
+    "imageVariants": {
+     "16x9-256": "https://images.tagesschau.de/image/2fe16271-825f-47cb-861b-991b7c7bf22b/AAABokJvYVg/AAABnSSvh0M/16x9-256.jpg"
+    }
+   },
+   "firstSentence": "Steigende Energiepreise und der heiße Sommer treiben die Baumpreise hoch.",
+   "detailsweb": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-weihnachtsbaeume-am-niederrhein-gross-gruen--und-knapp-100.html",
+   "shareURL": "https://www1.wdr.de/nrw/niederrhein/kreis-wesel/neukirchen-vluyn-weihnachtsbaeume-selbst-schlagen-preise-100.html",
+   "type": "story"
+  },
+  {
+   "sophoraId": "wdr-komplizierter-transport-in-plettenberg-der-kampf-mit-dem-windradfluegel-100",
+   "title": "Komplizierter Transport in Plettenberg: Der Kampf mit dem Windradflügel",
+   "date": "2026-12-04T19:30:00.000+01:00",
+   "teaserImage": {
+    "imageVariants": {
+     "16x9-256": "https://images.tagesschau.de/image/1c2d767a-b68b-40a0-8b8f-4a48e0714f23/AAABokJ2ypM/AAABnSSvh0M/16x9-256.jpg"
+    }
+   },
+   "firstSentence": "Er ist 50 Meter lang und muss steil hoch auf den Berg zum Ziel.",
+   "detailsweb": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-komplizierter-transport-in-plettenberg-der-kampf-mit-dem-windradfluegel-100.html",
+   "shareURL": "https://www1.wdr.de/nrw/sauerland-siegerland/maerkischer-kreis/windpark-windrad-fluegel-transport-unfall-100.html",
+   "type": "story"
+  },
+  {
+   "sophoraId": "wdr-simon-jakobs-erklaert-warum-grosse-tannen-am-niederrhein-aktuell-mangelware-sind-100",
+   "title": "Simon Jakobs erklärt, warum große Tannen am Niederrhein aktuell Mangelware sind",
+   "date": "2026-12-04T19:22:29.000+01:00",
+   "teaserImage": {
+    "imageVariants": {
+     "16x9-256": "https://images.tagesschau.de/image/2fe16271-825f-47cb-861b-991b7c7bf22b/AAABokJvYVg/AAABnSSvh0M/16x9-256.jpg"
+    }
+   },
+   "streams": {
+    "adaptivestreaming": "https://wdradaptiv-vh.akamaihd.net/i/media/p/public/weltweit/2026/12/04/57badc48-49cd-4c3e-87d3-7ef427ef3380/57badc48-49cd-4c3e-87d3-7ef427ef3380_AVC-,270,360,540,720,1080,.mp4.csmil/master.m3u8"
+   },
+   "type": "video"
+  },
+  {
+   "sophoraId": "wdr-dokumentationszentrum-zeigt-wandel-am-tagebau-garzweiler-100",
+   "title": "Dokumentationszentrum zeigt Wandel am Tagebau Garzweiler",
+   "date": "2026-12-04T18:37:12.000+01:00",
+   "teaserImage": {
+    "imageVariants": {
+     "16x9-256": "https://images.tagesschau.de/image/296d7fc8-c49b-4400-bf83-4c4aef265835/AAABokKmic4/AAABnSSvh0M/16x9-256.jpg"
+    }
+   },
+   "streams": {
+    "adaptivestreaming": "https://wdradaptiv-vh.akamaihd.net/i/media/p/public/weltweit/2026/12/04/f5e2788c-dfe5-4023-a943-b6447a541846/f5e2788c-dfe5-4023-a943-b6447a541846_AVC-,270,360,540,720,1080,.mp4.csmil/master.m3u8"
+   },
+   "type": "video"
+  }
+ ],
+ "totalItemCount": 216
+}

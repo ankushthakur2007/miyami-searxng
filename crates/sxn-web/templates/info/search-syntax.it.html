@@ -1,0 +1,91 @@
+{% extends "info/search-syntax.html" %}
+{# the text of upstream's infopage/it/search-syntax.md where it has one;
+   the sections it lacks are machine translated, corrections are welcome #}
+{% block info %}
+<div class="page-head">
+  <h1>{{ t(s="Search syntax") }}</h1>
+  <p lang="it" dir="ltr">Una sintassi di ricerca consente di modificare le categorie, i motori, le lingue e altro ancora. Vedere le <a href="/preferences">preferenze</a> per l'elenco dei motori, dei loro bang e delle lingue.</p>
+</div>
+
+<div lang="it" dir="ltr">
+<section class="doc">
+  <h2><code>!</code> Selezionare motore e categoria</h2>
+  <p>Per impostare le categorie e i motori, utilizzare il prefisso <code>!</code>:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%21wp+parigi"><code>!wp parigi</code></a> — ricerca in Wikipedia (la scorciatoia)</li>
+    <li><a href="/search?q=%21wikipedia+parigi"><code>!wikipedia parigi</code></a> — ricerca in Wikipedia (il nome)</li>
+    <li><a href="/search?q=%21map+parigi"><code>!map parigi</code></a> — ricerca nella categoria mappa</li>
+    <li><a href="/search?q=%21images+Wau+Holland"><code>!images Wau Holland</code></a> — ricerca per immagini</li>
+  </ul>
+  <p>Si possono combinare: con <code>!map !ddg !wp parigi</code> si cerca nella categoria mappa, in DuckDuckGo e in Wikipedia.</p>
+</section>
+
+<section class="doc">
+  <h2><code>:</code> Selezionare la lingua</h2>
+  <p>Per selezionare il filtro lingua, utilizzare il prefisso <code>:</code>:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%3Ait+%21wp+Wau+Holland"><code>:it !wp Wau Holland</code></a> — cercare nella Wikipedia italiana</li>
+  </ul>
+</section>
+
+<section class="doc">
+  <h2><code>&lt;</code> Tempo limite</h2>
+  <p>L'attesa massima per i motori: <code>&lt;3</code> sono tre secondi, <code>&lt;850</code> 850 millisecondi.</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%3C2+rust+tutorial"><code>&lt;2 rust tutorial</code></a></li>
+  </ul>
+</section>
+
+<section class="doc">
+  <h2><code>!!&lt;bang&gt;</code> Bang esterni</h2>
+  <p>I bang di <a href="https://duckduckgo.com/bang" rel="noreferrer">DuckDuckGo</a> portano direttamente alla pagina di ricerca di un altro sito:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%21%21wit+Wau+Holland"><code>!!wit Wau Holland</code></a> — la Wikipedia italiana</li>
+  </ul>
+  <p class="doc__note">La ricerca viene eseguita direttamente nel motore di ricerca esterno: questa istanza non può proteggere lì la privacy dell'utente.</p>
+</section>
+
+<section class="doc">
+  <h2><code>!!</code> Primo risultato</h2>
+  <p>Con <code>!!</code> nella ricerca, separato da spazi, si viene automaticamente reindirizzati al primo risultato, come con «Mi sento fortunato»:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%21%21+Wau+Holland"><code>!! Wau Holland</code></a></li>
+  </ul>
+  <p class="doc__note">Il risultato a cui si viene reindirizzati non può essere verificato come affidabile: utilizzare questa funzione a proprio rischio e pericolo.</p>
+</section>
+
+<section class="doc">
+  <h2>Operatori</h2>
+  <p>Tutti i motori li ricevono: quelli che li conoscono li usano per cercare, e i risultati di tutti i motori vengono filtrati di conseguenza.</p>
+  <div class="table-scroll" role="region" aria-label="Operatori" tabindex="0">
+  <table class="table">
+    <tbody>
+      <tr><td><code>site:example.com</code></td><td>Solo risultati di quel sito</td></tr>
+      <tr><td><code>filetype:pdf</code></td><td>Solo file di quel tipo</td></tr>
+      <tr><td><code>intitle:rust</code></td><td>Il titolo contiene la parola</td></tr>
+      <tr><td><code>inurl:docs</code></td><td>L'URL contiene la parola</td></tr>
+      <tr><td><code>before:2024-01-01</code></td><td>Pubblicato prima della data</td></tr>
+      <tr><td><code>after:2024-01-01</code></td><td>Pubblicato dopo la data</td></tr>
+      <tr><td><code>-word</code></td><td>Il risultato non contiene la parola</td></tr>
+      <tr><td><code>"exact phrase"</code></td><td>Il risultato contiene la frase esatta</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul class="doc__examples">
+    <li><a href="/search?q=rust+site%3Adoc.rust-lang.org+-nightly"><code>rust site:doc.rust-lang.org -nightly</code></a></li>
+  </ul>
+</section>
+
+<section class="doc">
+  <h2>Query speciali</h2>
+  <p>Ad alcune query risponde l'istanza stessa:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=random+uuid"><code>random uuid</code></a> — generare un UUID casuale</li>
+    <li><a href="/search?q=avg+123+548+2.04+24.2"><code>avg 123 548 2.04 24.2</code></a> — trovare la media</li>
+    <li><a href="/search?q=md5+lorem+ipsum"><code>md5 lorem ipsum</code></a> — convertire una stringa in un hash digest</li>
+    <li><a href="/search?q=10+km+in+miles"><code>10 km in miles</code></a> — convertire unità</li>
+  </ul>
+  <p>I relativi plugin si attivano e disattivano nelle <a href="/preferences#plugins">preferenze</a>.</p>
+</section>
+</div>
+{% endblock info %}

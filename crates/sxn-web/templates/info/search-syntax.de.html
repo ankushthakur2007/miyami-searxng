@@ -1,0 +1,91 @@
+{% extends "info/search-syntax.html" %}
+{# the text of upstream's infopage/de/search-syntax.md where it has one;
+   the sections it lacks are machine translated, corrections are welcome #}
+{% block info %}
+<div class="page-head">
+  <h1>{{ t(s="Search syntax") }}</h1>
+  <p lang="de" dir="ltr">Mit der Syntax der Suchanfrage können Kategorien, Suchmaschinen, Sprachen und mehr geändert werden. In den <a href="/preferences">Einstellungen</a> sind die verfügbaren Suchmaschinen, ihre Bangs und die Sprachen zu finden.</p>
+</div>
+
+<div lang="de" dir="ltr">
+<section class="doc">
+  <h2><code>!</code> Suchmaschine und Kategorie auswählen</h2>
+  <p>Zum Festlegen von Kategorien und Suchmaschinen dient das Präfix <code>!</code>:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%21wp+paris"><code>!wp paris</code></a> — in der Wikipedia suchen (die Abkürzung)</li>
+    <li><a href="/search?q=%21wikipedia+paris"><code>!wikipedia paris</code></a> — in der Wikipedia suchen (der Name)</li>
+    <li><a href="/search?q=%21map+paris"><code>!map paris</code></a> — in der Kategorie Karte suchen</li>
+    <li><a href="/search?q=%21images+Wau+Holland"><code>!images Wau Holland</code></a> — in der Kategorie Bilder suchen</li>
+  </ul>
+  <p>Abkürzungen der Suchmaschinen und Kategorien können auch kombiniert werden: <code>!map !ddg !wp paris</code> sucht in der Kategorie Karte und mit den Suchmaschinen DuckDuckGo und Wikipedia.</p>
+</section>
+
+<section class="doc">
+  <h2><code>:</code> Sprache auswählen</h2>
+  <p>Um einen Sprachfilter auszuwählen, verwenden Sie das Präfix <code>:</code>:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%3Ade+%21wp+Wau+Holland"><code>:de !wp Wau Holland</code></a> — die deutsche Wikipedia durchsuchen</li>
+  </ul>
+</section>
+
+<section class="doc">
+  <h2><code>&lt;</code> Zeitlimit</h2>
+  <p>So lange wird höchstens auf die Suchmaschinen gewartet: <code>&lt;3</code> sind drei Sekunden, <code>&lt;850</code> 850 Millisekunden.</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%3C2+rust+tutorial"><code>&lt;2 rust tutorial</code></a></li>
+  </ul>
+</section>
+
+<section class="doc">
+  <h2><code>!!&lt;bang&gt;</code> Externe Bangs</h2>
+  <p>Mit den Bangs von <a href="https://duckduckgo.com/bang" rel="noreferrer">DuckDuckGo</a> springen Sie direkt zur Suchseite einer anderen Website:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%21%21wde+Wau+Holland"><code>!!wde Wau Holland</code></a> — die deutsche Wikipedia</li>
+  </ul>
+  <p class="doc__note">Die Suche wird dann direkt in der externen Suchmaschine durchgeführt: Diese Instanz kann Ihre Privatsphäre dort nicht schützen.</p>
+</section>
+
+<section class="doc">
+  <h2><code>!!</code> Erstes Ergebnis</h2>
+  <p>Steht <code>!!</code> durch Leerzeichen getrennt in der Suchanfrage, werden Sie automatisch zum ersten Ergebnis weitergeleitet, vergleichbar mit der „Auf gut Glück“-Funktion:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%21%21+Wau+Holland"><code>!! Wau Holland</code></a></li>
+  </ul>
+  <p class="doc__note">Das Ergebnis, zu dem weitergeleitet wird, kann nicht auf seine Vertrauenswürdigkeit überprüft werden; Verwendung auf eigene Gefahr.</p>
+</section>
+
+<section class="doc">
+  <h2>Operatoren</h2>
+  <p>Alle Suchmaschinen erhalten sie: Suchmaschinen, die sie kennen, suchen damit, und die Ergebnisse aller Suchmaschinen werden nach ihnen gefiltert.</p>
+  <div class="table-scroll" role="region" aria-label="Operatoren" tabindex="0">
+  <table class="table">
+    <tbody>
+      <tr><td><code>site:example.com</code></td><td>Nur Ergebnisse dieser Website</td></tr>
+      <tr><td><code>filetype:pdf</code></td><td>Nur Dateien dieses Typs</td></tr>
+      <tr><td><code>intitle:rust</code></td><td>Der Titel enthält das Wort</td></tr>
+      <tr><td><code>inurl:docs</code></td><td>Die URL enthält das Wort</td></tr>
+      <tr><td><code>before:2024-01-01</code></td><td>Vor dem Datum veröffentlicht</td></tr>
+      <tr><td><code>after:2024-01-01</code></td><td>Nach dem Datum veröffentlicht</td></tr>
+      <tr><td><code>-word</code></td><td>Das Ergebnis enthält das Wort nicht</td></tr>
+      <tr><td><code>"exact phrase"</code></td><td>Das Ergebnis enthält die genaue Wortfolge</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul class="doc__examples">
+    <li><a href="/search?q=rust+site%3Adoc.rust-lang.org+-nightly"><code>rust site:doc.rust-lang.org -nightly</code></a></li>
+  </ul>
+</section>
+
+<section class="doc">
+  <h2>Besondere Abfragen</h2>
+  <p>Einige Anfragen beantwortet die Instanz selbst:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=random+uuid"><code>random uuid</code></a> — Zufallsgenerator für eine UUID</li>
+    <li><a href="/search?q=avg+123+548+2.04+24.2"><code>avg 123 548 2.04 24.2</code></a> — Bestimmung des Mittelwerts</li>
+    <li><a href="/search?q=md5+lorem+ipsum"><code>md5 lorem ipsum</code></a> — Zeichenketten in einen Hash umwandeln</li>
+    <li><a href="/search?q=10+km+in+miles"><code>10 km in miles</code></a> — Einheiten umrechnen</li>
+  </ul>
+  <p>Die Plugins dafür lassen sich in den <a href="/preferences#plugins">Einstellungen</a> ein- und ausschalten.</p>
+</section>
+</div>
+{% endblock info %}

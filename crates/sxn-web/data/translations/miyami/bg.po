@@ -1,0 +1,426 @@
+# miyami's own interface texts in bg (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: bg\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Skip to content"
+msgstr "Към съдържанието"
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "Main"
+msgstr "Основна навигация"
+
+msgid "Switch theme"
+msgstr "Смяна на темата"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "метатърсачка. Без проследяване, без профил, без реклами."
+
+msgid "Footer"
+msgstr "Долен колонтитул"
+
+msgid "Search syntax"
+msgstr "Синтаксис на търсене"
+
+msgid "Previous image"
+msgstr "Предишно изображение"
+
+msgid "Next image"
+msgstr "Следващо изображение"
+
+msgid "Visit page"
+msgstr "Към страницата"
+
+msgid "Open image"
+msgstr "Отваряне на изображението"
+
+msgid "Remove {host}"
+msgstr "Премахване на {host}"
+
+msgid "Loading more results…"
+msgstr "Зареждат се още резултати…"
+
+msgid "Page {n}"
+msgstr "Страница {n}"
+
+msgid "Page {n} loaded"
+msgstr "Страница {n} е заредена"
+
+msgid "Retry"
+msgstr "Нов опит"
+
+msgid "loading…"
+msgstr "зарежда се…"
+
+msgid "no preview"
+msgstr "няма преглед"
+
+msgid "The original could not be loaded"
+msgstr "Оригиналът не можа да бъде зареден"
+
+msgid "Error {status}"
+msgstr "Грешка {status}"
+
+msgid "Search the web."
+msgstr "Търсете в мрежата."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} избира търсачка"
+
+msgid "{bang} a category"
+msgstr "{bang} категория"
+
+msgid "{lang} a language"
+msgstr "{lang} език"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} време за изчакване"
+
+msgid "Your feed"
+msgstr "Вашият канал"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Добавете RSS или Atom канал…"
+
+msgid "RSS or Atom feed URL"
+msgstr "URL на RSS или Atom канал"
+
+msgid "Add"
+msgstr "Добавяне"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Все още няма канали. Поставете адреса на RSS или Atom канал."
+
+msgid "Recent searches"
+msgstr "Скорошни търсения"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Съкращения на търсачките ({n})"
+
+msgid "Pages"
+msgstr "Страници"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Публичните сървъри на SearXNG, които са на линия в момента (списъкът е от {link}). Отворете някой, за да търсите там, или използвайте {bang} тук и miyami ще ги попита вместо вас."
+
+msgid "Instance"
+msgstr "Сървър"
+
+msgid "{seconds} s"
+msgstr "{seconds} с"
+
+msgid "{n} %"
+msgstr "{n} %"
+
+msgid "Search there"
+msgstr "Търсене там"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "Каталогът на searx.space не е достъпен в момента. Опитайте отново след минута."
+
+msgid "Categories"
+msgstr "Категории"
+
+msgid "Show details"
+msgstr "Показване на подробности"
+
+msgid "More facts"
+msgstr "Още факти"
+
+msgid "Official website"
+msgstr "Официален сайт"
+
+msgid "Found by"
+msgstr "Намерено от"
+
+msgid "Image results"
+msgstr "Резултати с изображения"
+
+msgid "Format"
+msgstr "Формат"
+
+msgid "View image: {title}"
+msgstr "Преглед на изображение: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Няма изображения за „{query}“"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Търсачките за изображения не намериха нищо. Опитайте с други думи или търсете в"
+
+msgid "Video results"
+msgstr "Резултати с видео"
+
+msgid "Play {title}"
+msgstr "Пускане на {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Няма видео за „{query}“"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Търсачките за видео не намериха нищо. Опитайте с други думи или търсете в"
+
+msgid "Search query"
+msgstr "Заявка за търсене"
+
+msgid "Sections"
+msgstr "Раздели"
+
+msgid "Plugins"
+msgstr "Добавки"
+
+msgid "Preferences saved."
+msgstr "Предпочитанията са запазени."
+
+msgid "The tab a search starts in"
+msgstr "Разделът, в който започва търсенето"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Отваря свободно достъпната версия на статията, когато има такава"
+
+msgid "Limit the results by their age"
+msgstr "Ограничава резултатите по давност"
+
+msgid "Behaviour"
+msgstr "Поведение"
+
+msgid "Leaks"
+msgstr "Изтичане на данни"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Търсачка може да е изключена в една категория и включена в друга."
+
+msgid "Bangs"
+msgstr "Бангове"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} избират търсачки за едно търсене."
+
+msgid "pages"
+msgstr "страници"
+
+msgid "{n} off"
+msgstr "изключени: {n}"
+
+msgid "Supports"
+msgstr "Поддържа"
+
+msgid "{engine} in {category}"
+msgstr "{engine} в {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Винаги включени: извиква ги първата дума на заявката."
+
+msgid "The same value, to paste below on another device"
+msgstr "Същата стойност, за поставяне по-долу на друго устройство"
+
+msgid "Paste a copied hash, then save"
+msgstr "Поставете копиран хеш и запазете"
+
+msgid "Data"
+msgstr "Данни"
+
+msgid "Show all {n} rows"
+msgstr "Показване на всички редове ({n})"
+
+msgid "Coordinates"
+msgstr "Координати"
+
+msgid "Package"
+msgstr "Пакет"
+
+msgid "Results for “{query}”"
+msgstr "Резултати за „{query}“"
+
+msgid "Filters"
+msgstr "Филтри"
+
+msgid "No engine answered"
+msgstr "Никоя търсачка не отговори"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Търсачките по-долу не отговориха навреме или върнаха грешка."
+
+msgid "Try again"
+msgstr "Нов опит"
+
+msgid "Engine errors"
+msgstr "Грешки на търсачките"
+
+msgid "No results for “{query}”"
+msgstr "Няма резултати за „{query}“"
+
+msgid "Check the spelling."
+msgstr "Проверете правописа."
+
+msgid "Search all engines for “{query}”"
+msgstr "Търсене на „{query}“ във всички търсачки"
+
+msgid "Search in"
+msgstr "Търсене в"
+
+msgid "Engines: {n} answered"
+msgstr "Търсачки: отговориха {n}"
+
+msgid "in {seconds} s"
+msgstr "за {seconds} с"
+
+msgid "{n} failed"
+msgstr "неуспешни: {n}"
+
+msgid "Status"
+msgstr "Състояние"
+
+msgid "ok"
+msgstr "добре"
+
+msgid "Page"
+msgstr "Страница"
+
+msgid "Pagination"
+msgstr "Навигация по страници"
+
+msgid "About this search"
+msgstr "За това търсене"
+
+msgid "Since the last restart of this instance."
+msgstr "От последното рестартиране на този сървър."
+
+msgid "Searches"
+msgstr "Търсения"
+
+msgid "Success"
+msgstr "Успешни"
+
+msgid "Errors"
+msgstr "Грешки"
+
+msgid "Empty"
+msgstr "Празни"
+
+msgid "Total time"
+msgstr "Общо време"
+
+msgid "Last call"
+msgstr "Последно извикване"
+
+msgid "Last error"
+msgstr "Последна грешка"
+
+msgid "{n} in a row"
+msgstr "{n} поредни"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Търсачки, които при последните търсения са дали грешка, спрени са или няколко поредни пъти не са намерили нищо."
+
+msgid "Empty in a row"
+msgstr "Празни поредни"
+
+msgid "No errors recorded since the last restart."
+msgstr "Няма записани грешки от последното рестартиране."
+
+msgid "{n} meanings"
+msgstr "{n} значения"
+
+msgid "Details"
+msgstr "Подробности"
+
+msgid "Forecast"
+msgstr "Прогноза"
+
+msgid "Time"
+msgstr "Час"
+
+msgid "Random value generator"
+msgstr "Генератор на случайни стойности"
+
+msgid "Statistics functions"
+msgstr "Статистически функции"
+
+msgid "books"
+msgstr "книги"
+
+msgid "shopping"
+msgstr "пазаруване"
+
+msgid "Stars"
+msgstr "Звезди"
+
+msgid "Downloads"
+msgstr "Изтегляния"
+
+msgid "Duration"
+msgstr "Продължителност"
+
+msgid "Score"
+msgstr "Оценка"
+
+msgid "This instance does not answer this request."
+msgstr "Този сървър не отговаря на тази заявка."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Адресът може да е сгрешен или страницата да е преместена. Вместо това потърсете онова, което искахте да намерите."
+
+msgid "Something went wrong"
+msgstr "Нещо се обърка"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Сървърът не можа да създаде тази страница. Опитайте отново след малко."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "От този адрес са изпратени повече търсения, отколкото сървърът обслужва. Опитайте отново след {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Автоматичните заявки са ограничени, за да не блокират търсачките този сървър."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS канал: „{query}“"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Добавете този адрес в четец на канали, за да следите търсенето."
+
+msgid "Feed address"
+msgstr "Адрес на канала"
+
+msgid "Open in {instance}"
+msgstr "Отваряне в {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} търсачка"
+msgstr[1] "{n} търсачки"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} сървър е на линия."
+msgstr[1] "{n} сървъра са на линия."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} файл"
+msgstr[1] "{n} файла"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Около {n} резултат"
+msgstr[1] "Около {n} резултата"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} търсачка се провали"
+msgstr[1] "{n} търсачки се провалиха"
+
+msgid "close"
+msgstr "затваряне"
+
+msgid "DOI Resolver"
+msgstr "DOI резолвер"
+
+msgid "Results"
+msgstr "Резултати"

@@ -1,0 +1,51 @@
+{% if results %}
+<h2 class="sr-only">{{ t(s="Video results") }}</h2>
+<div class="videos" data-videos>
+  {% for result in results %}
+  {% set_global duration = "" %}{% set_global channel = "" %}
+  {% if result.metadata %}{% for entry in result.metadata %}
+    {% if entry[0] == "duration" or entry[0] == "length" %}{% set_global duration = entry[1] %}
+    {% elif (entry[0] == "source" or entry[0] == "channel") and not channel %}{% set_global channel = entry[1] %}{% endif %}
+  {% endfor %}{% endif %}
+  <article class="video">
+    {% if result.thumbnail and result.iframe_src %}
+    <button class="video__preview" type="button"
+            data-embed="{{ result.iframe_src }}"
+            data-title="{{ result.title }}"
+            aria-label="{{ t(s='Play {title}', title=result.title) }}{% if duration %} ({{ duration }}){% endif %}">
+      <img src="{{ result.thumbnail | image_proxify(on=preferences.image_proxy) }}" alt="" loading="lazy" referrerpolicy="no-referrer">
+      <span class="video__play" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+      </span>
+      {% if duration %}<span class="video__duration" aria-hidden="true">{{ duration }}</span>{% endif %}
+    </button>
+    {% else %}
+    <a class="video__preview video__preview--plain" href="{{ result.url }}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true">
+      {% if result.thumbnail %}<img src="{{ result.thumbnail | image_proxify(on=preferences.image_proxy) }}" alt="" loading="lazy" referrerpolicy="no-referrer">{% endif %}
+      <span class="video__play">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+      </span>
+      {% if duration %}<span class="video__duration">{{ duration }}</span>{% endif %}
+    </a>
+    {% endif %}
+    <div class="video__text">
+      <h3 class="video__title" dir="auto">
+        <a href="{{ result.url }}" target="_blank" rel="noopener noreferrer">{{ result.title }}</a>
+      </h3>
+      <p class="video__meta" dir="auto">
+        {%- if channel %}<span>{{ channel }}</span>{% endif -%}
+        <span>{{ result.url | host }}</span>
+        {%- if result.publishedDate %}<span><time datetime="{{ result.publishedDate }}">{{ result.publishedDate | humandate }}</time></span>{% endif -%}
+      </p>
+      {{ macros::engines(list=result.engines) }}
+    </div>
+  </article>
+  {% endfor %}
+</div>
+{% else %}
+<section class="empty">
+  <h2 class="empty__title">{{ t(s="No videos for “{query}”", query=query) }}</h2>
+  <p>{{ t(s="The video engines found nothing. Try other words, or search in") }} <a href="/search?q={{ query | urlencode }}&amp;categories=general">{{ "general" | category_label }}</a>.</p>
+
+</section>
+{% endif %}

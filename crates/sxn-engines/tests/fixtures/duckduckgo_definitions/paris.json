@@ -1,0 +1,53 @@
+{
+ "Abstract": "",
+ "AbstractSource": "Wikipedia",
+ "AbstractText": "",
+ "AbstractURL": "https://en.wikipedia.org/wiki/Paris_(disambiguation)",
+ "Answer": "",
+ "AnswerType": "",
+ "Definition": "",
+ "DefinitionSource": "",
+ "DefinitionURL": "",
+ "Entity": "",
+ "Heading": "Paris",
+ "Image": "",
+ "ImageHeight": 0,
+ "ImageIsLogo": 0,
+ "ImageWidth": 0,
+ "Infobox": "",
+ "Redirect": "",
+ "RelatedTopics": [
+  {
+   "FirstURL": "https://duckduckgo.com/Paris",
+   "Icon": {
+    "Height": "",
+    "URL": "/i/a3531c60.png",
+    "Width": ""
+   },
+   "Result": "<a href=\"https://duckduckgo.com/Paris\">Paris</a> The capital and largest city of France, with an estimated city population of 2.04 million in...",
+   "Text": "Paris The capital and largest city of France, with an estimated city population of 2.04 million in..."
+  },
+  {
+   "FirstURL": "https://duckduckgo.com/Paris%2C_Texas_(film)",
+   "Icon": {
+    "Height": "",
+    "URL": "/i/16c9e289.jpg",
+    "Width": ""
+   },
+   "Result": "<a href=\"https://duckduckgo.com/Paris%2C_Texas_(film)\">Paris, Texas (film)</a>A 1984 drama road film directed by Wim Wenders, co-written by Sam Shepard and L. M. Kit Carson...",
+   "Text": "Paris, Texas (film) A 1984 drama road film directed by Wim Wenders, co-written by Sam Shepard and L. M. Kit Carson..."
+  },
+  {
+   "FirstURL": "https://duckduckgo.com/Grand_Paris",
+   "Icon": {
+    "Height": "",
+    "URL": "/i/928ebf83.png",
+    "Width": ""
+   },
+   "Result": "<a href=\"https://duckduckgo.com/Grand_Paris\">Greater Paris</a>A métropole covering the City of Paris and its nearest surrounding suburbs which was created from...",
+   "Text": "Greater Paris A métropole covering the City of Paris and its nearest surrounding suburbs which was created from..."
+  }
+ ],
+ "Results": [],
+ "Type": "D"
+}

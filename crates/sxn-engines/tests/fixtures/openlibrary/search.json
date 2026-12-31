@@ -1,0 +1,50 @@
+{
+ "numFound": 48697,
+ "start": 0,
+ "numFoundExact": true,
+ "num_found": 48697,
+ "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+ "q": "dune",
+ "offset": null,
+ "docs": [
+  {
+   "author_name": [
+    "Frank Herbert"
+   ],
+   "first_publish_year": 1965,
+   "key": "/works/OL893414W",
+   "title": "Dune",
+   "subject": [
+    "Dune (Imaginary place)",
+    "Fiction",
+    "Fiction, science fiction, general"
+   ]
+  },
+  {
+   "author_name": [
+    "Frank Herbert"
+   ],
+   "first_publish_year": 1969,
+   "key": "/works/OL893461W",
+   "title": "Dune Messiah",
+   "subject": [
+    "American Science fiction",
+    "Dune (Imaginary place)",
+    "Fiction"
+   ]
+  },
+  {
+   "author_name": [
+    "Frank Herbert"
+   ],
+   "first_publish_year": 1976,
+   "key": "/works/OL893516W",
+   "title": "Children of Dune",
+   "subject": [
+    "Dune (Imaginary place)",
+    "Fiction",
+    "Fiction in English"
+   ]
+  }
+ ]
+}

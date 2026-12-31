@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}{{ t(s="Engine stats", en="Stats") }} — {{ instance_name }}{% endblock title %}
+{% block nav_stats %}aria-current="page"{% endblock nav_stats %}
+{% block page_class %} page--wide{% endblock page_class %}
+
+{% block content %}
+<div class="page-head">
+  <h1>{{ t(s="Engine stats", en="Statistics") }}</h1>
+  <p>{{ t(s="Since the last restart of this instance.") }}</p>
+</div>
+
+<dl class="tiles">
+  <div class="tile">
+    <dt>{{ t(s="Searches") }}</dt>
+    <dd>{{ total_searches }}</dd>
+  </div>
+  <div class="tile tile--link">
+    <dt><a href="/stats/errors">{{ t(s="Engine errors") }}</a></dt>
+    <dd>{{ total_errors }}</dd>
+  </div>
+  <div class="tile">
+    <dt>{{ t(s="Uptime") }}</dt>
+    <dd>{{ uptime_text }}</dd>
+  </div>
+</dl>
+
+<div class="table-scroll table-scroll--sticky" role="region" aria-label="{{ t(s='Engines') }}" tabindex="0">
+<table class="table">
+  <thead>
+    <tr>
+      <th>{{ t(s="Engine name", en="Engine") }}</th>
+      <th class="num">{{ t(s="Success") }}</th>
+      <th class="num">{{ t(s="Errors") }}</th>
+      <th class="num">{{ t(s="Empty") }}</th>
+      <th class="num">{{ t(s="Total time") }}</th>
+      <th class="num">{{ t(s="Last call") }}</th>
+      <th>{{ t(s="Last error") }}</th>
+    </tr>
+  </thead>
+  <tbody>
+  {% for engine in engines %}
+    {% set failing = engine.errors > 0 or engine.suspended %}
+    <tr>
+      <td>{% if failing %}<a class="status status--failed" href="/stats/errors#engine-{{ engine.name | replace(from=" ", to="-") }}">{{ engine.name }}</a>{% else %}{{ engine.name }}{% endif %}</td>
+      <td class="num">{{ engine.success }}</td>
+      <td class="num">{{ engine.errors }}</td>
+      <td class="num">{{ engine.empty }}{% if engine.empty_streak > 0 %} ({{ t(s="{n} in a row", n=engine.empty_streak) }}){% endif %}</td>
+      <td class="num">{{ t(s="{seconds} s", seconds=engine.total_time | round(precision=3)) }}</td>
+      <td class="num">{{ t(s="{seconds} s", seconds=engine.last_call | default(value=0) | round(precision=3)) }}</td>
+      <td class="table__error">{% if engine.suspended %}<span class="table__suspended">{{ t(s="Suspended") }} ({{ engine.suspended | engine_error }})</span>{% else %}{{ engine.last_error | default(value="") | engine_error }}{% endif %}</td>
+
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endblock content %}

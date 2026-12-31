@@ -1,0 +1,48 @@
+{
+ "ads": null,
+ "next": "i.js?q=paris&o=json&p=1&s=100&u=bing&f=,,,&l=us-en",
+ "query": "paris",
+ "queryEncoded": "paris",
+ "response_type": "images",
+ "results": [
+  {
+   "discovery_date": null,
+   "encoding_format": "jpeg",
+   "height": 900,
+   "image": "https://thewanderlane.wordpress.com/wp-content/uploads/2026/12/best-places-paris-first-timers.jpg",
+   "image_token": "ff92a6f194d22435234c6f03e705e9921eb6fecbb78daff32bfa5a44f47ab580",
+   "source": "Bing",
+   "thumbnail": "https://tse1.mm.bing.net/th/id/OIF.UNUdtfrTrGCpT9TC5VkTOg?r=0&pid=Api",
+   "thumbnail_token": "273e59a5f1337d32f7917fe633c350e727b0a6f04711fee8d219e41e3d86d9b3",
+   "title": "Best Places to Visit in Paris for First Timers (2026 Guide) - The ...",
+   "url": "https://thewanderlane.wordpress.com/2026/12/10/best-places-paris-first-timers/",
+   "width": 1200
+  },
+  {
+   "discovery_date": null,
+   "encoding_format": "jpeg",
+   "height": 720,
+   "image": "https://i.ytimg.com/vi/CQAtH6SnmNA/maxresdefault.jpg",
+   "image_token": "e5bffb1ac1678b3a426fd9978ce4cadca563f787e707bf7a1bf9ef3bd5c02aa5",
+   "source": "Bing",
+   "thumbnail": "https://tse4.mm.bing.net/th?id=OIF.pmeAh4P3mvxSgYYo0U%2bFHA&r=0&pid=Api",
+   "thumbnail_token": "5b9f9c72f0c0a38b252de19c4f5f501d4c99234242417ff8dcc221923b8ac84d",
+   "title": "Paris December 2026 🎄 The Most Beautiful Streets of Paris | Paris ...",
+   "url": "https://www.youtube.com/watch?v=CQAtH6SnmNA",
+   "width": 1280
+  },
+  {
+   "discovery_date": null,
+   "encoding_format": null,
+   "height": 1111,
+   "image": "https://destinia.com/guides/wp-content/uploads/2026/07/view-french-above-river-paris.webp",
+   "image_token": "e6c114a3950a2287262d2889db847fddced5f0c46db52c66f68678177aac14e9",
+   "source": "Bing",
+   "thumbnail": "https://tse2.mm.bing.net/th/id/OIF.WgVAuCZgeToDhCIIXrObDg?r=0&pid=Api",
+   "thumbnail_token": "691e53f29bca5e865eb8b6428b99ec0a714afd807c56508592965387b5b7d658",
+   "title": "Fun things to do in Paris - Destinia Guías",
+   "url": "https://destinia.com/guides/en/guias/francia-en/paris-en/fun-things-to-do-in-paris/",
+   "width": 1920
+  }
+ ]
+}

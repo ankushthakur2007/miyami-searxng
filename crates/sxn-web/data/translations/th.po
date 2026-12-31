@@ -1,0 +1,1400 @@
+# Thai translations for PROJECT.
+# Copyright (C) 2022 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2022.
+# watchakorn-18k <porton2559@gmail.com>, 2022.
+# return42 <markus.heiser@darmarit.de>, 2023.
+# yuttct <yuttct@yahoo.com>, 2024.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# abhabongse <abhabongse@users.noreply.translate.codeberg.org>, 2024, 2025.
+# tutakrab <tutakrab@users.noreply.translate.codeberg.org>, 2024, 2025.
+# sahussawud <sahussawud@users.noreply.translate.codeberg.org>, 2024, 2025.
+# saledai <saledai@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# yuttct <yuttct@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+# wetinee <wetinee@noreply.codeberg.org>, 2025.
+# neighbourhoodCat <neighbourhoodcat@noreply.codeberg.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-07-14 15:07+0000\n"
+"Last-Translator: neighbourhoodCat <neighbourhoodcat@noreply.codeberg.org>"
+"\n"
+"Language: th\n"
+"Language-Team: Thai "
+"<https://translate.codeberg.org/projects/searxng/searxng/th/>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "without further subgrouping"
+msgstr "โดยไม่ต้องแบ่งกลุ่มย่อยเพิ่มเติม"
+
+msgid "other"
+msgstr "หมวดหมู่อื่น ๆ"
+
+msgid "apps"
+msgstr "แอป"
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr "พจนานุกรม"
+
+msgid "files"
+msgstr "ไฟล์"
+
+msgid "general"
+msgstr "ทั่วไป"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "รูปภาพ"
+
+msgid "it"
+msgstr "ไอที"
+
+msgid "lyrics"
+msgstr "เนื้อเพลง"
+
+msgid "map"
+msgstr "แผนที่"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "ดนตรี"
+
+msgid "news"
+msgstr "ข่าว"
+
+msgid "onions"
+msgstr "หัวหอม"
+
+msgid "packages"
+msgstr "แพ็กเกจ"
+
+msgid "q&a"
+msgstr "ถาม-ตอบ"
+
+msgid "radio"
+msgstr "วิทยุ"
+
+msgid "repos"
+msgstr "ที่เก็บข้อมูล"
+
+msgid "science"
+msgstr "วิทยาศาสตร์"
+
+msgid "scientific publications"
+msgstr "งานตีพิมพ์ทางวิทยาศาสตร์"
+
+msgid "social media"
+msgstr "สื่อสังคม"
+
+msgid "software wikis"
+msgstr "ซอฟต์แวร์วิกิ"
+
+msgid "stock images"
+msgstr ""
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr "ทีวี"
+
+msgid "videos"
+msgstr "วิดีโอ"
+
+msgid "weather"
+msgstr ""
+
+msgid "web"
+msgstr "เว็บ"
+
+msgid "auto"
+msgstr "อัตโนมัติ"
+
+msgid "light"
+msgstr "สว่าง"
+
+msgid "dark"
+msgstr "มืด"
+
+msgid "black"
+msgstr "สีดำ"
+
+msgid "Uptime"
+msgstr "ช่วงเวลาทำงาน"
+
+msgid "About"
+msgstr "เกี่ยวกับ"
+
+msgid "Average temp."
+msgstr "อุณหภูมิเฉลี่ย"
+
+msgid "Cloud cover"
+msgstr "เมฆปกคลุม"
+
+msgid "Condition"
+msgstr "สภาพ"
+
+msgid "Current condition"
+msgstr "สภาพปัจจุบัน"
+
+msgid "Evening"
+msgstr "เย็น"
+
+msgid "Feels like"
+msgstr "รู้สึกเหมือน"
+
+msgid "Humidity"
+msgstr "ความชื้น"
+
+msgid "Max temp."
+msgstr "อุณหภูมิสูงสุด"
+
+msgid "Min temp."
+msgstr "อุณหภูมิต่ำสุด"
+
+msgid "Morning"
+msgstr "เช้า"
+
+msgid "Night"
+msgstr "ค่ำ"
+
+msgid "Noon"
+msgstr "เที่ยงวัน"
+
+msgid "Pressure"
+msgstr "ความดัน"
+
+msgid "Sunrise"
+msgstr "อาทิตย์ขึ้น"
+
+msgid "Sunset"
+msgstr "อาทิตย์ตก"
+
+msgid "Temperature"
+msgstr "อุณหภูมิ"
+
+msgid "UV index"
+msgstr "ดัชนีรังสียูวี"
+
+msgid "Visibility"
+msgstr "ทัศนวิสัย"
+
+msgid "Wind"
+msgstr "ลม"
+
+msgid "Clear sky"
+msgstr "ท้องฟ้าแจ่มใส"
+
+msgid "Partly cloudy"
+msgstr "มีเมฆบางส่วน"
+
+msgid "Cloudy"
+msgstr "มีเมฆมาก"
+
+msgid "Fair"
+msgstr "พอใช้"
+
+msgid "Fog"
+msgstr "หมอก"
+
+msgid "Light rain and thunder"
+msgstr "ฝนตกปรอยๆ และฟ้าร้อง"
+
+msgid "Light rain showers and thunder"
+msgstr "ฝนตกปรอยๆ และฟ้าร้อง"
+
+msgid "Light rain showers"
+msgstr "ฝนตกเล็กน้อย"
+
+msgid "Light rain"
+msgstr "ฝนตกเล็กน้อย"
+
+msgid "Rain and thunder"
+msgstr "ฝนฟ้าคะนอง"
+
+msgid "Rain showers and thunder"
+msgstr "ฝนฟ้าคะนองเป็นระยะ"
+
+msgid "Rain showers"
+msgstr "ฝนตกเป็นระยะ"
+
+msgid "Rain"
+msgstr "ฝนตก"
+
+msgid "Heavy rain and thunder"
+msgstr "ฝนตกหนักและฟ้าคะนอง"
+
+msgid "Heavy rain showers and thunder"
+msgstr "ฝนตกหนักเป็นระยะและฟ้าคะนอง"
+
+msgid "Heavy rain showers"
+msgstr "ฝนตกหนักเป็นระยะ"
+
+msgid "Heavy rain"
+msgstr "ฝนตกหนัก"
+
+msgid "Light sleet and thunder"
+msgstr "ฝนปนหิมะเล็กน้อยและฟ้าร้อง"
+
+msgid "Light sleet showers and thunder"
+msgstr "ฝนปนหิมะเล็กน้อยเป็นครั้งคราวและฟ้าร้อง"
+
+msgid "Light sleet showers"
+msgstr "ฝนปนหิมะเล็กน้อยเป็นครั้งคราว"
+
+msgid "Light sleet"
+msgstr "ฝนปนหิมะเล็กน้อย"
+
+msgid "Sleet and thunder"
+msgstr "ฝนปนหิมะและฟ้าร้อง"
+
+msgid "Sleet showers and thunder"
+msgstr "ฝนปนหิมะเป็นครั้งคราวและฟ้าร้อง"
+
+msgid "Sleet showers"
+msgstr "ฝนปนหิมะเป็นครั้งคราว"
+
+msgid "Sleet"
+msgstr "ฝนปนหิมะ"
+
+msgid "Heavy sleet and thunder"
+msgstr "ฝนปนหิมะหนักและฟ้าร้อง"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "ฝนปนหิมะหนักเป็นครั้งคราวและฟ้าร้อง"
+
+msgid "Heavy sleet showers"
+msgstr "ฝนปนหิมะหนักเป็นครั้งคราว"
+
+msgid "Heavy sleet"
+msgstr "ฝนปนหิมะหนัก"
+
+msgid "Light snow and thunder"
+msgstr "หิมะตกเล็กน้อยและฟ้าร้อง"
+
+msgid "Light snow showers and thunder"
+msgstr "หิมะตกเล็กน้อยเป็นครั้งคราวและฟ้าร้อง"
+
+msgid "Light snow showers"
+msgstr "หิมะตกเล็กน้อยเป็นครั้งคราว"
+
+msgid "Light snow"
+msgstr "หิมะตกเล็กน้อย"
+
+msgid "Snow and thunder"
+msgstr "หิมะตกและฟ้าร้อง"
+
+msgid "Snow showers and thunder"
+msgstr "หิมะตกเป็นครั้งคราวและฟ้าร้อง"
+
+msgid "Snow showers"
+msgstr "หิมะตกเป็นครั้งคราว"
+
+msgid "Snow"
+msgstr "หิมะ"
+
+msgid "Heavy snow and thunder"
+msgstr "หิมะตกหนักและฟ้าร้อง"
+
+msgid "Heavy snow showers and thunder"
+msgstr "หิมะตกหนักเป็นครั้งคราวและฟ้าร้อง"
+
+msgid "Heavy snow showers"
+msgstr "หิมะตกหนักเป็นครั้งคราว"
+
+msgid "Heavy snow"
+msgstr "หิมะตกหนัก"
+
+msgid "subscribers"
+msgstr "ผู้ติดตาม"
+
+msgid "posts"
+msgstr "โพสต์"
+
+msgid "active users"
+msgstr "ผู้ใช้งานขณะนี้"
+
+msgid "comments"
+msgstr "คอมเมนต์"
+
+msgid "user"
+msgstr "ผู้ใช้งาน"
+
+msgid "community"
+msgstr "ประชาคม"
+
+msgid "points"
+msgstr "คะแนน"
+
+msgid "title"
+msgstr "ชื่อเรื่อง"
+
+msgid "author"
+msgstr "ผู้เขียน"
+
+msgid "open"
+msgstr "สร้าง"
+
+msgid "closed"
+msgstr "ลบแล้ว"
+
+msgid "answered"
+msgstr "ตอบแล้ว"
+
+msgid "No item found"
+msgstr "ไม่พบรายการ"
+
+msgid "Source"
+msgstr "แหล่งที่มา"
+
+msgid "Error loading the next page"
+msgstr "เกิดข้อผิดพลาดขณะโหลดหน้าถัดไป"
+
+msgid "close"
+msgstr ""
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr ""
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr ""
+
+msgid "open search result"
+msgstr ""
+
+msgid "go to previous page"
+msgstr ""
+
+msgid "reload page from the server"
+msgstr ""
+
+msgid "open the result in a new tab"
+msgstr ""
+
+msgid "select previous search result"
+msgstr ""
+
+msgid "select next search result"
+msgstr ""
+
+msgid "scroll one page up"
+msgstr ""
+
+msgid "scroll half a page down"
+msgstr ""
+
+msgid "scroll one page down"
+msgstr ""
+
+msgid "scroll to the top of the page"
+msgstr ""
+
+msgid "scroll half a page up"
+msgstr ""
+
+msgid "scroll to the bottom of the page"
+msgstr ""
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "การตั้งค่าไม่ถูกต้อง โปรดแก้ไขการตั้งค่าของคุณ"
+
+msgid "Invalid settings"
+msgstr "การตั้งค่าไม่ถูกต้อง"
+
+msgid "search error"
+msgstr "ข้อผิดพลาดจากการค้นหา"
+
+msgid "timeout"
+msgstr "หมดเวลา"
+
+msgid "parsing error"
+msgstr "ข้อผิดพลาดระหว่างแจงโครงสร้างไวยากรณ์"
+
+msgid "HTTP protocol error"
+msgstr "เกิดข้อผิดพลาดของโปรโตคอล HTTP"
+
+msgid "network error"
+msgstr "ข้อผิดพลาดทางเครือข่าย"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "ข้อผิดพลาดทาง SSL: การตรวจสอบใบรับรองล้มเหลว"
+
+msgid "unexpected crash"
+msgstr "ข้อผิดพลาดที่ไม่คาดคิด"
+
+msgid "HTTP error"
+msgstr "ข้อผิดพลาดจาก HTTP"
+
+msgid "HTTP connection error"
+msgstr "ข้อผิดพลาดจากการเชื่อมต่อ HTTP"
+
+msgid "proxy error"
+msgstr "ข้อผิดพลาดจากพร็อกซี"
+
+msgid "CAPTCHA"
+msgstr "แคปต์ชา"
+
+msgid "too many requests"
+msgstr "คำขอมากเกินไป"
+
+msgid "access denied"
+msgstr "การเข้าถึงถูกปฏิเสธ"
+
+msgid "server API error"
+msgstr "ข้อผิดพลาดจาก API ของเซิร์ฟเวอร์"
+
+msgid "Suspended"
+msgstr "ถูกระงับ"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} นาทีที่แล้ว"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} ชั่วโมง {minutes} นาทีที่แล้ว"
+
+msgid "Generate different random values"
+msgstr "ทำการสุ่มค่าที่แตกต่างกัน"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "คำนวณ {func} ของอาร์กิวเมนต์"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "โพสต์โดย {author}"
+
+msgid "Show route in map .."
+msgstr "แสดงเส้นทางบนแผนที่ .."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (ล้าสมัย)"
+
+msgid "This entry has been superseded by"
+msgstr "รายการนี้ถูกแทนที่โดย"
+
+msgid "Channel"
+msgstr "ช่องทาง"
+
+msgid "bitrate"
+msgstr "บิตเรต"
+
+msgid "votes"
+msgstr "โหวต"
+
+msgid "clicks"
+msgstr "คลิก"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"การอ้างอิง {numCitations} รายการตั้งแต่ปี {firstCitationVelocityYear} ถึง"
+" {lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"ไม่สามารถอ่านภาพจากลิงก์ได้ เนื่องจากอาจเป็นไฟล์ประเภทที่ไม่รองรับ ระบบ "
+"TinEye รองรับเฉพาะไฟล์ประเภท JPEG, PNG, GIF, BMP, TIFF หรือ WebP เท่านั้น"
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"รูปภาพนี้มีจุดสังเกตที่น้อยเกินไป ระบบของ TinEye "
+"นั้นต้องใช้ภาพที่มีลายละเอียดจุดเด่นที่ชัดเจนเล็กน้อย "
+"ถึงจะสามารถหาภาพที่คล้ายกันได้"
+
+msgid "The image could not be downloaded."
+msgstr "ไม่สามารถดาวน์โหลดภาพนี้ได้"
+
+msgid "Language"
+msgstr "ภาษา"
+
+msgid "Book rating"
+msgstr "บันทึกการให้คะแนน"
+
+msgid "File quality"
+msgstr "คุณภาพไฟล์"
+
+msgid "Ahmia blacklist"
+msgstr "แบล็กลิสต์ Ahmia"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "กรองผลการค้นหา onion ที่อยู่ในแบล็กลิสต์ Ahmia"
+
+msgid "Calculator"
+msgstr "เครื่องคิดเลข"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "แยกวิเคราะห์และคำนวณนิพจน์ทางคณิตศาสตร์"
+
+msgid "Hash plugin"
+msgstr "ปลั๊กอินแฮช"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"แปลงข้อความให้เป็นค่าแฮชในรูปแบบต่างๆ ฟังก์ชันที่ใช้ได้: md5, sha1, "
+"sha224, sha256, sha384, sha512"
+
+msgid "hash digest"
+msgstr "แฮชย่อย"
+
+msgid "Hostnames plugin"
+msgstr "ชื่อโฮส ปลั๊กอิน"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr "เขียนชื่อโฮสต์ใหม่ และลบหรือจัดลำดับความสำคัญของผลลัพธ์โดยอิงจากชื่อโฮสต์"
+
+msgid "Infinite scroll"
+msgstr "เลื่อนเมาส์แบบไม่มีที่สิ้นสุด"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr "โหลดหน้าถัดไปโดยอัตโนมัติเมื่อเลื่อนเมาส์ลงไปที่ด้านล่างของหน้าปัจจุบัน"
+
+msgid "Open Access DOI rewrite"
+msgstr "เปิดการเข้าถึง DOI ที่เขียนใหม่"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr "หลีกเลี่ยงข้อจำกัดการชำระเงินโดยเปลี่ยนเส้นทางไปรุ่นเอกสารที่เปิดให้ใช้งาน"
+
+msgid "Self Information"
+msgstr "ข้อมูลตนเอง"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"จะแสดง IP ของคุณหากคำค้นคือ 'ip' และแสดงข้อมูล User Agent "
+"ของคุณหากคำค้นคือ 'user-agent'"
+
+msgid "Your IP is: "
+msgstr "ไอพีของคุณคือ "
+
+msgid "Your user-agent is: "
+msgstr "user-agent ของคุณคือ "
+
+msgid "Timezones plugin"
+msgstr "ปลั๊กอินเขตเวลา"
+
+msgid "Display the current time on different time zones."
+msgstr "แสดงเวลาปัจจุบันในเขตเวลาต่างๆ"
+
+msgid "Tor check plugin"
+msgstr "ทอร์ตรวจสอบปลั๊กอิน"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"ปลั๊กอินนี้จะตรวจสอบว่าที่อยู่ของคำขอเป็นโหนดทางออกของ Tor หรือไม่ "
+"และแจ้งให้ผู้ใช้ทราบว่าเป็นหรือไม่ เช่น check.torproject.org แต่มาจาก "
+"SearXNG"
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "ไม่สามารถดาวน์โหลดรายการของโหนดทางออกของ Tor จาก"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "คุณกำลังใช้ Tor และดูเหมือนว่าคุณมีที่อยู่ IP ภายนอก"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "คุณไม่ได้ใช้ Tor และคุณมีที่อยู่ IP ภายนอก"
+
+msgid "Tracker URL remover"
+msgstr "ลบตัวติดตาม URL"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "ลบอาร์กิวเมนต์ตัวติดตามออกจากการส่งค่าคืนของ URL"
+
+msgid "Unit converter plugin"
+msgstr "ปลั๊กอินแปลงหน่วย"
+
+msgid "Convert between units"
+msgstr "แปลงหน่วย"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "ไม่พบหน้านี้"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "ไปยัง %(search_page)s"
+
+msgid "search page"
+msgstr "หน้าค้นหา"
+
+msgid "Donate"
+msgstr "บริจาค"
+
+msgid "Preferences"
+msgstr "การตั้งค่า"
+
+msgid "Powered by"
+msgstr "ขับเคลื่อนโดย"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "เครื่องมือค้นหาเมตาแบบเปิดที่เคารพความเป็นส่วนตัว"
+
+msgid "Source code"
+msgstr "แหล่งที่เก็บโค้ด"
+
+msgid "Issue tracker"
+msgstr "ตัวติดตามปัญหา"
+
+msgid "Engine stats"
+msgstr "เครื่องมือสถิติ"
+
+msgid "Public instances"
+msgstr "อินสแตนซ์สาธารณะ"
+
+msgid "Privacy policy"
+msgstr "นโยบายความเป็นส่วนตัว"
+
+msgid "Contact instance maintainer"
+msgstr "ติดต่อผู้ดูแลอินสแตนซ์"
+
+msgid "Click on the magnifier to perform search"
+msgstr "คลิกที่แว่นขยายเพื่อทำการค้นหา"
+
+msgid "Length"
+msgstr "ความยาว"
+
+msgid "Views"
+msgstr "มุมมอง"
+
+msgid "Author"
+msgstr "ผู้เขียน"
+
+msgid "cached"
+msgstr "แคช"
+
+msgid "No HTTPS"
+msgstr "ไม่มี HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "ดูบันทึกของข้อผิดพลาดและส่งรายงานข้อผิดพลาด"
+
+msgid "!bang for this engine"
+msgstr "!ปังสำหรับเครื่องยนต์นี้"
+
+msgid "!bang for its categories"
+msgstr "!bang สำหรับหมวดหมู่ของมัน"
+
+msgid "Median"
+msgstr "ค่าเฉลี่ย"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "ข้อผิดพลาด:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr "นี่คือตัวอย่างการตั้งค่าที่ใช้อยู่ใน 'Search URL' ที่พาคุณมายังหน้านี้"
+
+msgid "Press save to copy these preferences to your browser."
+msgstr "กดปุ่มบันทึกเพื่อคัดลอกการตั้งค่าเหล่านี้ไปยังเบราว์เซอร์ของคุณ"
+
+msgid "Click here to view your browser preferences instead:"
+msgstr "คลิกที่นี่เพื่อดูการตั้งค่าเบราว์เซอร์ของคุณแทน:"
+
+msgid "General"
+msgstr "ทั่วไป"
+
+msgid "Default categories"
+msgstr "หมวดหมู่เริ่มต้น"
+
+msgid "User interface"
+msgstr "ส่วนต่อประสานกับผู้ใช้"
+
+msgid "Privacy"
+msgstr "ความเป็นส่วนตัว"
+
+msgid "Engines"
+msgstr "เครื่องมือ"
+
+msgid "Currently used search engines"
+msgstr "เครื่องมือค้นหาที่ใช้อยู่ในปัจจุบัน"
+
+msgid "Special Queries"
+msgstr "การคิวรีพิเศษ"
+
+msgid "Cookies"
+msgstr "คุกกี้"
+
+msgid "Info"
+msgstr "ข้อมูล"
+
+msgid "Back to top"
+msgstr "กลับไปด้านบน"
+
+msgid "Previous page"
+msgstr "หน้าก่อนหน้านี้"
+
+msgid "Next page"
+msgstr "หน้าต่อไป"
+
+msgid "Display the front page"
+msgstr "แสดงหน้าแรก"
+
+msgid "Search for..."
+msgstr "ค้นหา..."
+
+msgid "clear"
+msgstr "ล้าง"
+
+msgid "search"
+msgstr "ค้นหา"
+
+msgid "There is currently no data available. "
+msgstr "ขณะนี้ยังไม่มีข้อมูลที่มีอยู่"
+
+msgid "Engine name"
+msgstr "ชื่อเครื่องมือ"
+
+msgid "Scores"
+msgstr "คะแนน"
+
+msgid "Result count"
+msgstr "จำนวนผลลัพธ์"
+
+msgid "Response time"
+msgstr "เวลาตอบสนอง"
+
+msgid "Reliability"
+msgstr "ความน่าเชื่อถือ"
+
+msgid "Total"
+msgstr "ทั้งหมด"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "กำลังประมวลผล"
+
+msgid "Warnings"
+msgstr "คำเตือน"
+
+msgid "Errors and exceptions"
+msgstr "ข้อผิดพลาดและข้อยกเว้น"
+
+msgid "Exception"
+msgstr "ข้อยกเว้น"
+
+msgid "Message"
+msgstr "ข้อความ"
+
+msgid "Percentage"
+msgstr "เปอร์เซ็นต์"
+
+msgid "Parameter"
+msgstr "พารามิเตอร์"
+
+msgid "Filename"
+msgstr "ชื่อไฟล์"
+
+msgid "Function"
+msgstr "ฟังก์ชั่น"
+
+msgid "Code"
+msgstr "โค้ด"
+
+msgid "Examples"
+msgstr "ตัวอย่าง"
+
+msgid "Definitions"
+msgstr "คำนิยาม"
+
+msgid "Synonyms"
+msgstr "คำเหมือน"
+
+msgid "Feels Like"
+msgstr "รู้สึกเหมือน"
+
+msgid "Answers"
+msgstr "คำตอบ"
+
+msgid "Download results"
+msgstr "ดาวน์โหลดผลลัพธ์"
+
+msgid "Try searching for:"
+msgstr "ลองค้นหา:"
+
+msgid "Messages from the search engines"
+msgstr "ข้อความจากเครื่องมือค้นหา"
+
+msgid "seconds"
+msgstr "วินาที"
+
+msgid "Search URL"
+msgstr "ค้นหา URL"
+
+msgid "Copied"
+msgstr "คัดลอกแล้ว"
+
+msgid "Copy"
+msgstr "สำเนา"
+
+msgid "Suggestions"
+msgstr "ข้อเสนอแนะ"
+
+msgid "Search language"
+msgstr "ค้นหาภาษา"
+
+msgid "Default language"
+msgstr "ภาษาเริ่มต้น"
+
+msgid "Auto-detect"
+msgstr "ตรวจจับอัตโนมัติ"
+
+msgid "SafeSearch"
+msgstr "ค้นหาแบบปลอดภัย"
+
+msgid "Strict"
+msgstr "เข้มงวด"
+
+msgid "Moderate"
+msgstr "ปานกลาง"
+
+msgid "None"
+msgstr "ไม่มี"
+
+msgid "Time range"
+msgstr "ช่วงเวลา"
+
+msgid "Anytime"
+msgstr "ทุกเวลา"
+
+msgid "Last day"
+msgstr "วันล่าสุด"
+
+msgid "Last week"
+msgstr "สัปดาห์ล่าสุด"
+
+msgid "Last month"
+msgstr "เดือนล่าสุด"
+
+msgid "Last year"
+msgstr "ปีล่าสุด"
+
+msgid "Information!"
+msgstr "สารสนเทศ!"
+
+msgid "currently, there are no cookies defined."
+msgstr "ขณะนี้ไม่มีการกำหนดคุกกี้ใดๆ"
+
+msgid "Sorry!"
+msgstr "เสียใจด้วย!"
+
+msgid "No results were found. You can try to:"
+msgstr "ไม่พบผลลัพธ์ คุณสามารถลอง:"
+
+msgid "There are no more results. You can try to:"
+msgstr "ไม่มีผลลัพธ์อีกต่อไป คุณสามารถลอง:"
+
+msgid "Refresh the page."
+msgstr "รีเฟรชหน้า"
+
+msgid "Search for another query or select another category (above)."
+msgstr "ค้นหาคำค้นหาอื่นหรือเลือกหมวดหมู่อื่น (ด้านบน)"
+
+msgid "Change the search engine used in the preferences:"
+msgstr "เปลี่ยนเครื่องมือค้นหาที่ใช้ในการตั้งค่า:"
+
+msgid "Switch to another instance:"
+msgstr "สลับไปยังอินสแตนซ์อื่น:"
+
+msgid "Search for another query or select another category."
+msgstr "ค้นหาคำค้นหาอื่นหรือเลือกหมวดหมู่อื่น"
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "กลับไปที่หน้าก่อนหน้าโดยใช้ปุ่มหน้าก่อนหน้า"
+
+msgid "Allow"
+msgstr "อนุญาต"
+
+msgid "Keywords (first word in query)"
+msgstr "คำหลัก (คำแรกของคำค้นหา)"
+
+msgid "Name"
+msgstr "ชื่อ"
+
+msgid "Description"
+msgstr "คำอธิบาย"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "นี่คือรายการโมดูลที่ตอบรับทันทีของเซียร์เอ็กซ์เอ็นจี"
+
+msgid "This is the list of plugins."
+msgstr "นี่คือรายการปลั๊กอิน"
+
+msgid "Autocomplete"
+msgstr "เติมข้อความอัตโนมัติ"
+
+msgid "Show possible queries as you type"
+msgstr "แสดงคำค้นหาที่เป็นไปได้ขณะที่คุณพิมพ์"
+
+msgid "Center Alignment"
+msgstr "จัดตำแหน่งกึ่งกลาง"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "แสดงผลตรงกลางหน้า (เค้าโครงออสการ์)"
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr "นี่คือรายการคุกกี้และค่าของคุกกี้ที่เซียร์เอ็กซ์เอ็นจีจัดเก็บไว้ในคอมพิวเตอร์ของคุณ"
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "ด้วยรายการนี้,คุณสามารถประเมินความโปร่งใสของ SearXNG ได้"
+
+msgid "Cookie name"
+msgstr "ชื่อคุกกี้"
+
+msgid "Value"
+msgstr "ค่า"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "ค้นหา URL จากการตั้งค่าที่บันทึกไว้ในปัจจุบัน"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"หมายเหตุ: การระบุการตั้งค่าแบบกำหนดเองใน URL "
+"การค้นหาสามารถลดความเป็นส่วนตัวได้โดยการทำให้ข้อมูลรั่วไหลไปยังไซต์ผลลัพธ์ที่คลิก"
+
+msgid "URL to restore your preferences in another browser"
+msgstr "URL เพื่อกู้คืนการตั้งค่าของคุณในเบราว์เซอร์อื่น"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"ลิงก์ URL ที่บรรจุค่าการตั้งค่าของคุณ "
+"ซึ่งสามารถนำไปใช้กู้คืนการตั้งค่าเหล่านั้นบนอุปกรณ์อื่นได้"
+
+msgid "Copy preferences hash"
+msgstr "คัดลอกแฮชการตั้งค่า"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "แทรกแฮชการตั้งค่าที่คัดลอกไว้ (ไม่มี URL) เพื่อกู้คืน"
+
+msgid "Preferences hash"
+msgstr "การตั้งค่าแฮช"
+
+msgid "DOI Resolver"
+msgstr ""
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"แท็บนี้ไม่มีอยู่ในหน้าอินเทอร์เฟซของผู้ใช้ "
+"แต่คุณสามารถค้นหาด้วยเครื่องมือค้นหาเหล่านี้ผ่าน !bangs ได้"
+
+msgid "Enable all"
+msgstr "เปิดใช้งานทั้งหมด"
+
+msgid "Disable all"
+msgstr "ปิดใช้งานทั้งหมด"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "น้ำหนัก"
+
+msgid "Max time"
+msgstr "เวลาสูงสุด"
+
+msgid "Favicon Resolver"
+msgstr "แก้ไข Favicon"
+
+msgid "Display favicons near search results"
+msgstr "แสดงไอคอน Fav ใกล้ผลการค้นหา"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"การตั้งค่าพวกนี้ถูกเก็บไว้ในคุกกี้ของคุณแล้ว "
+"ซึ่งช่วยให้เราไม่สามารถจัดเก็บข้อมูลนี้เกี่ยวกับคุณได้"
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"คุกกี้พวกนี้ให้บริการเพื่อความสะดวกของคุณ "
+"เราไม่ใช้คุกกี้เหล่านี้เพื่อติดตามคุณ"
+
+msgid "Save"
+msgstr "บันทึก"
+
+msgid "Reset defaults"
+msgstr "รีเซ็ตค่าเริ่มต้น"
+
+msgid "Back"
+msgstr "กลับ"
+
+msgid "Hotkeys"
+msgstr "ปุ่มลัด"
+
+msgid "Vim-like"
+msgstr "คล้าย Vim"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"นำทางผลการค้นหาด้วยปุ่มลัด (ต้องใช้ JavaScript) กดปุ่ม \"h\" "
+"บนหน้าหลักหรือหน้าผลลัพธ์เพื่อรับความช่วยเหลือ"
+
+msgid "Image proxy"
+msgstr "พร็อกซีรูปภาพ"
+
+msgid "Proxy image results through SearXNG"
+msgstr "ดึงรูปภาพผลลัพธ์ผ่านพร็อกซีของ SearXNG"
+
+msgid "What language do you prefer for search?"
+msgstr "คุณต้องการค้นหาภาษาใด?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr "เลือก ตรวจหาอัตโนมัติ เพื่อให้ SearXNG ตรวจจับภาษาของข้อความค้นหาของคุณ"
+
+msgid "HTTP Method"
+msgstr "HTTP เมธอด"
+
+msgid "Change how forms are submitted"
+msgstr "เปลี่ยนวิธีการส่งแบบฟอร์ม"
+
+msgid "Query in the page's title"
+msgstr "คิวรีในชื่อหน้า"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"เมื่อเปิดใช้งานแล้ว ชื่อของหน้าผลลัพธ์จะมีข้อความคิวรีของคุณ "
+"เบราว์เซอร์ของคุณสามารถบันทึกชื่อของหน้านี้ได้"
+
+msgid "Results in new tabs"
+msgstr "ผลลัพธ์ในแท็บใหม่"
+
+msgid "Open result links in new browser tabs"
+msgstr "เปิดลิงก์ผลลัพธ์ในแท็บใหม่ของเบราว์เซอร์"
+
+msgid "Filter content"
+msgstr "ตัวกรอกเนื้อหา"
+
+msgid "Search on category select"
+msgstr "ค้นหาในตัวเลือกหมวดหมู่"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr "ทำการค้นหาทันทีหากเลือกหมวดหมู่ไว้ ปิดการใช้งานเพื่อเลือกหลายประเภท"
+
+msgid "Theme"
+msgstr "ธีม"
+
+msgid "Change the layout of SearXNG"
+msgstr "เปลี่ยนรูปแบบการจัดวางของ SearXNG"
+
+msgid "Theme style"
+msgstr "รูปแบบธีม"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "เลือกอัตโนมัติเพื่อติดตามการตั้งค่าของเบราว์เซอร์ของคุณ"
+
+msgid "Engine tokens"
+msgstr "โทเค็นของเครื่องมือ"
+
+msgid "Access tokens for private engines"
+msgstr "โทเคนการเข้าถึงของเครื่องมือส่วนตัว"
+
+msgid "Interface language"
+msgstr "ภาษาส่วนต่อประสาน"
+
+msgid "Change the language of the layout"
+msgstr "เปลี่ยนภาษาของเค้าโครง"
+
+msgid "URL formatting"
+msgstr "การจัดรูปแบบ URL"
+
+msgid "Pretty"
+msgstr "แบบสวยงาม"
+
+msgid "Full"
+msgstr "แบบเต็ม"
+
+msgid "Host"
+msgstr "โฮสต์"
+
+msgid "Change result URL formatting"
+msgstr "เปลี่ยนรูปแบบ URL ผลการค้นหา"
+
+msgid "Repository"
+msgstr "แหล่งโปรแกรม"
+
+msgid "show media"
+msgstr "แสดงสื่อ"
+
+msgid "hide media"
+msgstr "ซ่อนสื่อ"
+
+msgid "This site did not provide any description."
+msgstr "ไซต์นี้ไม่ได้ให้คำอธิบายใดๆไว้"
+
+msgid "Filesize"
+msgstr "ขนาดไฟล์"
+
+msgid "Date"
+msgstr "วันที่"
+
+msgid "Type"
+msgstr "พิมพ์"
+
+msgid "Download"
+msgstr "ดาวน์โหลด"
+
+msgid "Resolution"
+msgstr "ความละเอียดจอ"
+
+msgid "Image formats"
+msgstr "รูปแบบไฟล์รูปภาพ"
+
+msgid "original format"
+msgstr "รูปแบบต้นฉบับ"
+
+msgid "View source"
+msgstr "ดูแหล่งที่มา"
+
+msgid "address"
+msgstr "ที่อยู่"
+
+msgid "show map"
+msgstr "แสดงแผนที่"
+
+msgid "hide map"
+msgstr "ซ่อนแผนที่"
+
+msgid "Version"
+msgstr "เวอร์ชัน"
+
+msgid "Maintainer"
+msgstr "ผู้ดูแล"
+
+msgid "Updated at"
+msgstr "อัปเดตล่าสุดเมื่อ"
+
+msgid "Tags"
+msgstr "แท็ก"
+
+msgid "Popularity"
+msgstr "ความนิยม"
+
+msgid "License"
+msgstr "สัญญาอนุญาต"
+
+msgid "Project"
+msgstr "โปรเจกต์"
+
+msgid "Project homepage"
+msgstr "หน้าหลักโปรเจกต์"
+
+msgid "Published date"
+msgstr "วันที่เผยแพร่"
+
+msgid "Journal"
+msgstr "วารสาร"
+
+msgid "Editor"
+msgstr "บรรณาธิการ"
+
+msgid "Publisher"
+msgstr "สำนักพิมพ์"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "ลิงก์แม่เหล็ก"
+
+msgid "torrent file"
+msgstr "ไฟล์ทอร์เรนต์"
+
+msgid "Seeder"
+msgstr "ผู้ที่แบ่งปันไฟล์"
+
+msgid "Leecher"
+msgstr "ผู้ที่ดาวน์โหลดไฟล์"
+
+msgid "Number of Files"
+msgstr "จำนวนไฟล์"
+
+msgid "show video"
+msgstr "แสดงวิดีโอ"
+
+msgid "hide video"
+msgstr "ซ่อนวิดีโอ"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,43 @@
+{
+ "batchcomplete": "",
+ "continue": {
+  "sroffset": 20,
+  "continue": "-||"
+ },
+ "query": {
+  "searchinfo": {
+   "totalhits": 386657,
+   "suggestion": "parks",
+   "suggestionsnippet": "parks"
+  },
+  "search": [
+   {
+    "ns": 0,
+    "title": "Paris",
+    "pageid": 22989,
+    "size": 231578,
+    "wordcount": 22248,
+    "snippet": "<span class=\"searchmatch\">Paris</span> is the capital and largest city of France, with an estimated city population of 2.04 million in an area of 105.4 km2 (40.7 sq mi), as of January 2026[update]",
+    "timestamp": "2026-12-02T08:53:31Z"
+   },
+   {
+    "ns": 0,
+    "title": "Paris (disambiguation)",
+    "pageid": 61371,
+    "size": 8948,
+    "wordcount": 1092,
+    "snippet": "Look up <span class=\"searchmatch\">Paris</span>, <span class=\"searchmatch\">Páris</span>, <span class=\"searchmatch\">París</span>, <span class=\"searchmatch\">Parìs</span>, <span class=\"searchmatch\">paris</span>, <span class=\"searchmatch\">parís</span>, <span class=\"searchmatch\">pāris</span>, or <span class=\"searchmatch\">päris</span> in Wiktionary, the free dictionary. <span class=\"searchmatch\">Paris</span> is the capital of France, which may consist",
+    "timestamp": "2026-09-29T15:15:07Z"
+   },
+   {
+    "ns": 0,
+    "title": "Paris Hilton",
+    "pageid": 11217925,
+    "size": 283343,
+    "wordcount": 24503,
+    "snippet": "<span class=\"searchmatch\">Paris</span> Whitney Hilton (born February 17, 1981) is an American media personality, entertainer, and businesswoman. Born in New York City, she is a great-granddaughter",
+    "timestamp": "2026-12-10T15:54:43Z"
+   }
+  ]
+ }
+}

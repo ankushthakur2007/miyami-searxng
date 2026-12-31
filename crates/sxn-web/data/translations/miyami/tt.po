@@ -1,0 +1,423 @@
+# miyami's own interface texts in tt (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: tt\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Skip to content"
+msgstr "Эчтәлеккә күчү"
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "Main"
+msgstr "Төп навигация"
+
+msgid "Switch theme"
+msgstr "Теманы алыштыру"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "метаэзләгеч. Күзәтүсез, профильсез, рекламасыз."
+
+msgid "Footer"
+msgstr "Аскы колонтитул"
+
+msgid "Search syntax"
+msgstr "Эзләү синтаксисы"
+
+msgid "Previous image"
+msgstr "Алдагы рәсем"
+
+msgid "Next image"
+msgstr "Киләсе рәсем"
+
+msgid "Visit page"
+msgstr "Биткә керү"
+
+msgid "Open image"
+msgstr "Рәсемне ачу"
+
+msgid "Remove {host}"
+msgstr "{host} бетерү"
+
+msgid "Loading more results…"
+msgstr "Тагын нәтиҗәләр йөкләнә…"
+
+msgid "Page {n}"
+msgstr "{n} бит"
+
+msgid "Page {n} loaded"
+msgstr "{n} бит йөкләнде"
+
+msgid "Retry"
+msgstr "Кабатлау"
+
+msgid "loading…"
+msgstr "йөкләнә…"
+
+msgid "no preview"
+msgstr "алдан карау юк"
+
+msgid "The original could not be loaded"
+msgstr "Төп нөсхәне йөкләп булмады"
+
+msgid "Error {status}"
+msgstr "Хата {status}"
+
+msgid "Search the web."
+msgstr "Интернетта эзләгез."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} эзләгечне сайлый"
+
+msgid "{bang} a category"
+msgstr "{bang} төркемне"
+
+msgid "{lang} a language"
+msgstr "{lang} телне"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} көтү вакытын"
+
+msgid "Your feed"
+msgstr "Сезнең тасма"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "RSS яки Atom тасмасын өстәү…"
+
+msgid "RSS or Atom feed URL"
+msgstr "RSS яки Atom тасмасының URL адресы"
+
+msgid "Add"
+msgstr "Өстәү"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Әлегә тасмалар юк. RSS яки Atom тасмасының адресын куегыз."
+
+msgid "Recent searches"
+msgstr "Соңгы эзләүләр"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Эзләгечләрнең кыскартмалары ({n})"
+
+msgid "Pages"
+msgstr "Битләр"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Хәзер челтәрдә булган ачык SearXNG серверлары (исемлек {link} сайтыннан алынган). Шунда эзләү өчен берсен ачыгыз яки монда {bang} кулланыгыз, һәм miyami алардан сезнең өчен сорар."
+
+msgid "Instance"
+msgstr "Сервер"
+
+msgid "{seconds} s"
+msgstr "{seconds} с"
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "Анда эзләү"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "searx.space каталогы хәзер ачылмый. Бер минуттан соң кабатлап карагыз."
+
+msgid "Categories"
+msgstr "Төркемнәр"
+
+msgid "Show details"
+msgstr "Тулырак күрсәтү"
+
+msgid "More facts"
+msgstr "Тагын мәгълүмат"
+
+msgid "Official website"
+msgstr "Рәсми сайт"
+
+msgid "Found by"
+msgstr "Табучы:"
+
+msgid "Image results"
+msgstr "Рәсем нәтиҗәләре"
+
+msgid "Format"
+msgstr "Формат"
+
+msgid "View image: {title}"
+msgstr "Рәсемне карау: {title}"
+
+msgid "No images for “{query}”"
+msgstr "«{query}» өчен рәсемнәр юк"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Рәсем эзләгечләре бернәрсә дә тапмады. Башка сүзләр кулланып карагыз яки монда эзләгез:"
+
+msgid "Video results"
+msgstr "Видео нәтиҗәләре"
+
+msgid "Play {title}"
+msgstr "{title} уйнату"
+
+msgid "No videos for “{query}”"
+msgstr "«{query}» өчен видеолар юк"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Видео эзләгечләре бернәрсә дә тапмады. Башка сүзләр кулланып карагыз яки монда эзләгез:"
+
+msgid "Search query"
+msgstr "Эзләү соравы"
+
+msgid "Sections"
+msgstr "Бүлекләр"
+
+msgid "Plugins"
+msgstr "Плагиннар"
+
+msgid "Preferences saved."
+msgstr "Көйләүләр сакланды."
+
+msgid "The tab a search starts in"
+msgstr "Эзләү башланган бүлем"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Мәкаләнең ачык нөсхәсе булса, шуны ача"
+
+msgid "Limit the results by their age"
+msgstr "Нәтиҗәләрне вакыты буенча чикләү"
+
+msgid "Behaviour"
+msgstr "Тәртип"
+
+msgid "Leaks"
+msgstr "Мәгълүмат агып чыгу"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Эзләгеч бер төркемдә сүндерелгән, икенчесендә кабызылган булырга мөмкин."
+
+msgid "Bangs"
+msgstr "Бэнглар"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} бер эзләү өчен эзләгечләр сайлый."
+
+msgid "pages"
+msgstr "битләр"
+
+msgid "{n} off"
+msgstr "{n} сүндерелгән"
+
+msgid "Supports"
+msgstr "Хуплый"
+
+msgid "{engine} in {category}"
+msgstr "{category} төркемендә {engine}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Һәрвакыт эшли: аларны сорауның беренче сүзе чакыра."
+
+msgid "The same value, to paste below on another device"
+msgstr "Шул ук кыйммәт, башка җайланмада аска кую өчен"
+
+msgid "Paste a copied hash, then save"
+msgstr "Күчерелгән хешны куегыз, аннары саклагыз"
+
+msgid "Data"
+msgstr "Мәгълүмат"
+
+msgid "Show all {n} rows"
+msgstr "Барлык {n} юлны күрсәтү"
+
+msgid "Coordinates"
+msgstr "Координаталар"
+
+msgid "Package"
+msgstr "Пакет"
+
+msgid "Results for “{query}”"
+msgstr "«{query}» өчен нәтиҗәләр"
+
+msgid "Filters"
+msgstr "Фильтрлар"
+
+msgid "No engine answered"
+msgstr "Бер эзләгеч тә җавап бирмәде"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Түбәндәге эзләгечләр вакытында җавап бирмәде яки хата кайтарды."
+
+msgid "Try again"
+msgstr "Кабатлап карагыз"
+
+msgid "Engine errors"
+msgstr "Эзләгечләрнең хаталары"
+
+msgid "No results for “{query}”"
+msgstr "«{query}» өчен нәтиҗәләр юк"
+
+msgid "Check the spelling."
+msgstr "Язылышын тикшерегез."
+
+msgid "Search all engines for “{query}”"
+msgstr "«{query}» соравын барлык эзләгечләрдә эзләү"
+
+msgid "Search in"
+msgstr "Монда эзләү:"
+
+msgid "Engines: {n} answered"
+msgstr "Эзләгечләр: {n} җавап бирде"
+
+msgid "in {seconds} s"
+msgstr "{seconds} с эчендә"
+
+msgid "{n} failed"
+msgstr "{n} уңышсыз"
+
+msgid "Status"
+msgstr "Халәт"
+
+msgid "ok"
+msgstr "яхшы"
+
+msgid "Page"
+msgstr "Бит"
+
+msgid "Pagination"
+msgstr "Битләргә бүлү"
+
+msgid "About this search"
+msgstr "Бу эзләү турында"
+
+msgid "Since the last restart of this instance."
+msgstr "Бу сервер соңгы тапкыр яңадан җибәрелгәннән бирле."
+
+msgid "Searches"
+msgstr "Эзләүләр"
+
+msgid "Success"
+msgstr "Уңышлы"
+
+msgid "Errors"
+msgstr "Хаталар"
+
+msgid "Empty"
+msgstr "Буш"
+
+msgid "Total time"
+msgstr "Гомуми вакыт"
+
+msgid "Last call"
+msgstr "Соңгы чакыру"
+
+msgid "Last error"
+msgstr "Соңгы хата"
+
+msgid "{n} in a row"
+msgstr "рәттән {n}"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Соңгы эзләүләрдә уңышсыз булган, туктатылган яки берничә тапкыр рәттән бернәрсә дә тапмаган эзләгечләр."
+
+msgid "Empty in a row"
+msgstr "Рәттән буш"
+
+msgid "No errors recorded since the last restart."
+msgstr "Соңгы җибәрүдән бирле хаталар теркәлмәгән."
+
+msgid "{n} meanings"
+msgstr "{n} мәгънә"
+
+msgid "Details"
+msgstr "Тулырак"
+
+msgid "Forecast"
+msgstr "Фаразлау"
+
+msgid "Time"
+msgstr "Вакыт"
+
+msgid "Random value generator"
+msgstr "Очраклы кыйммәтләр генераторы"
+
+msgid "Statistics functions"
+msgstr "Статистика функцияләре"
+
+msgid "books"
+msgstr "китаплар"
+
+msgid "shopping"
+msgstr "сатып алу"
+
+msgid "Stars"
+msgstr "Йолдызлар"
+
+msgid "Downloads"
+msgstr "Йөкләүләр"
+
+msgid "Duration"
+msgstr "Озынлык"
+
+msgid "Score"
+msgstr "Балл"
+
+msgid "This instance does not answer this request."
+msgstr "Бу сервер бу сорауга җавап бирми."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Адрес ялгыш язылган яки бит күчерелгән булырга мөмкин. Моның урынына эзләгән әйберегезне эзләп карагыз."
+
+msgid "Something went wrong"
+msgstr "Нәрсәдер дөрес булмады"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Сервер бу битне төзи алмады. Бераздан кабатлап карагыз."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Бу адрестан сервер җавап бирә алганнан күбрәк эзләү килде. {time} үткәч кабатлап карагыз."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Эзләгечләр бу серверны тыймасын өчен автоматик сораулар чикләнә."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS тасмасы: «{query}»"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Эзләүне күзәтү өчен бу адресны тасма укучыга өстәгез."
+
+msgid "Feed address"
+msgstr "Тасма адресы"
+
+msgid "Open in {instance}"
+msgstr "{instance} эчендә ачу"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} эзләгеч"
+msgstr[1] "{n} эзләгеч"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} сервер челтәрдә."
+msgstr[1] "{n} сервер челтәрдә."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} файл"
+msgstr[1] "{n} файл"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Якынча {n} нәтиҗә"
+msgstr[1] "Якынча {n} нәтиҗә"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} эзләгеч уңышсыз"
+msgstr[1] "{n} эзләгеч уңышсыз"
+
+msgid "close"
+msgstr "ябу"
+
+msgid "Results"
+msgstr "Нәтиҗәләр"

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+{# the page of a limited browser (the API clients get JSON): the frame of
+   base.html without anything that asks the instance for more #}
+<html lang="{{ html_lang }}"{% if rtl %} dir="rtl"{% endif %} data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>{{ t(s="too many requests", cap=true) }}</title>
+  <link rel="stylesheet" href="/static/style.css?v={{ asset_version() }}">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar__inner frame">
+    <a class="brand" href="/"><span class="brand__mark" aria-hidden="true">M</span><span class="brand__name">miyami</span></a>
+  </div>
+</header>
+<main class="page frame" id="main">
+  <div class="error-page">
+    <p class="error-page__code">{{ t(s="Error {status}", status=429) }}</p>
+    <h1>{{ t(s="too many requests", cap=true) }}</h1>
+    {% set wait = "<strong>" ~ t(s="{seconds} s", seconds=retry) ~ "</strong>" %}
+    <p class="error-page__text">{{ t(s="This address sent more searches than the instance answers. Try again in {time}.", time=wait) | safe }}</p>
+    <p class="error-page__text">{{ t(s="Automated requests are limited to keep the search engines from blocking this instance.") }}</p>
+    <p class="error-page__home"><a href="/">{{ t(s="Go to %(search_page)s.", en="Go to the start page", search_page=t(s="search page")) }}</a></p>
+  </div>
+</main>
+</body>
+</html>

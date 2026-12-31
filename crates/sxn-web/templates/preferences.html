@@ -1,0 +1,371 @@
+{% extends "base.html" %}
+{% block title %}{{ t(s="Preferences") }} — {{ instance_name }}{% endblock title %}
+{% block nav_prefs %}aria-current="page"{% endblock nav_prefs %}
+
+{% block content %}
+<div class="page-head">
+  <h1>{{ t(s="Preferences") }}</h1>
+  <p>{{ t(s="These settings are stored in your cookies. This allows us not to store this data about you.", en="Stored in cookies on this device — no account, no server side state.") }}</p>
+</div>
+
+{# plain anchors; app.js marks the section in view #}
+<nav class="tabs tabs--sticky" aria-label="{{ t(s='Sections') }}">
+  <div class="tabs__list" data-tabs data-section-nav>
+    <a class="tab" href="#general">{{ t(s="General") }}</a>
+    <a class="tab" href="#interface">{{ t(s="User interface", en="Interface") }}</a>
+    <a class="tab" href="#privacy">{{ t(s="Privacy") }}</a>
+    <a class="tab" href="#engines">{{ t(s="Engines") }}</a>
+    {% if plugins %}<a class="tab" href="#plugins">{{ t(s="Plugins") }}</a>{% endif %}
+    <a class="tab" href="#cookies">{{ t(s="Cookies") }}</a>
+  </div>
+</nav>
+
+{% if preview %}
+<div class="notice" role="status">{{ t(s="This is a preview of the settings used by the 'Search URL' you used to get here.", en="This is a preview of the preferences of the link you followed.") }}
+  {{ t(s="Press save to copy these preferences to your browser.", en="Save copies them to this browser.") }}
+  <a href="/preferences">{{ t(s="Click here to view your browser preferences instead:", en="Show the preferences of this browser") | trim_end_matches(pat=":") | trim_end_matches(pat="：") | trim_end }}</a></div>
+{% elif saved %}
+<div class="notice" role="status">{{ t(s="Preferences saved.") }}</div>
+{% endif %}
+{% if invalid %}
+<div class="notice notice--error" role="alert">{{ t(s="Invalid settings, please edit your preferences", en="Some values were not valid and were left as they were.") }}</div>
+{% endif %}
+
+<form class="prefs" method="post" action="/preferences" autocomplete="off">
+  <fieldset id="general">
+    <legend>{{ t(s="General") }}</legend>
+
+    {% if "categories" not in locked %}
+    <div class="field">
+      <label class="field__label" for="prefs-category">{{ t(s="Default categories", en="Default category") }}
+        <span class="field__hint">{{ t(s="The tab a search starts in") }}</span>
+      </label>
+      <select id="prefs-category" name="category">
+        {% for category in categories %}
+        <option value="{{ category }}"{% if category == selected_categories | first %} selected{% endif %}>{{ category | category_label }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    {% endif %}
+
+    {% if "language" not in locked %}
+    <div class="field">
+      <label class="field__label" for="prefs-language">{{ t(s="Search language") }}
+        <span class="field__hint">{{ t(s="Choose Auto-detect to let SearXNG detect the language of your query.", en="Auto-detect picks the language of the query") }}</span>
+      </label>
+      <select id="prefs-language" name="language">
+        {% for language in search_languages %}
+        <option value="{{ language.tag }}"{% if language.tag == preferences.language %} selected{% endif %}>
+          {%- if language.tag == "all" %}{{ t(s="Default language") }} [all]
+          {%- elif language.tag == "auto" %}{{ t(s="Auto-detect") }} [auto]
+          {%- else %}{{ language.label }}{% endif -%}
+        </option>
+        {% endfor %}
+      </select>
+    </div>
+    {% endif %}
+
+    {% if "autocomplete" not in locked %}
+    <div class="field">
+      <label class="field__label" for="prefs-autocomplete">{{ t(s="Autocomplete") }}
+        <span class="field__hint">{{ t(s="Show possible queries as you type", en="The service that suggests queries while you type") }}</span>
+      </label>
+      <select id="prefs-autocomplete" name="autocomplete">
+        <option value=""{% if not preferences.autocomplete %} selected{% endif %}>{{ t(s="None") }}</option>
+        {% for backend in autocomplete_backends %}
+        <option value="{{ backend }}"{% if backend == preferences.autocomplete %} selected{% endif %}>{{ backend }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    {% endif %}
+
+    {% if "favicon_resolver" not in locked %}
+    <div class="field">
+      <label class="field__label" for="prefs-favicon">{{ t(s="Favicon Resolver", en="Favicons") }}
+        <span class="field__hint">{{ t(s="Display favicons near search results", en="The service that shows the icon of a site next to its results") }}</span>
+      </label>
+      <select id="prefs-favicon" name="favicon_resolver">
+        <option value=""{% if not preferences.favicon_resolver %} selected{% endif %}>{{ t(s="None") }}</option>
+        {% for resolver in favicon_resolvers %}
+        <option value="{{ resolver }}"{% if resolver == preferences.favicon_resolver %} selected{% endif %}>{{ resolver }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    {% endif %}
+
+    {% if "doi_resolver" not in locked %}
+    <div class="field">
+      <label class="field__label" for="prefs-doi">{{ t(s="DOI Resolver", en="DOI resolver") }}
+        <span class="field__hint">{{ t(s="Opens the open-access version of a paper when there is one") }}</span>
+      </label>
+      <select id="prefs-doi" name="doi_resolver">
+        <option value=""{% if not preferences.doi_resolver %} selected{% endif %}>{{ t(s="None") }}</option>
+        {% for resolver in doi_resolvers %}
+        <option value="{{ resolver }}"{% if resolver == preferences.doi_resolver %} selected{% endif %}>{{ resolver }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    {% endif %}
+
+    {% if "safesearch" not in locked %}
+    <div class="field">
+      <label class="field__label" for="prefs-safesearch">{{ t(s="SafeSearch", en="Safe search") }}
+        <span class="field__hint">{{ t(s="Filter content", en="Filter explicit content") }}</span>
+      </label>
+      <select id="prefs-safesearch" name="safesearch">
+        <option value="0"{% if preferences.safesearch == 0 %} selected{% endif %}>{{ t(s="None", en="Off") }}</option>
+        <option value="1"{% if preferences.safesearch == 1 %} selected{% endif %}>{{ t(s="Moderate") }}</option>
+        <option value="2"{% if preferences.safesearch == 2 %} selected{% endif %}>{{ t(s="Strict") }}</option>
+      </select>
+    </div>
+    {% endif %}
+
+    <div class="field">
+      <label class="field__label" for="prefs-time-range">{{ t(s="Time range") }}
+        <span class="field__hint">{{ t(s="Limit the results by their age") }}</span>
+      </label>
+      <select id="prefs-time-range" name="time_range">
+        <option value=""{% if not preferences.time_range %} selected{% endif %}>{{ t(s="Anytime", en="Any time", cap=true) }}</option>
+        {% for range in ["day", "week", "month", "year"] %}
+        <option value="{{ range }}"{% if preferences.time_range == range %} selected{% endif %}>{{ t(s="Last " ~ range, en="Past " ~ range) }}</option>
+        {% endfor %}
+      </select>
+    </div>
+
+    <div class="field">
+      <label class="field__label" for="prefs-tokens">{{ t(s="Engine tokens") }}
+        <span class="field__hint">{{ t(s="Access tokens for private engines", en="Access tokens of private engines, separated by commas") }}</span>
+      </label>
+      <input type="text" id="prefs-tokens" name="tokens" value="{{ preferences.tokens }}" spellcheck="false">
+    </div>
+  </fieldset>
+
+  <fieldset id="interface">
+    <legend>{{ t(s="User interface", en="Interface") }}</legend>
+
+    {% if "locale" not in locked %}
+    <div class="field">
+      <label class="field__label" for="prefs-locale">{{ t(s="Interface language") }}
+        <span class="field__hint">{{ t(s="Change the language of the layout", en="The language of the pages") }}</span>
+      </label>
+      {# upstream: the native names; the language of the browser is preselected #}
+      <select id="prefs-locale" name="locale">
+        {% for locale in locales %}
+        <option value="{{ locale.tag }}" lang="{{ locale.tag }}"{% if locale.tag == preferences.locale %} selected{% endif %}>{{ locale.name }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    {% endif %}
+
+    {% if "theme" not in locked and "simple_style" not in locked %}
+    <div class="field">
+      <label class="field__label" for="prefs-style">{{ t(s="Theme") }}
+        <span class="field__hint">{{ t(s="Choose auto to follow your browser settings", en="Auto follows the setting of the device") }}</span>
+      </label>
+      <select id="prefs-style" name="simple_style">
+        {% for style in simple_styles %}
+        <option value="{{ style }}"{% if style == preferences.theme %} selected{% endif %}>{{ t(s=style, en=style | capitalize, cap=true) }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    {% endif %}
+
+    {% if "url_formatting" not in locked %}
+    <div class="field">
+      <label class="field__label" for="prefs-url">{{ t(s="URL formatting", en="Result URLs") }}
+        <span class="field__hint">{{ t(s="Change result URL formatting", en="Pretty: host and path. Full: the whole URL. Host: the host only.") }}</span>
+      </label>
+      <select id="prefs-url" name="url_formatting">
+        {% for formatting in url_formattings %}
+        <option value="{{ formatting }}"{% if formatting == preferences.url_formatting %} selected{% endif %}>{{ t(s=formatting | capitalize) }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    {% endif %}
+
+    <div class="field field--check">
+      <span class="field__label">{{ t(s="Behaviour") }}</span>
+      <span class="checks">
+        {% if "results_on_new_tab" not in locked %}
+        <label class="checkbox"><input type="checkbox" name="results_on_new_tab" value="1" {% if preferences.results_on_new_tab %}checked{% endif %}> <span>{{ t(s="Open result links in new browser tabs", en="Open results in a new tab") }}</span></label>
+        {% endif %}
+        {% if "search_on_category_select" not in locked %}
+        <label class="checkbox"><input type="checkbox" name="search_on_category_select" value="1" {% if preferences.search_on_category_select %}checked{% endif %}> <span>{{ t(s="Search on category select", en="Search at once when a category is picked") }}</span></label>
+        {% endif %}
+        {% if "center_alignment" not in locked %}
+        <label class="checkbox"><input type="checkbox" name="center_alignment" value="1" {% if preferences.center_alignment %}checked{% endif %}> <span>{{ t(s="Center Alignment", en="Center the page on wide screens") }}</span></label>
+        {% endif %}
+        {% if "infinite_scroll" not in locked %}
+        <label class="checkbox"><input type="checkbox" name="infinite_scroll" value="1" {% if preferences.infinite_scroll %}checked{% endif %}> <span>{{ t(s="Automatically loads the next page when scrolling to bottom of the current page", en="Load the next page when the end is reached") }}</span></label>
+        {% endif %}
+      </span>
+    </div>
+  </fieldset>
+
+  <fieldset id="privacy">
+    <legend>{{ t(s="Privacy") }}</legend>
+
+    {% if "method" not in locked %}
+    <div class="field">
+      <label class="field__label" for="prefs-method">{{ t(s="HTTP Method", en="HTTP method") }}
+        {# English keeps its markup: an empty English text marks it #}
+        {% set method_hint = t(s="Change how forms are submitted", en="") %}
+        <span class="field__hint">{% if method_hint %}{{ method_hint }}{% else %}<code>GET</code> keeps the query in the URL, <code>POST</code> hides it{% endif %}</span>
+      </label>
+      <select id="prefs-method" name="method">
+        <option value="GET"{% if preferences.method != "POST" %} selected{% endif %}>GET</option>
+        <option value="POST"{% if preferences.method == "POST" %} selected{% endif %}>POST</option>
+      </select>
+    </div>
+    {% endif %}
+
+    <div class="field field--check">
+      <span class="field__label">{{ t(s="Leaks") }}</span>
+      <span class="checks">
+        {% if "image_proxy" not in locked %}
+        <label class="checkbox"><input type="checkbox" name="image_proxy" value="1" {% if preferences.image_proxy %}checked{% endif %}> <span>{{ t(s="Proxy image results through SearXNG", en="Proxy images through this instance") }}</span></label>
+        {% endif %}
+        {% if "query_in_title" not in locked %}
+        <label class="checkbox"><input type="checkbox" name="query_in_title" value="1" {% if preferences.query_in_title %}checked{% endif %}> <span>{{ t(s="Query in the page's title", en="Show the query in the page title (and in the browser history)") }}</span></label>
+        {% endif %}
+      </span>
+    </div>
+  </fieldset>
+
+  <fieldset id="engines">
+    <legend>{{ t(s="Engines") }}</legend>
+    <p class="fieldset__intro">{{ t(s="An engine can be switched off in one category and stay on in another.") }}
+      {% set bangs_link = '<a href="/info/' ~ locale ~ '/search-syntax">' ~ t(s="Bangs") ~ '</a>' %}{{ t(s="{bangs} pick engines for one search.", bangs=bangs_link) | safe }}</p>
+    {# the groups in the order of the tabs, general first and open #}
+    {% set supports_safe = t(s="SafeSearch", en="safe search") %}
+    {% set supports_time = t(s="Time range", en="time range") %}
+    {% set supports_pages = t(s="pages") %}
+    {% for group in engine_groups %}
+    {% set off = group.engines | filter(attribute="enabled", value=false) | length %}
+    {% set category_name = group.category | category_label %}
+    <details class="engine-group"{% if loop.first %} open{% endif %}>
+      <summary><span class="engine-group__name">{{ category_name }}</span>
+        <span class="engine-group__count">{{ t(s="{n} engine", p="{n} engines", n=group.engines | length) }}{% if off %}, {{ t(s="{n} off", n=off) }}{% endif %}</span></summary>
+      <table class="table engine-table">
+        <thead><tr><th>{{ t(s="Allow", en="On") }}</th><th>{{ t(s="Engine name", en="Engine") }}</th><th><bdi>{{ t(s="!bang", en="Bang") }}</bdi></th><th>{{ t(s="Supports") }}</th></tr></thead>
+        <tbody>
+        {% for engine in group.engines %}
+          <tr>
+            <td>
+              {# the hidden field sends "off" for an unchecked box, a checked one sends "on" after it #}
+              <input type="hidden" name="{{ engine.field }}" value="off">
+              <input type="checkbox" id="{{ engine.field }}" name="{{ engine.field }}" value="on" aria-label="{{ t(s='{engine} in {category}', engine=engine.name, category=category_name) }}"
+                     {% if engine.enabled %}checked{% endif %}>
+            </td>
+            <td><label class="engine-table__name" for="{{ engine.field }}">{{ engine.name }}</label>{% if engine.description %}<span class="engine-table__desc" dir="auto">{{ engine.description }}</span>{% endif %}</td>
+            <td class="engine-table__bang">{% if engine.shortcut %}<bdi>!{{ engine.shortcut }}</bdi>{% endif %}</td>
+            <td class="engine-table__supports">
+              {%- set supports = [] -%}
+              {%- if engine.capabilities.paging %}{% set supports = supports | concat(with=supports_pages) %}{% endif -%}
+              {%- if engine.capabilities.safesearch %}{% set supports = supports | concat(with=supports_safe) %}{% endif -%}
+              {%- if engine.capabilities.time_range_support %}{% set supports = supports | concat(with=supports_time) %}{% endif -%}
+              {{ supports | join(sep=", ") }}
+            </td>
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+    </details>
+    {% endfor %}
+  </fieldset>
+
+  {% if plugins %}
+  <fieldset id="plugins">
+    <legend>{{ t(s="Plugins") }}</legend>
+    <div class="checks checks--blocks">
+      {% for plugin in plugins %}
+      <label class="checkbox">
+        <input type="hidden" name="plugin_{{ plugin.id }}" value="off">
+        <input type="checkbox" name="plugin_{{ plugin.id }}" value="on" {% if plugin.active %}checked{% endif %}>
+        <span class="checkbox__text">
+          <span class="checkbox__name">{{ t(s=plugin.name) }}</span>
+          {% if plugin.description %}<span class="checkbox__desc">{{ t(s=plugin.description) }}</span>{% endif %}
+          {% if plugin.examples %}<span class="checkbox__examples">{% for example in plugin.examples %}<code>{{ example }}</code>{% endfor %}</span>{% endif %}
+        </span>
+      </label>
+      {% endfor %}
+    </div>
+    {% if answerers %}
+    <h3 class="fieldset__subhead">{{ t(s="Answers", en="Instant answers") }}</h3>
+    <p class="fieldset__intro">{{ t(s="Always on: the first word of the query asks them.") }}</p>
+    <ul class="answerers">
+      {% for answerer in answerers %}
+      <li>
+        <span class="checkbox__name">{{ t(s=answerer.name) }}</span> <code class="answerers__keys">{{ answerer.keywords | join(sep=", ") }}</code>
+        <span class="checkbox__desc">{{ t(s=answerer.description, func=answerer.keywords | join(sep="/")) }}</span>
+        {% if answerer.examples %}<span class="checkbox__examples">{% for example in answerer.examples %}<code>{{ example }}</code>{% endfor %}</span>{% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+  </fieldset>
+  {% endif %}
+
+  <fieldset id="cookies">
+    <legend>{{ t(s="Cookies") }}</legend>
+    <p class="fieldset__intro">{{ t(s="These cookies serve your sole convenience; we don't use them to track you.", en="The cookies below hold the preferences on this device; they are never used to track you.") }}</p>
+    {% if cookies %}
+    <div class="table-scroll" role="region" aria-label="{{ t(s='Cookies') }}" tabindex="0">
+    <table class="table">
+      <thead><tr><th>{{ t(s="Cookie name", en="Cookie") }}</th><th>{{ t(s="Value") }}</th></tr></thead>
+      <tbody>
+      {% for cookie in cookies %}
+        <tr><td class="mono">{{ cookie[0] }}</td><td class="mono table__break">{{ cookie[1] }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    </div>
+    {% else %}
+    <p class="fieldset__intro">{{ t(s="currently, there are no cookies defined.", en="This browser has no cookies of this instance yet.", cap=true) }}</p>
+    {% endif %}
+
+    {# read-only lines without a name: they are not sent with the form #}
+    {% set copy = t(s="Copy", cap=true) %}
+    <div class="field">
+      <label class="field__label" for="prefs-search-url">{{ t(s="Search URL") }}
+        <span class="field__hint">{{ t(s="Note: specifying custom settings in the search URL can reduce privacy by leaking data to the clicked result sites.", en="Searches with these preferences; the sites of the results can see them") }}</span>
+      </label>
+      <span class="copy-field">
+        <input type="text" id="prefs-search-url" value="{{ base_url }}/search?preferences={{ preferences_url_params }}&amp;q=%s" readonly spellcheck="false" dir="ltr">
+        <button class="button" type="button" data-copy="{{ base_url }}/search?preferences={{ preferences_url_params }}&amp;q=%s">{{ copy }}</button>
+      </span>
+    </div>
+    <div class="field">
+      <label class="field__label" for="prefs-restore-url">{{ t(s="URL to restore your preferences in another browser", en="Restore URL") }}
+        <span class="field__hint">{{ t(s="A URL containing your preferences. This URL can be used to restore your settings on a different device.", en="Opens these preferences in another browser, also of another SearXNG instance") }}</span>
+      </label>
+      <span class="copy-field">
+        <input type="text" id="prefs-restore-url" value="{{ base_url }}/preferences?preferences={{ preferences_url_params }}" readonly spellcheck="false" dir="ltr">
+        <button class="button" type="button" data-copy="{{ base_url }}/preferences?preferences={{ preferences_url_params }}">{{ copy }}</button>
+      </span>
+    </div>
+    <div class="field">
+      <label class="field__label" for="prefs-hash">{{ t(s="Preferences hash") }}
+        <span class="field__hint">{{ t(s="The same value, to paste below on another device") }}</span>
+      </label>
+      <span class="copy-field">
+        <input type="text" id="prefs-hash" value="{{ preferences_url_params }}" readonly spellcheck="false" dir="ltr">
+        <button class="button" type="button" data-copy="{{ preferences_url_params }}">{{ copy }}</button>
+      </span>
+    </div>
+    <div class="field">
+      <label class="field__label" for="prefs-import">{{ t(s="Insert copied preferences hash (without URL) to restore", en="Import a hash") }}
+        <span class="field__hint">{{ t(s="Paste a copied hash, then save") }}</span>
+      </label>
+      <input type="text" id="prefs-import" name="preferences" placeholder="{{ t(s='Preferences hash') }}" spellcheck="false" dir="ltr">
+    </div>
+  </fieldset>
+
+  {# stays at the bottom of the screen while the form is in view #}
+  <div class="savebar">
+    <button class="button button--primary" type="submit" name="save" value="1">{{ t(s="Save", en="Save preferences") }}</button>
+    <a class="button button--quiet" href="/clear_cookies">{{ t(s="Reset defaults", en="Reset to the defaults") }}</a>
+    <a class="button button--quiet" href="/">{{ t(s="Back", en="Cancel") }}</a>
+  </div>
+</form>
+{% endblock content %}

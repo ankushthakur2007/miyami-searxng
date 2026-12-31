@@ -1,0 +1,45 @@
+# build artefacts
+target/
+*.log
+
+# python
+__pycache__/
+*.pyc
+
+# the upstream python sources are a separate git clone (reference only)
+searxng-upstream/
+# local tool output
+.claude/
+
+# secrets of the deployment (see .env.example)
+.env
+# standalone installer configuration and secret
+miyami-settings.yml
+miyami-settings.yml.env
+miyami-settings.yml.tmp.*
+
+# locally prepared distribution artifacts
+release-artifacts/
+
+# Private development documents and verification evidence
+PLAN.md
+AGENTS.md
+CLAUDE.md
+.progress.md
+.agents/
+.codex/
+docs/PARITY.md
+docs/PERFORMANCE.md
+docs/benchmark.md
+docs/RELEASE.md
+docs/screenshots/
+test-results/
+reports/
+coverage/
+
+# Release build output
+dist/
+
+# Local environment overrides and keys
+.env.*
+!.env.example

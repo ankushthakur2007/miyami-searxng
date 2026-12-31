@@ -1,0 +1,431 @@
+# miyami's own interface texts in hr (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: hr\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+
+msgid "Skip to content"
+msgstr "Preskoči na sadržaj"
+
+msgid "Menu"
+msgstr "Izbornik"
+
+msgid "Main"
+msgstr "Glavna navigacija"
+
+msgid "Switch theme"
+msgstr "Promijeni temu"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "metatražilica. Bez praćenja, bez profila, bez oglasa."
+
+msgid "Footer"
+msgstr "Podnožje"
+
+msgid "Search syntax"
+msgstr "Sintaksa pretraživanja"
+
+msgid "Previous image"
+msgstr "Prethodna slika"
+
+msgid "Next image"
+msgstr "Sljedeća slika"
+
+msgid "Visit page"
+msgstr "Posjeti stranicu"
+
+msgid "Open image"
+msgstr "Otvori sliku"
+
+msgid "Remove {host}"
+msgstr "Ukloni {host}"
+
+msgid "Loading more results…"
+msgstr "Učitavanje više rezultata…"
+
+msgid "Page {n}"
+msgstr "Stranica {n}"
+
+msgid "Page {n} loaded"
+msgstr "Stranica {n} učitana"
+
+msgid "Retry"
+msgstr "Pokušaj ponovno"
+
+msgid "loading…"
+msgstr "učitavanje…"
+
+msgid "no preview"
+msgstr "nema pregleda"
+
+msgid "The original could not be loaded"
+msgstr "Izvornik se nije mogao učitati"
+
+msgid "Error {status}"
+msgstr "Pogreška {status}"
+
+msgid "Search the web."
+msgstr "Pretražite web."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} bira tražilicu"
+
+msgid "{bang} a category"
+msgstr "{bang} kategoriju"
+
+msgid "{lang} a language"
+msgstr "{lang} jezik"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} vremensko ograničenje"
+
+msgid "Your feed"
+msgstr "Vaš kanal"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Dodaj RSS ili Atom kanal…"
+
+msgid "RSS or Atom feed URL"
+msgstr "URL RSS ili Atom kanala"
+
+msgid "Add"
+msgstr "Dodaj"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Još nema kanala. Zalijepite adresu RSS ili Atom kanala."
+
+msgid "Recent searches"
+msgstr "Nedavna pretraživanja"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Prečaci tražilica ({n})"
+
+msgid "Pages"
+msgstr "Stranice"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Javne SearXNG instance koje su trenutno na mreži (popis dolazi s {link}). Otvorite jednu i pretražujte ondje ili ovdje upotrijebite {bang} da ih miyami pita umjesto vas."
+
+msgid "Instance"
+msgstr "Instanca"
+
+msgid "{seconds} s"
+msgstr "{seconds} s"
+
+msgid "{n} %"
+msgstr "{n} %"
+
+msgid "Search there"
+msgstr "Traži ondje"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "Katalog searx.space trenutačno nije dostupan. Pokušajte ponovno za minutu."
+
+msgid "Categories"
+msgstr "Kategorije"
+
+msgid "Show details"
+msgstr "Prikaži detalje"
+
+msgid "More facts"
+msgstr "Više podataka"
+
+msgid "Official website"
+msgstr "Službena stranica"
+
+msgid "Found by"
+msgstr "Pronašli"
+
+msgid "Image results"
+msgstr "Rezultati slika"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "View image: {title}"
+msgstr "Prikaži sliku: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Nema slika za „{query}”"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Tražilice slika nisu ništa pronašle. Pokušajte s drugim riječima ili tražite u"
+
+msgid "Video results"
+msgstr "Rezultati videa"
+
+msgid "Play {title}"
+msgstr "Reproduciraj {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Nema videa za „{query}”"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Tražilice videa nisu ništa pronašle. Pokušajte s drugim riječima ili tražite u"
+
+msgid "Search query"
+msgstr "Upit za pretraživanje"
+
+msgid "Sections"
+msgstr "Odjeljci"
+
+msgid "Plugins"
+msgstr "Dodaci"
+
+msgid "Preferences saved."
+msgstr "Postavke su spremljene."
+
+msgid "The tab a search starts in"
+msgstr "Kartica u kojoj pretraživanje počinje"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Otvara slobodno dostupnu verziju rada kada postoji"
+
+msgid "Limit the results by their age"
+msgstr "Ograničava rezultate prema starosti"
+
+msgid "Behaviour"
+msgstr "Ponašanje"
+
+msgid "Leaks"
+msgstr "Curenje podataka"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Tražilica može biti isključena u jednoj kategoriji, a uključena u drugoj."
+
+msgid "Bangs"
+msgstr "Bangovi"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} biraju tražilice za jedno pretraživanje."
+
+msgid "pages"
+msgstr "stranice"
+
+msgid "{n} off"
+msgstr "isključeno: {n}"
+
+msgid "Supports"
+msgstr "Podržava"
+
+msgid "{engine} in {category}"
+msgstr "{engine} u kategoriji {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Uvijek uključeno: poziva ih prva riječ upita."
+
+msgid "The same value, to paste below on another device"
+msgstr "Ista vrijednost, za lijepljenje ispod na drugom uređaju"
+
+msgid "Paste a copied hash, then save"
+msgstr "Zalijepite kopirani hash i spremite"
+
+msgid "Data"
+msgstr "Podaci"
+
+msgid "Show all {n} rows"
+msgstr "Prikaži sve retke ({n})"
+
+msgid "Coordinates"
+msgstr "Koordinate"
+
+msgid "Package"
+msgstr "Paket"
+
+msgid "Results for “{query}”"
+msgstr "Rezultati za „{query}”"
+
+msgid "Filters"
+msgstr "Filtri"
+
+msgid "No engine answered"
+msgstr "Nijedna tražilica nije odgovorila"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Tražilice u nastavku nisu odgovorile na vrijeme ili su vratile pogrešku."
+
+msgid "Try again"
+msgstr "Pokušaj ponovno"
+
+msgid "Engine errors"
+msgstr "Pogreške tražilica"
+
+msgid "No results for “{query}”"
+msgstr "Nema rezultata za „{query}”"
+
+msgid "Check the spelling."
+msgstr "Provjerite pravopis."
+
+msgid "Search all engines for “{query}”"
+msgstr "Traži „{query}” u svim tražilicama"
+
+msgid "Search in"
+msgstr "Traži u"
+
+msgid "Engines: {n} answered"
+msgstr "Tražilice: odgovorilo {n}"
+
+msgid "in {seconds} s"
+msgstr "za {seconds} s"
+
+msgid "{n} failed"
+msgstr "neuspjelo: {n}"
+
+msgid "Status"
+msgstr "Stanje"
+
+msgid "ok"
+msgstr "u redu"
+
+msgid "Page"
+msgstr "Stranica"
+
+msgid "Pagination"
+msgstr "Označavanje stranica"
+
+msgid "About this search"
+msgstr "O ovom pretraživanju"
+
+msgid "Since the last restart of this instance."
+msgstr "Od posljednjeg pokretanja ove instance."
+
+msgid "Searches"
+msgstr "Pretraživanja"
+
+msgid "Success"
+msgstr "Uspješna"
+
+msgid "Errors"
+msgstr "Pogreške"
+
+msgid "Empty"
+msgstr "Prazna"
+
+msgid "Total time"
+msgstr "Ukupno vrijeme"
+
+msgid "Last call"
+msgstr "Zadnji poziv"
+
+msgid "Last error"
+msgstr "Zadnja pogreška"
+
+msgid "{n} in a row"
+msgstr "{n} zaredom"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Tražilice koje u zadnjim pretraživanjima nisu uspjele, suspendirane su ili više puta zaredom nisu ništa pronašle."
+
+msgid "Empty in a row"
+msgstr "Prazna zaredom"
+
+msgid "No errors recorded since the last restart."
+msgstr "Nema zabilježenih pogrešaka od zadnjeg pokretanja."
+
+msgid "{n} meanings"
+msgstr "Značenja: {n}"
+
+msgid "Details"
+msgstr "Detalji"
+
+msgid "Forecast"
+msgstr "Prognoza"
+
+msgid "Time"
+msgstr "Vrijeme"
+
+msgid "Random value generator"
+msgstr "Generator slučajnih vrijednosti"
+
+msgid "Statistics functions"
+msgstr "Statističke funkcije"
+
+msgid "books"
+msgstr "knjige"
+
+msgid "shopping"
+msgstr "kupovina"
+
+msgid "Stars"
+msgstr "Zvjezdice"
+
+msgid "Downloads"
+msgstr "Preuzimanja"
+
+msgid "Duration"
+msgstr "Trajanje"
+
+msgid "Score"
+msgstr "Ocjena"
+
+msgid "This instance does not answer this request."
+msgstr "Ova instanca ne odgovara na ovaj zahtjev."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Adresa je možda pogrešno upisana ili je stranica premještena. Umjesto toga potražite ono što ste htjeli pronaći."
+
+msgid "Something went wrong"
+msgstr "Nešto je pošlo po zlu"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Instanca nije mogla izraditi ovu stranicu. Pokušajte ponovno za trenutak."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "S ove adrese stiglo je više pretraživanja nego što instanca prihvaća. Pokušajte ponovno za {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Automatizirani zahtjevi ograničeni su kako tražilice ne bi blokirale ovu instancu."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS kanal: „{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Dodajte ovu adresu u čitač kanala da biste pratili pretraživanje."
+
+msgid "Feed address"
+msgstr "Adresa kanala"
+
+msgid "Open in {instance}"
+msgstr "Otvori u {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} tražilica"
+msgstr[1] "{n} tražilice"
+msgstr[2] "{n} tražilica"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} instanca je na mreži."
+msgstr[1] "{n} instance su na mreži."
+msgstr[2] "{n} instanci je na mreži."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} datoteka"
+msgstr[1] "{n} datoteke"
+msgstr[2] "{n} datoteka"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Oko {n} rezultat"
+msgstr[1] "Oko {n} rezultata"
+msgstr[2] "Oko {n} rezultata"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} tražilica nije uspjela"
+msgstr[1] "{n} tražilice nisu uspjele"
+msgstr[2] "{n} tražilica nije uspjelo"
+
+msgid "close"
+msgstr "zatvori"
+
+msgid "DOI Resolver"
+msgstr "DOI razrješivač"
+
+msgid "Results"
+msgstr "Rezultati"

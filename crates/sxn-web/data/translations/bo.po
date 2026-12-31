@@ -1,0 +1,1441 @@
+# Tibetan translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# 1225 <khyon_khangey@outlook.com>, 2020
+# 1225 <khyon_khangey@outlook.com>, 2019
+# return42 <markus.heiser@darmarit.de>, 2023.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version:  searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-05-19 12:07+0000\n"
+"Last-Translator: return42 <return42@noreply.codeberg.org>\n"
+"Language: bo\n"
+"Language-Team: Tibetan "
+"<https://translate.codeberg.org/projects/searxng/searxng/bo/>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "without further subgrouping"
+msgstr ""
+
+msgid "other"
+msgstr ""
+
+msgid "apps"
+msgstr ""
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr ""
+
+msgid "files"
+msgstr "ཡིག་ཚགས།"
+
+msgid "general"
+msgstr "དྲ་སྦྲེལ།"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "པར་རིས།"
+
+msgid "it"
+msgstr "ཆ་འཕྲིན་ལག་རྩལ།"
+
+msgid "lyrics"
+msgstr ""
+
+msgid "map"
+msgstr "ས་བཀྲ།"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "རོལ་མོ།"
+
+msgid "news"
+msgstr "གསར་འགྱུར།"
+
+msgid "onions"
+msgstr ""
+
+msgid "packages"
+msgstr ""
+
+msgid "q&a"
+msgstr ""
+
+msgid "radio"
+msgstr ""
+
+msgid "repos"
+msgstr ""
+
+msgid "science"
+msgstr "ཚན་རིག"
+
+msgid "scientific publications"
+msgstr ""
+
+msgid "social media"
+msgstr "སྤྱི་འབྲེལ།"
+
+msgid "software wikis"
+msgstr ""
+
+msgid "stock images"
+msgstr ""
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr ""
+
+msgid "videos"
+msgstr "བརྙན་ཟློས།"
+
+msgid "weather"
+msgstr ""
+
+msgid "web"
+msgstr ""
+
+msgid "auto"
+msgstr ""
+
+msgid "light"
+msgstr ""
+
+msgid "dark"
+msgstr ""
+
+msgid "black"
+msgstr ""
+
+msgid "Uptime"
+msgstr ""
+
+msgid "About"
+msgstr ""
+
+msgid "Average temp."
+msgstr ""
+
+msgid "Cloud cover"
+msgstr ""
+
+msgid "Condition"
+msgstr ""
+
+msgid "Current condition"
+msgstr ""
+
+msgid "Evening"
+msgstr ""
+
+msgid "Feels like"
+msgstr ""
+
+msgid "Humidity"
+msgstr ""
+
+msgid "Max temp."
+msgstr ""
+
+msgid "Min temp."
+msgstr ""
+
+msgid "Morning"
+msgstr ""
+
+msgid "Night"
+msgstr ""
+
+msgid "Noon"
+msgstr ""
+
+msgid "Pressure"
+msgstr ""
+
+msgid "Sunrise"
+msgstr ""
+
+msgid "Sunset"
+msgstr ""
+
+msgid "Temperature"
+msgstr ""
+
+msgid "UV index"
+msgstr ""
+
+msgid "Visibility"
+msgstr ""
+
+msgid "Wind"
+msgstr ""
+
+msgid "Clear sky"
+msgstr ""
+
+msgid "Partly cloudy"
+msgstr ""
+
+msgid "Cloudy"
+msgstr ""
+
+msgid "Fair"
+msgstr ""
+
+msgid "Fog"
+msgstr ""
+
+msgid "Light rain and thunder"
+msgstr ""
+
+msgid "Light rain showers and thunder"
+msgstr ""
+
+msgid "Light rain showers"
+msgstr ""
+
+msgid "Light rain"
+msgstr ""
+
+msgid "Rain and thunder"
+msgstr ""
+
+msgid "Rain showers and thunder"
+msgstr ""
+
+msgid "Rain showers"
+msgstr ""
+
+msgid "Rain"
+msgstr ""
+
+msgid "Heavy rain and thunder"
+msgstr ""
+
+msgid "Heavy rain showers and thunder"
+msgstr ""
+
+msgid "Heavy rain showers"
+msgstr ""
+
+msgid "Heavy rain"
+msgstr ""
+
+msgid "Light sleet and thunder"
+msgstr ""
+
+msgid "Light sleet showers and thunder"
+msgstr ""
+
+msgid "Light sleet showers"
+msgstr ""
+
+msgid "Light sleet"
+msgstr ""
+
+msgid "Sleet and thunder"
+msgstr ""
+
+msgid "Sleet showers and thunder"
+msgstr ""
+
+msgid "Sleet showers"
+msgstr ""
+
+msgid "Sleet"
+msgstr ""
+
+msgid "Heavy sleet and thunder"
+msgstr ""
+
+msgid "Heavy sleet showers and thunder"
+msgstr ""
+
+msgid "Heavy sleet showers"
+msgstr ""
+
+msgid "Heavy sleet"
+msgstr ""
+
+msgid "Light snow and thunder"
+msgstr ""
+
+msgid "Light snow showers and thunder"
+msgstr ""
+
+msgid "Light snow showers"
+msgstr ""
+
+msgid "Light snow"
+msgstr ""
+
+msgid "Snow and thunder"
+msgstr ""
+
+msgid "Snow showers and thunder"
+msgstr ""
+
+msgid "Snow showers"
+msgstr ""
+
+msgid "Snow"
+msgstr ""
+
+msgid "Heavy snow and thunder"
+msgstr ""
+
+msgid "Heavy snow showers and thunder"
+msgstr ""
+
+msgid "Heavy snow showers"
+msgstr ""
+
+msgid "Heavy snow"
+msgstr ""
+
+msgid "subscribers"
+msgstr ""
+
+msgid "posts"
+msgstr ""
+
+msgid "active users"
+msgstr ""
+
+msgid "comments"
+msgstr ""
+
+msgid "user"
+msgstr ""
+
+msgid "community"
+msgstr ""
+
+msgid "points"
+msgstr ""
+
+msgid "title"
+msgstr ""
+
+msgid "author"
+msgstr ""
+
+msgid "open"
+msgstr ""
+
+msgid "closed"
+msgstr ""
+
+msgid "answered"
+msgstr ""
+
+msgid "No item found"
+msgstr "རྣམ་གྲངས་གང་ཡང་རྙེད་རྒྱུ་མ་བྱུང་།"
+
+msgid "Source"
+msgstr ""
+
+msgid "Error loading the next page"
+msgstr ""
+
+msgid "close"
+msgstr ""
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr ""
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr ""
+
+msgid "open search result"
+msgstr ""
+
+msgid "go to previous page"
+msgstr ""
+
+msgid "reload page from the server"
+msgstr ""
+
+msgid "open the result in a new tab"
+msgstr ""
+
+msgid "select previous search result"
+msgstr ""
+
+msgid "select next search result"
+msgstr ""
+
+msgid "scroll one page up"
+msgstr ""
+
+msgid "scroll half a page down"
+msgstr ""
+
+msgid "scroll one page down"
+msgstr ""
+
+msgid "scroll to the top of the page"
+msgstr ""
+
+msgid "scroll half a page up"
+msgstr ""
+
+msgid "scroll to the bottom of the page"
+msgstr ""
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "ནུས་མེད་ཀྱི་སྒྲིག་འགོད།ཁྱེད་ཀྱིས་གདམ་ཀ་ལ་བཅོས་སྒྲིག་གཏོང་རོགས།"
+
+msgid "Invalid settings"
+msgstr "ནུས་མེད་ཀྱི་སྒྲིག་འགོད།"
+
+msgid "search error"
+msgstr "འཚོལ་བཤེར་ལ་ནོར་འཁྲུལ་བྱུང་།"
+
+msgid "timeout"
+msgstr ""
+
+msgid "parsing error"
+msgstr ""
+
+msgid "HTTP protocol error"
+msgstr ""
+
+msgid "network error"
+msgstr ""
+
+msgid "SSL error: certificate validation has failed"
+msgstr ""
+
+msgid "unexpected crash"
+msgstr ""
+
+msgid "HTTP error"
+msgstr ""
+
+msgid "HTTP connection error"
+msgstr ""
+
+msgid "proxy error"
+msgstr ""
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr ""
+
+msgid "access denied"
+msgstr ""
+
+msgid "server API error"
+msgstr ""
+
+msgid "Suspended"
+msgstr ""
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "སྐར་མ་ {minutes} སྔོན་ལ།"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "ཆུ་ཚོད་ {hours} དང་སྐར་མ {minutes} སྔོན་ལ།"
+
+msgid "Generate different random values"
+msgstr "ངེས་མེད་གྲངས་ཀ་ཁ་ཤས་ཐོབ་པར་བྱེད།"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr ""
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr ""
+
+msgid "Show route in map .."
+msgstr ""
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr ""
+
+msgid "This entry has been superseded by"
+msgstr "འཚོལ་བྱང་འདི་གཞན་གྱིས་ཚབ་བྱེད་འདུག"
+
+msgid "Channel"
+msgstr ""
+
+msgid "bitrate"
+msgstr ""
+
+msgid "votes"
+msgstr ""
+
+msgid "clicks"
+msgstr ""
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+
+msgid "The image could not be downloaded."
+msgstr ""
+
+msgid "Language"
+msgstr ""
+
+msgid "Book rating"
+msgstr ""
+
+msgid "File quality"
+msgstr ""
+
+msgid "Ahmia blacklist"
+msgstr ""
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr ""
+
+msgid "Calculator"
+msgstr ""
+
+msgid "Parses and solves mathematical expressions."
+msgstr ""
+
+msgid "Hash plugin"
+msgstr ""
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+
+msgid "hash digest"
+msgstr ""
+
+msgid "Hostnames plugin"
+msgstr ""
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+
+msgid "Infinite scroll"
+msgstr "མཐའ་མེད་པའི་འཆར་ངོས།"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr "དྲ་ངོས་མར་འདྲུད་ནས་ཞབས་ལ་སླེབས་དུས་རང་འགུལ་སྒོས་འཕྲོ་མའི་ནང་དོན་འཆར་པར་བྱེད།"
+
+msgid "Open Access DOI rewrite"
+msgstr ""
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+
+msgid "Self Information"
+msgstr ""
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+
+msgid "Your IP is: "
+msgstr ""
+
+msgid "Your user-agent is: "
+msgstr ""
+
+msgid "Timezones plugin"
+msgstr ""
+
+msgid "Display the current time on different time zones."
+msgstr ""
+
+msgid "Tor check plugin"
+msgstr ""
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr ""
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr ""
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr ""
+
+msgid "Tracker URL remover"
+msgstr "དྲ་གནས་རྗེས་འདེད་སྤོ་འབུད།"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr ""
+
+msgid "Unit converter plugin"
+msgstr ""
+
+msgid "Convert between units"
+msgstr ""
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "དྲ་ངོས་རྙེད་རྒྱུ་མ་བྱུང་།"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "%(search_page)s ལ་བསྐྱོད།"
+
+msgid "search page"
+msgstr "འཚོལ་བཤེར་དྲ་ངོས།"
+
+msgid "Donate"
+msgstr ""
+
+msgid "Preferences"
+msgstr "སྒྲིག་བཀོད།"
+
+msgid "Powered by"
+msgstr "བཟོ་སྐུན་པ་ནི"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr ""
+
+msgid "Source code"
+msgstr ""
+
+msgid "Issue tracker"
+msgstr ""
+
+msgid "Engine stats"
+msgstr "སྒུལ་བྱེད་ཀྱི་སྡོམ་རྩིས།"
+
+msgid "Public instances"
+msgstr ""
+
+msgid "Privacy policy"
+msgstr ""
+
+msgid "Contact instance maintainer"
+msgstr ""
+
+msgid "Click on the magnifier to perform search"
+msgstr "ས་བོན་སྟེང་གི་སྦྲེལ་ཐག་ལ་རྡེབ་ནས་འཚོལ་བཤེར་གཏོང་།"
+
+msgid "Length"
+msgstr ""
+
+msgid "Views"
+msgstr ""
+
+msgid "Author"
+msgstr ""
+
+msgid "cached"
+msgstr "འདྲ་བཤུས་རྒྱབ་ཚར།"
+
+msgid "No HTTPS"
+msgstr ""
+
+msgid "View error logs and submit a bug report"
+msgstr ""
+
+msgid "!bang for this engine"
+msgstr ""
+
+msgid "!bang for its categories"
+msgstr ""
+
+msgid "Median"
+msgstr ""
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr ""
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+
+msgid "Press save to copy these preferences to your browser."
+msgstr ""
+
+msgid "Click here to view your browser preferences instead:"
+msgstr ""
+
+msgid "General"
+msgstr "སྤྱི་བཏང་།"
+
+msgid "Default categories"
+msgstr "གཞི་བཞག་གི་རིགས།"
+
+msgid "User interface"
+msgstr "མདུན་ངོས།"
+
+msgid "Privacy"
+msgstr "མི་སྒེར་གསང་དོན།"
+
+msgid "Engines"
+msgstr "སྒུལ་བྱེད།"
+
+msgid "Currently used search engines"
+msgstr "ཉེ་ལམ་སྤྱད་ཟིན་པའི་འཚོལ་བྱེད་སྒུལ་བྱེད།"
+
+msgid "Special Queries"
+msgstr ""
+
+msgid "Cookies"
+msgstr "རྐང་རྗེས།"
+
+msgid "Info"
+msgstr ""
+
+msgid "Back to top"
+msgstr ""
+
+msgid "Previous page"
+msgstr ""
+
+msgid "Next page"
+msgstr ""
+
+msgid "Display the front page"
+msgstr ""
+
+msgid "Search for..."
+msgstr "འཚོལ་བཤེར་ནང་དོན།"
+
+msgid "clear"
+msgstr ""
+
+msgid "search"
+msgstr ""
+
+msgid "There is currently no data available. "
+msgstr "ཉེ་བར་ཐོབ་རུང་བའི་ཡིག་ཆ་གང་ཡང་མེད།"
+
+msgid "Engine name"
+msgstr "སྒུལ་བྱེད་ཀྱི་མིང་།"
+
+msgid "Scores"
+msgstr "ཐོབ་སྐར།"
+
+msgid "Result count"
+msgstr ""
+
+msgid "Response time"
+msgstr ""
+
+msgid "Reliability"
+msgstr ""
+
+msgid "Total"
+msgstr ""
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr ""
+
+msgid "Warnings"
+msgstr ""
+
+msgid "Errors and exceptions"
+msgstr ""
+
+msgid "Exception"
+msgstr ""
+
+msgid "Message"
+msgstr ""
+
+msgid "Percentage"
+msgstr ""
+
+msgid "Parameter"
+msgstr ""
+
+msgid "Filename"
+msgstr ""
+
+msgid "Function"
+msgstr ""
+
+msgid "Code"
+msgstr ""
+
+msgid "Examples"
+msgstr "དཔེ་བརྗོད།"
+
+msgid "Definitions"
+msgstr ""
+
+msgid "Synonyms"
+msgstr ""
+
+msgid "Feels Like"
+msgstr ""
+
+msgid "Answers"
+msgstr "ལན།"
+
+msgid "Download results"
+msgstr "འཚོལ་འབྲས་ཕབ་ལེན།"
+
+msgid "Try searching for:"
+msgstr "འཚོལ་བཤེར་ནང་དོན་ནི།"
+
+msgid "Messages from the search engines"
+msgstr ""
+
+msgid "seconds"
+msgstr ""
+
+msgid "Search URL"
+msgstr "འཚོལ་བཤེར་དྲ་གནས།"
+
+msgid "Copied"
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Suggestions"
+msgstr "འོས་སྦྱོས།"
+
+msgid "Search language"
+msgstr "འཚོལ་བཤེར་ནང་དོན་མཚོན་བྱེད་ཀྱི་སྐད་རིགས།"
+
+msgid "Default language"
+msgstr "གཞི་བཞག་སྐད་རིགས།"
+
+msgid "Auto-detect"
+msgstr ""
+
+msgid "SafeSearch"
+msgstr "བདེ་འཇགས་འཚོལ་བཤེར།"
+
+msgid "Strict"
+msgstr "ནན་ཏན།"
+
+msgid "Moderate"
+msgstr "འབྲིང་ཙམ།"
+
+msgid "None"
+msgstr "གང་ཡང་མེད།"
+
+msgid "Time range"
+msgstr "དུས་ཀྱི་ཁྱབ་ཁོངས།"
+
+msgid "Anytime"
+msgstr "དུས་ངེས་མེད།"
+
+msgid "Last day"
+msgstr "ཉིན་སྔོན་མ།"
+
+msgid "Last week"
+msgstr "གཟའ་སྔོན་མ།"
+
+msgid "Last month"
+msgstr "ཟླ་བ་སྔོན་མ།"
+
+msgid "Last year"
+msgstr "ལོ་སྔོན་མ།"
+
+msgid "Information!"
+msgstr "ཆ་འཕྲིན།"
+
+msgid "currently, there are no cookies defined."
+msgstr "ཉེ་བར་དྲ་ངོས་རྗེས་འདེད་གང་ཡང་མེད།"
+
+msgid "Sorry!"
+msgstr "དགོངས་དག"
+
+msgid "No results were found. You can try to:"
+msgstr ""
+
+msgid "There are no more results. You can try to:"
+msgstr ""
+
+msgid "Refresh the page."
+msgstr ""
+
+msgid "Search for another query or select another category (above)."
+msgstr ""
+
+msgid "Change the search engine used in the preferences:"
+msgstr ""
+
+msgid "Switch to another instance:"
+msgstr ""
+
+msgid "Search for another query or select another category."
+msgstr ""
+
+msgid "Go back to the previous page using the previous page button."
+msgstr ""
+
+msgid "Allow"
+msgstr "ཆོག་མཆན།"
+
+msgid "Keywords (first word in query)"
+msgstr ""
+
+msgid "Name"
+msgstr "མིང་།"
+
+msgid "Description"
+msgstr "འབྲེལ་ཡོད་ངོ་སྤྲོད།"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr ""
+
+msgid "This is the list of plugins."
+msgstr ""
+
+msgid "Autocomplete"
+msgstr "རང་ཤུགས་ཀྱིས་སྒྲུབ།"
+
+msgid "Show possible queries as you type"
+msgstr ""
+
+msgid "Center Alignment"
+msgstr ""
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr ""
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr ""
+
+msgid "Cookie name"
+msgstr "རྗེས་འདེད་ཀྱི་ཡིག་ཆའི་མིང་།"
+
+msgid "Value"
+msgstr "ཚད་གཞི།"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "ཉེ་ལམ་རང་མོས་སྒྲིག་འགོད་ཁྲོད་དུ་གསོག་འཇོག་བྱས་ཟིན་པའི་དྲ་གནས་འཚོལ་བཤེར།"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+
+msgid "URL to restore your preferences in another browser"
+msgstr ""
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+
+msgid "Copy preferences hash"
+msgstr ""
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr ""
+
+msgid "Preferences hash"
+msgstr ""
+
+msgid "DOI Resolver"
+msgstr ""
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+
+msgid "Enable all"
+msgstr ""
+
+msgid "Disable all"
+msgstr ""
+
+msgid "!bang"
+msgstr ""
+
+msgid "Weight"
+msgstr ""
+
+msgid "Max time"
+msgstr "མང་མཐའི་དུས་ཚོད།"
+
+msgid "Favicon Resolver"
+msgstr ""
+
+msgid "Display favicons near search results"
+msgstr ""
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Reset defaults"
+msgstr "གཞི་བཞག་གི་རྣམ་པར་སྒྲིག་བཀོད་བྱེད།"
+
+msgid "Back"
+msgstr ""
+
+msgid "Hotkeys"
+msgstr ""
+
+msgid "Vim-like"
+msgstr ""
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+
+msgid "Image proxy"
+msgstr "རི་མོ་མངག་བཅོལ་གྱི་ཞབས་ཞུ་སྒྲིག་ཆས།"
+
+msgid "Proxy image results through SearXNG"
+msgstr ""
+
+msgid "What language do you prefer for search?"
+msgstr "ཁྱེད་ཀྱིས་ཆེས་སྤྱོད་བདེ་པའི་འཚོལ་བཤེར་སྐད་རིགས་གང་ཡིན་ནམ།"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+
+msgid "HTTP Method"
+msgstr ""
+
+msgid "Change how forms are submitted"
+msgstr ""
+
+msgid "Query in the page's title"
+msgstr ""
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+
+msgid "Results in new tabs"
+msgstr ""
+
+msgid "Open result links in new browser tabs"
+msgstr ""
+
+msgid "Filter content"
+msgstr "ནང་དོན་བཙག་བྱེད།"
+
+msgid "Search on category select"
+msgstr "རིགས་གདམ་གསེས་བཏང་ནས་འཚོལ་བཤེར་གཏོང་།"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"གལ་ཏེ་སྡེ་ཚན་ཞིག་འདེམས་ན་འཕྲལ་མར་འཚོལ་ཞིབ་བྱེད་དགོས། "
+"རིགས་སྣ་ཚོགས་འདེམས་པར་ལྕོགས་མིན་བཟོས།"
+
+msgid "Theme"
+msgstr ""
+
+msgid "Change the layout of SearXNG"
+msgstr ""
+
+msgid "Theme style"
+msgstr ""
+
+msgid "Choose auto to follow your browser settings"
+msgstr ""
+
+msgid "Engine tokens"
+msgstr ""
+
+msgid "Access tokens for private engines"
+msgstr ""
+
+msgid "Interface language"
+msgstr "དྲ་ངོས་སྐད་རིགས།"
+
+msgid "Change the language of the layout"
+msgstr "སྐད་རིགས་གདམ་གསེས་ཀྱི་དྲ་ངོས་བརྗེ་བསྒྱུར།"
+
+msgid "URL formatting"
+msgstr ""
+
+msgid "Pretty"
+msgstr ""
+
+msgid "Full"
+msgstr ""
+
+msgid "Host"
+msgstr ""
+
+msgid "Change result URL formatting"
+msgstr ""
+
+msgid "Repository"
+msgstr ""
+
+msgid "show media"
+msgstr "སྨྱན་གཟུགས་འཆར་པར་བྱེད།"
+
+msgid "hide media"
+msgstr "སྨྱན་གཟུགས་སྦས་པར་བྱེད།"
+
+msgid "This site did not provide any description."
+msgstr ""
+
+msgid "Filesize"
+msgstr "ཡིག་ཆའི་ཆེ་ཆུང་།"
+
+msgid "Date"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid "Resolution"
+msgstr ""
+
+msgid "Image formats"
+msgstr ""
+
+msgid "original format"
+msgstr ""
+
+msgid "View source"
+msgstr "ཡོངས་ཁུངས་ལ་ལྟ།"
+
+msgid "address"
+msgstr ""
+
+msgid "show map"
+msgstr "ས་བཀྲ་འཆར།"
+
+msgid "hide map"
+msgstr "ས་བཀྲ་སྦས།"
+
+msgid "Version"
+msgstr ""
+
+msgid "Maintainer"
+msgstr ""
+
+msgid "Updated at"
+msgstr ""
+
+msgid "Tags"
+msgstr ""
+
+msgid "Popularity"
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Project"
+msgstr ""
+
+msgid "Project homepage"
+msgstr ""
+
+msgid "Published date"
+msgstr ""
+
+msgid "Journal"
+msgstr ""
+
+msgid "Editor"
+msgstr ""
+
+msgid "Publisher"
+msgstr ""
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "ཐོན་ཁུངས་ཀྱི་དྲ་གནས།"
+
+msgid "torrent file"
+msgstr "ས་བོན་ཡིག་ཆ།"
+
+msgid "Seeder"
+msgstr "མཁོ་སྤྲོད་གཏོང་མཁན།"
+
+msgid "Leecher"
+msgstr "དང་ལེན་བྱེད་མཁན།"
+
+msgid "Number of Files"
+msgstr "ཡིག་ཆའི་ཁ་གྲངས།"
+
+msgid "show video"
+msgstr "བརྙན་ཟློས་འཆར།"
+
+msgid "hide video"
+msgstr "རྙན་ཟློས་སྦས།"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,16 @@
+{% if result.content %}<p class="result__snippet">{{ result.content }}</p>{% endif %}
+{# a plain line of numbers, the seeders first (the weight, not a colour) #}
+<p class="result__stats">
+  {#- upstream's labels ("Seeder"), miyami's English words -#}
+  {%- if result.seed is number %}{% if result.seed == 1 %}{% set word = "seeder" %}{% else %}{% set word = "seeders" %}{% endif %}<strong>{{ t(s="{n} {label}", n=result.seed, label=t(s="Seeder", en=word)) }}</strong>{% endif -%}
+  {%- if result.leech is number %}{% if result.leech == 1 %}{% set word = "leecher" %}{% else %}{% set word = "leechers" %}{% endif %}<span>{{ t(s="{n} {label}", n=result.leech, label=t(s="Leecher", en=word)) }}</span>{% endif -%}
+  {%- if result.filesize %}<span>{{ result.filesize }}</span>{% endif -%}
+  {%- if result.files is number %}<span>{{ t(s="{n} file", p="{n} files", n=result.files) }}</span>{% endif -%}
+</p>
+{% if result.magnetlink or result.torrentfile %}
+<p class="result__links">
+  {% if result.magnetlink %}<a class="button button--small" href="{{ result.magnetlink }}" rel="noreferrer">{{ t(s="magnet link", en="Magnet link", cap=true) }}</a>{% endif %}
+  {% if result.torrentfile %}<a href="{{ result.torrentfile }}" rel="noreferrer">{{ t(s="torrent file", en="Torrent file", cap=true) }}</a>
+{% endif %}
+</p>
+{% endif %}

@@ -1,0 +1,423 @@
+# miyami's own interface texts in pap (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: pap\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Skip to content"
+msgstr "Salta pa kontenido"
+
+msgid "Menu"
+msgstr "Menú"
+
+msgid "Main"
+msgstr "Navegashon prinsipal"
+
+msgid "Switch theme"
+msgstr "Kambia tema"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "un meta buskadó. Sin siguimentu, sin perfil, sin propaganda."
+
+msgid "Footer"
+msgstr "Pia di página"
+
+msgid "Search syntax"
+msgstr "Sintaksis di buskeda"
+
+msgid "Previous image"
+msgstr "Imágen anterior"
+
+msgid "Next image"
+msgstr "Siguiente imágen"
+
+msgid "Visit page"
+msgstr "Bishitá página"
+
+msgid "Open image"
+msgstr "Habri imágen"
+
+msgid "Remove {host}"
+msgstr "Kita {host}"
+
+msgid "Loading more results…"
+msgstr "Ta karga mas resultado…"
+
+msgid "Page {n}"
+msgstr "Página {n}"
+
+msgid "Page {n} loaded"
+msgstr "Página {n} a karga"
+
+msgid "Retry"
+msgstr "Purba atrobe"
+
+msgid "loading…"
+msgstr "ta karga…"
+
+msgid "no preview"
+msgstr "no tin bista previo"
+
+msgid "The original could not be loaded"
+msgstr "No por a karga e original"
+
+msgid "Error {status}"
+msgstr "Eror {status}"
+
+msgid "Search the web."
+msgstr "Buska den wèp."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} ta skohe un buskadó"
+
+msgid "{bang} a category"
+msgstr "{bang} un kategoria"
+
+msgid "{lang} a language"
+msgstr "{lang} un idioma"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} un límite di tempu"
+
+msgid "Your feed"
+msgstr "Bo feed"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Agregá un feed RSS òf Atom…"
+
+msgid "RSS or Atom feed URL"
+msgstr "URL di feed RSS òf Atom"
+
+msgid "Add"
+msgstr "Agregá"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "No tin feed ainda. Pega e adrès di un feed RSS òf Atom."
+
+msgid "Recent searches"
+msgstr "Buskeda resien"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Atahonan di buskadó ({n})"
+
+msgid "Pages"
+msgstr "Páginanan"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "E instansianan públiko di SearXNG ku ta online awor (e lista ta bini di {link}). Habri unu pa buska einan, òf usa {bang} aki pa miyami puntra nan pa bo."
+
+msgid "Instance"
+msgstr "Instansia"
+
+msgid "{seconds} s"
+msgstr "{seconds} s"
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "Buska einan"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "No por alkansá e katálogo di searx.space awor. Purba atrobe den un minüt."
+
+msgid "Categories"
+msgstr "Kategorianan"
+
+msgid "Show details"
+msgstr "Mustra detaye"
+
+msgid "More facts"
+msgstr "Mas dato"
+
+msgid "Official website"
+msgstr "Wèpsait ofisial"
+
+msgid "Found by"
+msgstr "Hañá pa"
+
+msgid "Image results"
+msgstr "Resultado di imágen"
+
+msgid "Format"
+msgstr "Formato"
+
+msgid "View image: {title}"
+msgstr "Mira imágen: {title}"
+
+msgid "No images for “{query}”"
+msgstr "No tin imágen pa “{query}”"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "E buskadónan di imágen no a haña nada. Purba otro palabra, òf buska den"
+
+msgid "Video results"
+msgstr "Resultado di video"
+
+msgid "Play {title}"
+msgstr "Toka {title}"
+
+msgid "No videos for “{query}”"
+msgstr "No tin video pa “{query}”"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "E buskadónan di video no a haña nada. Purba otro palabra, òf buska den"
+
+msgid "Search query"
+msgstr "Tèksto di buskeda"
+
+msgid "Sections"
+msgstr "Sekshonnan"
+
+msgid "Plugins"
+msgstr "Plugin"
+
+msgid "Preferences saved."
+msgstr "Preferensianan wardá."
+
+msgid "The tab a search starts in"
+msgstr "E tab kaminda un buskeda ta kuminsá"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Ta habri e vershon di akseso liber di un artíkulo ora tin"
+
+msgid "Limit the results by their age"
+msgstr "Limitá e resultadonan segun nan edat"
+
+msgid "Behaviour"
+msgstr "Komportashon"
+
+msgid "Leaks"
+msgstr "Fuga di dato"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Un buskadó por ta pagá den un kategoria i sendé den un otro."
+
+msgid "Bangs"
+msgstr "Bang"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} ta skohe buskadó pa un solo buskeda."
+
+msgid "pages"
+msgstr "página"
+
+msgid "{n} off"
+msgstr "{n} pagá"
+
+msgid "Supports"
+msgstr "Ta soportá"
+
+msgid "{engine} in {category}"
+msgstr "{engine} den {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Semper sendé: e promé palabra di e buskeda ta yama nan."
+
+msgid "The same value, to paste below on another device"
+msgstr "E mesun balor, pa pega abou riba un otro aparato"
+
+msgid "Paste a copied hash, then save"
+msgstr "Pega un hash kopiá, despues warda"
+
+msgid "Data"
+msgstr "Dato"
+
+msgid "Show all {n} rows"
+msgstr "Mustra tur {n} liña"
+
+msgid "Coordinates"
+msgstr "Koordinatnan"
+
+msgid "Package"
+msgstr "Pakete"
+
+msgid "Results for “{query}”"
+msgstr "Resultado pa “{query}”"
+
+msgid "Filters"
+msgstr "Filter"
+
+msgid "No engine answered"
+msgstr "Ningun buskadó no a kontestá"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "E buskadónan akibou no a kontestá na tempu òf a duna un eror."
+
+msgid "Try again"
+msgstr "Purba atrobe"
+
+msgid "Engine errors"
+msgstr "Eror di buskadó"
+
+msgid "No results for “{query}”"
+msgstr "No tin resultado pa “{query}”"
+
+msgid "Check the spelling."
+msgstr "Kontrolá e ortografia."
+
+msgid "Search all engines for “{query}”"
+msgstr "Buska “{query}” den tur buskadó"
+
+msgid "Search in"
+msgstr "Buska den"
+
+msgid "Engines: {n} answered"
+msgstr "Buskadó: {n} a kontestá"
+
+msgid "in {seconds} s"
+msgstr "den {seconds} s"
+
+msgid "{n} failed"
+msgstr "{n} a faya"
+
+msgid "Status"
+msgstr "Estado"
+
+msgid "ok"
+msgstr "ok"
+
+msgid "Page"
+msgstr "Página"
+
+msgid "Pagination"
+msgstr "Paginashon"
+
+msgid "About this search"
+msgstr "Tokante e buskeda aki"
+
+msgid "Since the last restart of this instance."
+msgstr "For di e último reinisio di e instansia aki."
+
+msgid "Searches"
+msgstr "Buskeda"
+
+msgid "Success"
+msgstr "Eksitoso"
+
+msgid "Errors"
+msgstr "Eror"
+
+msgid "Empty"
+msgstr "Bashí"
+
+msgid "Total time"
+msgstr "Tempu total"
+
+msgid "Last call"
+msgstr "Último yamada"
+
+msgid "Last error"
+msgstr "Último eror"
+
+msgid "{n} in a row"
+msgstr "{n} tras di otro"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Buskadó ku a faya, ta suspendé òf no a haña nada vários biaha tras di otro den e último buskedanan."
+
+msgid "Empty in a row"
+msgstr "Bashí tras di otro"
+
+msgid "No errors recorded since the last restart."
+msgstr "No tin eror registrá for di e último reinisio."
+
+msgid "{n} meanings"
+msgstr "{n} nifikashon"
+
+msgid "Details"
+msgstr "Detaye"
+
+msgid "Forecast"
+msgstr "Pronóstiko"
+
+msgid "Time"
+msgstr "Ora"
+
+msgid "Random value generator"
+msgstr "Generadó di balor aleatorio"
+
+msgid "Statistics functions"
+msgstr "Funshonnan estadístiko"
+
+msgid "books"
+msgstr "buki"
+
+msgid "shopping"
+msgstr "kompra"
+
+msgid "Stars"
+msgstr "Strea"
+
+msgid "Downloads"
+msgstr "Download"
+
+msgid "Duration"
+msgstr "Durashon"
+
+msgid "Score"
+msgstr "Puntuashon"
+
+msgid "This instance does not answer this request."
+msgstr "E instansia aki no ta kontestá e petishon aki."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Podisé e adrès ta skibí robes, òf e página a muda. Buska loke bo kier a haña na lugá di esei."
+
+msgid "Something went wrong"
+msgstr "Algu a bai robes"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "E instansia no por a traha e página aki. Purba atrobe den un ratu."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "E adrès aki a manda mas buskeda ku e instansia ta kontestá. Purba atrobe den {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Petishon outomátiko ta limitá pa e buskadónan no blòkia e instansia aki."
+
+msgid "RSS feed: “{query}”"
+msgstr "Feed RSS: “{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Agregá e adrès aki na un lektor di feed pa sigui e buskeda."
+
+msgid "Feed address"
+msgstr "Adrès di feed"
+
+msgid "Open in {instance}"
+msgstr "Habri den {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} buskadó"
+msgstr[1] "{n} buskadó"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} instansia ta online."
+msgstr[1] "{n} instansia ta online."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} dokumento"
+msgstr[1] "{n} dokumento"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Rònt di {n} resultado"
+msgstr[1] "Rònt di {n} resultado"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} buskadó a faya"
+msgstr[1] "{n} buskadó a faya"
+
+msgid "close"
+msgstr "sera"
+
+msgid "Results"
+msgstr "Resultado"

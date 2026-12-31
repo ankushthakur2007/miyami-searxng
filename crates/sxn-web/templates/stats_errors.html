@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}{{ t(s="Engine errors") }} — {{ instance_name }}{% endblock title %}
+{% block nav_stats %}aria-current="page"{% endblock nav_stats %}
+{% block page_class %} page--wide{% endblock page_class %}
+
+{% block content %}
+<p class="page-back"><a href="/stats"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true"><path d="m14.5 6-6 6 6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>{{ t(s="Engine stats", en="Stats") }}</a></p>
+<div class="page-head">
+  <h1>{{ t(s="Engine errors") }}</h1>
+  <p>{{ t(s="Engines that failed, are suspended or found nothing several times in a row during the last searches.") }}</p>
+</div>
+
+{% if engines %}
+<div class="table-scroll table-scroll--sticky" role="region" aria-label="{{ t(s='Engine errors') }}" tabindex="0">
+<table class="table">
+  <thead>
+    <tr><th>{{ t(s="Engine name", en="Engine") }}</th><th class="num">{{ t(s="Errors") }}</th><th class="num">{{ t(s="Empty in a row") }}</th><th>{{ t(s="Last error") }}</th></tr>
+  </thead>
+  <tbody>
+  {% for engine in engines %}
+    <tr id="engine-{{ engine.name | replace(from=" ", to="-") }}">
+      <td>{% if engine.errors > 0 or engine.suspended %}<span class="status status--failed">{{ engine.name }}</span>{% else %}{{ engine.name }}{% endif %}</td>
+      <td class="num">{{ engine.errors }}</td>
+      <td class="num">{{ engine.empty_streak }}</td>
+      <td class="table__error">{% if engine.suspended %}<span class="table__suspended">{{ t(s="Suspended") }} ({{ engine.suspended | engine_error }})</span>{% else %}{{ engine.last_error | default(value="") | engine_error }}{% endif %}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% else %}
+<p class="page-empty">{{ t(s="No errors recorded since the last restart.") }}</p>
+
+{% endif %}
+{% endblock content %}

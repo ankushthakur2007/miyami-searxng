@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% import "partials/macros.html" as macros %}
+{% block title %}{{ instance_name }}{% endblock title %}
+{% block nav_home %}aria-current="page"{% endblock nav_home %}
+{% block page_class %} page--home{% endblock page_class %}
+
+{% block content %}
+<div class="landing">
+  <h1 class="landing__title">{{ t(s="Search the web.") }}</h1>
+
+  {% include "partials/searchbar.html" %}
+
+  <p class="landing__hint">
+    <span>{{ t(s="{bang} picks an engine", bang="<code>!ddg</code>") | safe }}</span> · <span>{{ t(s="{bang} a category", bang="<code>!images</code>") | safe }}</span> ·
+    <span>{{ t(s="{lang} a language", lang="<code>:de</code>") | safe }}</span> · <span>{{ t(s="{timeout} a timeout", timeout="<code>&lt;3</code>") | safe }}</span>
+  </p>
+
+  {{ macros::tabs(categories=categories, selected=selected_categories) }}
+
+  <section class="landing__section" id="feed-section" aria-labelledby="feed-title">
+    <h2 class="section-title" id="feed-title">{{ t(s="Your feed") }}</h2>
+    <form class="feed__form" id="feed-form">
+      <input id="feed-url" type="url" placeholder="{{ t(s='Add an RSS or Atom feed…') }}"
+             aria-label="{{ t(s='RSS or Atom feed URL') }}" autocomplete="off">
+      <button class="button" type="submit">{{ t(s="Add") }}</button>
+    </form>
+    <div class="feed-chips" id="feeds" hidden></div>
+    <p class="muted small" id="feed-empty">{{ t(s="No feeds yet. Paste the address of an RSS or Atom feed.") }}</p>
+    <div class="feed" id="feed"></div>
+  </section>
+
+  <section class="landing__section" id="history-section" aria-labelledby="history-title" hidden>
+    <h2 class="section-title" id="history-title">{{ t(s="Recent searches") }}</h2>
+    <div class="chips" id="history"></div>
+  </section>
+
+  {% if shortcut_groups %}
+  <details class="landing__section shortcuts">
+    <summary>
+      <h2 class="section-title">{{ t(s="Engine shortcuts ({n})", n=engines_enabled) }}</h2>
+      <svg viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="m3 4.5 3 3 3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </summary>
+    {% for group in shortcut_groups %}
+    <div class="shortcuts__group">
+      <h3>{{ group.category | category_label }}</h3>
+      <div class="engine-grid">
+        {% for engine in group.engines %}
+        <a href="/search?q=%21{{ engine.bang | urlencode }}">
+          <code>!{{ engine.bang }}</code>
+          <span>{{ engine.name }}</span>
+        </a>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </details>
+  {% endif %}
+</div>
+{% endblock content %}

@@ -1,0 +1,1487 @@
+# Hebrew translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# GenghisKhan <genghiskhan@gmx.ca>, 2015
+# GenghisKhan <genghiskhan@gmx.ca>, 2015-2017,2019
+# Omer I.S. <omeritzicschwartz@gmail.com>, 2020
+# pointhi, 2014
+# rike, 2014
+# stf <stefan.marsiske@gmail.com>, 2014
+# Markus Heiser <markus.heiser@darmarit.de>, 2022, 2023.
+# Shopimisrel <shopisrael12@gmail.com>, 2022.
+# return42 <markus.heiser@darmarit.de>, 2023, 2024.
+# shoko <nickskorohod@outlook.com>, 2023.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# sacred-serpent <sacred-serpent@users.noreply.translate.codeberg.org>,,
+# 2025.
+# 2024.
+# Shpubly <Shpubly@users.noreply.translate.codeberg.org>, 2024.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# shoko <shoko@users.noreply.translate.codeberg.org>, 2025.
+# RoyBarina <roybarina@users.noreply.translate.codeberg.org>, 2025.
+# ngf <ngf@noreply.codeberg.org>, 2025, 2026.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+# omeritzics <omeritzics@noreply.codeberg.org>, 2026.
+# ShinyDust <shinydust@noreply.codeberg.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version:  searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-10-09 14:20+0000\n"
+"Last-Translator: ngf <ngf@noreply.codeberg.org>\n"
+"Language: he\n"
+"Language-Team: Hebrew "
+"<https://translate.codeberg.org/projects/searxng/searxng/he/>\n"
+"Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 "
+"&& n % 10 == 0) ? 2 : 3));\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "without further subgrouping"
+msgstr "ללא תת-קבוצה נוספת"
+
+msgid "other"
+msgstr "אחר"
+
+msgid "apps"
+msgstr "אפליקציות"
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr "מילונים"
+
+msgid "files"
+msgstr "קבצים"
+
+msgid "general"
+msgstr "כללי"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "תמונות"
+
+msgid "it"
+msgstr "טכנולוגיה"
+
+msgid "lyrics"
+msgstr "מילות שיר"
+
+msgid "map"
+msgstr "מפות"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "מוזיקה"
+
+msgid "news"
+msgstr "חדשות"
+
+msgid "onions"
+msgstr "שכבות בצל"
+
+msgid "packages"
+msgstr "חבילות"
+
+msgid "q&a"
+msgstr "שו״ת"
+
+msgid "radio"
+msgstr "רדיו"
+
+msgid "repos"
+msgstr "מאגרים"
+
+msgid "science"
+msgstr "מדע"
+
+msgid "scientific publications"
+msgstr "מחקרים מדעיים"
+
+msgid "social media"
+msgstr "מדיה חברתית"
+
+msgid "software wikis"
+msgstr "ויקי"
+
+msgid "stock images"
+msgstr ""
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr "טלויזיה"
+
+msgid "videos"
+msgstr "וידאו"
+
+msgid "weather"
+msgstr "מזג האוויר"
+
+msgid "web"
+msgstr "רשתweb"
+
+msgid "auto"
+msgstr "אוטומטית"
+
+msgid "light"
+msgstr "בהיר"
+
+msgid "dark"
+msgstr "כהה"
+
+msgid "black"
+msgstr "שחור"
+
+msgid "Uptime"
+msgstr "זמינות"
+
+msgid "About"
+msgstr "על אודות"
+
+msgid "Average temp."
+msgstr "טמפ' ממוצעת"
+
+msgid "Cloud cover"
+msgstr "כיסוי עננים"
+
+msgid "Condition"
+msgstr "תנאים"
+
+msgid "Current condition"
+msgstr "תנאים כרגע"
+
+msgid "Evening"
+msgstr "ערב"
+
+msgid "Feels like"
+msgstr "מרגיש כמו"
+
+msgid "Humidity"
+msgstr "לחות"
+
+msgid "Max temp."
+msgstr "טמפ' מקסימלית"
+
+msgid "Min temp."
+msgstr "טמפ' מינימלית"
+
+msgid "Morning"
+msgstr "בוקר"
+
+msgid "Night"
+msgstr "לילה"
+
+msgid "Noon"
+msgstr "צהריים"
+
+msgid "Pressure"
+msgstr "לחץ"
+
+msgid "Sunrise"
+msgstr "זריחה"
+
+msgid "Sunset"
+msgstr "שקיעה"
+
+msgid "Temperature"
+msgstr "טמפרטורה"
+
+msgid "UV index"
+msgstr "מדד קרינת UV"
+
+msgid "Visibility"
+msgstr "נראות"
+
+msgid "Wind"
+msgstr "רוח"
+
+msgid "Clear sky"
+msgstr "שמיים בהירים"
+
+msgid "Partly cloudy"
+msgstr "מעונן חלקית"
+
+msgid "Cloudy"
+msgstr "מעונן"
+
+msgid "Fair"
+msgstr "סביר"
+
+msgid "Fog"
+msgstr "ערפל"
+
+msgid "Light rain and thunder"
+msgstr "גשם קל ורעמים"
+
+msgid "Light rain showers and thunder"
+msgstr "ממטרי גשם קלים ורעמים"
+
+msgid "Light rain showers"
+msgstr "ממטרי גשם קלים"
+
+msgid "Light rain"
+msgstr "גשם קל"
+
+msgid "Rain and thunder"
+msgstr "גשם ורעמים"
+
+msgid "Rain showers and thunder"
+msgstr "גשם שוטף ורעמים"
+
+msgid "Rain showers"
+msgstr "גשם שוטף"
+
+msgid "Rain"
+msgstr "גשם"
+
+msgid "Heavy rain and thunder"
+msgstr "גשם כבד ורעם"
+
+msgid "Heavy rain showers and thunder"
+msgstr "ממטרי גשם עזים ורעמים"
+
+msgid "Heavy rain showers"
+msgstr "ממטרי גשם עזים"
+
+msgid "Heavy rain"
+msgstr "גשם כבד"
+
+msgid "Light sleet and thunder"
+msgstr "שלג קל ורעמים"
+
+msgid "Light sleet showers and thunder"
+msgstr "ממטרי שלג קלים ורעמים"
+
+msgid "Light sleet showers"
+msgstr "ממטרי שלג קלים"
+
+msgid "Light sleet"
+msgstr "שלג קל"
+
+msgid "Sleet and thunder"
+msgstr "שלג ורעמים"
+
+msgid "Sleet showers and thunder"
+msgstr "ממטרי שלג ורעמים"
+
+msgid "Sleet showers"
+msgstr "ממטרי שלג"
+
+msgid "Sleet"
+msgstr "ברד"
+
+msgid "Heavy sleet and thunder"
+msgstr "שלג עז ורעמים"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "ממטרי שלג ורעמים כבדים"
+
+msgid "Heavy sleet showers"
+msgstr "ממטרי שלג עזים"
+
+msgid "Heavy sleet"
+msgstr "שלג עז"
+
+msgid "Light snow and thunder"
+msgstr "שלג קל ורעמים"
+
+msgid "Light snow showers and thunder"
+msgstr "ממטרי שלג קלים ורעמים"
+
+msgid "Light snow showers"
+msgstr "ממטרי שלג קלים"
+
+msgid "Light snow"
+msgstr "שלג קל"
+
+msgid "Snow and thunder"
+msgstr "שלג ורעמים"
+
+msgid "Snow showers and thunder"
+msgstr "ממטרי שלג ורעמים"
+
+msgid "Snow showers"
+msgstr "ממטרי שלג"
+
+msgid "Snow"
+msgstr "שלג"
+
+msgid "Heavy snow and thunder"
+msgstr "שלג כבד ורעמים"
+
+msgid "Heavy snow showers and thunder"
+msgstr "ממטרי שלג כבדים ורעמים"
+
+msgid "Heavy snow showers"
+msgstr "ממטרי שלג כבדים"
+
+msgid "Heavy snow"
+msgstr "שלג כבד"
+
+msgid "subscribers"
+msgstr "מנויים"
+
+msgid "posts"
+msgstr "פוסטים"
+
+msgid "active users"
+msgstr "משתמשים פעילים"
+
+msgid "comments"
+msgstr "הערות"
+
+msgid "user"
+msgstr "משתמש"
+
+msgid "community"
+msgstr "קהילה"
+
+msgid "points"
+msgstr "נקודות"
+
+msgid "title"
+msgstr "כותרת"
+
+msgid "author"
+msgstr "מחבר"
+
+msgid "open"
+msgstr "פתוח"
+
+msgid "closed"
+msgstr "סגור"
+
+msgid "answered"
+msgstr "נענו"
+
+msgid "No item found"
+msgstr "לא נמצא פריט"
+
+msgid "Source"
+msgstr "מקור"
+
+msgid "Error loading the next page"
+msgstr "שגיאה בטעינת העמוד הבא"
+
+msgid "close"
+msgstr ""
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr ""
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr ""
+
+msgid "open search result"
+msgstr ""
+
+msgid "go to previous page"
+msgstr ""
+
+msgid "reload page from the server"
+msgstr ""
+
+msgid "open the result in a new tab"
+msgstr ""
+
+msgid "select previous search result"
+msgstr ""
+
+msgid "select next search result"
+msgstr ""
+
+msgid "scroll one page up"
+msgstr ""
+
+msgid "scroll half a page down"
+msgstr ""
+
+msgid "scroll one page down"
+msgstr ""
+
+msgid "scroll to the top of the page"
+msgstr ""
+
+msgid "scroll half a page up"
+msgstr ""
+
+msgid "scroll to the bottom of the page"
+msgstr ""
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "הגדרות לא תקינות, עליך לתקן את ההעדפות שלך"
+
+msgid "Invalid settings"
+msgstr "הגדרות לא תקינות"
+
+msgid "search error"
+msgstr "שגיאת חיפוש"
+
+msgid "timeout"
+msgstr "פקיעת זמן"
+
+msgid "parsing error"
+msgstr "שגיאת ניתוח"
+
+msgid "HTTP protocol error"
+msgstr "שגיאת פרוטוקול HTTP"
+
+msgid "network error"
+msgstr "שגיאת רשת תקשורת"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "שגיאת SSL: אימות התעודה נכשל"
+
+msgid "unexpected crash"
+msgstr "קריסה לא צפויה"
+
+msgid "HTTP error"
+msgstr "שגיאת HTTP"
+
+msgid "HTTP connection error"
+msgstr "שגיאת חיבור HTTP"
+
+msgid "proxy error"
+msgstr "שגיאת פרוקסי"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "יותר מדי בקשות"
+
+msgid "access denied"
+msgstr "הגישה נדחתה"
+
+msgid "server API error"
+msgstr "שגיאת API שרת"
+
+msgid "Suspended"
+msgstr "מושהה"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "לפני {minutes} דקות"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "לפני {hours} שעות, {minutes} דקות"
+
+msgid "Generate different random values"
+msgstr "מייצרת ערכים אקראיים שונים"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "חשב {func} של הארגומנטים"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "פורסם על ידי  {author}"
+
+msgid "Show route in map .."
+msgstr "הצג מסלול במפה .."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (OBSOLETE)"
+
+msgid "This entry has been superseded by"
+msgstr "רשומה זו הוחלפה על ידי"
+
+msgid "Channel"
+msgstr "ערוץ"
+
+msgid "bitrate"
+msgstr "קצב נתונים"
+
+msgid "votes"
+msgstr "הצבעות"
+
+msgid "clicks"
+msgstr "לחיצות"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} אזכורים מ {firstCitationVelocityYear} עד "
+"{lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"לא ניתן היה לקרוא את כתובת האתר של התמונה. ייתכן שהסיבה לכך היא פורמט "
+"קובץ שאינו נתמך. TinEye תומך רק בתמונות שהן JPEG, PNG, GIF, BMP, TIFF או "
+"WebP."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"התמונה הזו הינה יותר מידי פשוטה מכדי למצוא התאמות. TinEye צריך רמה בסיסית"
+" של פרטים חזותיים כדי להצליח למצוא התאמות."
+
+msgid "The image could not be downloaded."
+msgstr "אי אפשר להוריד את תמונה זו."
+
+msgid "Language"
+msgstr "שפה"
+
+msgid "Book rating"
+msgstr "דירוג ספרים"
+
+msgid "File quality"
+msgstr "איכות קובץ"
+
+msgid "Ahmia blacklist"
+msgstr "הרשימה השחורה של Ahmia"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "מסנן תוצאות onion שמופיעות ברשימת השחורה של Ahmia."
+
+msgid "Calculator"
+msgstr "מחשבון"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "מנתח ופותר ביטויים מתמטיים."
+
+msgid "Hash plugin"
+msgstr "תוסף גיבוב"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"ממיר מחרוזות ל- hash digests שונים. פונקציות זמינות: md5, sha1, sha224, "
+"sha256, sha384, sha512."
+
+msgid "hash digest"
+msgstr "דגימת האש"
+
+msgid "Hostnames plugin"
+msgstr "תוסף כתובות"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr "שכתוב כתובות, מחיקת תוצאות או תעדוף לפי הכתובת"
+
+msgid "Infinite scroll"
+msgstr "גלילה אינסופית"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr "טען אוטומטית של העמוד הבא בעת גלילה לתחתית העמוד"
+
+msgid "Open Access DOI rewrite"
+msgstr "שכתוב Open Access DOI"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"הימנע מגרסאות paywall על ידי הכוונה מחודשת לגרסאות כניסה-חופשית של "
+"כתבי-עת כאשר ישנן"
+
+msgid "Self Information"
+msgstr "מידע עצמי"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"מציג את ה-IP שלך אם השאילתא היא \"ip\" ואת סוכן המשתמש שלך אם השאילתא היא"
+" \"user-agent\"."
+
+msgid "Your IP is: "
+msgstr "ה-IP שלך הוא: "
+
+msgid "Your user-agent is: "
+msgstr "סוכן המשתמש שלך הוא: "
+
+msgid "Timezones plugin"
+msgstr "תוסף אזורי זמן"
+
+msgid "Display the current time on different time zones."
+msgstr "הצגת השעה הנוכחית באזורי זמן שונים."
+
+msgid "Tor check plugin"
+msgstr "טור בודק תוסף"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"תוסף זה בודק אם הכתובת של הבקשה היא צומת יציאה של TOR, ומודיע למשתמש אם "
+"כן, כמו check.torproject.org אבל מ-SearXNG."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "לא ניתן להוריד את רשימת נקודות היציאה של Tor מ-"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "הינך משתמש ב-Tor ונראה שברשותך כתובת ה-IP החיצונית"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "אינך משתמש ב-Tor וברשותך כתובת ה-IP החיצונית"
+
+msgid "Tracker URL remover"
+msgstr "הסרת Tracker URL"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "הסר ארגומנטי איתור מתוך URL מוחזר"
+
+msgid "Unit converter plugin"
+msgstr "תוסף המרה של יחידות"
+
+msgid "Convert between units"
+msgstr "המר בין יחידות"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "עמוד לא נמצא"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "המשך לעמוד %(search_page)s."
+
+msgid "search page"
+msgstr "עמוד חיפוש"
+
+msgid "Donate"
+msgstr "תרומות"
+
+msgid "Preferences"
+msgstr "העדפות"
+
+msgid "Powered by"
+msgstr "מופעל באמצעות"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "מנוע מטא-חיפוש בקוד חופשי המכבד את פרטיותך"
+
+msgid "Source code"
+msgstr "קוד מקור"
+
+msgid "Issue tracker"
+msgstr "דווח על בעיה"
+
+msgid "Engine stats"
+msgstr "סטטיסטיקת מנוע חיפוש"
+
+msgid "Public instances"
+msgstr "שרתים מקבילים"
+
+msgid "Privacy policy"
+msgstr "פוליסת פרטיות"
+
+msgid "Contact instance maintainer"
+msgstr "צור קשר עם מפעיל השירת"
+
+msgid "Click on the magnifier to perform search"
+msgstr "לחץ על זכוכית המגדלת כדי לחפש"
+
+msgid "Length"
+msgstr "אורך"
+
+msgid "Views"
+msgstr "צפיות"
+
+msgid "Author"
+msgstr "מחבר"
+
+msgid "cached"
+msgstr "מוטמן"
+
+msgid "No HTTPS"
+msgstr "בלי HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "צפה ביומני שגיאה ושלח דיווח על בעיה"
+
+msgid "!bang for this engine"
+msgstr "!bang למנוע זה"
+
+msgid "!bang for its categories"
+msgstr "!bang לקטגוריות"
+
+msgid "Median"
+msgstr "חציון"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "שגיאות:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+"זוהי תצוגה מקדימה של ההגדרות ב- 'כתובת URL לחיפוש' בהן השתמשת כדי להגיע "
+"לכאן."
+
+msgid "Press save to copy these preferences to your browser."
+msgstr "לחץ על שמור כדי להעתיק את ההעדפות הללו לדפדפן שלך."
+
+msgid "Click here to view your browser preferences instead:"
+msgstr "לחץ כאן כדי להציג את העדפות הדפדפן שלך במקום:"
+
+msgid "General"
+msgstr "כללי"
+
+msgid "Default categories"
+msgstr "קטגוריות עיקריות"
+
+msgid "User interface"
+msgstr "ממשק משתמש"
+
+msgid "Privacy"
+msgstr "פרטיות"
+
+msgid "Engines"
+msgstr "מנועי חיפוש"
+
+msgid "Currently used search engines"
+msgstr "מנועי חיפוש שמופעלים כעת"
+
+msgid "Special Queries"
+msgstr "שאילתות מיוחדות"
+
+msgid "Cookies"
+msgstr "עוגיות"
+
+msgid "Info"
+msgstr "מידע"
+
+msgid "Back to top"
+msgstr "בחזרה למעלה"
+
+msgid "Previous page"
+msgstr "עמוד קודם"
+
+msgid "Next page"
+msgstr "עמוד הבא"
+
+msgid "Display the front page"
+msgstr "הצג את העמוד הראשי"
+
+msgid "Search for..."
+msgstr "חיפוש..."
+
+msgid "clear"
+msgstr "ניקוי"
+
+msgid "search"
+msgstr "חיפוש"
+
+msgid "There is currently no data available. "
+msgstr "אין כעת מידע זמין. "
+
+msgid "Engine name"
+msgstr "שם מנוע חיפוש"
+
+msgid "Scores"
+msgstr "דירוג"
+
+msgid "Result count"
+msgstr "ספירת תוצאות"
+
+msgid "Response time"
+msgstr "זמן תגובה"
+
+msgid "Reliability"
+msgstr "אמינות"
+
+msgid "Total"
+msgstr "סה״כ"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "עיבוד"
+
+msgid "Warnings"
+msgstr "אזהרות"
+
+msgid "Errors and exceptions"
+msgstr "שגיאות וחריגים"
+
+msgid "Exception"
+msgstr "חריג"
+
+msgid "Message"
+msgstr "הודעה"
+
+msgid "Percentage"
+msgstr "אחוז"
+
+msgid "Parameter"
+msgstr "פרמטר"
+
+msgid "Filename"
+msgstr "שם קובץ"
+
+msgid "Function"
+msgstr "פונקציה"
+
+msgid "Code"
+msgstr "קוד"
+
+msgid "Examples"
+msgstr "דוגמאות"
+
+msgid "Definitions"
+msgstr "הגדרות"
+
+msgid "Synonyms"
+msgstr "מילים נפרדות"
+
+msgid "Feels Like"
+msgstr "מרגיש כמו"
+
+msgid "Answers"
+msgstr "תשובות"
+
+msgid "Download results"
+msgstr "הורד תוצאות"
+
+msgid "Try searching for:"
+msgstr "נסה לחפש:"
+
+msgid "Messages from the search engines"
+msgstr "הודעות ממנועי החיפוש"
+
+msgid "seconds"
+msgstr "שניות"
+
+msgid "Search URL"
+msgstr "כתובת URL חיפוש"
+
+msgid "Copied"
+msgstr "הועתק"
+
+msgid "Copy"
+msgstr "העתק"
+
+msgid "Suggestions"
+msgstr "הצעות"
+
+msgid "Search language"
+msgstr "שפת חיפוש"
+
+msgid "Default language"
+msgstr "שפה ברירת מחדל"
+
+msgid "Auto-detect"
+msgstr "זיהוי אוטומטי"
+
+msgid "SafeSearch"
+msgstr "חיפוש בטוח"
+
+msgid "Strict"
+msgstr "מחמיר"
+
+msgid "Moderate"
+msgstr "מתון"
+
+msgid "None"
+msgstr "כבוי"
+
+msgid "Time range"
+msgstr "טווח זמן"
+
+msgid "Anytime"
+msgstr "כל זמן"
+
+msgid "Last day"
+msgstr "מהיום האחרון"
+
+msgid "Last week"
+msgstr "מהשבוע האחרון"
+
+msgid "Last month"
+msgstr "מהחודש האחרון"
+
+msgid "Last year"
+msgstr "מהשנה האחרונה"
+
+msgid "Information!"
+msgstr "מידע!"
+
+msgid "currently, there are no cookies defined."
+msgstr "ברגע זה, אין עוגיות מוגדרות."
+
+msgid "Sorry!"
+msgstr "סליחה!"
+
+msgid "No results were found. You can try to:"
+msgstr "אין תוצאות לחיפוש. שווה לנסות את הצעד הבא:"
+
+msgid "There are no more results. You can try to:"
+msgstr "אין תוצאות נוספות. שווה לנסות את הדבר הבא:"
+
+msgid "Refresh the page."
+msgstr "טעינת הדף מחדש."
+
+msgid "Search for another query or select another category (above)."
+msgstr "שווה לנסות שאילתה או קטגוריה אחרת (למעלה)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "שינוי מנוע החיפוש בהגדרות:"
+
+msgid "Switch to another instance:"
+msgstr "להחלפת שרת:"
+
+msgid "Search for another query or select another category."
+msgstr "חפש שאילתה אחרת או בחר קטגוריה אחרת."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "חזור לדף הקודם באמצעות כפתור הדף הקודם."
+
+msgid "Allow"
+msgstr "הפעל"
+
+msgid "Keywords (first word in query)"
+msgstr "מילות מפתח (מילה ראשונה בשאילתה)"
+
+msgid "Name"
+msgstr "שם"
+
+msgid "Description"
+msgstr "תיאור"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "זוהי רשימת המודולים של המענה המיידי של SearXNG."
+
+msgid "This is the list of plugins."
+msgstr "זוהי הרשימת של תוספות."
+
+msgid "Autocomplete"
+msgstr "השלמה אוטומטית"
+
+msgid "Show possible queries as you type"
+msgstr "הצג שאילתות אפשריות תוך כדי הקלדה"
+
+msgid "Center Alignment"
+msgstr "יישור מרכז"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "מציג תוצאות במרכז העמוד (פריסת אוסקר)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr "זוהי רשימת העוגיות וערכיהן אשר SearXNG מאחסן על המחשב שלך."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "בעזרת רשימה זו, תוכלו להעריך את השקיפות של SearXNG."
+
+msgid "Cookie name"
+msgstr "שם עוגייה"
+
+msgid "Value"
+msgstr "ערך"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "כתובת URL חיפוש של ההעדפות שנשמרו"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"הערה: ציון ערכים מותאמים בתוך URL חיפוש יכול להפחית פרטיות תוך כדי הדלפת "
+"מידע לאתרים שלחצת עליהם בעמוד התוצאות."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "כתובת אתר לשחזור ההעדפות שלך בדפדפן אחר"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"כתובת URL המכילה את ההעדפות שלך. ניתן להשתמש בכתובת URL זו כדי לשחזר את "
+"ההגדרות שלך במכשיר אחר."
+
+msgid "Copy preferences hash"
+msgstr "Hash העדפות העתקה"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "הכנס hash העדפות מועתק (ללא URL) על מנת לשחזר"
+
+msgid "Preferences hash"
+msgstr "Hash העדפות"
+
+msgid "DOI Resolver"
+msgstr ""
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"כרטיסייה זו לא קיימת בממשק המשתמש, אבל תוכל לחפש במנועי החיפוש הבאים "
+"באמצעות !bangs"
+
+msgid "Enable all"
+msgstr "לאפשר הכול"
+
+msgid "Disable all"
+msgstr "להשבית הכול"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "משקל"
+
+msgid "Max time"
+msgstr "זמן מירבי"
+
+msgid "Favicon Resolver"
+msgstr "מפענח Favicon"
+
+msgid "Display favicons near search results"
+msgstr "הצג Favicons קרוב לתוצאות החיפוש"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"הגדרות אלו מאוחסנות בתוך העוגיות שלך, אלו מאפשרות לנו להימנע מלאחסן את "
+"מידע זה אודותיך."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"קובצי העוגיות האלה נועדו אך ורק בשביל הנוחות שלך – אנחנו לא משתמשים בהם "
+"למעקב אחריך."
+
+msgid "Save"
+msgstr "שמור"
+
+msgid "Reset defaults"
+msgstr "אפס העדפות"
+
+msgid "Back"
+msgstr "חזור"
+
+msgid "Hotkeys"
+msgstr "קיצורי-דרך"
+
+msgid "Vim-like"
+msgstr "דמוי-Vim"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"נווט בתוצאות החיפוש באמצעות קיצורי דרך (יש צורך ב-JavaScript). לחץ \"h\" "
+"בדף הראשי או בדף התוצאות על מנת לקבל עזרה."
+
+msgid "Image proxy"
+msgstr "פרוקסי תמונה"
+
+msgid "Proxy image results through SearXNG"
+msgstr "העבר תוצאות תמונה דרך פרוקסי מבעד SearXNG"
+
+msgid "What language do you prefer for search?"
+msgstr "באיזו שפה ברצונך לחפש?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr "הפעל זיהוי-אוטומטי על מנת ש-SearXNG יזהה את שפת השאילתה שלך."
+
+msgid "HTTP Method"
+msgstr "שיטת HTTP"
+
+msgid "Change how forms are submitted"
+msgstr "שנה את אופן הגשת הטפסים"
+
+msgid "Query in the page's title"
+msgstr "שאילתא בכותרת העמוד"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"כאשר אפשרות זאת פעילה, כותרת עמוד התוצאות תכיל את השאילתא שלך. הדפדפן שלך"
+" יכול לתעד את כותרת זאת"
+
+msgid "Results in new tabs"
+msgstr "תוצאות בלשוניות חדשות"
+
+msgid "Open result links in new browser tabs"
+msgstr "פתיחת קישורי התוצאות בלשוניות דפדפן חדשות"
+
+msgid "Filter content"
+msgstr "סנן תוכן"
+
+msgid "Search on category select"
+msgstr "חפש בעת בחירת קטגוריה"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr "בצע חיפוש מיידי אם נבחרה קטגוריה. בטל על מנת לבחור מספר קטגוריות"
+
+msgid "Theme"
+msgstr "מוטיב"
+
+msgid "Change the layout of SearXNG"
+msgstr "שינוי הפריסה של SearXNG"
+
+msgid "Theme style"
+msgstr "סגנון מוטיב"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "בחר אוטומטית כדי לשמור על התאמה עם הגדרות הדפדפן שלי"
+
+msgid "Engine tokens"
+msgstr "קוד (token) מנוע"
+
+msgid "Access tokens for private engines"
+msgstr "קוד גישה (access token) למנועים פרטיים"
+
+msgid "Interface language"
+msgstr "שפת ממשק"
+
+msgid "Change the language of the layout"
+msgstr "שנה את שפת הממשק"
+
+msgid "URL formatting"
+msgstr "עיצוב כתובת אתר"
+
+msgid "Pretty"
+msgstr "יפה"
+
+msgid "Full"
+msgstr "מלא"
+
+msgid "Host"
+msgstr "מארח"
+
+msgid "Change result URL formatting"
+msgstr "שנה עיצוב כתובת תוצאות"
+
+msgid "Repository"
+msgstr "קרפיף"
+
+msgid "show media"
+msgstr "הצג מדיה"
+
+msgid "hide media"
+msgstr "הסתר מדיה"
+
+msgid "This site did not provide any description."
+msgstr "אתר זה לא סיפק תיאור."
+
+msgid "Filesize"
+msgstr "גודל קובץ"
+
+msgid "Date"
+msgstr "תאריך"
+
+msgid "Type"
+msgstr "סוג"
+
+msgid "Download"
+msgstr "הורדה"
+
+msgid "Resolution"
+msgstr "רזולוציה"
+
+msgid "Image formats"
+msgstr "פורמטי תמונה"
+
+msgid "original format"
+msgstr "פורמט מקורי"
+
+msgid "View source"
+msgstr "צפה במקור"
+
+msgid "address"
+msgstr "כתובת"
+
+msgid "show map"
+msgstr "הצג מפה"
+
+msgid "hide map"
+msgstr "הסתר מפה"
+
+msgid "Version"
+msgstr "גרסה"
+
+msgid "Maintainer"
+msgstr "משמר"
+
+msgid "Updated at"
+msgstr "עודכן ב"
+
+msgid "Tags"
+msgstr "תגים"
+
+msgid "Popularity"
+msgstr "פופולאריות"
+
+msgid "License"
+msgstr "רשיון"
+
+msgid "Project"
+msgstr "פרויקט"
+
+msgid "Project homepage"
+msgstr "דף בית הפרויקט"
+
+msgid "Published date"
+msgstr "תאריך פרסום"
+
+msgid "Journal"
+msgstr "יומן"
+
+msgid "Editor"
+msgstr "עורך"
+
+msgid "Publisher"
+msgstr "מפרסם"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "קישור magnet"
+
+msgid "torrent file"
+msgstr "קובץ torrent"
+
+msgid "Seeder"
+msgstr "זורעים"
+
+msgid "Leecher"
+msgstr "יונקים"
+
+msgid "Number of Files"
+msgstr "מספר קבצים"
+
+msgid "show video"
+msgstr "הצג וידאו"
+
+msgid "hide video"
+msgstr "הסתר וידאו"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

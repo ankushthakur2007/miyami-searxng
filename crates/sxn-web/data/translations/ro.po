@@ -1,0 +1,1499 @@
+# Romanian translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# adrian.fita <adrian.fita@gmail.com>, 2015
+# Daniel Șerbănescu <daniel@serbanescu.dk>, 2018
+# Mihai Pora <mihai.pora@gmail.com>, 2019
+# lukasig <lukasig@hotmail.com>, 2022.
+# Markus Heiser <markus.heiser@darmarit.de>, 2022.
+# p6n7l <nichita@tutanota.com>, 2023.
+# return42 <markus.heiser@darmarit.de>, 2023, 2024.
+# trmx <borcan.cristian1@gmail.com>, 2023.
+# alextecplayz <alextec70@outlook.com>, 2023.
+# microsoftocsharp <kottiberyu@gmail.com>, 2023.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# LunarCat93 <LunarCat93@users.noreply.translate.codeberg.org>, 2024.
+# UnD37970UnD <UnD37970UnD@users.noreply.translate.codeberg.org>, 2024.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# alextecplayz <alextecplayz@users.noreply.translate.codeberg.org>, 2025.
+# LunarCat93 <lunarcat93@users.noreply.translate.codeberg.org>, 2025.
+# trmx <trmx@users.noreply.translate.codeberg.org>, 2025.
+# UnD37970UnD <und37970und@users.noreply.translate.codeberg.org>, 2025.
+# microsoftocsharp <microsoftocsharp@users.noreply.translate.codeberg.org>,
+# 2025.
+# dauiau <dauiau@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+# itsmrxyz <itsmrxyz@noreply.codeberg.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version:  searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-05-19 12:08+0000\n"
+"Last-Translator: return42 <return42@noreply.codeberg.org>\n"
+"Language: ro\n"
+"Language-Team: Romanian "
+"<https://translate.codeberg.org/projects/searxng/searxng/ro/>\n"
+"Plural-Forms: nplurals=3; plural=n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 "
+"< 20)) ? 1 : 2;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "without further subgrouping"
+msgstr "fără subgrupări suplimentare"
+
+msgid "other"
+msgstr "alta"
+
+msgid "apps"
+msgstr "aplicații"
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr "dicționare"
+
+msgid "files"
+msgstr "fișiere"
+
+msgid "general"
+msgstr "general"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "imagini"
+
+msgid "it"
+msgstr "it"
+
+msgid "lyrics"
+msgstr "versuri"
+
+msgid "map"
+msgstr "harta"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "muzică"
+
+msgid "news"
+msgstr "știri"
+
+msgid "onions"
+msgstr "cepe"
+
+msgid "packages"
+msgstr "pachete"
+
+msgid "q&a"
+msgstr "î&r"
+
+msgid "radio"
+msgstr "radio"
+
+msgid "repos"
+msgstr "repozitorii"
+
+msgid "science"
+msgstr "știință"
+
+msgid "scientific publications"
+msgstr "lucrări științifice"
+
+msgid "social media"
+msgstr "rețele sociale"
+
+msgid "software wikis"
+msgstr "enciclopedii de programe"
+
+msgid "stock images"
+msgstr ""
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr "tv"
+
+msgid "videos"
+msgstr "videouri"
+
+msgid "weather"
+msgstr ""
+
+msgid "web"
+msgstr "internet"
+
+msgid "auto"
+msgstr "automat"
+
+msgid "light"
+msgstr "luminos"
+
+msgid "dark"
+msgstr "întunecat"
+
+msgid "black"
+msgstr "negru"
+
+msgid "Uptime"
+msgstr "Timpul de funcționare"
+
+msgid "About"
+msgstr "Despre"
+
+msgid "Average temp."
+msgstr "Temperatură medie."
+
+msgid "Cloud cover"
+msgstr "Nebulozitate"
+
+msgid "Condition"
+msgstr "Condiție"
+
+msgid "Current condition"
+msgstr "Condiție curentă"
+
+msgid "Evening"
+msgstr "Seara"
+
+msgid "Feels like"
+msgstr "Se simte ca"
+
+msgid "Humidity"
+msgstr "Umiditate"
+
+msgid "Max temp."
+msgstr "Temperatură maximă."
+
+msgid "Min temp."
+msgstr "Temperatură minimă."
+
+msgid "Morning"
+msgstr "Dimineata"
+
+msgid "Night"
+msgstr "Noapte"
+
+msgid "Noon"
+msgstr "Pranz"
+
+msgid "Pressure"
+msgstr "Presiune"
+
+msgid "Sunrise"
+msgstr "Răsărit"
+
+msgid "Sunset"
+msgstr "Apus"
+
+msgid "Temperature"
+msgstr "Temperatură"
+
+msgid "UV index"
+msgstr "Index UV"
+
+msgid "Visibility"
+msgstr "Vizibilitate"
+
+msgid "Wind"
+msgstr "Vânt"
+
+msgid "Clear sky"
+msgstr "Cer senin"
+
+msgid "Partly cloudy"
+msgstr "Parțial înnorat"
+
+msgid "Cloudy"
+msgstr "Înnorat"
+
+msgid "Fair"
+msgstr "Vreme frumoasă"
+
+msgid "Fog"
+msgstr "Ceață"
+
+msgid "Light rain and thunder"
+msgstr "Ploaie ușoară și tunete"
+
+msgid "Light rain showers and thunder"
+msgstr "Averse ușoare de ploaie și tunete"
+
+msgid "Light rain showers"
+msgstr "Averse ușoare de ploaie"
+
+msgid "Light rain"
+msgstr "Ploaie ușoară"
+
+msgid "Rain and thunder"
+msgstr "Ploaie și tunete"
+
+msgid "Rain showers and thunder"
+msgstr "Averse de ploaie și tunete"
+
+msgid "Rain showers"
+msgstr "Averse de ploaie"
+
+msgid "Rain"
+msgstr "Ploaie"
+
+msgid "Heavy rain and thunder"
+msgstr "Ploaie torențială și tunete"
+
+msgid "Heavy rain showers and thunder"
+msgstr "Averse puternice de ploaie și tunete"
+
+msgid "Heavy rain showers"
+msgstr "Averse puternice de ploaie"
+
+msgid "Heavy rain"
+msgstr "Ploaie torențială"
+
+msgid "Light sleet and thunder"
+msgstr "Lapoviță ușoară și tunete"
+
+msgid "Light sleet showers and thunder"
+msgstr "Averse ușoare de lapoviță și tunete"
+
+msgid "Light sleet showers"
+msgstr "Averse ușoare de lapoviță"
+
+msgid "Light sleet"
+msgstr "Lapoviță ușoară"
+
+msgid "Sleet and thunder"
+msgstr "Lapoviță și tunete"
+
+msgid "Sleet showers and thunder"
+msgstr "Averse de lapoviță și tunete"
+
+msgid "Sleet showers"
+msgstr "Averse de lapoviță"
+
+msgid "Sleet"
+msgstr "Lapoviță"
+
+msgid "Heavy sleet and thunder"
+msgstr "Lapoviță puternică și tunete"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "Averse puternice de lapoviță și tunete"
+
+msgid "Heavy sleet showers"
+msgstr "Averse puternice de lapoviță"
+
+msgid "Heavy sleet"
+msgstr "Lapoviță puternică"
+
+msgid "Light snow and thunder"
+msgstr "Ninsoare ușoară și tunete"
+
+msgid "Light snow showers and thunder"
+msgstr "Averse ușoare de ninsoare și tunete"
+
+msgid "Light snow showers"
+msgstr "Averse ușoare de ninsoare"
+
+msgid "Light snow"
+msgstr "Ninsoare ușoară"
+
+msgid "Snow and thunder"
+msgstr "Ninsoare și tunete"
+
+msgid "Snow showers and thunder"
+msgstr "Averse de ninsoare și tunete"
+
+msgid "Snow showers"
+msgstr "Averse de ninsoare"
+
+msgid "Snow"
+msgstr "Ninsoare"
+
+msgid "Heavy snow and thunder"
+msgstr "Ninsoare puternică și tunete"
+
+msgid "Heavy snow showers and thunder"
+msgstr "Averse puternice de ninsoare și tunete"
+
+msgid "Heavy snow showers"
+msgstr "Averse puternice de ninsoare"
+
+msgid "Heavy snow"
+msgstr "Ninsoare abundentă"
+
+msgid "subscribers"
+msgstr "Abonați"
+
+msgid "posts"
+msgstr "Postări"
+
+msgid "active users"
+msgstr "Utilizatori activi"
+
+msgid "comments"
+msgstr "Comentarii"
+
+msgid "user"
+msgstr "utilizator"
+
+msgid "community"
+msgstr "comunitate"
+
+msgid "points"
+msgstr "Puncte"
+
+msgid "title"
+msgstr "Titlu"
+
+msgid "author"
+msgstr "autor"
+
+msgid "open"
+msgstr "deschis"
+
+msgid "closed"
+msgstr "închis"
+
+msgid "answered"
+msgstr "răspuns"
+
+msgid "No item found"
+msgstr "Niciun element găsit"
+
+msgid "Source"
+msgstr "Sursă"
+
+msgid "Error loading the next page"
+msgstr "Eroare la încărcarea paginii următoare"
+
+msgid "close"
+msgstr ""
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr ""
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr ""
+
+msgid "open search result"
+msgstr ""
+
+msgid "go to previous page"
+msgstr ""
+
+msgid "reload page from the server"
+msgstr ""
+
+msgid "open the result in a new tab"
+msgstr ""
+
+msgid "select previous search result"
+msgstr ""
+
+msgid "select next search result"
+msgstr ""
+
+msgid "scroll one page up"
+msgstr ""
+
+msgid "scroll half a page down"
+msgstr ""
+
+msgid "scroll one page down"
+msgstr ""
+
+msgid "scroll to the top of the page"
+msgstr ""
+
+msgid "scroll half a page up"
+msgstr ""
+
+msgid "scroll to the bottom of the page"
+msgstr ""
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Configurări nevalide, modificați preferințele"
+
+msgid "Invalid settings"
+msgstr "Configurări nevalide"
+
+msgid "search error"
+msgstr "eroare de căutare"
+
+msgid "timeout"
+msgstr "pauza"
+
+msgid "parsing error"
+msgstr "eroare de transpunere"
+
+msgid "HTTP protocol error"
+msgstr "eroare protocol HTTP"
+
+msgid "network error"
+msgstr "eroare rețea"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "Eroare SSL: validarea certificatului a esuat"
+
+msgid "unexpected crash"
+msgstr "inchidere fortata neasteptata"
+
+msgid "HTTP error"
+msgstr "eroare HTTP"
+
+msgid "HTTP connection error"
+msgstr "eroare conexiune HTTP"
+
+msgid "proxy error"
+msgstr "eroare proxy"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "Prea multe solicitări"
+
+msgid "access denied"
+msgstr "Acces interzis"
+
+msgid "server API error"
+msgstr "eroare la API pe Server"
+
+msgid "Suspended"
+msgstr "Întrerupt"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} minut(e) în urmă"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} oră(e), {minutes} minut(e) în urmă"
+
+msgid "Generate different random values"
+msgstr "Generează valori aleatoare diferite"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Calculați {func} argumentelor"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr ""
+
+msgid "Show route in map .."
+msgstr "Arată ruta în hartă .."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (OBSOLETE)"
+
+msgid "This entry has been superseded by"
+msgstr "Această intrare a fost inlocuită de"
+
+msgid "Channel"
+msgstr "Canal"
+
+msgid "bitrate"
+msgstr "rata de biți"
+
+msgid "votes"
+msgstr "voturi"
+
+msgid "clicks"
+msgstr "click-uri"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} Citații din acest an {firstCitationVelocityYear} pâna la "
+"{lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"URL-ul imaginii nu a putut fi citit. O posibilă cauză ar putea fi un "
+"format de fișier nesuportat. TinEye suportă doar imagini care sunt JPEG, "
+"PNG,GIF, BMP, TIFF sau WebP."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Imaginea este prea simplă pentru a găsi potriviri. TinEye necesită cel "
+"putin un nivel minimal al detaliilor pentru a găsi cu succes potriviri."
+
+msgid "The image could not be downloaded."
+msgstr "Imaginea nu a putut fi descărcată."
+
+msgid "Language"
+msgstr "Limba"
+
+msgid "Book rating"
+msgstr "Recenzia cărții"
+
+msgid "File quality"
+msgstr "Calitatea fișierului"
+
+msgid "Ahmia blacklist"
+msgstr "Blacklist Ahmia"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "Filtrarea rezultatelor .onion care apar în lista neagră a Ahmia"
+
+msgid "Calculator"
+msgstr ""
+
+msgid "Parses and solves mathematical expressions."
+msgstr ""
+
+msgid "Hash plugin"
+msgstr "Plugin Hash"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"Convertește șiruri de caractere în diferite digeste hash. Funcții "
+"disponibile: md5, sha1, sha224, sha256, sha384, sha512."
+
+msgid "hash digest"
+msgstr "rezumat hash"
+
+msgid "Hostnames plugin"
+msgstr "Pluginul Hostnames"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+"Rescrie hostname-urile și elimină sau prioritizează rezultatele pe baza a"
+" hostname"
+
+msgid "Infinite scroll"
+msgstr "Derulare infinită"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"Încarcă automat următoarea pagină când derulezi până în josul paginii "
+"curente"
+
+msgid "Open Access DOI rewrite"
+msgstr "Rescriere DOI cu acces deschis"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Evită „zidurile de plată” redirecționând către versiuni cu acces deschis "
+"ale publicațiilor când sunt disponibile"
+
+msgid "Self Information"
+msgstr "Informații despre sine"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Afișează IP-ul dvs. dacă interogarea este „ip” și agentul de utilizator "
+"dacă interogarea este „user-agent”."
+
+msgid "Your IP is: "
+msgstr "IP-ul dumneavoastră este: "
+
+msgid "Your user-agent is: "
+msgstr "User-agent-ul dumneavoastră este: "
+
+msgid "Timezones plugin"
+msgstr ""
+
+msgid "Display the current time on different time zones."
+msgstr ""
+
+msgid "Tor check plugin"
+msgstr "Activeaza plugin Tor"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"Acest plugin verifică dacă adresa solicitării este un nod de ieșire Tor "
+"și informează utilizatorul dacă este; la fel ca check.torproject.org, dar"
+" de la SearXNG."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Nu s-a putut descărca lista de noduri de ieșire Tor din"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Folosiți Tor și se pare că aveți adresa IP externă"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Nu utilizați Tor și aveți adresa IP externă"
+
+msgid "Tracker URL remover"
+msgstr "Eliminator de URL pentru urmăritor"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Elimină argumentele urmăritorului din URL-ul returnat"
+
+msgid "Unit converter plugin"
+msgstr "Plugin de conversie a unităților"
+
+msgid "Convert between units"
+msgstr "Convertiți între unități"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Pagină negăsită"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Navighează la %(search_page)s."
+
+msgid "search page"
+msgstr "pagină de căutare"
+
+msgid "Donate"
+msgstr "Donează"
+
+msgid "Preferences"
+msgstr "Preferințe"
+
+msgid "Powered by"
+msgstr "Motorizat de"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "motor de cautare gratuit ce respecta intimitatea"
+
+msgid "Source code"
+msgstr "Cod sursă"
+
+msgid "Issue tracker"
+msgstr "Urmăritor de probleme"
+
+msgid "Engine stats"
+msgstr "Statisticile motorului"
+
+msgid "Public instances"
+msgstr "Instanțe publice"
+
+msgid "Privacy policy"
+msgstr "Politica de Confidențialitate"
+
+msgid "Contact instance maintainer"
+msgstr "Contactați întreținătorul instanței"
+
+msgid "Click on the magnifier to perform search"
+msgstr "Apăsați pe lupă pentru a executa căutarea"
+
+msgid "Length"
+msgstr "Lungime"
+
+msgid "Views"
+msgstr "Afișări"
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "cached"
+msgstr "stocat temporar"
+
+msgid "No HTTPS"
+msgstr "Fara HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "Vizualizați jurnalele de erori și trimiteți un raport de eroare"
+
+msgid "!bang for this engine"
+msgstr "!bang pentru acest motor de căutare"
+
+msgid "!bang for its categories"
+msgstr "!bang pentru categoriile sale"
+
+msgid "Median"
+msgstr "Median"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Erori:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+
+msgid "Press save to copy these preferences to your browser."
+msgstr ""
+
+msgid "Click here to view your browser preferences instead:"
+msgstr ""
+
+msgid "General"
+msgstr "Generale"
+
+msgid "Default categories"
+msgstr "Categorii implicite"
+
+msgid "User interface"
+msgstr "Interfața pentru utilizator"
+
+msgid "Privacy"
+msgstr "Confidențialitate"
+
+msgid "Engines"
+msgstr "Motoare de căutare"
+
+msgid "Currently used search engines"
+msgstr "Motoarele de căutare folosite curent"
+
+msgid "Special Queries"
+msgstr "Întrebări speciale"
+
+msgid "Cookies"
+msgstr "Cookie-uri"
+
+msgid "Info"
+msgstr "Informații"
+
+msgid "Back to top"
+msgstr "Înapoi sus"
+
+msgid "Previous page"
+msgstr "Pagina precedentă"
+
+msgid "Next page"
+msgstr "Pagina următoare"
+
+msgid "Display the front page"
+msgstr "Afișați prima pagină"
+
+msgid "Search for..."
+msgstr "Caută..."
+
+msgid "clear"
+msgstr "Ștergeți"
+
+msgid "search"
+msgstr "căutați"
+
+msgid "There is currently no data available. "
+msgstr "Deocamdată nu există date disponibile."
+
+msgid "Engine name"
+msgstr "Numele motorului"
+
+msgid "Scores"
+msgstr "Scoruri"
+
+msgid "Result count"
+msgstr "Număr de rezultate"
+
+msgid "Response time"
+msgstr "Timp de răspuns"
+
+msgid "Reliability"
+msgstr "Fiabilitate"
+
+msgid "Total"
+msgstr "Total"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "Prelucrare"
+
+msgid "Warnings"
+msgstr "Avertismente"
+
+msgid "Errors and exceptions"
+msgstr "Erori și excepții"
+
+msgid "Exception"
+msgstr "Excepție"
+
+msgid "Message"
+msgstr "Mesaj"
+
+msgid "Percentage"
+msgstr "Procentaj"
+
+msgid "Parameter"
+msgstr "Parametru"
+
+msgid "Filename"
+msgstr "Numele fișierului"
+
+msgid "Function"
+msgstr "Funcție"
+
+msgid "Code"
+msgstr "Cod"
+
+msgid "Examples"
+msgstr "Exemple"
+
+msgid "Definitions"
+msgstr "Definiții"
+
+msgid "Synonyms"
+msgstr "Sinonime"
+
+msgid "Feels Like"
+msgstr "Temperatură resimțită"
+
+msgid "Answers"
+msgstr "Răspunsuri"
+
+msgid "Download results"
+msgstr "Descarcă rezultate"
+
+msgid "Try searching for:"
+msgstr "Încercați să căutați după:"
+
+msgid "Messages from the search engines"
+msgstr "Mesaje de la motoarele de căutare"
+
+msgid "seconds"
+msgstr "secunde"
+
+msgid "Search URL"
+msgstr "URL de căutare"
+
+msgid "Copied"
+msgstr "Copiat"
+
+msgid "Copy"
+msgstr "Copiați"
+
+msgid "Suggestions"
+msgstr "Sugestii"
+
+msgid "Search language"
+msgstr "Limba de căutare"
+
+msgid "Default language"
+msgstr "Limbă implicită"
+
+msgid "Auto-detect"
+msgstr "Auto-detectare"
+
+msgid "SafeSearch"
+msgstr "CăutareSigură"
+
+msgid "Strict"
+msgstr "strictă"
+
+msgid "Moderate"
+msgstr "Moderat"
+
+msgid "None"
+msgstr "Nimic"
+
+msgid "Time range"
+msgstr "Interval de timp"
+
+msgid "Anytime"
+msgstr "Oricând"
+
+msgid "Last day"
+msgstr "Ultima zi"
+
+msgid "Last week"
+msgstr "Ultima săptămână"
+
+msgid "Last month"
+msgstr "Ultima lună"
+
+msgid "Last year"
+msgstr "Ultimul an"
+
+msgid "Information!"
+msgstr "Informație!"
+
+msgid "currently, there are no cookies defined."
+msgstr "momentan, nu există cookie-uri definite."
+
+msgid "Sorry!"
+msgstr "Ne pare rău!"
+
+msgid "No results were found. You can try to:"
+msgstr "Niciun rezultat nu a fost găsit. Puteți încerca să:"
+
+msgid "There are no more results. You can try to:"
+msgstr "Nu mai sunt rezultate. Puteți să:"
+
+msgid "Refresh the page."
+msgstr "Reîncărcați pagina."
+
+msgid "Search for another query or select another category (above)."
+msgstr "Căutați pentru un alt termen sau selectați altă categorie (deasupra)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "Schimbați motorul de căutare folosit în preferințe:"
+
+msgid "Switch to another instance:"
+msgstr "Treceți la o altă instanță:"
+
+msgid "Search for another query or select another category."
+msgstr "Căutați folosind o altă solicitare sau selectați altă categorie."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "Reveniți la pagina anterioară folosind butonul pentru pagina anterioară."
+
+msgid "Allow"
+msgstr "Permite"
+
+msgid "Keywords (first word in query)"
+msgstr "Cuvinte cheie (primul cuvânt din interogare)"
+
+msgid "Name"
+msgstr "Nume"
+
+msgid "Description"
+msgstr "Descriere"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "Aceasta este lista modulelor de răspuns instantaneu ale SearXNG."
+
+msgid "This is the list of plugins."
+msgstr "Aceasta este lista pluginurilor."
+
+msgid "Autocomplete"
+msgstr "Completare automată"
+
+msgid "Show possible queries as you type"
+msgstr "Afișează sugestii de căutare pe măsură ce tastezi"
+
+msgid "Center Alignment"
+msgstr "Aliniere centrală"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Afișează rezultatele în centrul paginii (layout Oscar)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"Aceasta este lista de cookie-uri și valorile lor pe care SearXNG le "
+"stochează pe computerul dvs."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "Cu această listă, poți evalua transparența SearXNG."
+
+msgid "Cookie name"
+msgstr "Nume cookie"
+
+msgid "Value"
+msgstr "Valuare"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "URL-ul de căutare al preferințelor salvate curent"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Notă: specificând configurări personalizate în URL-ul de căutare poate "
+"reduce nivelul de confidențialitate prin scurgerea datelor către siturile"
+" accesate la căutare."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "URL pentru revindecarea preferințelor dintr-un alt browser"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"Un URL care conține preferințele tale. Acest URL poate fi folosit pentru "
+"a-ți restaura setările pe un alt dispozitiv"
+
+msgid "Copy preferences hash"
+msgstr "Copiaza hash-ul preferintelor"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "Introduceți hash-ul preferințelor copiate (fără URL) pentru a restaura"
+
+msgid "Preferences hash"
+msgstr "Hash-ul preferințelor"
+
+msgid "DOI Resolver"
+msgstr ""
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Fila respectivă nu există în interfață, dar poți folosi comenzile !bang "
+"pentru a căuta cu aceste motoare."
+
+msgid "Enable all"
+msgstr "Activați toate"
+
+msgid "Disable all"
+msgstr "Dezactivați toate"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "Greutate"
+
+msgid "Max time"
+msgstr "Timp maxim"
+
+msgid "Favicon Resolver"
+msgstr "Rezolvator Favicon"
+
+msgid "Display favicons near search results"
+msgstr "Afișați favicons lângă rezultatele căutării"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Aceste configurări sunt stocate în cookie-uri, ceea ce ne permite să nu "
+"stocăm aceste date despre dumeavoastră."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Aceste cookie-uri sunt pentru confortul tău exclusiv; nu le folosim "
+"pentru a te urmări."
+
+msgid "Save"
+msgstr "Salvați"
+
+msgid "Reset defaults"
+msgstr "Restabilește la valorile implicite"
+
+msgid "Back"
+msgstr "Înapoi"
+
+msgid "Hotkeys"
+msgstr "Taste rapide"
+
+msgid "Vim-like"
+msgstr "Similare cu Vim"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Navigați în rezultatele căutării cu ajutorul tastelor rapide (JavaScript "
+"este necesar). Apăsați tasta \"h\" pe pagina principală sau pe pagina de "
+"rezultate pentru a obține ajutor."
+
+msgid "Image proxy"
+msgstr "Proxy de imagini"
+
+msgid "Proxy image results through SearXNG"
+msgstr "Redirecționează rezultatele cu imagini prin proxy-ul SearXNG"
+
+msgid "What language do you prefer for search?"
+msgstr "Ce limbă preferați pentru căutare?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+"Selectați Auto-detect pentru a lăsa SearXNG să detecteze limba căutării "
+"dumneavoastră."
+
+msgid "HTTP Method"
+msgstr "Metodă HTTP"
+
+msgid "Change how forms are submitted"
+msgstr "Schimba cum forumurile sunt trimise"
+
+msgid "Query in the page's title"
+msgstr "Afișați căutarea în titlul paginii"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Când este activat, titlul paginii de rezultate conține căutarea dvs. "
+"Browserul dumneavoastră poate înregistra acest titlu"
+
+msgid "Results in new tabs"
+msgstr "Rezultatele se deschid în file noi"
+
+msgid "Open result links in new browser tabs"
+msgstr "Deschide linkurile rezultatelor în file noi ale browserului"
+
+msgid "Filter content"
+msgstr "Filtrează conținutul"
+
+msgid "Search on category select"
+msgstr "Caută la selectarea categoriei"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Efectuează căutarea imediat dacă este selectată o categorie. Dezactivat "
+"pentru a selecta mai multe categorii"
+
+msgid "Theme"
+msgstr "Temă"
+
+msgid "Change the layout of SearXNG"
+msgstr "Schimbă layout-ul SearXNG"
+
+msgid "Theme style"
+msgstr "Stilul temei"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "Selectați auto pentru a urma setările browserului dvs"
+
+msgid "Engine tokens"
+msgstr "Tokenurile motorului"
+
+msgid "Access tokens for private engines"
+msgstr "Tokenuri de acces pentru motoare de căutare private"
+
+msgid "Interface language"
+msgstr "Limba interfeței"
+
+msgid "Change the language of the layout"
+msgstr "Schimbă limba aspectului"
+
+msgid "URL formatting"
+msgstr "Formatare URL"
+
+msgid "Pretty"
+msgstr "frumos"
+
+msgid "Full"
+msgstr "Complet"
+
+msgid "Host"
+msgstr "Gazdă"
+
+msgid "Change result URL formatting"
+msgstr "Schimbă formatarea URL a rezultatului"
+
+msgid "Repository"
+msgstr "Depozit"
+
+msgid "show media"
+msgstr "arată media"
+
+msgid "hide media"
+msgstr "ascunde media"
+
+msgid "This site did not provide any description."
+msgstr "Acest site nu a oferit nici o descriere."
+
+msgid "Filesize"
+msgstr "Dimensiune fișier"
+
+msgid "Date"
+msgstr "Dată"
+
+msgid "Type"
+msgstr "Tip"
+
+msgid "Download"
+msgstr "Descarcă"
+
+msgid "Resolution"
+msgstr "Rezoluție"
+
+msgid "Image formats"
+msgstr ""
+
+msgid "original format"
+msgstr ""
+
+msgid "View source"
+msgstr "Vizualizare sursă"
+
+msgid "address"
+msgstr "adresă"
+
+msgid "show map"
+msgstr "arată harta"
+
+msgid "hide map"
+msgstr "ascunde harta"
+
+msgid "Version"
+msgstr "Versiune"
+
+msgid "Maintainer"
+msgstr "Responsabil"
+
+msgid "Updated at"
+msgstr "Actualizat la"
+
+msgid "Tags"
+msgstr "Etichete"
+
+msgid "Popularity"
+msgstr "Popularitate"
+
+msgid "License"
+msgstr "Licența"
+
+msgid "Project"
+msgstr "Proiect"
+
+msgid "Project homepage"
+msgstr "Pagina proiectului"
+
+msgid "Published date"
+msgstr "Data publicării"
+
+msgid "Journal"
+msgstr "Jurnal"
+
+msgid "Editor"
+msgstr "Editor"
+
+msgid "Publisher"
+msgstr "Editura"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "legătură magnet"
+
+msgid "torrent file"
+msgstr "fișier torrent"
+
+msgid "Seeder"
+msgstr "Sursă completă"
+
+msgid "Leecher"
+msgstr "Sursă incompletă"
+
+msgid "Number of Files"
+msgstr "Numărul fișierelor"
+
+msgid "show video"
+msgstr "arată video"
+
+msgid "hide video"
+msgstr "ascunde video"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

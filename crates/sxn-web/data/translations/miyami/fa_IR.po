@@ -1,0 +1,426 @@
+# miyami's own interface texts in fa_IR (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: fa_IR\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+
+msgid "Skip to content"
+msgstr "رفتن به محتوا"
+
+msgid "Menu"
+msgstr "فهرست"
+
+msgid "Main"
+msgstr "ناوبری اصلی"
+
+msgid "Switch theme"
+msgstr "تغییر پوسته"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "یک ابرموتور جست‌وجو. بدون ردیابی، بدون نمایه، بدون آگهی."
+
+msgid "Footer"
+msgstr "پابرگ"
+
+msgid "Search syntax"
+msgstr "نحو جست‌وجو"
+
+msgid "Previous image"
+msgstr "تصویر قبلی"
+
+msgid "Next image"
+msgstr "تصویر بعدی"
+
+msgid "Visit page"
+msgstr "بازدید از صفحه"
+
+msgid "Open image"
+msgstr "باز کردن تصویر"
+
+msgid "Remove {host}"
+msgstr "حذف {host}"
+
+msgid "Loading more results…"
+msgstr "در حال بارگذاری نتایج بیشتر…"
+
+msgid "Page {n}"
+msgstr "صفحهٔ {n}"
+
+msgid "Page {n} loaded"
+msgstr "صفحهٔ {n} بارگذاری شد"
+
+msgid "Retry"
+msgstr "تلاش دوباره"
+
+msgid "loading…"
+msgstr "در حال بارگذاری…"
+
+msgid "no preview"
+msgstr "بدون پیش‌نمایش"
+
+msgid "The original could not be loaded"
+msgstr "تصویر اصلی بارگذاری نشد"
+
+msgid "Error {status}"
+msgstr "خطای {status}"
+
+msgid "Search the web."
+msgstr "در وب جست‌وجو کنید."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} یک موتور برمی‌گزیند"
+
+msgid "{bang} a category"
+msgstr "{bang} یک دسته"
+
+msgid "{lang} a language"
+msgstr "{lang} یک زبان"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} یک مهلت زمانی"
+
+msgid "Your feed"
+msgstr "خوراک شما"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "افزودن خوراک RSS یا Atom…"
+
+msgid "RSS or Atom feed URL"
+msgstr "نشانی خوراک RSS یا Atom"
+
+msgid "Add"
+msgstr "افزودن"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "هنوز خوراکی نیست. نشانی یک خوراک RSS یا Atom را بچسبانید."
+
+msgid "Recent searches"
+msgstr "جست‌وجوهای اخیر"
+
+msgid "Engine shortcuts ({n})"
+msgstr "میان‌برهای موتورها ({n})"
+
+msgid "Pages"
+msgstr "صفحه‌ها"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "نمونه‌های عمومی SearXNG که هم‌اکنون برخط هستند (فهرست از {link} است). یکی را باز کنید تا آنجا جست‌وجو کنید، یا اینجا {bang} را به کار ببرید تا miyami به‌جای شما از آن‌ها بپرسد."
+
+msgid "Instance"
+msgstr "نمونه"
+
+msgid "{seconds} s"
+msgstr "{seconds} ث"
+
+msgid "{n} %"
+msgstr "{n}٪"
+
+msgid "Search there"
+msgstr "جست‌وجو در آنجا"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "فهرست searx.space اکنون در دسترس نیست. یک دقیقهٔ دیگر دوباره تلاش کنید."
+
+msgid "Categories"
+msgstr "دسته‌ها"
+
+msgid "Show details"
+msgstr "نمایش جزئیات"
+
+msgid "More facts"
+msgstr "اطلاعات بیشتر"
+
+msgid "Official website"
+msgstr "وب‌گاه رسمی"
+
+msgid "Found by"
+msgstr "یافته‌شده توسط"
+
+msgid "Image results"
+msgstr "نتایج تصویری"
+
+msgid "Format"
+msgstr "قالب"
+
+msgid "View image: {title}"
+msgstr "دیدن تصویر: {title}"
+
+msgid "No images for “{query}”"
+msgstr "تصویری برای «{query}» نیست"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "موتورهای تصویر چیزی نیافتند. واژه‌های دیگری را امتحان کنید، یا جست‌وجو کنید در"
+
+msgid "Video results"
+msgstr "نتایج ویدئویی"
+
+msgid "Play {title}"
+msgstr "پخش {title}"
+
+msgid "No videos for “{query}”"
+msgstr "ویدئویی برای «{query}» نیست"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "موتورهای ویدئو چیزی نیافتند. واژه‌های دیگری را امتحان کنید، یا جست‌وجو کنید در"
+
+msgid "Search query"
+msgstr "عبارت جست‌وجو"
+
+msgid "Sections"
+msgstr "بخش‌ها"
+
+msgid "Plugins"
+msgstr "افزونه‌ها"
+
+msgid "Preferences saved."
+msgstr "تنظیمات ذخیره شد."
+
+msgid "The tab a search starts in"
+msgstr "زبانه‌ای که جست‌وجو در آن آغاز می‌شود"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "نسخهٔ دسترسی آزاد مقاله را، اگر باشد، باز می‌کند"
+
+msgid "Limit the results by their age"
+msgstr "محدود کردن نتایج بر پایهٔ تاریخ"
+
+msgid "Behaviour"
+msgstr "رفتار"
+
+msgid "Leaks"
+msgstr "نشت داده"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "یک موتور می‌تواند در یک دسته خاموش و در دسته‌ای دیگر روشن باشد."
+
+msgid "Bangs"
+msgstr "بنگ‌ها"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} موتورها را برای یک جست‌وجو برمی‌گزینند."
+
+msgid "pages"
+msgstr "صفحه‌ها"
+
+msgid "{n} off"
+msgstr "{n} خاموش"
+
+msgid "Supports"
+msgstr "پشتیبانی"
+
+msgid "{engine} in {category}"
+msgstr "{engine} در {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "همیشه روشن: نخستین واژهٔ عبارت آن‌ها را فرامی‌خواند."
+
+msgid "The same value, to paste below on another device"
+msgstr "همان مقدار، برای چسباندن در پایین روی دستگاهی دیگر"
+
+msgid "Paste a copied hash, then save"
+msgstr "هش کپی‌شده را بچسبانید، سپس ذخیره کنید"
+
+msgid "Data"
+msgstr "داده‌ها"
+
+msgid "Show all {n} rows"
+msgstr "نمایش همهٔ {n} ردیف"
+
+msgid "Coordinates"
+msgstr "مختصات"
+
+msgid "Package"
+msgstr "بسته"
+
+msgid "Results for “{query}”"
+msgstr "نتایج برای «{query}»"
+
+msgid "Filters"
+msgstr "پالایه‌ها"
+
+msgid "No engine answered"
+msgstr "هیچ موتوری پاسخ نداد"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "موتورهای زیر به‌موقع پاسخ ندادند یا خطا برگرداندند."
+
+msgid "Try again"
+msgstr "دوباره تلاش کنید"
+
+msgid "Engine errors"
+msgstr "خطاهای موتورها"
+
+msgid "No results for “{query}”"
+msgstr "نتیجه‌ای برای «{query}» نیست"
+
+msgid "Check the spelling."
+msgstr "املای واژه‌ها را بررسی کنید."
+
+msgid "Search all engines for “{query}”"
+msgstr "جست‌وجوی «{query}» در همهٔ موتورها"
+
+msgid "Search in"
+msgstr "جست‌وجو در"
+
+msgid "Engines: {n} answered"
+msgstr "موتورها: {n} پاسخ دادند"
+
+msgid "in {seconds} s"
+msgstr "در {seconds} ث"
+
+msgid "{n} failed"
+msgstr "{n} ناموفق"
+
+msgid "Status"
+msgstr "وضعیت"
+
+msgid "ok"
+msgstr "خوب"
+
+msgid "Page"
+msgstr "صفحه"
+
+msgid "Pagination"
+msgstr "صفحه‌بندی"
+
+msgid "About this search"
+msgstr "دربارهٔ این جست‌وجو"
+
+msgid "Since the last restart of this instance."
+msgstr "از آخرین راه‌اندازی دوبارهٔ این نمونه."
+
+msgid "Searches"
+msgstr "جست‌وجوها"
+
+msgid "Success"
+msgstr "موفق"
+
+msgid "Errors"
+msgstr "خطاها"
+
+msgid "Empty"
+msgstr "خالی"
+
+msgid "Total time"
+msgstr "زمان کل"
+
+msgid "Last call"
+msgstr "آخرین فراخوانی"
+
+msgid "Last error"
+msgstr "آخرین خطا"
+
+msgid "{n} in a row"
+msgstr "{n} پیاپی"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "موتورهایی که در جست‌وجوهای اخیر ناموفق بودند، تعلیق شده‌اند یا چند بار پیاپی چیزی نیافتند."
+
+msgid "Empty in a row"
+msgstr "خالی پیاپی"
+
+msgid "No errors recorded since the last restart."
+msgstr "از آخرین راه‌اندازی دوباره خطایی ثبت نشده است."
+
+msgid "{n} meanings"
+msgstr "{n} معنی"
+
+msgid "Details"
+msgstr "جزئیات"
+
+msgid "Forecast"
+msgstr "پیش‌بینی"
+
+msgid "Time"
+msgstr "زمان"
+
+msgid "Random value generator"
+msgstr "تولیدکنندهٔ مقدار تصادفی"
+
+msgid "Statistics functions"
+msgstr "تابع‌های آماری"
+
+msgid "books"
+msgstr "کتاب‌ها"
+
+msgid "shopping"
+msgstr "خرید"
+
+msgid "Stars"
+msgstr "ستاره‌ها"
+
+msgid "Downloads"
+msgstr "بارگیری‌ها"
+
+msgid "Duration"
+msgstr "مدت"
+
+msgid "Score"
+msgstr "امتیاز"
+
+msgid "This instance does not answer this request."
+msgstr "این نمونه به این درخواست پاسخ نمی‌دهد."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "شاید نشانی اشتباه نوشته شده یا صفحه جابه‌جا شده باشد. به‌جای آن، چیزی را که می‌خواستید بیابید جست‌وجو کنید."
+
+msgid "Something went wrong"
+msgstr "مشکلی پیش آمد"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "نمونه نتوانست این صفحه را بسازد. لحظه‌ای دیگر دوباره تلاش کنید."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "این نشانی بیش از آنچه نمونه پاسخ می‌دهد جست‌وجو فرستاده است. {time} دیگر دوباره تلاش کنید."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "درخواست‌های خودکار محدود شده‌اند تا موتورهای جست‌وجو این نمونه را مسدود نکنند."
+
+msgid "RSS feed: “{query}”"
+msgstr "خوراک RSS: «{query}»"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "این نشانی را به یک خوراک‌خوان بیفزایید تا جست‌وجو را دنبال کنید."
+
+msgid "Feed address"
+msgstr "نشانی خوراک"
+
+msgid "Open in {instance}"
+msgstr "باز کردن در {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} موتور"
+msgstr[1] "{n} موتور"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} نمونه برخط است."
+msgstr[1] "{n} نمونه برخط هستند."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} پرونده"
+msgstr[1] "{n} پرونده"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "حدود {n} نتیجه"
+msgstr[1] "حدود {n} نتیجه"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} موتور ناموفق"
+msgstr[1] "{n} موتور ناموفق"
+
+msgid "close"
+msgstr "بستن"
+
+msgid "DOI Resolver"
+msgstr "حل‌کنندهٔ DOI"
+
+msgid "Results"
+msgstr "نتایج"

@@ -1,0 +1,436 @@
+# miyami's own interface texts in he (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: he\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=4; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n > 10 && n % 10 == 0) ? 2 : 3));\n"
+
+msgid "Skip to content"
+msgstr "דילוג לתוכן"
+
+msgid "Menu"
+msgstr "תפריט"
+
+msgid "Main"
+msgstr "ניווט ראשי"
+
+msgid "Switch theme"
+msgstr "החלפת ערכת נושא"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "מנוע מטא־חיפוש. בלי מעקב, בלי פרופיל, בלי פרסומות."
+
+msgid "Footer"
+msgstr "כותרת תחתונה"
+
+msgid "Search syntax"
+msgstr "תחביר החיפוש"
+
+msgid "Previous image"
+msgstr "התמונה הקודמת"
+
+msgid "Next image"
+msgstr "התמונה הבאה"
+
+msgid "Visit page"
+msgstr "מעבר לדף"
+
+msgid "Open image"
+msgstr "פתיחת התמונה"
+
+msgid "Remove {host}"
+msgstr "הסרת {host}"
+
+msgid "Loading more results…"
+msgstr "תוצאות נוספות נטענות…"
+
+msgid "Page {n}"
+msgstr "עמוד {n}"
+
+msgid "Page {n} loaded"
+msgstr "עמוד {n} נטען"
+
+msgid "Retry"
+msgstr "ניסיון חוזר"
+
+msgid "loading…"
+msgstr "בטעינה…"
+
+msgid "no preview"
+msgstr "אין תצוגה מקדימה"
+
+msgid "The original could not be loaded"
+msgstr "לא ניתן היה לטעון את המקור"
+
+msgid "Error {status}"
+msgstr "שגיאה {status}"
+
+msgid "Search the web."
+msgstr "חיפוש ברשת."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} בוחר מנוע"
+
+msgid "{bang} a category"
+msgstr "{bang} קטגוריה"
+
+msgid "{lang} a language"
+msgstr "{lang} שפה"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} מגבלת זמן"
+
+msgid "Your feed"
+msgstr "העדכונים שלך"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "הוספת ערוץ RSS או Atom…"
+
+msgid "RSS or Atom feed URL"
+msgstr "כתובת של ערוץ RSS או Atom"
+
+msgid "Add"
+msgstr "הוספה"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "אין ערוצים עדיין. יש להדביק כתובת של ערוץ RSS או Atom."
+
+msgid "Recent searches"
+msgstr "חיפושים אחרונים"
+
+msgid "Engine shortcuts ({n})"
+msgstr "קיצורי המנועים ({n})"
+
+msgid "Pages"
+msgstr "דפים"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "שרתי SearXNG הציבוריים שמקוונים כרגע (הרשימה מתוך {link}). אפשר לפתוח אחד מהם ולחפש בו, או להשתמש כאן ב־{bang} כדי ש־miyami ישאל אותם עבורך."
+
+msgid "Instance"
+msgstr "שרת"
+
+msgid "{seconds} s"
+msgstr "{seconds} שנ׳"
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "חיפוש שם"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "הקטלוג של searx.space אינו זמין כרגע. כדאי לנסות שוב בעוד דקה."
+
+msgid "Categories"
+msgstr "קטגוריות"
+
+msgid "Show details"
+msgstr "הצגת פרטים"
+
+msgid "More facts"
+msgstr "עובדות נוספות"
+
+msgid "Official website"
+msgstr "אתר רשמי"
+
+msgid "Found by"
+msgstr "נמצא על ידי"
+
+msgid "Image results"
+msgstr "תוצאות תמונות"
+
+msgid "Format"
+msgstr "תבנית"
+
+msgid "View image: {title}"
+msgstr "הצגת תמונה: {title}"
+
+msgid "No images for “{query}”"
+msgstr "אין תמונות עבור ”{query}“"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "מנועי התמונות לא מצאו דבר. אפשר לנסות מילים אחרות, או לחפש בקטגוריה"
+
+msgid "Video results"
+msgstr "תוצאות וידאו"
+
+msgid "Play {title}"
+msgstr "ניגון {title}"
+
+msgid "No videos for “{query}”"
+msgstr "אין סרטונים עבור ”{query}“"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "מנועי הווידאו לא מצאו דבר. אפשר לנסות מילים אחרות, או לחפש בקטגוריה"
+
+msgid "Search query"
+msgstr "שאילתת חיפוש"
+
+msgid "Sections"
+msgstr "מקטעים"
+
+msgid "Plugins"
+msgstr "תוספים"
+
+msgid "Preferences saved."
+msgstr "ההעדפות נשמרו."
+
+msgid "The tab a search starts in"
+msgstr "הלשונית שבה החיפוש מתחיל"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "פותח את הגרסה הפתוחה לציבור של מאמר, אם יש כזו"
+
+msgid "Limit the results by their age"
+msgstr "הגבלת התוצאות לפי גילן"
+
+msgid "Behaviour"
+msgstr "התנהגות"
+
+msgid "Leaks"
+msgstr "דליפות מידע"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "אפשר לכבות מנוע בקטגוריה אחת ולהשאיר אותו פעיל באחרת."
+
+msgid "Bangs"
+msgstr "באנגים"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} בוחרים מנועים לחיפוש יחיד."
+
+msgid "pages"
+msgstr "עמודים"
+
+msgid "{n} off"
+msgstr "כבויים: {n}"
+
+msgid "Supports"
+msgstr "תמיכה"
+
+msgid "{engine} in {category}"
+msgstr "{engine} בקטגוריה {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "תמיד פעילים: המילה הראשונה בשאילתה קוראת להם."
+
+msgid "The same value, to paste below on another device"
+msgstr "אותו ערך, להדבקה למטה במכשיר אחר"
+
+msgid "Paste a copied hash, then save"
+msgstr "יש להדביק גיבוב שהועתק ואז לשמור"
+
+msgid "Data"
+msgstr "נתונים"
+
+msgid "Show all {n} rows"
+msgstr "הצגת כל {n} השורות"
+
+msgid "Coordinates"
+msgstr "קואורדינטות"
+
+msgid "Package"
+msgstr "חבילה"
+
+msgid "Results for “{query}”"
+msgstr "תוצאות עבור ”{query}“"
+
+msgid "Filters"
+msgstr "מסננים"
+
+msgid "No engine answered"
+msgstr "אף מנוע לא השיב"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "המנועים שלהלן לא השיבו בזמן או החזירו שגיאה."
+
+msgid "Try again"
+msgstr "ניסיון נוסף"
+
+msgid "Engine errors"
+msgstr "שגיאות מנועים"
+
+msgid "No results for “{query}”"
+msgstr "אין תוצאות עבור ”{query}“"
+
+msgid "Check the spelling."
+msgstr "כדאי לבדוק את האיות."
+
+msgid "Search all engines for “{query}”"
+msgstr "חיפוש ”{query}“ בכל המנועים"
+
+msgid "Search in"
+msgstr "חיפוש בקטגוריה"
+
+msgid "Engines: {n} answered"
+msgstr "מנועים: {n} השיבו"
+
+msgid "in {seconds} s"
+msgstr "תוך {seconds} שנ׳"
+
+msgid "{n} failed"
+msgstr "{n} נכשלו"
+
+msgid "Status"
+msgstr "מצב"
+
+msgid "ok"
+msgstr "תקין"
+
+msgid "Page"
+msgstr "עמוד"
+
+msgid "Pagination"
+msgstr "ניווט בין עמודים"
+
+msgid "About this search"
+msgstr "על החיפוש הזה"
+
+msgid "Since the last restart of this instance."
+msgstr "מאז ההפעלה האחרונה של השרת."
+
+msgid "Searches"
+msgstr "חיפושים"
+
+msgid "Success"
+msgstr "הצלחות"
+
+msgid "Errors"
+msgstr "שגיאות"
+
+msgid "Empty"
+msgstr "ריקים"
+
+msgid "Total time"
+msgstr "זמן כולל"
+
+msgid "Last call"
+msgstr "קריאה אחרונה"
+
+msgid "Last error"
+msgstr "שגיאה אחרונה"
+
+msgid "{n} in a row"
+msgstr "{n} ברצף"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "מנועים שנכשלו, הושהו או לא מצאו דבר כמה פעמים ברצף בחיפושים האחרונים."
+
+msgid "Empty in a row"
+msgstr "ריקים ברצף"
+
+msgid "No errors recorded since the last restart."
+msgstr "לא נרשמו שגיאות מאז ההפעלה האחרונה."
+
+msgid "{n} meanings"
+msgstr "{n} משמעויות"
+
+msgid "Details"
+msgstr "פרטים"
+
+msgid "Forecast"
+msgstr "תחזית"
+
+msgid "Time"
+msgstr "שעה"
+
+msgid "Random value generator"
+msgstr "מחולל ערכים אקראיים"
+
+msgid "Statistics functions"
+msgstr "פונקציות סטטיסטיות"
+
+msgid "books"
+msgstr "ספרים"
+
+msgid "shopping"
+msgstr "קניות"
+
+msgid "Stars"
+msgstr "כוכבים"
+
+msgid "Downloads"
+msgstr "הורדות"
+
+msgid "Duration"
+msgstr "משך"
+
+msgid "Score"
+msgstr "ניקוד"
+
+msgid "This instance does not answer this request."
+msgstr "השרת הזה אינו משיב לבקשה הזו."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "ייתכן שהכתובת הוקלדה בטעות, או שהדף הועבר. אפשר לחפש במקום זאת את מה שרצית למצוא."
+
+msgid "Something went wrong"
+msgstr "משהו השתבש"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "השרת לא הצליח ליצור את הדף הזה. כדאי לנסות שוב בעוד רגע."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "מהכתובת הזו נשלחו יותר חיפושים ממה שהשרת מקבל. אפשר לנסות שוב בעוד {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "בקשות אוטומטיות מוגבלות כדי שמנועי החיפוש לא יחסמו את השרת הזה."
+
+msgid "RSS feed: “{query}”"
+msgstr "ערוץ RSS: ”{query}“"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "הוספת הכתובת הזו לקורא עדכונים מאפשרת לעקוב אחר החיפוש."
+
+msgid "Feed address"
+msgstr "כתובת הערוץ"
+
+msgid "Open in {instance}"
+msgstr "פתיחה ב־{instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "מנוע {n}"
+msgstr[1] "{n} מנועים"
+msgstr[2] "{n} מנועים"
+msgstr[3] "{n} מנועים"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "שרת {n} מקוון."
+msgstr[1] "{n} שרתים מקוונים."
+msgstr[2] "{n} שרתים מקוונים."
+msgstr[3] "{n} שרתים מקוונים."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "קובץ {n}"
+msgstr[1] "{n} קבצים"
+msgstr[2] "{n} קבצים"
+msgstr[3] "{n} קבצים"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "בערך תוצאה {n}"
+msgstr[1] "בערך {n} תוצאות"
+msgstr[2] "בערך {n} תוצאות"
+msgstr[3] "בערך {n} תוצאות"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "מנוע {n} נכשל"
+msgstr[1] "{n} מנועים נכשלו"
+msgstr[2] "{n} מנועים נכשלו"
+msgstr[3] "{n} מנועים נכשלו"
+
+msgid "close"
+msgstr "סגירה"
+
+msgid "DOI Resolver"
+msgstr "פותר DOI"
+
+msgid "Results"
+msgstr "תוצאות"

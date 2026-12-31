@@ -1,0 +1,1495 @@
+# Arabic translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# ButterflyOfFire ButterflyOfFire, 2018
+# ButterflyOfFire, 2018
+# d506c013dc1b502e7a53f91ebcbf8f29_985b4b3, 2017-2018
+# Markus Heiser <markus.heiser@darmarit.de>, 2022, 2023.
+# ken kailer <kenkailer@yahoo.com>, 2022.
+# George Kashkosh <kash.george@gmail.com>, 2022.
+# Droid <droidpy587@gmail.com>, 2022.
+# return42 <markus.heiser@darmarit.de>, 2023, 2024.
+# Cavemanly <k.adel.2m@protonmail.com>, 2023.
+# Rick1029 <yoshibear1029@gmail.com>, 2024.
+# nebras <johndevand@tutanota.com>, 2024.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Yahya-Lando <Yahya-Lando@users.noreply.translate.codeberg.org>, 2024.
+# nebras <nebras@users.noreply.translate.codeberg.org>, 2024, 2025.
+# geekom13 <geekom13@users.noreply.translate.codeberg.org>, 2024, 2025.
+# cherrad <cherrad@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Cavemanly <cavemanly@users.noreply.translate.codeberg.org>, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# Rick1029 <rick1029@users.noreply.translate.codeberg.org>, 2025.
+# Yahya-Lando <yahya-lando@users.noreply.translate.codeberg.org>, 2025.
+# curtwheeler <curtwheeler@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+# DZDevelopers <dzdevelopers@noreply.codeberg.org>, 2025.
+# youtherthyf <youtherthyf@noreply.codeberg.org>, 2025.
+# mustafa-phd <mustafa-phd@noreply.codeberg.org>, 2026.
+# nebras <nebras@noreply.codeberg.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version:  searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-06-28 18:07+0000\n"
+"Last-Translator: nebras <nebras@noreply.codeberg.org>\n"
+"Language: ar\n"
+"Language-Team: Arabic "
+"<https://translate.codeberg.org/projects/searxng/searxng/ar/>\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : "
+"n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "without further subgrouping"
+msgstr "بدون تقسيم إضافي"
+
+msgid "other"
+msgstr "آخر"
+
+msgid "apps"
+msgstr "تطبيقات"
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr "قواميس"
+
+msgid "files"
+msgstr "ملفات"
+
+msgid "general"
+msgstr "عام"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "صور"
+
+msgid "it"
+msgstr "علوم التقنية"
+
+msgid "lyrics"
+msgstr "كلمات الأغاني"
+
+msgid "map"
+msgstr "خريطة"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "موسيقى"
+
+msgid "news"
+msgstr "أخبار"
+
+msgid "onions"
+msgstr "أونيون"
+
+msgid "packages"
+msgstr "حِزم"
+
+msgid "q&a"
+msgstr "سؤال وجواب"
+
+msgid "radio"
+msgstr "إذاعة"
+
+msgid "repos"
+msgstr "مستودعات"
+
+msgid "science"
+msgstr "عِلم"
+
+msgid "scientific publications"
+msgstr "المنشورات العلمية"
+
+msgid "social media"
+msgstr "التواصل الإجتماعي"
+
+msgid "software wikis"
+msgstr "موسوعات البرمجية"
+
+msgid "stock images"
+msgstr ""
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr "تلفاز"
+
+msgid "videos"
+msgstr "ڤيديوهات"
+
+msgid "weather"
+msgstr ""
+
+msgid "web"
+msgstr "الويب"
+
+msgid "auto"
+msgstr "تلقائي"
+
+msgid "light"
+msgstr "فاتح"
+
+msgid "dark"
+msgstr "مظلم"
+
+msgid "black"
+msgstr "اسود"
+
+msgid "Uptime"
+msgstr "فترة التشغيل"
+
+msgid "About"
+msgstr "حول"
+
+msgid "Average temp."
+msgstr "متوسط درجة الحرارة."
+
+msgid "Cloud cover"
+msgstr "نسبة الغيوم"
+
+msgid "Condition"
+msgstr "غائم"
+
+msgid "Current condition"
+msgstr "حالة الطقس"
+
+msgid "Evening"
+msgstr "مساء"
+
+msgid "Feels like"
+msgstr "كأنه"
+
+msgid "Humidity"
+msgstr "رطوبة"
+
+msgid "Max temp."
+msgstr "أقصى درجة حرارة."
+
+msgid "Min temp."
+msgstr "أدنى درجة حرارة."
+
+msgid "Morning"
+msgstr "صباحا"
+
+msgid "Night"
+msgstr "ليلاً"
+
+msgid "Noon"
+msgstr "ظهرا"
+
+msgid "Pressure"
+msgstr "الضغط"
+
+msgid "Sunrise"
+msgstr "شروق"
+
+msgid "Sunset"
+msgstr "غروب"
+
+msgid "Temperature"
+msgstr "درجة حرارة"
+
+msgid "UV index"
+msgstr "مؤشر الأشعة فوق البنفسجية"
+
+msgid "Visibility"
+msgstr "الرؤيا"
+
+msgid "Wind"
+msgstr "الرياح"
+
+msgid "Clear sky"
+msgstr "سماء صافية"
+
+msgid "Partly cloudy"
+msgstr "غائم جزئيا"
+
+msgid "Cloudy"
+msgstr "مغيم"
+
+msgid "Fair"
+msgstr "عادل"
+
+msgid "Fog"
+msgstr "ضباب"
+
+msgid "Light rain and thunder"
+msgstr "‌‌مطر خفيف ورعد"
+
+msgid "Light rain showers and thunder"
+msgstr "زخات مطر خفيفة ورعد"
+
+msgid "Light rain showers"
+msgstr "زخات مطر خفيفة"
+
+msgid "Light rain"
+msgstr "مطر خفيف"
+
+msgid "Rain and thunder"
+msgstr "مطر ورعد"
+
+msgid "Rain showers and thunder"
+msgstr "زخات مطر ورعد"
+
+msgid "Rain showers"
+msgstr "زخات مطر"
+
+msgid "Rain"
+msgstr "مطر"
+
+msgid "Heavy rain and thunder"
+msgstr "مطر غزير ورعد"
+
+msgid "Heavy rain showers and thunder"
+msgstr "رعد وزخات مطر شديدة"
+
+msgid "Heavy rain showers"
+msgstr "زخات مطر شديدة"
+
+msgid "Heavy rain"
+msgstr "مطر غزير"
+
+msgid "Light sleet and thunder"
+msgstr "مطر خفيف مخلوط بثلج ورعد"
+
+msgid "Light sleet showers and thunder"
+msgstr "زخات مطر خفيفة مصحوبة بثلج ورعد"
+
+msgid "Light sleet showers"
+msgstr "زخات ثلجية خفيفة"
+
+msgid "Light sleet"
+msgstr "تساقط ثلجي خفيف"
+
+msgid "Sleet and thunder"
+msgstr "ثلوج ورعد"
+
+msgid "Sleet showers and thunder"
+msgstr "زخات مطر ثلجي ورعد"
+
+msgid "Sleet showers"
+msgstr "زخات مطر ثلجي"
+
+msgid "Sleet"
+msgstr "مطر ثلجي"
+
+msgid "Heavy sleet and thunder"
+msgstr "مطر ثلجي غزير ورعد"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "زخات مطر ثلجي غزيرة ورعد"
+
+msgid "Heavy sleet showers"
+msgstr "زخات مطر ثلجي غزيرة"
+
+msgid "Heavy sleet"
+msgstr "مطر ثلجي غزير"
+
+msgid "Light snow and thunder"
+msgstr "رعد وثلج خفيف"
+
+msgid "Light snow showers and thunder"
+msgstr "رعد وزخات ثلج خفيفة"
+
+msgid "Light snow showers"
+msgstr "زخات ثلج خفيفة"
+
+msgid "Light snow"
+msgstr "ثلج خفيف"
+
+msgid "Snow and thunder"
+msgstr "رعد وثلج"
+
+msgid "Snow showers and thunder"
+msgstr "رعد وزخات ثلج"
+
+msgid "Snow showers"
+msgstr "زخات ثلج"
+
+msgid "Snow"
+msgstr "ثلج"
+
+msgid "Heavy snow and thunder"
+msgstr "رعد وثلج شديد"
+
+msgid "Heavy snow showers and thunder"
+msgstr "رعد وزخات ثلج شديدة"
+
+msgid "Heavy snow showers"
+msgstr "زخات ثلج شديدة"
+
+msgid "Heavy snow"
+msgstr "ثلج شديد"
+
+msgid "subscribers"
+msgstr "مشتركين"
+
+msgid "posts"
+msgstr "منشورات"
+
+msgid "active users"
+msgstr "المستخدمين النشطين"
+
+msgid "comments"
+msgstr "التعليقات"
+
+msgid "user"
+msgstr "المستخدم"
+
+msgid "community"
+msgstr "المجتمع"
+
+msgid "points"
+msgstr "النقاط"
+
+msgid "title"
+msgstr "عنوان"
+
+msgid "author"
+msgstr "كاتب"
+
+msgid "open"
+msgstr "مفتوح"
+
+msgid "closed"
+msgstr "مغلق"
+
+msgid "answered"
+msgstr "تمت الإجابة"
+
+msgid "No item found"
+msgstr "لم يتم العثور على عنصر"
+
+msgid "Source"
+msgstr "مصدر"
+
+msgid "Error loading the next page"
+msgstr "خطأ في تحميل الصفحة التالية"
+
+msgid "close"
+msgstr ""
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr ""
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr ""
+
+msgid "open search result"
+msgstr ""
+
+msgid "go to previous page"
+msgstr ""
+
+msgid "reload page from the server"
+msgstr ""
+
+msgid "open the result in a new tab"
+msgstr ""
+
+msgid "select previous search result"
+msgstr ""
+
+msgid "select next search result"
+msgstr ""
+
+msgid "scroll one page up"
+msgstr ""
+
+msgid "scroll half a page down"
+msgstr ""
+
+msgid "scroll one page down"
+msgstr ""
+
+msgid "scroll to the top of the page"
+msgstr ""
+
+msgid "scroll half a page up"
+msgstr ""
+
+msgid "scroll to the bottom of the page"
+msgstr ""
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "إعدادات غير صالحة، يرجى تعديل تفضيلاتك"
+
+msgid "Invalid settings"
+msgstr "إعدادات غير صالحة"
+
+msgid "search error"
+msgstr "خطأ في البحث"
+
+msgid "timeout"
+msgstr "انتهت المهلة"
+
+msgid "parsing error"
+msgstr "خطأ تحليل"
+
+msgid "HTTP protocol error"
+msgstr "خطأ في بروتوكول HTTP"
+
+msgid "network error"
+msgstr "خطأ في الشبكة"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "خطأ SSL: فشل التحقق من صحة الشهادة"
+
+msgid "unexpected crash"
+msgstr "تعطل غير متوقع"
+
+msgid "HTTP error"
+msgstr "خطأ HTTP"
+
+msgid "HTTP connection error"
+msgstr "خطأ في اتصال HTTP"
+
+msgid "proxy error"
+msgstr "خطأ في الخادم الوكيل"
+
+msgid "CAPTCHA"
+msgstr "أسئلة التحقق"
+
+msgid "too many requests"
+msgstr "الكثير من الطلبات"
+
+msgid "access denied"
+msgstr "الدخول مرفوض"
+
+msgid "server API error"
+msgstr "خطأ في واجهة برمجة التطبيقات الخادم"
+
+msgid "Suspended"
+msgstr "معلق"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "منذ {minutes} دقيقة"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "منذ {hours} ساعات، {minutes} دقائق"
+
+msgid "Generate different random values"
+msgstr "توليد قِيم عشوائية مختلفة"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "حساب {func} من الحجج"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "منشور بواسطة {author}"
+
+msgid "Show route in map .."
+msgstr "اظهار المسار على الخريطة .."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (قديم)"
+
+msgid "This entry has been superseded by"
+msgstr "تم استبدال هذا الإدخال بـ"
+
+msgid "Channel"
+msgstr "القناة"
+
+msgid "bitrate"
+msgstr "معدل البت"
+
+msgid "votes"
+msgstr "تصويتات"
+
+msgid "clicks"
+msgstr "نقرات"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations}استجلاب من العام {firstCitationVelocityYear} إلى "
+"{lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"تعذر قراءة عنوان url للصورة. قد يكون هذا بسبب تنسيق ملف غير مدعوم. تدعم "
+"TinEye فقط الصور بتنسيق JPEG أو PNG أو GIF أو BMP أو TIFF أو WebP."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"الصورة أبسط من أن تجد مطابقات. يتطلب TinEye مستوى أساسيًا من التفاصيل "
+"المرئية لتحديد التطابقات بنجاح."
+
+msgid "The image could not be downloaded."
+msgstr "لا يمكن تنزيل الصورة."
+
+msgid "Language"
+msgstr "اللغة"
+
+msgid "Book rating"
+msgstr "تقييم الكتاب"
+
+msgid "File quality"
+msgstr "جودة الملف"
+
+msgid "Ahmia blacklist"
+msgstr "{دالة}"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "قم بتصفية نتائج .onion التي تظهر في القائمة السوداء الخاصة بـ Ahmia."
+
+msgid "Calculator"
+msgstr "الآلة الحاسبة"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "يقوم بتحليل وحل التعبيرات الرياضية."
+
+msgid "Hash plugin"
+msgstr "إضافة تجزئة"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"حول السلسلة إلي دالة تلبيد أخري. الدالات المتوفرة: md5, sha1, sha224, "
+"sha256, sha384, sha512."
+
+msgid "hash digest"
+msgstr "ملخص التجزئة"
+
+msgid "Hostnames plugin"
+msgstr "مُلحق لأسماء المضيفين (Hostnames)"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+"اعيد كتابة أسماء المضيفين و ازيل او ارفع اولاوية النتائج بنائا علي اسم "
+"المضيف"
+
+msgid "Infinite scroll"
+msgstr "تمرير الصفحات بلا حدود"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr "يحمل الصفحة التالية تلقائيًا عند التمرير إلى أسفل الصفحة الحالية"
+
+msgid "Open Access DOI rewrite"
+msgstr "فتح الوصول معرف الكائن الرقمي إعادة كتابة"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"تجنب جدران الدفع عن طريق إعادة التوجيه إلى إصدارات الوصول المفتوح من "
+"المنشورات عند توفرها"
+
+msgid "Self Information"
+msgstr "نشرة المعلومات"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"يعرض عنوان IP الخاص بك إذا كان الاستعلام \"ip\" ووكيل المستخدم الخاص بك "
+"إذا كان الاستعلام \"user-agent\"."
+
+msgid "Your IP is: "
+msgstr "عنوانك هو (Ip) "
+
+msgid "Your user-agent is: "
+msgstr "وكيل المستخدم الخاص بك هو "
+
+msgid "Timezones plugin"
+msgstr "إضافة المناطق الزمنية"
+
+msgid "Display the current time on different time zones."
+msgstr "اعرض الوقت الحالي في مناطق زمنية مختلفة."
+
+msgid "Tor check plugin"
+msgstr "فحص المكون الإضافي ل Tor"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"يتحقق هذا المكون الإضافي مما إذا كان عنوان الطلب هو عقدة خروج TOR ، ويبلغ"
+" المستخدم إذا كان كذلك ، مثل check.torproject.org ولكن من SearXNG."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "تعذر تنزيل قائمة عقد الخروج الخاصة بـ Tor من"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "أنت تستخدم Tor ويبدو أن لديك عنوان IP الخارجي"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "أنت لا تستخدم Tor ولديك عنوان IP الخارجي"
+
+msgid "Tracker URL remover"
+msgstr "مزيل روابط التعقّب"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr ""
+"إزالة وسيطات التتبع من \"URL\" الذي تم إرجاعه , إزالة وسيطات التتبع من "
+"محدد موقع الموارد الموحد الذي تم إرجاعه"
+
+msgid "Unit converter plugin"
+msgstr "إضافة محول الوحدات"
+
+msgid "Convert between units"
+msgstr "التحويل بين الوحدات"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}:{temperature},{condition}"
+
+msgid "Page not found"
+msgstr "تعذر العثور على الصفحة"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "إذهب إلى %(search_page)s."
+
+msgid "search page"
+msgstr "صفحة البحث"
+
+msgid "Donate"
+msgstr "تبرُّع"
+
+msgid "Preferences"
+msgstr "التفضيلات"
+
+msgid "Powered by"
+msgstr "مدعوم بواسطة"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "الخصوصية ذو الاعتبار, محرك البحث عميق عُموميا"
+
+msgid "Source code"
+msgstr "شيفرة مصدرية"
+
+msgid "Issue tracker"
+msgstr "تعقب القضايا"
+
+msgid "Engine stats"
+msgstr "إحصائيات المحرك"
+
+msgid "Public instances"
+msgstr "نماذج الخوادم العمومية"
+
+msgid "Privacy policy"
+msgstr "سياسة الخصوصية"
+
+msgid "Contact instance maintainer"
+msgstr "اتصال بالمشرف المخدم النموذجي"
+
+msgid "Click on the magnifier to perform search"
+msgstr "انقر على رمز المكبر للقيام بالبحث"
+
+msgid "Length"
+msgstr "الطول"
+
+msgid "Views"
+msgstr "المشاهدات"
+
+msgid "Author"
+msgstr "الكاتب"
+
+msgid "cached"
+msgstr "النسخة المخبأة"
+
+msgid "No HTTPS"
+msgstr "دون HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "عرض سجلات الأخطاء وتقديم تقرير خطأ"
+
+msgid "!bang for this engine"
+msgstr "!بانج لهذا محرك"
+
+msgid "!bang for its categories"
+msgstr "!بانج لمجموعاته"
+
+msgid "Median"
+msgstr "وسطي"
+
+msgid "P80"
+msgstr "صفحة 80"
+
+msgid "P95"
+msgstr "صفحة 95"
+
+msgid "Errors:"
+msgstr "الأخطاء:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+"هذه معاينة للإعدادات المستخدمة في 'عنوان URL للبحث' الذي استخدمته للوصول "
+"إلى هنا."
+
+msgid "Press save to copy these preferences to your browser."
+msgstr "اضغط على حفظ لنسخ هذه التفضيلات إلى متصفحك."
+
+msgid "Click here to view your browser preferences instead:"
+msgstr "انقر هنا لعرض تفضيلات متصفحك بدلاً من ذلك:"
+
+msgid "General"
+msgstr "الرئيسية"
+
+msgid "Default categories"
+msgstr "القوائم الإفتراضية"
+
+msgid "User interface"
+msgstr "واجهة المستخدم"
+
+msgid "Privacy"
+msgstr "الخصوصية"
+
+msgid "Engines"
+msgstr "المحركات"
+
+msgid "Currently used search engines"
+msgstr "محركات البحث المُستخدَمة حاليًا"
+
+msgid "Special Queries"
+msgstr "استفسارات خاصة"
+
+msgid "Cookies"
+msgstr "كعكات الكوكيز"
+
+msgid "Info"
+msgstr "معلومات"
+
+msgid "Back to top"
+msgstr "العودة للأعلى"
+
+msgid "Previous page"
+msgstr "الصفحة السابقة"
+
+msgid "Next page"
+msgstr "الصفحة التالية"
+
+msgid "Display the front page"
+msgstr "اعرض الصفحة الامامية"
+
+msgid "Search for..."
+msgstr "البحث عن ..."
+
+msgid "clear"
+msgstr "مسح"
+
+msgid "search"
+msgstr "بحث"
+
+msgid "There is currently no data available. "
+msgstr "لم يتم العثور على أية بيانات في الوقت الحالي. "
+
+msgid "Engine name"
+msgstr "إسم المحرك"
+
+msgid "Scores"
+msgstr "نتائج"
+
+msgid "Result count"
+msgstr "نتيجة العد"
+
+msgid "Response time"
+msgstr "مدة الإستجابة"
+
+msgid "Reliability"
+msgstr "إمكانية الإشتغال"
+
+msgid "Total"
+msgstr "إجمالي"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "يتم المعالجة"
+
+msgid "Warnings"
+msgstr "تحذيرات"
+
+msgid "Errors and exceptions"
+msgstr "الأخطاء والاستثناءات"
+
+msgid "Exception"
+msgstr "استثناء"
+
+msgid "Message"
+msgstr "الرسالة"
+
+msgid "Percentage"
+msgstr "نسبة"
+
+msgid "Parameter"
+msgstr "معامل"
+
+msgid "Filename"
+msgstr "اسم الملف"
+
+msgid "Function"
+msgstr "وظيفة"
+
+msgid "Code"
+msgstr "شفرة"
+
+msgid "Examples"
+msgstr "أمثلة"
+
+msgid "Definitions"
+msgstr "التعريفات"
+
+msgid "Synonyms"
+msgstr "مرادفات"
+
+msgid "Feels Like"
+msgstr "درجة الحرارة ظاهريًا"
+
+msgid "Answers"
+msgstr "الإجابات"
+
+msgid "Download results"
+msgstr "حصيلة التنزيل"
+
+msgid "Try searching for:"
+msgstr "حاول البحث عن :"
+
+msgid "Messages from the search engines"
+msgstr "رسائل من محركات البحث"
+
+msgid "seconds"
+msgstr "ثواني"
+
+msgid "Search URL"
+msgstr "رابط البحث"
+
+msgid "Copied"
+msgstr "نسخ"
+
+msgid "Copy"
+msgstr "نسخة"
+
+msgid "Suggestions"
+msgstr "الإقتراحات"
+
+msgid "Search language"
+msgstr "لغة البحث"
+
+msgid "Default language"
+msgstr "اللغة الإفتراضية"
+
+msgid "Auto-detect"
+msgstr "الاكتشاف التلقائي"
+
+msgid "SafeSearch"
+msgstr "البحث المؤمَّن"
+
+msgid "Strict"
+msgstr "صارم"
+
+msgid "Moderate"
+msgstr "معتدل"
+
+msgid "None"
+msgstr "لا شيء"
+
+msgid "Time range"
+msgstr "الفترة"
+
+msgid "Anytime"
+msgstr "في أي وقت"
+
+msgid "Last day"
+msgstr "آخر يوم"
+
+msgid "Last week"
+msgstr "الأسبوع الماضي"
+
+msgid "Last month"
+msgstr "الشهر الماضي"
+
+msgid "Last year"
+msgstr "السنة الفارطة"
+
+msgid "Information!"
+msgstr "معلومة !"
+
+msgid "currently, there are no cookies defined."
+msgstr "حاليا لم تقم بتحديد أي مِن كعكات الكوكيز."
+
+msgid "Sorry!"
+msgstr "عفوا !"
+
+msgid "No results were found. You can try to:"
+msgstr "لم يتم العثور على نتائج. يمكنك محاولة:"
+
+msgid "There are no more results. You can try to:"
+msgstr "لا يوجد أي نتائج آخرى. يمكنك أن تحاول:"
+
+msgid "Refresh the page."
+msgstr "حدث الصفحة."
+
+msgid "Search for another query or select another category (above)."
+msgstr "ابحث عن استعلام آخر أو اختار فئة أخرى (أعلاه)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "قم بتغيير محرك البحث المستخدم في الإعدادات:"
+
+msgid "Switch to another instance:"
+msgstr "قم بتبديل SearXNG إلى نسخة أخرى:"
+
+msgid "Search for another query or select another category."
+msgstr "ابحث عن استعلام آخر أو اختار فئة أخرى."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "إرجع إلى الصفحة السابقة باستخدام زر العودة."
+
+msgid "Allow"
+msgstr "تمكين"
+
+msgid "Keywords (first word in query)"
+msgstr "الكلمات الرئيسية (أول كلمة في الاستعلام)"
+
+msgid "Name"
+msgstr "الإسم"
+
+msgid "Description"
+msgstr "الوصف"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "هذه قائمة وحدات الرد الفوري في SearXNG."
+
+msgid "This is the list of plugins."
+msgstr "هذه قائمة المكونات الإضافية."
+
+msgid "Autocomplete"
+msgstr "تكملة تلقائية"
+
+msgid "Show possible queries as you type"
+msgstr "اظهر الإستعلامات الممكنة و انت تكتب"
+
+msgid "Center Alignment"
+msgstr "محاذاة المركز"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "اظهر النتائج في منتصف الصفحة (ترتيب اوسكار)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"هذه قائمة ملفات تعريف الارتباط وقيمها التي يخزنها SearXNG على جهاز "
+"الكمبيوتر الخاص بك."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "بهذه اللائحة, يمكنك مراجعة شفافية SearXNG."
+
+msgid "Cookie name"
+msgstr "إسم ملف تعريف الارتباط‮"
+
+msgid "Value"
+msgstr "القيمة"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "ابحث عن عنوان URL للتفضيلات المحفوظة حاليًا"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"ملاحظة: يمكن أن يؤدي تحديد إعدادات مخصصة في عنوان URL للبحث إلى تقليل "
+"الخصوصية عن طريق تسريب البيانات إلى مواقع النتائج التي تم النقر عليها."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "URL لاستعادة تفضيلاتك في متصفح آخر"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"رابط يحتوي على تفضيلاتك. يمكن استخدام هذا الرابط لاستعادة إعداداتك على "
+"جهاز مختلف."
+
+msgid "Copy preferences hash"
+msgstr "نسخ تجزئة التفضيلات"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "أدخل تجزئة التفضيلات المنسوخة (بدون عنوان URL) لاستعادتها"
+
+msgid "Preferences hash"
+msgstr "تجزئة التفضيلات"
+
+msgid "DOI Resolver"
+msgstr ""
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"لا توجد علامة التبويب هذه في واجهة المستخدم، ولكن يمكنك البحث باستخدام "
+"هذه المحركات عبر !bangs."
+
+msgid "Enable all"
+msgstr "فعّل الكل"
+
+msgid "Disable all"
+msgstr "عطّل الكل"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "وَزن"
+
+msgid "Max time"
+msgstr "أقصى مدّة"
+
+msgid "Favicon Resolver"
+msgstr "محلل أيقونة المفضلة"
+
+msgid "Display favicons near search results"
+msgstr "عرض المفضلات قرب نتائج البحث"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"يتم تخزين هذه الإعدادات في الكعك. هذا يسمح لنا اللا نخزن هذه المعلومات "
+"عنك."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr "هذا الكعك يخدم راحتك فقت; نحن لا نستخدمه لتعقبك."
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Reset defaults"
+msgstr "إعاد التعيين إلى الإعدادات الإفتراضية"
+
+msgid "Back"
+msgstr "الخلف"
+
+msgid "Hotkeys"
+msgstr "مفاتيح الاختصار"
+
+msgid "Vim-like"
+msgstr "مشابه لبرنامج vim"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"تنقل في نتائج البحث باستخدام مفاتيح التشغيل السريع (يتطلب JavaScript). "
+"اضغط على المفتاح \"h\" في الصفحة الرئيسية أو صفحة النتائج للحصول على "
+"المساعدة."
+
+msgid "Image proxy"
+msgstr "وكيل بروكسي الصور"
+
+msgid "Proxy image results through SearXNG"
+msgstr "تمرير نتائج البحث عن الصور عبر بروكسي SearXNG"
+
+msgid "What language do you prefer for search?"
+msgstr "ما هي لغتك المفضلة للبحث ؟"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr "اختر الاكتشاف التلقائي للسماح لـ SearXNG باكتشاف لغة استعلامك."
+
+msgid "HTTP Method"
+msgstr "أسلوب HTTP"
+
+msgid "Change how forms are submitted"
+msgstr "تغيير كيفية تقديم الاستمارات"
+
+msgid "Query in the page's title"
+msgstr "طلب بحث في عنوان الصفحة"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"عند التمكين ، يحتوي عنوان صفحة النتائج على كلمات البحث الرئيسية الخاصة "
+"بك. يمكن لمتصفحك تسجيل هذا العنوان"
+
+msgid "Results in new tabs"
+msgstr "النتائج في علامات تبويب جديدة"
+
+msgid "Open result links in new browser tabs"
+msgstr "افتح روابط النتائج في علامات تبويب جديدة في المتصفح"
+
+msgid "Filter content"
+msgstr "فلترة المحتوى"
+
+msgid "Search on category select"
+msgstr "البحث في الفئة المحددة"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr "نفذ بحث فورا إذا تم تحديد فئة. اطفئ لتحديد فئات متعددة"
+
+msgid "Theme"
+msgstr "السمة"
+
+msgid "Change the layout of SearXNG"
+msgstr "تغير واجهة مستخدم SearXNG"
+
+msgid "Theme style"
+msgstr "نمط"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "اختر تلقائي لاحترام إعدادات متصفحك"
+
+msgid "Engine tokens"
+msgstr "الرمز المميز للمحرك"
+
+msgid "Access tokens for private engines"
+msgstr "رمز الوصول إلى المحرك الخاص"
+
+msgid "Interface language"
+msgstr "لغة الواجهة"
+
+msgid "Change the language of the layout"
+msgstr "تغيير لغة واجهة البحث"
+
+msgid "URL formatting"
+msgstr "تنسيق العنوان"
+
+msgid "Pretty"
+msgstr "جميل"
+
+msgid "Full"
+msgstr "ممتلىء"
+
+msgid "Host"
+msgstr "مضيف"
+
+msgid "Change result URL formatting"
+msgstr "تغيير تنسيق العنوان للنتيجة"
+
+msgid "Repository"
+msgstr "المستودع"
+
+msgid "show media"
+msgstr "عرض الوسائط"
+
+msgid "hide media"
+msgstr "إخفاء الوسائط"
+
+msgid "This site did not provide any description."
+msgstr "هذا الموقع لم يقدم أي وصف."
+
+msgid "Filesize"
+msgstr "حجم الملف"
+
+msgid "Date"
+msgstr "تاريخ"
+
+msgid "Type"
+msgstr "نوع"
+
+msgid "Download"
+msgstr "تنزيل"
+
+msgid "Resolution"
+msgstr "الدقة"
+
+msgid "Image formats"
+msgstr "صيغ الصور"
+
+msgid "original format"
+msgstr "الصيغة الاصلية"
+
+msgid "View source"
+msgstr "عرض المصدر"
+
+msgid "address"
+msgstr "عنوان السكن"
+
+msgid "show map"
+msgstr "عرض الخريطة"
+
+msgid "hide map"
+msgstr "إخفاء الخريطة"
+
+msgid "Version"
+msgstr "الإصدار"
+
+msgid "Maintainer"
+msgstr "المسئول عن صيانة"
+
+msgid "Updated at"
+msgstr "تم التحديث في"
+
+msgid "Tags"
+msgstr "السمات"
+
+msgid "Popularity"
+msgstr "الشعبية"
+
+msgid "License"
+msgstr "الترخيص"
+
+msgid "Project"
+msgstr "المشروع"
+
+msgid "Project homepage"
+msgstr "صفحة المشروع الرئيسية"
+
+msgid "Published date"
+msgstr "تاريخ النشر"
+
+msgid "Journal"
+msgstr "السجل اليومي"
+
+msgid "Editor"
+msgstr "المحرر"
+
+msgid "Publisher"
+msgstr "الناشر"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "رابط ماغنت"
+
+msgid "torrent file"
+msgstr "ملف تورنت"
+
+msgid "Seeder"
+msgstr "الزارع"
+
+msgid "Leecher"
+msgstr "الحاصد"
+
+msgid "Number of Files"
+msgstr "عدد ملفات"
+
+msgid "show video"
+msgstr "عرض الفيديو"
+
+msgid "hide video"
+msgstr "إخفاء الفيديو"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

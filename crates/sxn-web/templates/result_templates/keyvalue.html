@@ -1,0 +1,28 @@
+{% if result.content %}<p class="result__snippet">{{ result.content }}</p>{% endif %}
+{% set rows = result.kvmap | length %}
+<div class="table-scroll result__table" role="region" aria-label="{{ result.title | default(value=t(s='Data')) }}" tabindex="0">
+<table class="table">
+  {% if result.caption %}<caption>{{ result.caption }}</caption>{% endif %}
+  {% if result.key_title or result.value_title %}
+  <thead><tr><th scope="col">{{ result.key_title }}</th><th scope="col">{{ result.value_title }}</th></tr></thead>
+  {% endif %}
+  <tbody>
+    {% for row in result.kvmap | slice(end=8) %}
+    <tr><th scope="row">{{ row[0] }}</th><td>{{ row[1] }}</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% if rows > 8 %}
+<details class="result__more">
+  <summary>{{ t(s="Show all {n} rows", n=rows) }}</summary>
+
+  <table class="table">
+    <tbody>
+      {% for row in result.kvmap | slice(start=8) %}
+      <tr><th scope="row">{{ row[0] }}</th><td>{{ row[1] }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</details>
+{% endif %}
+</div>

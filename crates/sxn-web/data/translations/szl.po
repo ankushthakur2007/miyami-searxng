@@ -1,0 +1,1394 @@
+# szl translations for PROJECT.
+# Copyright (C) 2022 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2022.
+# gkkulik <gregorykkulik@gmail.com>, 2022.
+# return42 <markus.heiser@darmarit.de>, 2023.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# gkkulik <gkkulik@noreply.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-05-19 12:08+0000\n"
+"Last-Translator: return42 <return42@noreply.codeberg.org>\n"
+"Language: szl\n"
+"Language-Team: Silesian "
+"<https://translate.codeberg.org/projects/searxng/searxng/szl/>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "without further subgrouping"
+msgstr "bez dalszych podgrup"
+
+msgid "other"
+msgstr "inksze"
+
+msgid "apps"
+msgstr "apki"
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr "słowniki"
+
+msgid "files"
+msgstr "zbiory"
+
+msgid "general"
+msgstr "ôgōlne"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "ôbrazy"
+
+msgid "it"
+msgstr "informatyka"
+
+msgid "lyrics"
+msgstr "teksty śpiywek"
+
+msgid "map"
+msgstr "karta"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "muzyka"
+
+msgid "news"
+msgstr "wiadōmości"
+
+msgid "onions"
+msgstr "cebule"
+
+msgid "packages"
+msgstr "pakety"
+
+msgid "q&a"
+msgstr "pyt. i ôdp."
+
+msgid "radio"
+msgstr "radio"
+
+msgid "repos"
+msgstr "repozytoryja"
+
+msgid "science"
+msgstr "nauka"
+
+msgid "scientific publications"
+msgstr "naukowe publikacyje"
+
+msgid "social media"
+msgstr "społeczności"
+
+msgid "software wikis"
+msgstr "wiki ôprogramowanio"
+
+msgid "stock images"
+msgstr ""
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr "tv"
+
+msgid "videos"
+msgstr "wideo"
+
+msgid "weather"
+msgstr ""
+
+msgid "web"
+msgstr "nec"
+
+msgid "auto"
+msgstr "autōmatyczny"
+
+msgid "light"
+msgstr "jasny"
+
+msgid "dark"
+msgstr "ciymny"
+
+msgid "black"
+msgstr "czorny"
+
+msgid "Uptime"
+msgstr "Czas fungowanio"
+
+msgid "About"
+msgstr "Informacyje"
+
+msgid "Average temp."
+msgstr "Postrzednio tymperatura"
+
+msgid "Cloud cover"
+msgstr "Pokrycie chmurami"
+
+msgid "Condition"
+msgstr "Stōn"
+
+msgid "Current condition"
+msgstr "Teroźny stōn"
+
+msgid "Evening"
+msgstr "Wieczōr"
+
+msgid "Feels like"
+msgstr "Czuć choćby"
+
+msgid "Humidity"
+msgstr "Wilgłość"
+
+msgid "Max temp."
+msgstr "Maks. tymperatura"
+
+msgid "Min temp."
+msgstr "Min. tymperatura"
+
+msgid "Morning"
+msgstr "Rano"
+
+msgid "Night"
+msgstr "Noc"
+
+msgid "Noon"
+msgstr "Połednie"
+
+msgid "Pressure"
+msgstr "Ciśniynie"
+
+msgid "Sunrise"
+msgstr "Wschōd słōńca"
+
+msgid "Sunset"
+msgstr "Zachōd słōńca"
+
+msgid "Temperature"
+msgstr "Tymperatura"
+
+msgid "UV index"
+msgstr "Indeks UV"
+
+msgid "Visibility"
+msgstr "Widoczność"
+
+msgid "Wind"
+msgstr "Wiater"
+
+msgid "Clear sky"
+msgstr ""
+
+msgid "Partly cloudy"
+msgstr ""
+
+msgid "Cloudy"
+msgstr ""
+
+msgid "Fair"
+msgstr ""
+
+msgid "Fog"
+msgstr ""
+
+msgid "Light rain and thunder"
+msgstr ""
+
+msgid "Light rain showers and thunder"
+msgstr ""
+
+msgid "Light rain showers"
+msgstr ""
+
+msgid "Light rain"
+msgstr ""
+
+msgid "Rain and thunder"
+msgstr ""
+
+msgid "Rain showers and thunder"
+msgstr ""
+
+msgid "Rain showers"
+msgstr ""
+
+msgid "Rain"
+msgstr ""
+
+msgid "Heavy rain and thunder"
+msgstr ""
+
+msgid "Heavy rain showers and thunder"
+msgstr ""
+
+msgid "Heavy rain showers"
+msgstr ""
+
+msgid "Heavy rain"
+msgstr ""
+
+msgid "Light sleet and thunder"
+msgstr ""
+
+msgid "Light sleet showers and thunder"
+msgstr ""
+
+msgid "Light sleet showers"
+msgstr ""
+
+msgid "Light sleet"
+msgstr ""
+
+msgid "Sleet and thunder"
+msgstr ""
+
+msgid "Sleet showers and thunder"
+msgstr ""
+
+msgid "Sleet showers"
+msgstr ""
+
+msgid "Sleet"
+msgstr ""
+
+msgid "Heavy sleet and thunder"
+msgstr ""
+
+msgid "Heavy sleet showers and thunder"
+msgstr ""
+
+msgid "Heavy sleet showers"
+msgstr ""
+
+msgid "Heavy sleet"
+msgstr ""
+
+msgid "Light snow and thunder"
+msgstr ""
+
+msgid "Light snow showers and thunder"
+msgstr ""
+
+msgid "Light snow showers"
+msgstr ""
+
+msgid "Light snow"
+msgstr ""
+
+msgid "Snow and thunder"
+msgstr ""
+
+msgid "Snow showers and thunder"
+msgstr ""
+
+msgid "Snow showers"
+msgstr ""
+
+msgid "Snow"
+msgstr ""
+
+msgid "Heavy snow and thunder"
+msgstr ""
+
+msgid "Heavy snow showers and thunder"
+msgstr ""
+
+msgid "Heavy snow showers"
+msgstr ""
+
+msgid "Heavy snow"
+msgstr ""
+
+msgid "subscribers"
+msgstr "subskrybyńcio"
+
+msgid "posts"
+msgstr "wpisy"
+
+msgid "active users"
+msgstr "aktywni używocze"
+
+msgid "comments"
+msgstr "kōmyntorze"
+
+msgid "user"
+msgstr "używocz"
+
+msgid "community"
+msgstr "społeczność"
+
+msgid "points"
+msgstr "pōnkty"
+
+msgid "title"
+msgstr "tytuł"
+
+msgid "author"
+msgstr "autōr"
+
+msgid "open"
+msgstr "ôtwarty"
+
+msgid "closed"
+msgstr "zawarty"
+
+msgid "answered"
+msgstr "ôdpedziany"
+
+msgid "No item found"
+msgstr "Żodyn elymynt niy znojdziōny"
+
+msgid "Source"
+msgstr "Zdrzōdło"
+
+msgid "Error loading the next page"
+msgstr "Feler ladowanio nastympnyj strōny"
+
+msgid "close"
+msgstr ""
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr ""
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr ""
+
+msgid "open search result"
+msgstr ""
+
+msgid "go to previous page"
+msgstr ""
+
+msgid "reload page from the server"
+msgstr ""
+
+msgid "open the result in a new tab"
+msgstr ""
+
+msgid "select previous search result"
+msgstr ""
+
+msgid "select next search result"
+msgstr ""
+
+msgid "scroll one page up"
+msgstr ""
+
+msgid "scroll half a page down"
+msgstr ""
+
+msgid "scroll one page down"
+msgstr ""
+
+msgid "scroll to the top of the page"
+msgstr ""
+
+msgid "scroll half a page up"
+msgstr ""
+
+msgid "scroll to the bottom of the page"
+msgstr ""
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Niynoleżne sztalōnki, zmiyń swoje preferyncyje"
+
+msgid "Invalid settings"
+msgstr "Niynoleżne sztalōnki"
+
+msgid "search error"
+msgstr "błōnd wyszukowanio"
+
+msgid "timeout"
+msgstr "kōniec czasu"
+
+msgid "parsing error"
+msgstr "feler przetworzanio"
+
+msgid "HTTP protocol error"
+msgstr "Feler protokołu HTTP"
+
+msgid "network error"
+msgstr "feler necu"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "Feler SSL: niy podarziło sie poświadczynie certyfikatu"
+
+msgid "unexpected crash"
+msgstr "niyspodziano awaryjo"
+
+msgid "HTTP error"
+msgstr "Feler HTTP"
+
+msgid "HTTP connection error"
+msgstr "Feler połōnczynio HTTP"
+
+msgid "proxy error"
+msgstr "feler proxy"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "za moc żōndań"
+
+msgid "access denied"
+msgstr "dostymp ôdkozany"
+
+msgid "server API error"
+msgstr "feler serwera API"
+
+msgid "Suspended"
+msgstr "Strzimane"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} minut(y) tymu"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} godzin(y), {minutes} minut(y) tymu"
+
+msgid "Generate different random values"
+msgstr "Wygyneruj insze werty losowe"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Porachuj {func} ôd argumyntōw"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr ""
+
+msgid "Show route in map .."
+msgstr "Pokoż trasa na karcie..."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (ZASTARZAŁE)"
+
+msgid "This entry has been superseded by"
+msgstr "Tyn wpis bōł zastōmpiōny ôd"
+
+msgid "Channel"
+msgstr "Kanał"
+
+msgid "bitrate"
+msgstr "cug bitōw"
+
+msgid "votes"
+msgstr "głosy"
+
+msgid "clicks"
+msgstr "kliki"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} cytowań ôd roku {firstCitationVelocityYear} do "
+"{lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Niy szło przeczytać adresy ôd tego ôbrozka. To może wynikać ze "
+"niyspiyranego formatu zbioru. TinEye spiyro ino ôbrazy JPEG, PNG, GIF, "
+"BMP, TIFF i WebP."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Tyn ôbroz je za mały, żeby znojś coś, co pasuje. TinEye potrzebuje "
+"podstawowego poziōmu wizualnyj akuratności, żeby akuratnie idyntyfikować "
+"pasowne ôbrazy."
+
+msgid "The image could not be downloaded."
+msgstr "Tego ôbrazu niy szło ściōngnōńć."
+
+msgid "Language"
+msgstr "Jynzyk"
+
+msgid "Book rating"
+msgstr "Ôcyna ksiōnżki"
+
+msgid "File quality"
+msgstr "Jakość ôd zbioru"
+
+msgid "Ahmia blacklist"
+msgstr ""
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr ""
+
+msgid "Calculator"
+msgstr ""
+
+msgid "Parses and solves mathematical expressions."
+msgstr ""
+
+msgid "Hash plugin"
+msgstr "Przidowek hashōw"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+
+msgid "hash digest"
+msgstr "skrōt hash"
+
+msgid "Hostnames plugin"
+msgstr "Przidowek hostnames"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+
+msgid "Infinite scroll"
+msgstr "Niyskōńczōne przewijanie"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"Autōmatycznie laduj nastympno strōna przi przewijaniu do spodka teroźnyj "
+"strōny"
+
+msgid "Open Access DOI rewrite"
+msgstr "Nadpisowanie DOI z ôtwartym dostympym"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Unikej płacynio za dostymp bez przekerowowanie do ôtwartych wersyji "
+"publikacyji, kej sōm dostympne"
+
+msgid "Self Information"
+msgstr "Włosne informacyje"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+
+msgid "Your IP is: "
+msgstr ""
+
+msgid "Your user-agent is: "
+msgstr ""
+
+msgid "Timezones plugin"
+msgstr ""
+
+msgid "Display the current time on different time zones."
+msgstr ""
+
+msgid "Tor check plugin"
+msgstr "Przidowek sprawdzanio necu Tor"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"Tyn przidowek sprawdzo, jeźli adresa ôd żōndanio to je wynzoł wyjścio TOR"
+" i informuje używocza, jeźli tak je. To jak check.torproject.org ino ôd "
+"SearXNG."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr ""
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr ""
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr ""
+
+msgid "Tracker URL remover"
+msgstr "Wymazowanie trackrōw z URL-ōw"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Wymaż argumynta trackrōw ze swrōcōnyj adresy URL"
+
+msgid "Unit converter plugin"
+msgstr ""
+
+msgid "Convert between units"
+msgstr ""
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Strōna niy znojdziōno"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Idź do %(search_page)s."
+
+msgid "search page"
+msgstr "strōny wyszukowanio"
+
+msgid "Donate"
+msgstr "Spōmōż"
+
+msgid "Preferences"
+msgstr "Preferyncyje"
+
+msgid "Powered by"
+msgstr "Spiyrane ôd"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "ôtwarto metawyszukowarka, co szanuje prywatność"
+
+msgid "Source code"
+msgstr "Kod zdrzōdłowy"
+
+msgid "Issue tracker"
+msgstr "Dziynnik problymōw"
+
+msgid "Engine stats"
+msgstr "Statystyki wyszukowarki"
+
+msgid "Public instances"
+msgstr "Publiczne instancyje"
+
+msgid "Privacy policy"
+msgstr "Polityka prywatności"
+
+msgid "Contact instance maintainer"
+msgstr "Skōntaktuj sie ze administratorym instancyje"
+
+msgid "Click on the magnifier to perform search"
+msgstr "Kliknij na lupa, coby wykōnać wyszukowanie"
+
+msgid "Length"
+msgstr "Dugość"
+
+msgid "Views"
+msgstr ""
+
+msgid "Author"
+msgstr "Autōr"
+
+msgid "cached"
+msgstr "buforowane"
+
+msgid "No HTTPS"
+msgstr "Brak HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "Pokoż dziynniki felerōw i wyślij report ô felerze"
+
+msgid "!bang for this engine"
+msgstr ""
+
+msgid "!bang for its categories"
+msgstr ""
+
+msgid "Median"
+msgstr "Mediana"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Felery:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+
+msgid "Press save to copy these preferences to your browser."
+msgstr ""
+
+msgid "Click here to view your browser preferences instead:"
+msgstr ""
+
+msgid "General"
+msgstr "Ôgōlne"
+
+msgid "Default categories"
+msgstr "Wychodne kategoryje"
+
+msgid "User interface"
+msgstr "Interfejs używocza"
+
+msgid "Privacy"
+msgstr "Prywatność"
+
+msgid "Engines"
+msgstr "Wyszukowarki"
+
+msgid "Currently used search engines"
+msgstr "Teroźnie używane wyszukowarki"
+
+msgid "Special Queries"
+msgstr "Ekstra zapytania"
+
+msgid "Cookies"
+msgstr "Cookies"
+
+msgid "Info"
+msgstr "Info"
+
+msgid "Back to top"
+msgstr "Nazod do wiyrchu"
+
+msgid "Previous page"
+msgstr "Piyrwyjszo strōna"
+
+msgid "Next page"
+msgstr "Dalszo strōna"
+
+msgid "Display the front page"
+msgstr "Pokoż przodnio strōna"
+
+msgid "Search for..."
+msgstr "Szukej..."
+
+msgid "clear"
+msgstr "wysnoż"
+
+msgid "search"
+msgstr "szukanie"
+
+msgid "There is currently no data available. "
+msgstr "Teroz niy ma dostympnych danych. "
+
+msgid "Engine name"
+msgstr "Miano ôd wyszukowarki"
+
+msgid "Scores"
+msgstr "Wyniki"
+
+msgid "Result count"
+msgstr "Wielość wynikōw"
+
+msgid "Response time"
+msgstr "Czas ôdpowiedzi"
+
+msgid "Reliability"
+msgstr "Wiarogodność"
+
+msgid "Total"
+msgstr "Społym"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "Przetworzanie"
+
+msgid "Warnings"
+msgstr "Ôstrzeżynia"
+
+msgid "Errors and exceptions"
+msgstr "Felery i wyjōntki"
+
+msgid "Exception"
+msgstr "Wyjōntek"
+
+msgid "Message"
+msgstr "Kōmunikat"
+
+msgid "Percentage"
+msgstr "Procynt"
+
+msgid "Parameter"
+msgstr "Parameter"
+
+msgid "Filename"
+msgstr "Miano zbioru"
+
+msgid "Function"
+msgstr "Funkcyjo"
+
+msgid "Code"
+msgstr "Kod"
+
+msgid "Examples"
+msgstr "Przikłady"
+
+msgid "Definitions"
+msgstr ""
+
+msgid "Synonyms"
+msgstr ""
+
+msgid "Feels Like"
+msgstr ""
+
+msgid "Answers"
+msgstr "Ôdpowiedzi"
+
+msgid "Download results"
+msgstr "Ściōng wyniki"
+
+msgid "Try searching for:"
+msgstr "Sprōbuj wyszukać:"
+
+msgid "Messages from the search engines"
+msgstr ""
+
+msgid "seconds"
+msgstr ""
+
+msgid "Search URL"
+msgstr "URL wyszukowanio"
+
+msgid "Copied"
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Suggestions"
+msgstr "Dorady"
+
+msgid "Search language"
+msgstr "Jynzyk wyszukowanio"
+
+msgid "Default language"
+msgstr "Wychodny jynzyk"
+
+msgid "Auto-detect"
+msgstr ""
+
+msgid "SafeSearch"
+msgstr "Bezpieczne szukanie"
+
+msgid "Strict"
+msgstr "Ścisłe"
+
+msgid "Moderate"
+msgstr "Postrzednie"
+
+msgid "None"
+msgstr "Brak"
+
+msgid "Time range"
+msgstr "Zakres czasu"
+
+msgid "Anytime"
+msgstr "Z leda kedy"
+
+msgid "Last day"
+msgstr "Z ôstatnigo dnia"
+
+msgid "Last week"
+msgstr "Z ôstatnigo tydnia"
+
+msgid "Last month"
+msgstr "Z ôstatnigo miesiōnca"
+
+msgid "Last year"
+msgstr "Z ôstatnigo roku"
+
+msgid "Information!"
+msgstr "Informacyjo!"
+
+msgid "currently, there are no cookies defined."
+msgstr "teroźnie niy ma zdefiniowanych żodnych cookies."
+
+msgid "Sorry!"
+msgstr "Niystety!"
+
+msgid "No results were found. You can try to:"
+msgstr ""
+
+msgid "There are no more results. You can try to:"
+msgstr ""
+
+msgid "Refresh the page."
+msgstr ""
+
+msgid "Search for another query or select another category (above)."
+msgstr ""
+
+msgid "Change the search engine used in the preferences:"
+msgstr ""
+
+msgid "Switch to another instance:"
+msgstr ""
+
+msgid "Search for another query or select another category."
+msgstr ""
+
+msgid "Go back to the previous page using the previous page button."
+msgstr ""
+
+msgid "Allow"
+msgstr "Zwōl"
+
+msgid "Keywords (first word in query)"
+msgstr ""
+
+msgid "Name"
+msgstr "Miano"
+
+msgid "Description"
+msgstr "Ôpis"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "To je wykoz modułōw wartkij ôdpowiedzi we SearXNG."
+
+msgid "This is the list of plugins."
+msgstr "To je wykoz przidowkōw."
+
+msgid "Autocomplete"
+msgstr "Autodopołnianie"
+
+msgid "Show possible queries as you type"
+msgstr ""
+
+msgid "Center Alignment"
+msgstr "Wypostrzodkowanie"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Pokoż wyniki we postrzodku strōny (ukłod Oscar)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"To je wykoz cookies i jejich werty, co SearXNG zapisuje na twojim "
+"kōmputrze."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr ""
+
+msgid "Cookie name"
+msgstr "Miano ôd cookie"
+
+msgid "Value"
+msgstr "Wert"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "Wyszukej adresy URL aktualnie spamiyntanych preferyncyji"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Pozōr: ôkryślanie sztalōnkōw niysztandardowych w adresie URL wyszukowanio"
+" może zmyńszyć prywatność bez przenoszynie danych do klikniyntych strōn z"
+" wynikōw."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "URL to prziwrōcynio twojich sztalōnkōw na inkszyj przeglōndarce"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+
+msgid "Copy preferences hash"
+msgstr ""
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr ""
+
+msgid "Preferences hash"
+msgstr ""
+
+msgid "DOI Resolver"
+msgstr ""
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+
+msgid "Enable all"
+msgstr ""
+
+msgid "Disable all"
+msgstr ""
+
+msgid "!bang"
+msgstr ""
+
+msgid "Weight"
+msgstr ""
+
+msgid "Max time"
+msgstr "Maks. czas"
+
+msgid "Favicon Resolver"
+msgstr ""
+
+msgid "Display favicons near search results"
+msgstr ""
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Te sztalōnki sōm trzimane we zbiorach cookies, tōż mogymy niy trzimać "
+"tych danych ô ciebie."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Te zbiory cookies sużōm ino twojimu kōmfortowi, niy używōmy ich do "
+"śledzynio cie."
+
+msgid "Save"
+msgstr "Spamiyntej"
+
+msgid "Reset defaults"
+msgstr "Prziwrōć wychodne"
+
+msgid "Back"
+msgstr "Nazod"
+
+msgid "Hotkeys"
+msgstr ""
+
+msgid "Vim-like"
+msgstr ""
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+
+msgid "Image proxy"
+msgstr "Proxy ôbrazōw"
+
+msgid "Proxy image results through SearXNG"
+msgstr "Przesyłanie wynikōw ôbrazōw bez proxy SearXNG"
+
+msgid "What language do you prefer for search?"
+msgstr "W jakim jynzyku wolisz wyszukować?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+
+msgid "HTTP Method"
+msgstr "Metoda HTTP"
+
+msgid "Change how forms are submitted"
+msgstr ""
+
+msgid "Query in the page's title"
+msgstr "Zapytanie we tytule ôd strōny"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Jak włōnczōne, to twoje zapytanie je we tytule ôd strōny wynikōw. Twoja "
+"przeglōndarka może spamiyntać tyn tytuł"
+
+msgid "Results in new tabs"
+msgstr ""
+
+msgid "Open result links in new browser tabs"
+msgstr ""
+
+msgid "Filter content"
+msgstr "Filtruj treści"
+
+msgid "Search on category select"
+msgstr "Szukej po ôbraniu kategoryje"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Wykōnej wyszukowanie zaroz po ôbraniu kategoryje. Zastow, coby ôbrać "
+"wiyncyj kategoryji"
+
+msgid "Theme"
+msgstr "Tymat"
+
+msgid "Change the layout of SearXNG"
+msgstr ""
+
+msgid "Theme style"
+msgstr "Styl ôd tymatu"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "Wybier autōmatyczny, żeby sie szaltrowoł podug sztalōnkōw przeglōndarki"
+
+msgid "Engine tokens"
+msgstr "Tokyny ôd motora"
+
+msgid "Access tokens for private engines"
+msgstr "Tokyny dostympu do prywatnych motorōw"
+
+msgid "Interface language"
+msgstr "Jynzyk interfejsu"
+
+msgid "Change the language of the layout"
+msgstr "Zmiyń jynzyk układu"
+
+msgid "URL formatting"
+msgstr ""
+
+msgid "Pretty"
+msgstr ""
+
+msgid "Full"
+msgstr ""
+
+msgid "Host"
+msgstr ""
+
+msgid "Change result URL formatting"
+msgstr ""
+
+msgid "Repository"
+msgstr ""
+
+msgid "show media"
+msgstr "pokoż media"
+
+msgid "hide media"
+msgstr "skryj mydia"
+
+msgid "This site did not provide any description."
+msgstr "Ta strōna niy podała żodnego ôpisu."
+
+msgid "Filesize"
+msgstr "Miara zbioru"
+
+msgid "Date"
+msgstr ""
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Download"
+msgstr ""
+
+msgid "Resolution"
+msgstr ""
+
+msgid "Image formats"
+msgstr ""
+
+msgid "original format"
+msgstr ""
+
+msgid "View source"
+msgstr "Pokoż zdrzōdło"
+
+msgid "address"
+msgstr "adresa"
+
+msgid "show map"
+msgstr "pokoż karta"
+
+msgid "hide map"
+msgstr "skryj karta"
+
+msgid "Version"
+msgstr ""
+
+msgid "Maintainer"
+msgstr ""
+
+msgid "Updated at"
+msgstr ""
+
+msgid "Tags"
+msgstr "Etykety"
+
+msgid "Popularity"
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Project"
+msgstr ""
+
+msgid "Project homepage"
+msgstr ""
+
+msgid "Published date"
+msgstr "Data publikacyje"
+
+msgid "Journal"
+msgstr "Cajtōng"
+
+msgid "Editor"
+msgstr "Redachtōr"
+
+msgid "Publisher"
+msgstr "Wydowca"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "link magnet"
+
+msgid "torrent file"
+msgstr "zbiōr torrent"
+
+msgid "Seeder"
+msgstr "Wysyłocz"
+
+msgid "Leecher"
+msgstr "Ściōngocz"
+
+msgid "Number of Files"
+msgstr "Wielość zbiorōw"
+
+msgid "show video"
+msgstr "pokoż wideo"
+
+msgid "hide video"
+msgstr "skryj wideo"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

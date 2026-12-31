@@ -1,0 +1,23 @@
+{# the value first, its source after; a computed value (calculator, hash,
+   unit, currency) is large and its working small: "9.21 EUR" over "10.0 USD
+   = 9.2058 EUR (1 United States dollar : …)", the digest over "sha256 hash
+   digest" #}
+{% set text = answer.answer | default(value="") %}
+{% set value_answer = answer.engine is starting_with("plugin: ") or answer.engine == "currency" %}
+{% set big = text %}{% set small = "" %}{% set code = false %}
+{% if answer.engine == "currency" and " = " in text %}
+  {% set value = text | split(pat=" = ") | last | split(pat=" (") | first %}
+  {% set amount = value | split(pat=" ") | first | float(default=0) %}
+  {% if amount >= 1 %}{% set big = t(s="{amount} {unit}", amount=amount | round(precision=2), unit=value | split(pat=" ") | last) %}{% else %}{% set big = value %}{% endif %}
+  {% set small = text %}
+{% elif value_answer and ": " in text %}
+  {% set parts = text | split(pat=": ") %}
+  {% set small = parts | first %}{% set big = parts | slice(start=1) | join(sep=": ") %}
+  {% set code = answer.engine == "plugin: hash_plugin" %}
+{% endif %}
+{% set source = answer_sources | get(key=answer.engine, default="") %}
+<div class="answer{% if value_answer %} answer--value{% endif %}">
+  <p class="answer__text{% if code %} answer__text--code{% endif %}">{{ big }}</p>
+  {% if small %}<p class="answer__label">{{ small }}</p>{% endif %}
+  <p class="answer__source">{% if answer.url %}<a href="{{ answer.url }}" rel="noreferrer">{{ answer.url | host }}</a>{% elif source %}{{ t(s=source) }}{% else %}{{ answer.engine | replace(from="plugin: ", to="") | replace(from="_plugin", to="") | replace(from="_", to=" ") | capitalize }}{% endif %}</p>
+</div>

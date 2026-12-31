@@ -1,0 +1,58 @@
+{
+ "items": [
+  {
+   "tags": [
+    "advice",
+    "programming-languages"
+   ],
+   "is_answered": false,
+   "view_count": 228,
+   "closed_date": 1797032143,
+   "answer_count": 0,
+   "score": -7,
+   "last_activity_date": 1797025005,
+   "creation_date": 1797024425,
+   "last_edit_date": 1797024903,
+   "question_id": 80022627,
+   "link": "https://stackoverflow.com/questions/80022627/programming-language-that-suits-me-as-a-skilled-hobbyist-programmer",
+   "closed_reason": "Needs more focus",
+   "title": "Programming language that suits me as a &#39;skilled&#39; hobbyist programmer"
+  },
+  {
+   "tags": [
+    "fractals",
+    "mandelbrot"
+   ],
+   "is_answered": true,
+   "view_count": 147,
+   "answer_count": 2,
+   "score": 2,
+   "last_activity_date": 1796823190,
+   "creation_date": 1765610382,
+   "last_edit_date": 1796797110,
+   "question_id": 79846421,
+   "content_license": "CC BY-SA 4.0",
+   "link": "https://stackoverflow.com/questions/79846421/mandelbrot-set-tile-based-rendering",
+   "title": "Mandelbrot set tile based rendering"
+  },
+  {
+   "tags": [
+    "rust"
+   ],
+   "is_answered": true,
+   "view_count": 275,
+   "accepted_answer_id": 73635653,
+   "answer_count": 2,
+   "score": 1,
+   "last_activity_date": 1792785560,
+   "creation_date": 1662553072,
+   "question_id": 73635379,
+   "content_license": "CC BY-SA 4.0",
+   "link": "https://stackoverflow.com/questions/73635379/converting-a-string-to-an-str-rust-without-resulting-in-borrowing-problem",
+   "title": "Converting a String to an &amp;str Rust without resulting in borrowing problem"
+  }
+ ],
+ "has_more": true,
+ "quota_max": 300,
+ "quota_remaining": 299
+}

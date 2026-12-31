@@ -1,0 +1,427 @@
+# miyami's own interface texts in uk (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: uk\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n % 10 == 1 && n % 100 != 11 ? 0 : n % 1 == 0 && n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : n % 1 == 0 && (n % 10 ==0 || (n % 10 >=5 && n % 10 <=9) || (n % 100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
+
+msgid "Skip to content"
+msgstr "Перейти до вмісту"
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "Main"
+msgstr "Основна навігація"
+
+msgid "Switch theme"
+msgstr "Змінити тему"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "метапошукова система. Без стеження, без профілю, без реклами."
+
+msgid "Footer"
+msgstr "Нижній колонтитул"
+
+msgid "Search syntax"
+msgstr "Синтаксис пошуку"
+
+msgid "Previous image"
+msgstr "Попереднє зображення"
+
+msgid "Next image"
+msgstr "Наступне зображення"
+
+msgid "Visit page"
+msgstr "Перейти на сторінку"
+
+msgid "Open image"
+msgstr "Відкрити зображення"
+
+msgid "Remove {host}"
+msgstr "Вилучити {host}"
+
+msgid "Loading more results…"
+msgstr "Завантажуються наступні результати…"
+
+msgid "Page {n}"
+msgstr "Сторінка {n}"
+
+msgid "Page {n} loaded"
+msgstr "Сторінку {n} завантажено"
+
+msgid "Retry"
+msgstr "Повторити"
+
+msgid "loading…"
+msgstr "завантаження…"
+
+msgid "no preview"
+msgstr "немає попереднього перегляду"
+
+msgid "The original could not be loaded"
+msgstr "Не вдалося завантажити оригінал"
+
+msgid "Error {status}"
+msgstr "Помилка {status}"
+
+msgid "Search the web."
+msgstr "Шукайте в інтернеті."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} вибирає пошуковик"
+
+msgid "{bang} a category"
+msgstr "{bang} категорію"
+
+msgid "{lang} a language"
+msgstr "{lang} мову"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} час очікування"
+
+msgid "Your feed"
+msgstr "Ваша стрічка"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Додати стрічку RSS або Atom…"
+
+msgid "RSS or Atom feed URL"
+msgstr "URL стрічки RSS або Atom"
+
+msgid "Add"
+msgstr "Додати"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Стрічок ще немає. Вставте адресу стрічки RSS або Atom."
+
+msgid "Recent searches"
+msgstr "Недавні пошуки"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Скорочення пошуковиків ({n})"
+
+msgid "Pages"
+msgstr "Сторінки"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Публічні екземпляри SearXNG, які зараз у мережі (список узято з {link}). Відкрийте будь-який, щоб шукати там, або скористайтеся тут {bang}, і miyami запитає їх за вас."
+
+msgid "Instance"
+msgstr "Екземпляр"
+
+msgid "{seconds} s"
+msgstr "{seconds} с"
+
+msgid "{n} %"
+msgstr "{n} %"
+
+msgid "Search there"
+msgstr "Шукати там"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "Каталог searx.space зараз недоступний. Спробуйте ще раз за хвилину."
+
+msgid "Categories"
+msgstr "Категорії"
+
+msgid "Show details"
+msgstr "Показати подробиці"
+
+msgid "More facts"
+msgstr "Більше фактів"
+
+msgid "Official website"
+msgstr "Офіційний сайт"
+
+msgid "Found by"
+msgstr "Знайдено в"
+
+msgid "Image results"
+msgstr "Результати: зображення"
+
+msgid "Format"
+msgstr "Формат"
+
+msgid "View image: {title}"
+msgstr "Переглянути зображення: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Немає зображень за запитом «{query}»"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Пошук зображень нічого не знайшов. Спробуйте інші слова або пошукайте в категорії"
+
+msgid "Video results"
+msgstr "Результати: відео"
+
+msgid "Play {title}"
+msgstr "Відтворити {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Немає відео за запитом «{query}»"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Пошук відео нічого не знайшов. Спробуйте інші слова або пошукайте в категорії"
+
+msgid "Search query"
+msgstr "Пошуковий запит"
+
+msgid "Sections"
+msgstr "Розділи"
+
+msgid "Plugins"
+msgstr "Плагіни"
+
+msgid "Preferences saved."
+msgstr "Налаштування збережено."
+
+msgid "The tab a search starts in"
+msgstr "Вкладка, з якої починається пошук"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Відкриває версію статті у відкритому доступі, якщо вона є"
+
+msgid "Limit the results by their age"
+msgstr "Обмежити результати за давністю"
+
+msgid "Behaviour"
+msgstr "Поведінка"
+
+msgid "Leaks"
+msgstr "Витоки даних"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Пошуковик можна вимкнути в одній категорії й залишити ввімкненим в іншій."
+
+msgid "Bangs"
+msgstr "Бенги"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} вибирають пошуковики для одного запиту."
+
+msgid "pages"
+msgstr "сторінки"
+
+msgid "{n} off"
+msgstr "вимкнено: {n}"
+
+msgid "Supports"
+msgstr "Підтримує"
+
+msgid "{engine} in {category}"
+msgstr "{engine} у категорії {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Завжди ввімкнені: їх викликає перше слово запиту."
+
+msgid "The same value, to paste below on another device"
+msgstr "Те саме значення, щоб вставити нижче на іншому пристрої"
+
+msgid "Paste a copied hash, then save"
+msgstr "Вставте скопійований хеш і збережіть"
+
+msgid "Data"
+msgstr "Дані"
+
+msgid "Show all {n} rows"
+msgstr "Показати всі рядки ({n})"
+
+msgid "Coordinates"
+msgstr "Координати"
+
+msgid "Package"
+msgstr "Пакунок"
+
+msgid "Results for “{query}”"
+msgstr "Результати за запитом «{query}»"
+
+msgid "Filters"
+msgstr "Фільтри"
+
+msgid "No engine answered"
+msgstr "Жоден пошуковик не відповів"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Наведені нижче пошуковики не відповіли вчасно або повернули помилку."
+
+msgid "Try again"
+msgstr "Спробувати ще раз"
+
+msgid "Engine errors"
+msgstr "Помилки пошуковиків"
+
+msgid "No results for “{query}”"
+msgstr "Немає результатів за запитом «{query}»"
+
+msgid "Check the spelling."
+msgstr "Перевірте правопис."
+
+msgid "Search all engines for “{query}”"
+msgstr "Шукати «{query}» в усіх пошуковиках"
+
+msgid "Search in"
+msgstr "Шукати в"
+
+msgid "Engines: {n} answered"
+msgstr "Пошуковики: відповіли {n}"
+
+msgid "in {seconds} s"
+msgstr "за {seconds} с"
+
+msgid "{n} failed"
+msgstr "з помилкою: {n}"
+
+msgid "Status"
+msgstr "Стан"
+
+msgid "ok"
+msgstr "гаразд"
+
+msgid "Page"
+msgstr "Сторінка"
+
+msgid "Pagination"
+msgstr "Навігація сторінками"
+
+msgid "About this search"
+msgstr "Про цей пошук"
+
+msgid "Since the last restart of this instance."
+msgstr "Від останнього перезапуску цього екземпляра."
+
+msgid "Searches"
+msgstr "Пошуки"
+
+msgid "Success"
+msgstr "Успішно"
+
+msgid "Errors"
+msgstr "Помилки"
+
+msgid "Empty"
+msgstr "Порожньо"
+
+msgid "Total time"
+msgstr "Загальний час"
+
+msgid "Last call"
+msgstr "Останній виклик"
+
+msgid "Last error"
+msgstr "Остання помилка"
+
+msgid "{n} in a row"
+msgstr "{n} поспіль"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Пошуковики, які під час останніх пошуків завершилися помилкою, призупинені або кілька разів поспіль нічого не знайшли."
+
+msgid "Empty in a row"
+msgstr "Порожньо поспіль"
+
+msgid "No errors recorded since the last restart."
+msgstr "Від останнього перезапуску помилок не було."
+
+msgid "{n} meanings"
+msgstr "Значення: {n}"
+
+msgid "Details"
+msgstr "Подробиці"
+
+msgid "Forecast"
+msgstr "Прогноз"
+
+msgid "Time"
+msgstr "Час"
+
+msgid "Random value generator"
+msgstr "Генератор випадкових значень"
+
+msgid "Statistics functions"
+msgstr "Статистичні функції"
+
+msgid "books"
+msgstr "книги"
+
+msgid "shopping"
+msgstr "покупки"
+
+msgid "Stars"
+msgstr "Зірки"
+
+msgid "Downloads"
+msgstr "Завантаження"
+
+msgid "Duration"
+msgstr "Тривалість"
+
+msgid "Score"
+msgstr "Оцінка"
+
+msgid "This instance does not answer this request."
+msgstr "Цей екземпляр не відповідає на цей запит."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Можливо, адресу введено з помилкою або сторінку переміщено. Спробуйте натомість пошукати те, що ви шукали."
+
+msgid "Something went wrong"
+msgstr "Щось пішло не так"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Екземпляр не зміг створити цю сторінку. Спробуйте ще раз за мить."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Із цієї адреси надійшло більше запитів, ніж обслуговує екземпляр. Спробуйте ще раз за {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Автоматичні запити обмежено, щоб пошукові системи не заблокували цей екземпляр."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS-стрічка: «{query}»"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Додайте цю адресу до програми для читання стрічок, щоб стежити за пошуком."
+
+msgid "Feed address"
+msgstr "Адреса стрічки"
+
+msgid "Open in {instance}"
+msgstr "Відкрити в {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} пошуковик"
+msgstr[1] "{n} пошуковики"
+msgstr[2] "{n} пошуковиків"
+msgstr[3] "{n} пошуковика"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} екземпляр у мережі."
+msgstr[1] "{n} екземпляри в мережі."
+msgstr[2] "{n} екземплярів у мережі."
+msgstr[3] "{n} екземпляра в мережі."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} файл"
+msgstr[1] "{n} файли"
+msgstr[2] "{n} файлів"
+msgstr[3] "{n} файлу"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Приблизно {n} результат"
+msgstr[1] "Приблизно {n} результати"
+msgstr[2] "Приблизно {n} результатів"
+msgstr[3] "Приблизно {n} результату"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} пошуковик не відповів"
+msgstr[1] "{n} пошуковики не відповіли"
+msgstr[2] "{n} пошуковиків не відповіли"
+msgstr[3] "{n} пошуковика не відповіло"

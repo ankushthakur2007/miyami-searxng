@@ -1,0 +1,417 @@
+# miyami's own interface texts in hu (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: hu\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Skip to content"
+msgstr "Ugrás a tartalomra"
+
+msgid "Menu"
+msgstr "Menü"
+
+msgid "Main"
+msgstr "Fő navigáció"
+
+msgid "Switch theme"
+msgstr "Téma váltása"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "metakereső. Nincs nyomkövetés, nincs profil, nincs reklám."
+
+msgid "Footer"
+msgstr "Lábléc"
+
+msgid "Search syntax"
+msgstr "Keresési szintaxis"
+
+msgid "Previous image"
+msgstr "Előző kép"
+
+msgid "Next image"
+msgstr "Következő kép"
+
+msgid "Visit page"
+msgstr "Oldal megnyitása"
+
+msgid "Open image"
+msgstr "Kép megnyitása"
+
+msgid "Remove {host}"
+msgstr "{host} eltávolítása"
+
+msgid "Loading more results…"
+msgstr "További találatok betöltése…"
+
+msgid "Page {n}"
+msgstr "{n}. oldal"
+
+msgid "Page {n} loaded"
+msgstr "{n}. oldal betöltve"
+
+msgid "Retry"
+msgstr "Újra"
+
+msgid "loading…"
+msgstr "betöltés…"
+
+msgid "no preview"
+msgstr "nincs előnézet"
+
+msgid "The original could not be loaded"
+msgstr "Az eredetit nem sikerült betölteni"
+
+msgid "Error {status}"
+msgstr "{status}-es hiba"
+
+msgid "Search the web."
+msgstr "Keresés a weben."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} keresőmotort választ"
+
+msgid "{bang} a category"
+msgstr "{bang} kategóriát"
+
+msgid "{lang} a language"
+msgstr "{lang} nyelvet"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} időkorlátot"
+
+msgid "Your feed"
+msgstr "Saját hírfolyam"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "RSS- vagy Atom-hírfolyam hozzáadása…"
+
+msgid "RSS or Atom feed URL"
+msgstr "RSS- vagy Atom-hírfolyam URL-je"
+
+msgid "Add"
+msgstr "Hozzáadás"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Még nincsenek hírfolyamok. Illessze be egy RSS- vagy Atom-hírfolyam címét."
+
+msgid "Recent searches"
+msgstr "Legutóbbi keresések"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Keresőmotorok rövidítései ({n})"
+
+msgid "Pages"
+msgstr "Oldalak"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "A jelenleg elérhető nyilvános SearXNG-példányok (a lista forrása: {link}). Nyisson meg egyet, és keressen ott, vagy használja itt a következőt: {bang}, és a miyami megkérdezi őket Ön helyett."
+
+msgid "Instance"
+msgstr "Példány"
+
+msgid "{seconds} s"
+msgstr "{seconds} mp"
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "Keresés ott"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "A searx.space katalógusa most nem érhető el. Próbálja újra egy perc múlva."
+
+msgid "Categories"
+msgstr "Kategóriák"
+
+msgid "Show details"
+msgstr "Részletek megjelenítése"
+
+msgid "More facts"
+msgstr "További adatok"
+
+msgid "Official website"
+msgstr "Hivatalos webhely"
+
+msgid "Found by"
+msgstr "Megtalálta:"
+
+msgid "Image results"
+msgstr "Képtalálatok"
+
+msgid "Format"
+msgstr "Formátum"
+
+msgid "View image: {title}"
+msgstr "Kép megtekintése: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Nincs kép erre: „{query}”"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "A képkeresők nem találtak semmit. Próbáljon más szavakat, vagy keressen itt:"
+
+msgid "Video results"
+msgstr "Videótalálatok"
+
+msgid "Play {title}"
+msgstr "{title} lejátszása"
+
+msgid "No videos for “{query}”"
+msgstr "Nincs videó erre: „{query}”"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "A videókeresők nem találtak semmit. Próbáljon más szavakat, vagy keressen itt:"
+
+msgid "Search query"
+msgstr "Keresőkifejezés"
+
+msgid "Sections"
+msgstr "Szakaszok"
+
+msgid "Plugins"
+msgstr "Bővítmények"
+
+msgid "Preferences saved."
+msgstr "Beállítások mentve."
+
+msgid "The tab a search starts in"
+msgstr "Az a lap, amelyen a keresés indul"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Megnyitja a cikk szabadon hozzáférhető változatát, ha van ilyen"
+
+msgid "Limit the results by their age"
+msgstr "A találatok szűkítése koruk szerint"
+
+msgid "Behaviour"
+msgstr "Viselkedés"
+
+msgid "Leaks"
+msgstr "Adatszivárgás"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Egy keresőmotor lehet az egyik kategóriában kikapcsolva, egy másikban pedig bekapcsolva."
+
+msgid "Bangs"
+msgstr "Bangek"
+
+msgid "{bangs} pick engines for one search."
+msgstr "A {bangs} egyetlen kereséshez választanak keresőmotort."
+
+msgid "pages"
+msgstr "oldalak"
+
+msgid "{n} off"
+msgstr "{n} kikapcsolva"
+
+msgid "Supports"
+msgstr "Támogatja"
+
+msgid "{engine} in {category}"
+msgstr "{engine} itt: {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Mindig bekapcsolva: a keresés első szava hívja meg őket."
+
+msgid "The same value, to paste below on another device"
+msgstr "Ugyanez az érték, hogy egy másik eszközön alább beillessze"
+
+msgid "Paste a copied hash, then save"
+msgstr "Illesszen be egy másolt hash-t, majd mentsen"
+
+msgid "Data"
+msgstr "Adatok"
+
+msgid "Show all {n} rows"
+msgstr "Mind a(z) {n} sor megjelenítése"
+
+msgid "Coordinates"
+msgstr "Koordináták"
+
+msgid "Package"
+msgstr "Csomag"
+
+msgid "Results for “{query}”"
+msgstr "Találatok erre: „{query}”"
+
+msgid "Filters"
+msgstr "Szűrők"
+
+msgid "No engine answered"
+msgstr "Egyik keresőmotor sem válaszolt"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Az alábbi keresőmotorok nem válaszoltak időben, vagy hibát adtak vissza."
+
+msgid "Try again"
+msgstr "Próbálja újra"
+
+msgid "Engine errors"
+msgstr "Keresőmotorok hibái"
+
+msgid "No results for “{query}”"
+msgstr "Nincs találat erre: „{query}”"
+
+msgid "Check the spelling."
+msgstr "Ellenőrizze a helyesírást."
+
+msgid "Search all engines for “{query}”"
+msgstr "„{query}” keresése minden keresőmotorral"
+
+msgid "Search in"
+msgstr "Keresés itt:"
+
+msgid "Engines: {n} answered"
+msgstr "Keresőmotorok: {n} válaszolt"
+
+msgid "in {seconds} s"
+msgstr "{seconds} mp alatt"
+
+msgid "{n} failed"
+msgstr "{n} sikertelen"
+
+msgid "Status"
+msgstr "Állapot"
+
+msgid "ok"
+msgstr "rendben"
+
+msgid "Page"
+msgstr "Oldal"
+
+msgid "Pagination"
+msgstr "Lapozás"
+
+msgid "About this search"
+msgstr "A keresésről"
+
+msgid "Since the last restart of this instance."
+msgstr "A példány legutóbbi újraindítása óta."
+
+msgid "Searches"
+msgstr "Keresések"
+
+msgid "Success"
+msgstr "Sikeres"
+
+msgid "Errors"
+msgstr "Hibák"
+
+msgid "Empty"
+msgstr "Üres"
+
+msgid "Total time"
+msgstr "Teljes idő"
+
+msgid "Last call"
+msgstr "Utolsó hívás"
+
+msgid "Last error"
+msgstr "Utolsó hiba"
+
+msgid "{n} in a row"
+msgstr "{n} egymás után"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Azok a keresőmotorok, amelyek a legutóbbi kereséseknél hibáztak, fel vannak függesztve, vagy többször egymás után nem találtak semmit."
+
+msgid "Empty in a row"
+msgstr "Üres egymás után"
+
+msgid "No errors recorded since the last restart."
+msgstr "A legutóbbi újraindítás óta nem volt hiba."
+
+msgid "{n} meanings"
+msgstr "{n} jelentés"
+
+msgid "Details"
+msgstr "Részletek"
+
+msgid "Forecast"
+msgstr "Előrejelzés"
+
+msgid "Time"
+msgstr "Idő"
+
+msgid "Random value generator"
+msgstr "Véletlenérték-generátor"
+
+msgid "Statistics functions"
+msgstr "Statisztikai függvények"
+
+msgid "books"
+msgstr "könyvek"
+
+msgid "shopping"
+msgstr "vásárlás"
+
+msgid "Stars"
+msgstr "Csillagok"
+
+msgid "Downloads"
+msgstr "Letöltések"
+
+msgid "Duration"
+msgstr "Időtartam"
+
+msgid "Score"
+msgstr "Pontszám"
+
+msgid "This instance does not answer this request."
+msgstr "Ez a példány nem válaszol erre a kérésre."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Lehet, hogy a cím el van gépelve, vagy az oldalt áthelyezték. Inkább keressen rá arra, amit meg szeretett volna találni."
+
+msgid "Something went wrong"
+msgstr "Hiba történt"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "A példány nem tudta létrehozni ezt az oldalt. Próbálja újra egy pillanat múlva."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Erről a címről több keresés érkezett, mint amennyit a példány kiszolgál. Próbálja újra {time} múlva."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Az automatizált kérések korlátozva vannak, hogy a keresőmotorok ne tiltsák le ezt a példányt."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS-hírfolyam: „{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Adja hozzá ezt a címet egy hírolvasóhoz a keresés követéséhez."
+
+msgid "Feed address"
+msgstr "A hírfolyam címe"
+
+msgid "Open in {instance}"
+msgstr "Megnyitás itt: {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} keresőmotor"
+msgstr[1] "{n} keresőmotor"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} példány elérhető."
+msgstr[1] "{n} példány elérhető."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} fájl"
+msgstr[1] "{n} fájl"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Körülbelül {n} találat"
+msgstr[1] "Körülbelül {n} találat"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} keresőmotor hibázott"
+msgstr[1] "{n} keresőmotor hibázott"

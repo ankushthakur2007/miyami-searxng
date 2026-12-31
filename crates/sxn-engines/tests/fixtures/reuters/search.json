@@ -1,0 +1,9 @@
+{"statusCode": 200, "message": "Success", "result": {"pagination": {"size": 20, "total_size": 2}, "articles": [
+ {"canonical_url": "/sustainability/climate-energy/un-climate-talks-2026-12-05/", "web": "UN climate talks enter final week",
+  "description": "Negotiators at the UN climate talks entered the final week on Saturday.",
+  "thumbnail": {"url": "https://cloudfront-us-east-2.images.arcpublishing.com/reuters/ABC.jpg", "resizer_url": "https://www.reuters.com/resizer/v2/ABC.jpg?auth=0123abcd", "width": 5000, "height": 3333},
+  "kicker": {"name": "Climate & Energy"}, "display_time": "2026-12-05T20:41:20.123Z"},
+ {"canonical_url": "/world/europe/heatwave-2026-12-04/", "web": "Europe's warmest December",
+  "description": "Temperatures broke records across Europe.",
+  "display_time": "2026-12-04T08:00:00Z"}
+]}}

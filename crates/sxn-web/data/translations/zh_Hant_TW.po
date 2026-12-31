@@ -1,0 +1,1474 @@
+# Chinese (Traditional, Taiwan) translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2016
+# 黃柏諺 <s8321414@gmail.com>, 2017,2019
+# Marc Abonce Seguin, 2019
+# Mingye Wang <arthur200126@gmail.com>, 2018
+# 黃柏諺 <s8321414@gmail.com>, 2020
+# Markus Heiser <markus.heiser@darmarit.de>, 2022.
+# GooGuJiang <gu@gmoe.cc>, 2022.
+# tjvfxtiwdr <tjvfxtiwdr@daimashili.com>, 2022.
+# Grey <elohim@gmail.com>, 2022.
+# return42 <markus.heiser@darmarit.de>, 2023.
+# nogb <u8cn71wq@yogibo.anonaddy.me>, 2023.
+# nonepork <ptohrek@gmail.com>, 2023.
+# proton-penguin <cgshyuankai@proton.me>, 2023.
+# kirisameSoup <kirisoup@skiff.com>, 2023.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# shadow3x3x3 <shadow3x3x3@users.noreply.translate.codeberg.org>, 2024,
+# 2025.
+# Right202209 <Right202209@users.noreply.translate.codeberg.org>, 2024.
+# morenewsavailable
+# <morenewsavailable@users.noreply.translate.codeberg.org>, 2024, 2025.
+# PeterDaveHello <PeterDaveHello@users.noreply.translate.codeberg.org>,
+# 2024.
+# pdwalker <pdwalker@users.noreply.translate.codeberg.org>, 2024, 2025.
+# hugoalh <hugoalh@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# PeterDaveHello <peterdavehello@users.noreply.translate.codeberg.org>,
+# nogb <nogb@users.noreply.translate.codeberg.org>, 2025.
+# proton-penguin <proton-penguin@users.noreply.translate.codeberg.org>,
+# kirisameSoup <kirisamesoup@users.noreply.translate.codeberg.org>, 2025.
+# Right202209 <right202209@users.noreply.translate.codeberg.org>, 2025.
+# nonepork <nonepork@users.noreply.translate.codeberg.org>, 2025.
+# Shihfu Juan <xlion@xlion.tw>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025.
+# ayame30 <ayame30@noreply.codeberg.org>, 2025.
+# pochinki <pochinki@noreply.codeberg.org>, 2025.
+# ajiou <ajiou@noreply.codeberg.org>, 2025.
+# zymurge <zymurge@noreply.codeberg.org>, 2025.
+# Maoyue_OUO <maoyue_ouo@noreply.codeberg.org>, 2026.
+# itsxiaobai <itsxiaobai@noreply.codeberg.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-10-29 14:05+0000\n"
+"Last-Translator: itsxiaobai <itsxiaobai@noreply.codeberg.org>\n"
+"Language: zh_Hant_TW\n"
+"Language-Team: Chinese (Traditional Han script, Taiwan) <https://"
+"translate.codeberg.org/projects/searxng/searxng/zh_Hant_TW/>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Weblate 2026.10.1\n"
+
+msgid "without further subgrouping"
+msgstr "沒有進一步分組"
+
+msgid "other"
+msgstr "其他"
+
+msgid "apps"
+msgstr "應用程式"
+
+msgid "blogs"
+msgstr "部落格"
+
+msgid "dictionaries"
+msgstr "字典"
+
+msgid "files"
+msgstr "檔案"
+
+msgid "general"
+msgstr "一般"
+
+msgid "icons"
+msgstr "圖示"
+
+msgid "images"
+msgstr "圖片"
+
+msgid "it"
+msgstr "資訊科技"
+
+msgid "lyrics"
+msgstr "歌詞"
+
+msgid "map"
+msgstr "地圖"
+
+msgid "movies"
+msgstr "電影"
+
+msgid "music"
+msgstr "音樂"
+
+msgid "news"
+msgstr "新聞"
+
+msgid "onions"
+msgstr "洋蔥"
+
+msgid "packages"
+msgstr "套件"
+
+msgid "q&a"
+msgstr "問答"
+
+msgid "radio"
+msgstr "廣播電臺"
+
+msgid "repos"
+msgstr "版本庫"
+
+msgid "science"
+msgstr "科學"
+
+msgid "scientific publications"
+msgstr "學術文章"
+
+msgid "social media"
+msgstr "社群媒體"
+
+msgid "software wikis"
+msgstr "軟體維基"
+
+msgid "stock images"
+msgstr "庫存圖片"
+
+msgid "translate"
+msgstr "翻譯"
+
+msgid "tv"
+msgstr "電視"
+
+msgid "videos"
+msgstr "影片"
+
+msgid "weather"
+msgstr "天氣"
+
+msgid "web"
+msgstr "網站"
+
+msgid "auto"
+msgstr "自動"
+
+msgid "light"
+msgstr "明亮"
+
+msgid "dark"
+msgstr "黑暗"
+
+msgid "black"
+msgstr "黑色"
+
+msgid "Uptime"
+msgstr "上線時間"
+
+msgid "About"
+msgstr "關於"
+
+msgid "Average temp."
+msgstr "平均溫度"
+
+msgid "Cloud cover"
+msgstr "雲量"
+
+msgid "Condition"
+msgstr "狀況"
+
+msgid "Current condition"
+msgstr "目前狀況"
+
+msgid "Evening"
+msgstr "傍晚"
+
+msgid "Feels like"
+msgstr "體感溫度"
+
+msgid "Humidity"
+msgstr "溼度"
+
+msgid "Max temp."
+msgstr "最高溫度"
+
+msgid "Min temp."
+msgstr "最低溫度"
+
+msgid "Morning"
+msgstr "早上"
+
+msgid "Night"
+msgstr "晚上"
+
+msgid "Noon"
+msgstr "中午"
+
+msgid "Pressure"
+msgstr "氣壓"
+
+msgid "Sunrise"
+msgstr "日出"
+
+msgid "Sunset"
+msgstr "日落"
+
+msgid "Temperature"
+msgstr "氣溫"
+
+msgid "UV index"
+msgstr "紫外線指數"
+
+msgid "Visibility"
+msgstr "能見度"
+
+msgid "Wind"
+msgstr "風"
+
+msgid "Clear sky"
+msgstr "晴天"
+
+msgid "Partly cloudy"
+msgstr "局部多雲"
+
+msgid "Cloudy"
+msgstr "多雲"
+
+msgid "Fair"
+msgstr "晴"
+
+msgid "Fog"
+msgstr "霧"
+
+msgid "Light rain and thunder"
+msgstr "雷伴小雨"
+
+msgid "Light rain showers and thunder"
+msgstr "弱雷伴陣雨"
+
+msgid "Light rain showers"
+msgstr "弱陣雨"
+
+msgid "Light rain"
+msgstr "小雨"
+
+msgid "Rain and thunder"
+msgstr "雷雨"
+
+msgid "Rain showers and thunder"
+msgstr "雷陣雨"
+
+msgid "Rain showers"
+msgstr "陣雨"
+
+msgid "Rain"
+msgstr "雨"
+
+msgid "Heavy rain and thunder"
+msgstr "雷暴雨"
+
+msgid "Heavy rain showers and thunder"
+msgstr "強雷陣雨"
+
+msgid "Heavy rain showers"
+msgstr "強陣雨"
+
+msgid "Heavy rain"
+msgstr "暴雨"
+
+msgid "Light sleet and thunder"
+msgstr "雷伴小雨夾雪"
+
+msgid "Light sleet showers and thunder"
+msgstr "雷伴弱陣雨夾雪"
+
+msgid "Light sleet showers"
+msgstr "弱陣雨夾雪"
+
+msgid "Light sleet"
+msgstr "小雨夾雪"
+
+msgid "Sleet and thunder"
+msgstr "雷雨夾雪"
+
+msgid "Sleet showers and thunder"
+msgstr "雷陣雨夾雪"
+
+msgid "Sleet showers"
+msgstr "陣雨夾雪"
+
+msgid "Sleet"
+msgstr "雨夾雪"
+
+msgid "Heavy sleet and thunder"
+msgstr "強雷雨夾雪"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "強雷陣雨夾雪"
+
+msgid "Heavy sleet showers"
+msgstr "強陣雨夾雪"
+
+msgid "Heavy sleet"
+msgstr "強雨夾雪"
+
+msgid "Light snow and thunder"
+msgstr "雷伴小雪"
+
+msgid "Light snow showers and thunder"
+msgstr "雷伴弱陣雪"
+
+msgid "Light snow showers"
+msgstr "弱陣雪"
+
+msgid "Light snow"
+msgstr "小雪"
+
+msgid "Snow and thunder"
+msgstr "雷雪"
+
+msgid "Snow showers and thunder"
+msgstr "雷陣雪"
+
+msgid "Snow showers"
+msgstr "陣雪"
+
+msgid "Snow"
+msgstr "雪"
+
+msgid "Heavy snow and thunder"
+msgstr "雷暴雪"
+
+msgid "Heavy snow showers and thunder"
+msgstr "強雷陣雪"
+
+msgid "Heavy snow showers"
+msgstr "強陣雪"
+
+msgid "Heavy snow"
+msgstr "暴雪"
+
+msgid "subscribers"
+msgstr "訂閱數"
+
+msgid "posts"
+msgstr "貼文"
+
+msgid "active users"
+msgstr "活躍使用者"
+
+msgid "comments"
+msgstr "留言"
+
+msgid "user"
+msgstr "使用者"
+
+msgid "community"
+msgstr "社群"
+
+msgid "points"
+msgstr "積分"
+
+msgid "title"
+msgstr "標題"
+
+msgid "author"
+msgstr "作者"
+
+msgid "open"
+msgstr "開啟"
+
+msgid "closed"
+msgstr "已關閉"
+
+msgid "answered"
+msgstr "已解答"
+
+msgid "No item found"
+msgstr "找不到項目"
+
+msgid "Source"
+msgstr "來源"
+
+msgid "Error loading the next page"
+msgstr "載入下個頁面時發生錯誤"
+
+msgid "close"
+msgstr "關閉"
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr "如何使用熱鍵導航 SearXNG"
+
+msgid "Control"
+msgstr "控制"
+
+msgid "Results"
+msgstr "結果"
+
+msgid "Navigation"
+msgstr "導航"
+
+msgid "Other"
+msgstr "其他"
+
+msgid "remove focus from the focused input"
+msgstr "從輸入中移除焦點"
+
+msgid "copy url of the selected result to the clipboard"
+msgstr "複製選取結果的連結到剪貼簿"
+
+msgid "toggle help window"
+msgstr "切換到幫助視窗"
+
+msgid "focus on the search input"
+msgstr "聚焦在搜尋輸入"
+
+msgid "go to next page"
+msgstr "到下一頁"
+
+msgid "open search result"
+msgstr "開啟搜尋結果"
+
+msgid "go to previous page"
+msgstr "回到上一頁"
+
+msgid "reload page from the server"
+msgstr "從伺服器重新載入頁面"
+
+msgid "open the result in a new tab"
+msgstr "在新分頁開啟結果"
+
+msgid "select previous search result"
+msgstr "選擇前一個搜尋結果"
+
+msgid "select next search result"
+msgstr "選擇下一個搜尋結果"
+
+msgid "scroll one page up"
+msgstr "上滑一頁"
+
+msgid "scroll half a page down"
+msgstr "下滑半頁"
+
+msgid "scroll one page down"
+msgstr "下滑一頁"
+
+msgid "scroll to the top of the page"
+msgstr "翻到最上頁"
+
+msgid "scroll half a page up"
+msgstr "上滑半頁"
+
+msgid "scroll to the bottom of the page"
+msgstr "翻到頁面最底下"
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "無效的設定，請編輯您的偏好設定"
+
+msgid "Invalid settings"
+msgstr "無效的設定"
+
+msgid "search error"
+msgstr "搜尋錯誤"
+
+msgid "timeout"
+msgstr "逾時"
+
+msgid "parsing error"
+msgstr "解析錯誤"
+
+msgid "HTTP protocol error"
+msgstr "HTTP 協議錯誤"
+
+msgid "network error"
+msgstr "網路錯誤"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "SSL錯誤：憑證驗證失敗"
+
+msgid "unexpected crash"
+msgstr "意外崩潰"
+
+msgid "HTTP error"
+msgstr "HTTP 錯誤"
+
+msgid "HTTP connection error"
+msgstr "HTTP 連接錯誤"
+
+msgid "proxy error"
+msgstr "代理錯誤"
+
+msgid "CAPTCHA"
+msgstr "驗證碼"
+
+msgid "too many requests"
+msgstr "請求過於頻繁"
+
+msgid "access denied"
+msgstr "拒絕存取"
+
+msgid "server API error"
+msgstr "伺服器 API 錯誤"
+
+msgid "Suspended"
+msgstr "暫停服務"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} 分鐘前"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} 小時 {minutes} 分鐘前"
+
+msgid "Generate different random values"
+msgstr "產生不同的隨機數值"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "計算參數的 {func}"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "由 {author} 發布"
+
+msgid "Show route in map .."
+msgstr "在地圖上顯示路線 .."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title}（已過時）"
+
+msgid "This entry has been superseded by"
+msgstr "此條目已被以下內容取代"
+
+msgid "Channel"
+msgstr "頻道"
+
+msgid "bitrate"
+msgstr "位元速率"
+
+msgid "votes"
+msgstr "投票數"
+
+msgid "clicks"
+msgstr "點擊數"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{firstCitationVelocityYear} 至 {lastCitationVelocityYear} 間被引用 "
+"{numCitations} 次"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr "無法存取該影像網址。這可能是因為不支援的文件格式造成的。TinEye 只支援 JPEG、PNG、GIF、BMP、TIFF 或 WebP 的影像。"
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr "影像過於簡單以致無法找到相符的結果。TinEye 需要具備基本的視覺細節才能成功識別匹配項。"
+
+msgid "The image could not be downloaded."
+msgstr "圖片無法下載。"
+
+msgid "Language"
+msgstr "語言"
+
+msgid "Book rating"
+msgstr "書籍評分"
+
+msgid "File quality"
+msgstr "文件品質"
+
+msgid "Ahmia blacklist"
+msgstr "Ahmia 黑名單"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "過濾掉 Ahmia 黑名單中出現的洋蔥結果。"
+
+msgid "Calculator"
+msgstr "計算機"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "解析並求解數學表達式。"
+
+msgid "Hash plugin"
+msgstr "雜湊 (Hash) 外掛"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr "將字串轉換為不同的雜湊值。 可用的函數有：md5, sha1, sha224, sha256, sha384, sha512。"
+
+msgid "hash digest"
+msgstr "雜湊摘要值"
+
+msgid "Hostnames plugin"
+msgstr "主機名稱外掛"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr "複寫主機名稱 / 根據主機名稱將結果隱藏或優先"
+
+msgid "Infinite scroll"
+msgstr "無限捲動"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr "到達目前頁面底部時，自動載入下一頁"
+
+msgid "Open Access DOI rewrite"
+msgstr "開放存取 DOI 重寫"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr "盡可能重新導向至出版品的開放存取版本，以避免收費牆"
+
+msgid "Self Information"
+msgstr "自身訊息"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr "如果查詢的是 \"ip\"，則顯示您的 IP； 如果查詢的是 \"user-agent\"，則顯示您的使用者代理。"
+
+msgid "Your IP is: "
+msgstr "您的 IP 是： "
+
+msgid "Your user-agent is: "
+msgstr "您的使用者代理是： "
+
+msgid "Timezones plugin"
+msgstr "時區外掛"
+
+msgid "Display the current time on different time zones."
+msgstr "顯示不同時區的時間。"
+
+msgid "Tor check plugin"
+msgstr "Tor 網路檢測外掛"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr "此外掛程式檢查請求的位址是否為 Tor 退出節點，並通知使用者；類似於 check.torproject.org，但來自 SearXNG。"
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "無法從以下位置下載 Tor 出口節點列表"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "您正在使用 Tor，並且您似乎有外部 IP 地址"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "您未使用 Tor，並且您有外部 IP 地址"
+
+msgid "Tracker URL remover"
+msgstr "追蹤器 URL 移除器"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "從傳回的 URL 中移除追蹤器參數"
+
+msgid "Unit converter plugin"
+msgstr "單位轉換外掛"
+
+msgid "Convert between units"
+msgstr "在單位之間轉換"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "找不到頁面"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "前往 %(search_page)s。"
+
+msgid "search page"
+msgstr "搜尋頁面"
+
+msgid "Donate"
+msgstr "捐款"
+
+msgid "Preferences"
+msgstr "偏好設定"
+
+msgid "Powered by"
+msgstr "技術支援"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "尊重隱私的開源元搜尋引擎"
+
+msgid "Source code"
+msgstr "原始碼"
+
+msgid "Issue tracker"
+msgstr "問題追蹤"
+
+msgid "Engine stats"
+msgstr "引擎統計"
+
+msgid "Public instances"
+msgstr "公開站臺"
+
+msgid "Privacy policy"
+msgstr "隱私權條款"
+
+msgid "Contact instance maintainer"
+msgstr "聯絡站點維護人員"
+
+msgid "Click on the magnifier to perform search"
+msgstr "點選放大鏡以執行搜尋"
+
+msgid "Length"
+msgstr "長度"
+
+msgid "Views"
+msgstr "檢視次數"
+
+msgid "Author"
+msgstr "作者"
+
+msgid "cached"
+msgstr "快照"
+
+msgid "No HTTPS"
+msgstr "無 HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "檢視錯誤日誌並提交錯誤報告"
+
+msgid "!bang for this engine"
+msgstr "對於這個引擎的 !bang"
+
+msgid "!bang for its categories"
+msgstr "對於其類別的 !bang"
+
+msgid "Median"
+msgstr "中位數"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "錯誤："
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr "這是您使用「搜尋網址」來到此處所採用設定的預覽。"
+
+msgid "Press save to copy these preferences to your browser."
+msgstr "按下儲存以將這些設定複製至您的瀏覽器。"
+
+msgid "Click here to view your browser preferences instead:"
+msgstr "請點擊此處查看您的瀏覽器偏好設定："
+
+msgid "General"
+msgstr "一般"
+
+msgid "Default categories"
+msgstr "預設分類"
+
+msgid "User interface"
+msgstr "使用者介面"
+
+msgid "Privacy"
+msgstr "隱私"
+
+msgid "Engines"
+msgstr "搜尋引擎"
+
+msgid "Currently used search engines"
+msgstr "目前使用的搜尋引擎"
+
+msgid "Special Queries"
+msgstr "特殊查詢"
+
+msgid "Cookies"
+msgstr "Cookies"
+
+msgid "Info"
+msgstr "資訊"
+
+msgid "Back to top"
+msgstr "返回頂端"
+
+msgid "Previous page"
+msgstr "上一頁"
+
+msgid "Next page"
+msgstr "下一頁"
+
+msgid "Display the front page"
+msgstr "顯示前端頁面"
+
+msgid "Search for..."
+msgstr "搜尋..."
+
+msgid "clear"
+msgstr "清除"
+
+msgid "search"
+msgstr "搜尋"
+
+msgid "There is currently no data available. "
+msgstr "目前無可用資料。"
+
+msgid "Engine name"
+msgstr "引擎名稱"
+
+msgid "Scores"
+msgstr "分數"
+
+msgid "Result count"
+msgstr "結果數量"
+
+msgid "Response time"
+msgstr "反應時間"
+
+msgid "Reliability"
+msgstr "可靠性"
+
+msgid "Total"
+msgstr "總計"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "正在處理"
+
+msgid "Warnings"
+msgstr "警告"
+
+msgid "Errors and exceptions"
+msgstr "錯誤及異常"
+
+msgid "Exception"
+msgstr "異常"
+
+msgid "Message"
+msgstr "訊息"
+
+msgid "Percentage"
+msgstr "百分比"
+
+msgid "Parameter"
+msgstr "參數"
+
+msgid "Filename"
+msgstr "檔名"
+
+msgid "Function"
+msgstr "函式"
+
+msgid "Code"
+msgstr "程式碼"
+
+msgid "Examples"
+msgstr "範例"
+
+msgid "Definitions"
+msgstr "定義"
+
+msgid "Synonyms"
+msgstr "同義詞"
+
+msgid "Feels Like"
+msgstr "體感溫度"
+
+msgid "Answers"
+msgstr "答案"
+
+msgid "Download results"
+msgstr "下載結果"
+
+msgid "Try searching for:"
+msgstr "嘗試搜尋："
+
+msgid "Messages from the search engines"
+msgstr "來自搜尋引擎的訊息"
+
+msgid "seconds"
+msgstr "秒"
+
+msgid "Search URL"
+msgstr "搜尋網址"
+
+msgid "Copied"
+msgstr "已複製"
+
+msgid "Copy"
+msgstr "複製"
+
+msgid "Suggestions"
+msgstr "建議"
+
+msgid "Search language"
+msgstr "搜尋語言"
+
+msgid "Default language"
+msgstr "預設語言"
+
+msgid "Auto-detect"
+msgstr "自動偵測"
+
+msgid "SafeSearch"
+msgstr "安全搜尋"
+
+msgid "Strict"
+msgstr "嚴格"
+
+msgid "Moderate"
+msgstr "適中"
+
+msgid "None"
+msgstr "無"
+
+msgid "Time range"
+msgstr "時間範圍"
+
+msgid "Anytime"
+msgstr "不限時間"
+
+msgid "Last day"
+msgstr "一天內"
+
+msgid "Last week"
+msgstr "一週內"
+
+msgid "Last month"
+msgstr "一個月內"
+
+msgid "Last year"
+msgstr "一年內"
+
+msgid "Information!"
+msgstr "資訊！"
+
+msgid "currently, there are no cookies defined."
+msgstr "目前沒有已儲存的 Cookie。"
+
+msgid "Sorry!"
+msgstr "抱歉！"
+
+msgid "No results were found. You can try to:"
+msgstr "未找到任何結果。您可以嘗試："
+
+msgid "There are no more results. You can try to:"
+msgstr "沒有更多的結果。您可以嘗試："
+
+msgid "Refresh the page."
+msgstr "重新整理頁面。"
+
+msgid "Search for another query or select another category (above)."
+msgstr "請以其他關鍵字搜尋或選擇其他類別（最上方）。"
+
+msgid "Change the search engine used in the preferences:"
+msgstr "在偏好設定裡更改使用的搜尋引擎："
+
+msgid "Switch to another instance:"
+msgstr "切換至另一個站點："
+
+msgid "Search for another query or select another category."
+msgstr "請以其他關鍵字搜尋或選擇其他類別。"
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "使用上一頁按鈕返回上一頁。"
+
+msgid "Allow"
+msgstr "允許"
+
+msgid "Keywords (first word in query)"
+msgstr "關鍵字（查詢中的第一個詞）"
+
+msgid "Name"
+msgstr "名稱"
+
+msgid "Description"
+msgstr "描述"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "這是 SearXNG 的即時回應模組列表。"
+
+msgid "This is the list of plugins."
+msgstr "這是外掛列表。"
+
+msgid "Autocomplete"
+msgstr "自動完成"
+
+msgid "Show possible queries as you type"
+msgstr "輸入時顯示可能的查詢項目"
+
+msgid "Center Alignment"
+msgstr "置中對齊"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "將搜尋結果置中 (Oscar layout)。"
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr "這是 SearXNG 在您的裝置上儲存的 Cookie 列表及其對應的值。"
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "透過此清單，您可以評估 SearXNG 的透明度。"
+
+msgid "Cookie name"
+msgstr "Cookie 名稱"
+
+msgid "Value"
+msgstr "值"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "目前偏好設定的搜尋 URL"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr "注意：在搜尋 URL 中指定自訂設定可能會降低隱私，因為這可能會將資料洩漏至點擊的結果網站。"
+
+msgid "URL to restore your preferences in another browser"
+msgstr "用於在其他瀏覽器上還原您的偏好設定的網址"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr "包含您的偏好設定的 URL。此 URL 可用於在其他裝置上恢復您的設定。"
+
+msgid "Copy preferences hash"
+msgstr "複製偏好設定雜湊值"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "插入複製（不帶 URL）的偏好設定雜湊來恢復"
+
+msgid "Preferences hash"
+msgstr "偏好設定雜湊"
+
+msgid "DOI Resolver"
+msgstr "DOI 解析器"
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr "此分頁在使用者介面中不存在，但您可以透過 !bangs 指令使用這些搜尋引擎進行搜尋。"
+
+msgid "Enable all"
+msgstr "全部啟用"
+
+msgid "Disable all"
+msgstr "全部停用"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "權重"
+
+msgid "Max time"
+msgstr "最大時間"
+
+msgid "Favicon Resolver"
+msgstr "網站圖標解析器"
+
+msgid "Display favicons near search results"
+msgstr "在搜尋結果旁顯示網站圖標"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr "這些設定只會儲存在您的 cookies 中，這樣我們無需也不會儲存關於您的資訊。"
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr "這些 cookies 只是為了提升您使用時的便利性，我們不會用來追蹤您的行為。"
+
+msgid "Save"
+msgstr "儲存"
+
+msgid "Reset defaults"
+msgstr "重設為預設值"
+
+msgid "Back"
+msgstr "返回"
+
+msgid "Hotkeys"
+msgstr "快速鍵"
+
+msgid "Vim-like"
+msgstr "Vim 風格"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr "使用快捷鍵來瀏覽搜尋頁面（需要Javascript）。按 H 開啟說明頁面。"
+
+msgid "Image proxy"
+msgstr "圖片代理"
+
+msgid "Proxy image results through SearXNG"
+msgstr "透過 SearXNG 代理圖片"
+
+msgid "What language do you prefer for search?"
+msgstr "您偏好用哪種語言搜尋？"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr "選擇自動偵測讓 SearXNG 自動判斷您的搜尋語言。"
+
+msgid "HTTP Method"
+msgstr "HTTP 方法"
+
+msgid "Change how forms are submitted"
+msgstr "變更提交表單的方式"
+
+msgid "Query in the page's title"
+msgstr "頁面標題顯示查詢關鍵字"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr "啟用時，結果頁的標題將包含您的查詢關鍵字。您的瀏覽器會記錄這個標題"
+
+msgid "Results in new tabs"
+msgstr "在新分頁顯示結果"
+
+msgid "Open result links in new browser tabs"
+msgstr "在新的瀏覽器分頁中開啟搜尋結果連結"
+
+msgid "Filter content"
+msgstr "過濾內容"
+
+msgid "Search on category select"
+msgstr "類別選取搜尋"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr "選擇一個類別時自動搜尋。關閉來選擇多項類別"
+
+msgid "Theme"
+msgstr "主題"
+
+msgid "Change the layout of SearXNG"
+msgstr "改變 SearXNG 的版面配置"
+
+msgid "Theme style"
+msgstr "主題樣式"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "選擇自動以遵循您的瀏覽器設定"
+
+msgid "Engine tokens"
+msgstr "引擎權杖"
+
+msgid "Access tokens for private engines"
+msgstr "私人引擎的存取權杖"
+
+msgid "Interface language"
+msgstr "介面語言"
+
+msgid "Change the language of the layout"
+msgstr "變更版面配置的語言"
+
+msgid "URL formatting"
+msgstr "URL 格式"
+
+msgid "Pretty"
+msgstr "美觀"
+
+msgid "Full"
+msgstr "完整"
+
+msgid "Host"
+msgstr "主機"
+
+msgid "Change result URL formatting"
+msgstr "更改結果的 URL 格式"
+
+msgid "Repository"
+msgstr "儲存庫"
+
+msgid "show media"
+msgstr "顯示媒體"
+
+msgid "hide media"
+msgstr "隱藏媒體"
+
+msgid "This site did not provide any description."
+msgstr "此網站未提供任何描述。"
+
+msgid "Filesize"
+msgstr "檔案大小"
+
+msgid "Date"
+msgstr "日期"
+
+msgid "Type"
+msgstr "分類"
+
+msgid "Download"
+msgstr "下載"
+
+msgid "Resolution"
+msgstr "解析度"
+
+msgid "Image formats"
+msgstr "圖片格式"
+
+msgid "original format"
+msgstr "原始格式"
+
+msgid "View source"
+msgstr "檢視來源"
+
+msgid "address"
+msgstr "地址"
+
+msgid "show map"
+msgstr "顯示地圖"
+
+msgid "hide map"
+msgstr "隱藏地圖"
+
+msgid "Version"
+msgstr "版本"
+
+msgid "Maintainer"
+msgstr "維護者"
+
+msgid "Updated at"
+msgstr "更新於"
+
+msgid "Tags"
+msgstr "標籤"
+
+msgid "Popularity"
+msgstr "知名度"
+
+msgid "License"
+msgstr "授權"
+
+msgid "Project"
+msgstr "專案"
+
+msgid "Project homepage"
+msgstr "專案主頁"
+
+msgid "Published date"
+msgstr "發布日期"
+
+msgid "Journal"
+msgstr "期刊"
+
+msgid "Editor"
+msgstr "編輯"
+
+msgid "Publisher"
+msgstr "出版者"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "國際標準期刊號（ISSN）"
+
+msgid "ISBN"
+msgstr "國際標準書號（ISBN）"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "磁力連結"
+
+msgid "torrent file"
+msgstr "種子檔案"
+
+msgid "Seeder"
+msgstr "做種用戶數"
+
+msgid "Leecher"
+msgstr "下載用戶數"
+
+msgid "Number of Files"
+msgstr "檔案數量"
+
+msgid "show video"
+msgstr "顯示影片"
+
+msgid "hide video"
+msgstr "隱藏影片"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

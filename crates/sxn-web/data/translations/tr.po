@@ -1,0 +1,1505 @@
+# Turkish translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# Arda Kılıçdağı <ardakilicdagi@gmail.com>, 2018
+# BouRock, 2020
+# Caner Başaran <basaran.caner@gmail.com>, 2014-2016
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2014
+# Markus Heiser <markus.heiser@darmarit.de>, 2022.
+# 0xFFD <barann.afsarr@gmail.com>, 2022.
+# crazychicken1 <seymaomay1809@gmail.com>, 2022.
+# Kayra Uylar <k.uylar@outlook.com>, 2022.
+# emirhan <xemirhankoc@gmail.com>, 2023.
+# return42 <markus.heiser@darmarit.de>, 2023, 2024.
+# plawlost <ceo@plawlabs.org>, 2023.
+# Oğuz Ersen <oguz@ersen.moe>, 2024.
+# ggnoredo <mail@fahriuzun.com>, 2024.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Oğuz Ersen <ersen@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Quitaxd <Quitaxd@users.noreply.translate.codeberg.org>, 2024.
+# sygmamess <sygmamess@users.noreply.translate.codeberg.org>, 2024, 2025.
+# ahmetax <ahmetax@users.noreply.translate.codeberg.org>, 2024, 2025.
+# ulsaa <ulsaa@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# ggnoredo <ggnoredo@users.noreply.translate.codeberg.org>, 2025.
+# plawlost <plawlost@users.noreply.translate.codeberg.org>, 2025.
+# akinu <akinu@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+# AhmetHakki1 <ahmethakki1@noreply.codeberg.org>, 2025.
+# Cookie_Monster <cookie_monster@noreply.codeberg.org>, 2025.
+# zbbhzdaajc <zbbhzdaajc@noreply.codeberg.org>, 2025.
+# musabustun <musabustun@noreply.codeberg.org>, 2025.
+# hhadi34 <hhadi34@noreply.codeberg.org>, 2025.
+# boradog <boradog@noreply.codeberg.org>, 2026.
+# cdli <cdli@noreply.codeberg.org>, 2026.
+# seferkalkan <seferkalkan@noreply.codeberg.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-10-29 14:05+0000\n"
+"Last-Translator: seferkalkan <seferkalkan@noreply.codeberg.org>\n"
+"Language: tr\n"
+"Language-Team: Turkish <https://translate.codeberg.org/projects/searxng/"
+"searxng/tr/>\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Weblate 2026.10.1\n"
+
+msgid "without further subgrouping"
+msgstr "daha fazla alt grup olmadan"
+
+msgid "other"
+msgstr "diğer"
+
+msgid "apps"
+msgstr "uygulamalar"
+
+msgid "blogs"
+msgstr "Blog"
+
+msgid "dictionaries"
+msgstr "sözlükler"
+
+msgid "files"
+msgstr "dosyalar"
+
+msgid "general"
+msgstr "genel"
+
+msgid "icons"
+msgstr "İkonlar"
+
+msgid "images"
+msgstr "görseller"
+
+msgid "it"
+msgstr "bilişim"
+
+msgid "lyrics"
+msgstr "şarkı sözleri"
+
+msgid "map"
+msgstr "harita"
+
+msgid "movies"
+msgstr "Filmler"
+
+msgid "music"
+msgstr "müzik"
+
+msgid "news"
+msgstr "haberler"
+
+msgid "onions"
+msgstr "onionlar (tor)"
+
+msgid "packages"
+msgstr "paketler"
+
+msgid "q&a"
+msgstr "soru ve cevap"
+
+msgid "radio"
+msgstr "radyo"
+
+msgid "repos"
+msgstr "repolar"
+
+msgid "science"
+msgstr "bilim"
+
+msgid "scientific publications"
+msgstr "bilimsel yayınlar"
+
+msgid "social media"
+msgstr "sosyal medya"
+
+msgid "software wikis"
+msgstr "yazılım vikileri"
+
+msgid "stock images"
+msgstr "Stok Görseller"
+
+msgid "translate"
+msgstr "Çeviri"
+
+msgid "tv"
+msgstr "televizyon"
+
+msgid "videos"
+msgstr "videolar"
+
+msgid "weather"
+msgstr "Hava Durumu"
+
+msgid "web"
+msgstr "ağ"
+
+msgid "auto"
+msgstr "otomatik"
+
+msgid "light"
+msgstr "aydınlık"
+
+msgid "dark"
+msgstr "karanlık"
+
+msgid "black"
+msgstr "siyah"
+
+msgid "Uptime"
+msgstr "Çalışma Süresi"
+
+msgid "About"
+msgstr "Hakkında"
+
+msgid "Average temp."
+msgstr "Ortalama sıcaklık."
+
+msgid "Cloud cover"
+msgstr "Bulut örtüsü"
+
+msgid "Condition"
+msgstr "Durum"
+
+msgid "Current condition"
+msgstr "Şimdiki durum"
+
+msgid "Evening"
+msgstr "Akşam"
+
+msgid "Feels like"
+msgstr "hissedilen"
+
+msgid "Humidity"
+msgstr "Rutubet"
+
+msgid "Max temp."
+msgstr "Maks. Sıcaklık"
+
+msgid "Min temp."
+msgstr "Min. Sıcaklık"
+
+msgid "Morning"
+msgstr "Sabah"
+
+msgid "Night"
+msgstr "Gece"
+
+msgid "Noon"
+msgstr "Öğlen"
+
+msgid "Pressure"
+msgstr "Basınç"
+
+msgid "Sunrise"
+msgstr "Gün doğumu"
+
+msgid "Sunset"
+msgstr "Gün batımı"
+
+msgid "Temperature"
+msgstr "Sıcaklık"
+
+msgid "UV index"
+msgstr "UV Endeksi"
+
+msgid "Visibility"
+msgstr "Görünürlük"
+
+msgid "Wind"
+msgstr "Rüzgâr"
+
+msgid "Clear sky"
+msgstr "Açık gökyüzü"
+
+msgid "Partly cloudy"
+msgstr "Parçalı bulutlu"
+
+msgid "Cloudy"
+msgstr "Bulutlu"
+
+msgid "Fair"
+msgstr "Güzel"
+
+msgid "Fog"
+msgstr "Sis"
+
+msgid "Light rain and thunder"
+msgstr "Gök gürültülü hafif yağmurlu"
+
+msgid "Light rain showers and thunder"
+msgstr "Gök gürültülü hafif sağanak"
+
+msgid "Light rain showers"
+msgstr "Hafif sağanak yağmur"
+
+msgid "Light rain"
+msgstr "Hafif yağmur"
+
+msgid "Rain and thunder"
+msgstr "Yağmurlu ve gök gürültülü"
+
+msgid "Rain showers and thunder"
+msgstr "Yağmur sağanakları ve gök gürültüsü"
+
+msgid "Rain showers"
+msgstr "Sağanak yağmur"
+
+msgid "Rain"
+msgstr "Yağmur"
+
+msgid "Heavy rain and thunder"
+msgstr "Şiddetli yağmur ve gök gürültüsü"
+
+msgid "Heavy rain showers and thunder"
+msgstr "Gök gürültülü şiddetli yağmur"
+
+msgid "Heavy rain showers"
+msgstr "Şiddetli sağanak yağış"
+
+msgid "Heavy rain"
+msgstr "Şiddetli Yağmur"
+
+msgid "Light sleet and thunder"
+msgstr "Hafif karla karışık yağmur ve gök gürültüsü"
+
+msgid "Light sleet showers and thunder"
+msgstr "Hafif karla karışık yağmur ve gök gürültüsü"
+
+msgid "Light sleet showers"
+msgstr "Hafif karla karışık yağmur"
+
+msgid "Light sleet"
+msgstr "Hafif karla karışık yağmur"
+
+msgid "Sleet and thunder"
+msgstr "Karla karışık yağmur ve gök gürültüsü"
+
+msgid "Sleet showers and thunder"
+msgstr "Karla karışık yağmur ve gök gürültüsü"
+
+msgid "Sleet showers"
+msgstr "Karla karışık yağmur"
+
+msgid "Sleet"
+msgstr "Karla karışık yağmur"
+
+msgid "Heavy sleet and thunder"
+msgstr "Şiddetli karla karışık yağmur ve gök gürültüsü"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "Şiddetli karla karışık yağmur ve gök gürültüsü"
+
+msgid "Heavy sleet showers"
+msgstr "Şiddetli karla karışık yağmur"
+
+msgid "Heavy sleet"
+msgstr "Yoğun karla karışık yağmur"
+
+msgid "Light snow and thunder"
+msgstr "Hafif kar ve gök gürültüsü"
+
+msgid "Light snow showers and thunder"
+msgstr "Hafif kar yağışı ve gök gürültüsü"
+
+msgid "Light snow showers"
+msgstr "Hafif kar yağışı"
+
+msgid "Light snow"
+msgstr "Hafif kar yağışı"
+
+msgid "Snow and thunder"
+msgstr "Kar ve gök gürültüsü"
+
+msgid "Snow showers and thunder"
+msgstr "Kar yağışı ve gök gürültüsü"
+
+msgid "Snow showers"
+msgstr "Kar yağışı"
+
+msgid "Snow"
+msgstr "Kar"
+
+msgid "Heavy snow and thunder"
+msgstr "Yoğun kar ve gök gürültüsü"
+
+msgid "Heavy snow showers and thunder"
+msgstr "Yoğun kar yağışı ve gök gürültüsü"
+
+msgid "Heavy snow showers"
+msgstr "Yoğun kar yağışı"
+
+msgid "Heavy snow"
+msgstr "Yoğun kar"
+
+msgid "subscribers"
+msgstr "aboneler"
+
+msgid "posts"
+msgstr "gönderiler"
+
+msgid "active users"
+msgstr "aktif kullanıcılar"
+
+msgid "comments"
+msgstr "yorumlar"
+
+msgid "user"
+msgstr "kullanıcı"
+
+msgid "community"
+msgstr "topluluk"
+
+msgid "points"
+msgstr "puanlar"
+
+msgid "title"
+msgstr "başlık"
+
+msgid "author"
+msgstr "yazar"
+
+msgid "open"
+msgstr "açık"
+
+msgid "closed"
+msgstr "kapalı"
+
+msgid "answered"
+msgstr "yanıtlandı"
+
+msgid "No item found"
+msgstr "Öğe bulunamadı"
+
+msgid "Source"
+msgstr "Kaynak"
+
+msgid "Error loading the next page"
+msgstr "Sonraki sayfa yüklenemedi"
+
+msgid "close"
+msgstr "Kapat"
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr "SearXNG'de kısayol tuşlarıyla nasıl gezinilir"
+
+msgid "Control"
+msgstr "Kontrol"
+
+msgid "Results"
+msgstr "Sonuçlar"
+
+msgid "Navigation"
+msgstr "Navigasyon"
+
+msgid "Other"
+msgstr "Diğer"
+
+msgid "remove focus from the focused input"
+msgstr "odaklanmış girdi alanından odağı kaldırın"
+
+msgid "copy url of the selected result to the clipboard"
+msgstr "Seçilen sonucun Url'sini panoya kopyala"
+
+msgid "toggle help window"
+msgstr "yardım penceresini aç/kapat"
+
+msgid "focus on the search input"
+msgstr "arama girişine odaklan"
+
+msgid "go to next page"
+msgstr "sonraki sayfaya git"
+
+msgid "open search result"
+msgstr "arama sonucunu aç"
+
+msgid "go to previous page"
+msgstr "önceki sayfaya git"
+
+msgid "reload page from the server"
+msgstr "sayfayı sunucudan yeniden yükle"
+
+msgid "open the result in a new tab"
+msgstr "sonucu yeni bir sekmede aç"
+
+msgid "select previous search result"
+msgstr "önceki arama sonucunu seç"
+
+msgid "select next search result"
+msgstr "Sonraki arama sonucunu seç"
+
+msgid "scroll one page up"
+msgstr "bir sayfa yukarı kaydır"
+
+msgid "scroll half a page down"
+msgstr "sayfayı yarım sayfa aşağı kaydır"
+
+msgid "scroll one page down"
+msgstr "bir sayfa aşağı kaydır"
+
+msgid "scroll to the top of the page"
+msgstr "sayfanın en üstüne kaydırın"
+
+msgid "scroll half a page up"
+msgstr "sayfayı yarım sayfa yukarı kaydır"
+
+msgid "scroll to the bottom of the page"
+msgstr "sayfanın en altına kaydırın"
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Geçersiz ayarlar, lütfen tercihlerinizi düzenleyin"
+
+msgid "Invalid settings"
+msgstr "Geçersiz ayarlar"
+
+msgid "search error"
+msgstr "arama hatası"
+
+msgid "timeout"
+msgstr "zaman aşımı"
+
+msgid "parsing error"
+msgstr "ayrıştırma hatası"
+
+msgid "HTTP protocol error"
+msgstr "HTTP protokol hatası"
+
+msgid "network error"
+msgstr "bağlantı hatası"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "SSL Hatası: Sertifika doğrulaması başarısız oldu"
+
+msgid "unexpected crash"
+msgstr "beklenmeyen çökme"
+
+msgid "HTTP error"
+msgstr "HTTP hatası"
+
+msgid "HTTP connection error"
+msgstr "HTTP bağlantı hatası"
+
+msgid "proxy error"
+msgstr "proxy hatası"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "çok fazla istek"
+
+msgid "access denied"
+msgstr "erişim engellendi"
+
+msgid "server API error"
+msgstr "sunucu API hatası"
+
+msgid "Suspended"
+msgstr "Askıya alındı"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} dakika önce"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} saat, {minutes} dakika önce"
+
+msgid "Generate different random values"
+msgstr "Farklı rastgele değerler üret"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Argümanların değerini hesapla {func}"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "{author} tarafından yayınlandı"
+
+msgid "Show route in map .."
+msgstr "Yol tarifini haritada goster .."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (ESKİ)"
+
+msgid "This entry has been superseded by"
+msgstr "Bu girişin yerini alan"
+
+msgid "Channel"
+msgstr "Kanal"
+
+msgid "bitrate"
+msgstr "bit hızı"
+
+msgid "votes"
+msgstr "oylar"
+
+msgid "clicks"
+msgstr "tıklamalar"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{firstCitationVelocityYear} yılından {lastCitationVelocityYear} yılına "
+"kadar {numCitations} alıntı(lar)"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Görsel bağlantısı okunamadı. Bu desteklenmeyen bir dosya uzantısı "
+"yüzünden olabilir. TinEye sadece JPEG, PNG, GIF, BMP, TIFF veya WebP "
+"uzantılı görselleri destekliyor."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Fotoğraf aranmak için fazla basit. TinEye 'ın başarılı şekilde çalışması "
+"için basit detaylar gereklidir."
+
+msgid "The image could not be downloaded."
+msgstr "Görsel indirilemedi."
+
+msgid "Language"
+msgstr "Dil"
+
+msgid "Book rating"
+msgstr "Kitap değerlendirmesi"
+
+msgid "File quality"
+msgstr "Dosya kalitesi"
+
+msgid "Ahmia blacklist"
+msgstr "Ahmia kara listesi"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "Ahmia kara listesinde görünen onion sonuçlarını filtrele"
+
+msgid "Calculator"
+msgstr "hesap makinesi"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "Matematiksel ifadeleri ayrıştırır ve çözer."
+
+msgid "Hash plugin"
+msgstr "Hash eklentisi"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"Dizileri farklı hash özetlerine dönüştürür. Kullanılabilir işlevler: md5,"
+" sha1, sha224, sha256, sha384, sha512."
+
+msgid "hash digest"
+msgstr "özdeğer"
+
+msgid "Hostnames plugin"
+msgstr "Sunucu adı eklentisi"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+"Sunucu adını yeniden yazın ve sunucu adına göre sonuçları kaldırın ya da "
+"önceliklendirin."
+
+msgid "Infinite scroll"
+msgstr "Sonsuz kaydırma"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr "Sayfayı aşağı doğru kaydırırken otomatik olarak yeni sayfayı yükler"
+
+msgid "Open Access DOI rewrite"
+msgstr "Açık Erişim DOI yeniden yazma"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Mevcut olduğunda yayınların açık erişim sürümlerine yeniden yönlendirerek"
+" ödeme ekranlarını önle"
+
+msgid "Self Information"
+msgstr "kişisel bilgi"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Sorgu \"ip\" ise IP adresinizi, \"user-agent\" ise kullanıcı aracınızı "
+"gösterir."
+
+msgid "Your IP is: "
+msgstr "IP adresiniz: "
+
+msgid "Your user-agent is: "
+msgstr "Kullanıcı-ajanınız: "
+
+msgid "Timezones plugin"
+msgstr "Saat Dilimleri Eklentisi"
+
+msgid "Display the current time on different time zones."
+msgstr "Farklı saat dilimlerindeki zamanı gösterir."
+
+msgid "Tor check plugin"
+msgstr "Tor kontrol eklentisi"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"Bu eklenti, isteğin adresinin bir Tor çıkış düğümü olup olmadığını "
+"kontrol eder ve varsa kullanıcıyı bilgilendirir; check.torproject.org "
+"gibi, ancak SearXNG'den."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Tor çıkış noktalarinin listesini indiremiyor"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Su anda Tor'a baglisiniz ve dış IP adresiniz var gibi görünüyor"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Tor kullanmıyorsunuz ve harici IP adresiniz var"
+
+msgid "Tracker URL remover"
+msgstr "Takip URL kaldırıcı"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Takip parametrelerini URL'den kaldır"
+
+msgid "Unit converter plugin"
+msgstr "Birim dönüştürme eklentisi"
+
+msgid "Convert between units"
+msgstr "Birimler arasında dönüştürme"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Sayfa bulunamadı"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "%(search_page)s sayfasına git."
+
+msgid "search page"
+msgstr "arama sayfası"
+
+msgid "Donate"
+msgstr "Bağış"
+
+msgid "Preferences"
+msgstr "Tercihler"
+
+msgid "Powered by"
+msgstr "Destekleyen"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "Gizliliğiniz önemseyen, açık meta arama motoru"
+
+msgid "Source code"
+msgstr "Kaynak kodu"
+
+msgid "Issue tracker"
+msgstr "Sorun izleyici"
+
+msgid "Engine stats"
+msgstr "Motor istatistikleri"
+
+msgid "Public instances"
+msgstr "Açık sunucular"
+
+msgid "Privacy policy"
+msgstr "Gizlilik politikası"
+
+msgid "Contact instance maintainer"
+msgstr "Sunucu sahibi ile iletişime geçin"
+
+msgid "Click on the magnifier to perform search"
+msgstr "Arama yapmak için büyütece tıklayın"
+
+msgid "Length"
+msgstr "Uzunluk"
+
+msgid "Views"
+msgstr "Görüntülemeler"
+
+msgid "Author"
+msgstr "Hazırlayan"
+
+msgid "cached"
+msgstr "önbellek"
+
+msgid "No HTTPS"
+msgstr "HTTPS Yok"
+
+msgid "View error logs and submit a bug report"
+msgstr "Hata kayıtlarını incele ve bir hata raporu gönder"
+
+msgid "!bang for this engine"
+msgstr "bu motor için"
+
+msgid "!bang for its categories"
+msgstr "bu kategoriler için"
+
+msgid "Median"
+msgstr "ortalama"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Hatalar:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+"Bu, buraya ulaşmak için kullandığınız 'Arama URL'si' tarafından "
+"kullanılan ayarların önizlemesidir."
+
+msgid "Press save to copy these preferences to your browser."
+msgstr "Bu tercihleri tarayıcınıza kayıt etmek için kayıt tuşuna basın."
+
+msgid "Click here to view your browser preferences instead:"
+msgstr "Buraya tıklayarak tarayıcı tercihlerinizi inceleyen:"
+
+msgid "General"
+msgstr "Genel"
+
+msgid "Default categories"
+msgstr "Varsayılan kategoriler"
+
+msgid "User interface"
+msgstr "Kullanıcı arayüzü"
+
+msgid "Privacy"
+msgstr "Gizlilik"
+
+msgid "Engines"
+msgstr "Motorlar"
+
+msgid "Currently used search engines"
+msgstr "Şu anda kullanılan arama motorları"
+
+msgid "Special Queries"
+msgstr "Özel Arama Sorguları"
+
+msgid "Cookies"
+msgstr "Tanımlama Bilgileri"
+
+msgid "Info"
+msgstr "Bilgi"
+
+msgid "Back to top"
+msgstr "Yukarıya dön"
+
+msgid "Previous page"
+msgstr "Önceki sayfa"
+
+msgid "Next page"
+msgstr "Sonraki sayfa"
+
+msgid "Display the front page"
+msgstr "Ön sayfayı göster"
+
+msgid "Search for..."
+msgstr "Aranan..."
+
+msgid "clear"
+msgstr "temizle"
+
+msgid "search"
+msgstr "ara"
+
+msgid "There is currently no data available. "
+msgstr "Şu anda mevcut veri yok. "
+
+msgid "Engine name"
+msgstr "Motor adı"
+
+msgid "Scores"
+msgstr "Skor"
+
+msgid "Result count"
+msgstr "Sonuç sayısı"
+
+msgid "Response time"
+msgstr "Yanıt süresi"
+
+msgid "Reliability"
+msgstr "Güvenilirlik"
+
+msgid "Total"
+msgstr "Toplam"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "İşlem"
+
+msgid "Warnings"
+msgstr "Uyarılar"
+
+msgid "Errors and exceptions"
+msgstr "Hatalar ve istisnalar"
+
+msgid "Exception"
+msgstr "İstisna"
+
+msgid "Message"
+msgstr "Mesaj"
+
+msgid "Percentage"
+msgstr "Yüzde"
+
+msgid "Parameter"
+msgstr "Parametre"
+
+msgid "Filename"
+msgstr "Dosya adı"
+
+msgid "Function"
+msgstr "İşlev"
+
+msgid "Code"
+msgstr "Kod"
+
+msgid "Examples"
+msgstr "Örnekler"
+
+msgid "Definitions"
+msgstr "Tanımlar"
+
+msgid "Synonyms"
+msgstr "Eş Anlamlılar"
+
+msgid "Feels Like"
+msgstr "Hissedilen"
+
+msgid "Answers"
+msgstr "Yanıtlar"
+
+msgid "Download results"
+msgstr "Sonuçlarını indir"
+
+msgid "Try searching for:"
+msgstr "Aramaya çalışılan:"
+
+msgid "Messages from the search engines"
+msgstr "Arama motorlarından gelen mesajlar"
+
+msgid "seconds"
+msgstr "s"
+
+msgid "Search URL"
+msgstr "Arama URL'si"
+
+msgid "Copied"
+msgstr "kopyalandı"
+
+msgid "Copy"
+msgstr "kopyala"
+
+msgid "Suggestions"
+msgstr "Öneriler"
+
+msgid "Search language"
+msgstr "Arama dili"
+
+msgid "Default language"
+msgstr "Varsayılan dil"
+
+msgid "Auto-detect"
+msgstr "Özdevimli algılama"
+
+msgid "SafeSearch"
+msgstr "Güvenli Arama"
+
+msgid "Strict"
+msgstr "Sıkı"
+
+msgid "Moderate"
+msgstr "Orta"
+
+msgid "None"
+msgstr "Yok"
+
+msgid "Time range"
+msgstr "Zaman aralığı"
+
+msgid "Anytime"
+msgstr "Herhangi bir zaman"
+
+msgid "Last day"
+msgstr "Geçen gün"
+
+msgid "Last week"
+msgstr "Geçen hafta"
+
+msgid "Last month"
+msgstr "Geçen ay"
+
+msgid "Last year"
+msgstr "Geçen yıl"
+
+msgid "Information!"
+msgstr "Bilgiler!"
+
+msgid "currently, there are no cookies defined."
+msgstr "şu anda, tanımlanmış tanımlama bilgileri yok."
+
+msgid "Sorry!"
+msgstr "Üzgünüz!"
+
+msgid "No results were found. You can try to:"
+msgstr "Hiç sonuç bulunamadı. Bunları deneyebilirsin:"
+
+msgid "There are no more results. You can try to:"
+msgstr "Daha fazla sonuç yok. Şunu deneyebilirsin:"
+
+msgid "Refresh the page."
+msgstr "Sayfayı yenile."
+
+msgid "Search for another query or select another category (above)."
+msgstr "Başka bir sorguyu ara veya başka bir kategori seç (yukarıda)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "Ayarlardan kullanılan arama motorunu değiştir:"
+
+msgid "Switch to another instance:"
+msgstr "Başka bir sağlayıcıya geçiş yapın:"
+
+msgid "Search for another query or select another category."
+msgstr "Başka bir sorgu arayın veya başka bir kategori seçin."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "Önceki sayfa butonunu kullanarak bir önceki sayfaya geri dön."
+
+msgid "Allow"
+msgstr "İzin ver"
+
+msgid "Keywords (first word in query)"
+msgstr "Anahtar kelimeler (sorgudaki ilk kelime)"
+
+msgid "Name"
+msgstr "Ad"
+
+msgid "Description"
+msgstr "Açıklama"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "Bu, SearXNG'in anlık cevap modüllerinin listesidir."
+
+msgid "This is the list of plugins."
+msgstr "Bu eklentilerin listesidir."
+
+msgid "Autocomplete"
+msgstr "Otomatik tamamlama"
+
+msgid "Show possible queries as you type"
+msgstr "Yazarken olası sorguları göster"
+
+msgid "Center Alignment"
+msgstr "Ortaya hizalama"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Sonuçları sayfanın ortasında göster (Oscar düzeni)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"Bu, SearXNG'nin bilgasayarında sakladığı çerezlerin ve çerezlerin "
+"değerlerinin bir listesidir."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "Bu liste ile SearXNG'nin şeffaflığını değerlendirebilirsiniz."
+
+msgid "Cookie name"
+msgstr "Tanımlama bilgisi adı"
+
+msgid "Value"
+msgstr "Değer"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "Şu anda kaydedilmiş tercihlerin arama URL'si"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Not: Arama URL'sinde özel ayarların belirtilmesi, tıklanan sonuç "
+"sitelerine veri sızdırarak gizliliği azaltabilir."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "Seçeneklerinizi farklı bir tarayıcıda yükleme URL'i"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"Tercihlerinizi içeren bir URL. Bu URL, ayarlarınızı farklı bir cihazda "
+"geri yüklemek için kullanılabilir."
+
+msgid "Copy preferences hash"
+msgstr "Ayarlar hash değerini kopyala"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "Geri yüklemek için kopyalanan tercihleri hash (URL olmadan) ekleyin"
+
+msgid "Preferences hash"
+msgstr "Hah tercihleri"
+
+msgid "DOI Resolver"
+msgstr "DOI Çözümleyici"
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Bu sekme kullanıcı arayüzünde mevcut değildir, ancak !bangs aracılığıyla "
+"bu motorlarla arama yapabilirsiniz."
+
+msgid "Enable all"
+msgstr "Hepsini etkinleştir"
+
+msgid "Disable all"
+msgstr "Hepsini hızmet dışı bırak"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "Ağırlık"
+
+msgid "Max time"
+msgstr "En fazla zaman"
+
+msgid "Favicon Resolver"
+msgstr "Favicon Çözümleyicisi"
+
+msgid "Display favicons near search results"
+msgstr "Arama sonuçlarının yanında favsimgelerini göster"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Bu ayarlar çerezlerinizde saklanır. Bu sayede sizinle ilgili bu verileri "
+"saklamamız gerekmez."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Bu çerezler yalnızca sizin rahatlığınız için kullanılır; sizi takip etmek"
+" için kullanmayız."
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Reset defaults"
+msgstr "Varsayılanları sıfırla"
+
+msgid "Back"
+msgstr "Geri"
+
+msgid "Hotkeys"
+msgstr "Kısayollar"
+
+msgid "Vim-like"
+msgstr "Vim-tarzı"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Kısayollar ile arama sonuçlarını hareket ettirin (JavaScript gerektirir)."
+" Ana sayfada veya sonuç sayfasında yardım almak için \"h\" tuşuna basın."
+
+msgid "Image proxy"
+msgstr "Görsel vekil sunucu"
+
+msgid "Proxy image results through SearXNG"
+msgstr "SearXNG aracılığıyla proxy görüntü sonuçları"
+
+msgid "What language do you prefer for search?"
+msgstr "Arama için hangi dili tercih edersiniz?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+"SearXNG'nin sorgunuzun dilini algılamasına izin vermek için Özdevimli "
+"algıla'yı seçin."
+
+msgid "HTTP Method"
+msgstr "HTTP Metodu"
+
+msgid "Change how forms are submitted"
+msgstr "Formların nasıl gönderildiğini değiştir"
+
+msgid "Query in the page's title"
+msgstr "Sayfanın başındaki arama sorgusu"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Bu etkinleştirildiği zaman sonuç sayfasının başlığı arama sonuçlarınızı "
+"da içerir. Tarayıcınız bu başlığı kaydedebilir"
+
+msgid "Results in new tabs"
+msgstr "Sonuçlar yeni sekmelerde"
+
+msgid "Open result links in new browser tabs"
+msgstr "Sonuç bağlantılarını yeni tarayıcı sekmelerinde aç"
+
+msgid "Filter content"
+msgstr "İçeriği süzün"
+
+msgid "Search on category select"
+msgstr "Kategori seçimine göre ara"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Bir kategori seçilirse anında arama yapın. Birden fazla kategori seçmek "
+"için devre dışı bırakın"
+
+msgid "Theme"
+msgstr "Tema"
+
+msgid "Change the layout of SearXNG"
+msgstr "SearXNG'nin düzenini değiştirin"
+
+msgid "Theme style"
+msgstr "Tema stili"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "İnternet tarayıcınızın ayarlarını kullanmak için otomatik modu seçin"
+
+msgid "Engine tokens"
+msgstr "Motor belirteçleri"
+
+msgid "Access tokens for private engines"
+msgstr "Özel motorlar için erişim belirteçleri"
+
+msgid "Interface language"
+msgstr "Arayüz dili"
+
+msgid "Change the language of the layout"
+msgstr "Düzen dilini değiştirin"
+
+msgid "URL formatting"
+msgstr "URL Formatı"
+
+msgid "Pretty"
+msgstr "Tatlı"
+
+msgid "Full"
+msgstr "Tam dolu"
+
+msgid "Host"
+msgstr "Host"
+
+msgid "Change result URL formatting"
+msgstr "Sonuç URL biçimlendirmesini değiştir"
+
+msgid "Repository"
+msgstr "Depo"
+
+msgid "show media"
+msgstr "medyayı göster"
+
+msgid "hide media"
+msgstr "medyayı gizle"
+
+msgid "This site did not provide any description."
+msgstr "Bu site herhangi bir açıklama sağlamadı."
+
+msgid "Filesize"
+msgstr "Dosya boyutu"
+
+msgid "Date"
+msgstr "Gün"
+
+msgid "Type"
+msgstr "Yaz"
+
+msgid "Download"
+msgstr "İndir"
+
+msgid "Resolution"
+msgstr "Çözünürlük"
+
+msgid "Image formats"
+msgstr "Resim formatları"
+
+msgid "original format"
+msgstr "Orijinal format"
+
+msgid "View source"
+msgstr "Kaynağı göster"
+
+msgid "address"
+msgstr "adres"
+
+msgid "show map"
+msgstr "haritayı göster"
+
+msgid "hide map"
+msgstr "haritayı gizle"
+
+msgid "Version"
+msgstr "Sürüm"
+
+msgid "Maintainer"
+msgstr "Sahibi"
+
+msgid "Updated at"
+msgstr "Güncellenme tarihi"
+
+msgid "Tags"
+msgstr "Etiketler"
+
+msgid "Popularity"
+msgstr "Popülerlik"
+
+msgid "License"
+msgstr "Lisans"
+
+msgid "Project"
+msgstr "Proje"
+
+msgid "Project homepage"
+msgstr "Proje ana sayfası"
+
+msgid "Published date"
+msgstr "Yayınlanma tarihi"
+
+msgid "Journal"
+msgstr "Günlük"
+
+msgid "Editor"
+msgstr "Editör"
+
+msgid "Publisher"
+msgstr "Yayımlayıcı"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "magnet bağlantısı"
+
+msgid "torrent file"
+msgstr "torrent dosyası"
+
+msgid "Seeder"
+msgstr "Gönderenler"
+
+msgid "Leecher"
+msgstr "Çekenler"
+
+msgid "Number of Files"
+msgstr "Dosya Sayısı"
+
+msgid "show video"
+msgstr "videoyu göster"
+
+msgid "hide video"
+msgstr "videoyu gizle"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

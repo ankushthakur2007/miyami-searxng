@@ -1,0 +1,429 @@
+# miyami's own interface texts in ca (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: ca\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Skip to content"
+msgstr "Vés al contingut"
+
+msgid "Menu"
+msgstr "Menú"
+
+msgid "Main"
+msgstr "Navegació principal"
+
+msgid "Switch theme"
+msgstr "Canvia el tema"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "un metacercador. Sense seguiment, sense perfil, sense anuncis."
+
+msgid "Footer"
+msgstr "Peu de pàgina"
+
+msgid "Search syntax"
+msgstr "Sintaxi de cerca"
+
+msgid "Previous image"
+msgstr "Imatge anterior"
+
+msgid "Next image"
+msgstr "Imatge següent"
+
+msgid "Visit page"
+msgstr "Visita la pàgina"
+
+msgid "Open image"
+msgstr "Obre la imatge"
+
+msgid "Remove {host}"
+msgstr "Elimina {host}"
+
+msgid "Loading more results…"
+msgstr "S'estan carregant més resultats…"
+
+msgid "Page {n}"
+msgstr "Pàgina {n}"
+
+msgid "Page {n} loaded"
+msgstr "Pàgina {n} carregada"
+
+msgid "Retry"
+msgstr "Torna-ho a provar"
+
+msgid "loading…"
+msgstr "s'està carregant…"
+
+msgid "no preview"
+msgstr "sense previsualització"
+
+msgid "The original could not be loaded"
+msgstr "No s'ha pogut carregar l'original"
+
+msgid "Error {status}"
+msgstr "Error {status}"
+
+msgid "Search the web."
+msgstr "Cerqueu al web."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} tria un cercador"
+
+msgid "{bang} a category"
+msgstr "{bang} una categoria"
+
+msgid "{lang} a language"
+msgstr "{lang} una llengua"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} un temps límit"
+
+msgid "Your feed"
+msgstr "El vostre canal"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Afegiu un canal RSS o Atom…"
+
+msgid "RSS or Atom feed URL"
+msgstr "URL del canal RSS o Atom"
+
+msgid "Add"
+msgstr "Afegeix"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Encara no hi ha cap canal. Enganxeu l'adreça d'un canal RSS o Atom."
+
+msgid "Recent searches"
+msgstr "Cerques recents"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Dreceres dels cercadors ({n})"
+
+msgid "Pages"
+msgstr "Pàgines"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Les instàncies públiques de SearXNG que ara mateix estan en línia (la llista prové de {link}). Obriu-ne una per cercar-hi, o feu servir {bang} aquí perquè miyami els ho pregunti per vós."
+
+msgid "Instance"
+msgstr "Instància"
+
+msgid "{seconds} s"
+msgstr "{seconds} s"
+
+msgid "{n} %"
+msgstr "{n} %"
+
+msgid "Search there"
+msgstr "Cerca-hi"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "El catàleg de searx.space no és accessible ara mateix. Torneu-ho a provar d'aquí a un minut."
+
+msgid "Categories"
+msgstr "Categories"
+
+msgid "Show details"
+msgstr "Mostra els detalls"
+
+msgid "More facts"
+msgstr "Més dades"
+
+msgid "Official website"
+msgstr "Lloc web oficial"
+
+msgid "Found by"
+msgstr "Trobat per"
+
+msgid "Image results"
+msgstr "Resultats d'imatges"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "View image: {title}"
+msgstr "Mostra la imatge: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Cap imatge per a «{query}»"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Els cercadors d'imatges no han trobat res. Proveu amb altres paraules o cerqueu a"
+
+msgid "Video results"
+msgstr "Resultats de vídeos"
+
+msgid "Play {title}"
+msgstr "Reprodueix {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Cap vídeo per a «{query}»"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Els cercadors de vídeos no han trobat res. Proveu amb altres paraules o cerqueu a"
+
+msgid "Search query"
+msgstr "Consulta de cerca"
+
+msgid "Sections"
+msgstr "Seccions"
+
+msgid "Plugins"
+msgstr "Connectors"
+
+msgid "Preferences saved."
+msgstr "Preferències desades."
+
+msgid "The tab a search starts in"
+msgstr "La pestanya on comença una cerca"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Obre la versió d'accés obert d'un article quan n'hi ha"
+
+msgid "Limit the results by their age"
+msgstr "Limita els resultats per l'antiguitat"
+
+msgid "Behaviour"
+msgstr "Comportament"
+
+msgid "Leaks"
+msgstr "Fuites de dades"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Un cercador pot estar desactivat en una categoria i activat en una altra."
+
+msgid "Bangs"
+msgstr "Bangs"
+
+msgid "{bangs} pick engines for one search."
+msgstr "Els {bangs} trien cercadors per a una sola cerca."
+
+msgid "pages"
+msgstr "pàgines"
+
+msgid "{n} off"
+msgstr "{n} desactivats"
+
+msgid "Supports"
+msgstr "Admet"
+
+msgid "{engine} in {category}"
+msgstr "{engine} a {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Sempre actives: la primera paraula de la consulta les crida."
+
+msgid "The same value, to paste below on another device"
+msgstr "El mateix valor, per enganxar-lo a sota en un altre dispositiu"
+
+msgid "Paste a copied hash, then save"
+msgstr "Enganxeu un hash copiat i deseu"
+
+msgid "Data"
+msgstr "Dades"
+
+msgid "Show all {n} rows"
+msgstr "Mostra totes les {n} files"
+
+msgid "Coordinates"
+msgstr "Coordenades"
+
+msgid "Package"
+msgstr "Paquet"
+
+msgid "Results for “{query}”"
+msgstr "Resultats per a «{query}»"
+
+msgid "Filters"
+msgstr "Filtres"
+
+msgid "No engine answered"
+msgstr "Cap cercador no ha respost"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Els cercadors de sota no han respost a temps o han retornat un error."
+
+msgid "Try again"
+msgstr "Torna-ho a provar"
+
+msgid "Engine errors"
+msgstr "Errors dels cercadors"
+
+msgid "No results for “{query}”"
+msgstr "Cap resultat per a «{query}»"
+
+msgid "Check the spelling."
+msgstr "Comproveu l'ortografia."
+
+msgid "Search all engines for “{query}”"
+msgstr "Cerca «{query}» a tots els cercadors"
+
+msgid "Search in"
+msgstr "Cerca a"
+
+msgid "Engines: {n} answered"
+msgstr "Cercadors: {n} han respost"
+
+msgid "in {seconds} s"
+msgstr "en {seconds} s"
+
+msgid "{n} failed"
+msgstr "{n} han fallat"
+
+msgid "Status"
+msgstr "Estat"
+
+msgid "ok"
+msgstr "correcte"
+
+msgid "Page"
+msgstr "Pàgina"
+
+msgid "Pagination"
+msgstr "Paginació"
+
+msgid "About this search"
+msgstr "Quant a aquesta cerca"
+
+msgid "Since the last restart of this instance."
+msgstr "Des de l'última reinicialització d'aquesta instància."
+
+msgid "Searches"
+msgstr "Cerques"
+
+msgid "Success"
+msgstr "Correctes"
+
+msgid "Errors"
+msgstr "Errors"
+
+msgid "Empty"
+msgstr "Buides"
+
+msgid "Total time"
+msgstr "Temps total"
+
+msgid "Last call"
+msgstr "Última crida"
+
+msgid "Last error"
+msgstr "Últim error"
+
+msgid "{n} in a row"
+msgstr "{n} seguides"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Cercadors que han fallat, estan suspesos o no han trobat res diverses vegades seguides en les últimes cerques."
+
+msgid "Empty in a row"
+msgstr "Buides seguides"
+
+msgid "No errors recorded since the last restart."
+msgstr "No s'ha registrat cap error des de l'última reinicialització."
+
+msgid "{n} meanings"
+msgstr "{n} significats"
+
+msgid "Details"
+msgstr "Detalls"
+
+msgid "Forecast"
+msgstr "Previsió"
+
+msgid "Time"
+msgstr "Hora"
+
+msgid "Random value generator"
+msgstr "Generador de valors aleatoris"
+
+msgid "Statistics functions"
+msgstr "Funcions estadístiques"
+
+msgid "books"
+msgstr "llibres"
+
+msgid "shopping"
+msgstr "compres"
+
+msgid "Stars"
+msgstr "Estrelles"
+
+msgid "Downloads"
+msgstr "Baixades"
+
+msgid "Duration"
+msgstr "Durada"
+
+msgid "Score"
+msgstr "Puntuació"
+
+msgid "This instance does not answer this request."
+msgstr "Aquesta instància no respon a aquesta sol·licitud."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Potser l'adreça està mal escrita o la pàgina s'ha mogut. Cerqueu el que volíeu trobar."
+
+msgid "Something went wrong"
+msgstr "Alguna cosa ha anat malament"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "La instància no ha pogut crear aquesta pàgina. Torneu-ho a provar d'aquí a un moment."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Aquesta adreça ha enviat més cerques de les que la instància respon. Torneu-ho a provar d'aquí a {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Les sol·licituds automatitzades es limiten per evitar que els cercadors bloquegin aquesta instància."
+
+msgid "RSS feed: “{query}”"
+msgstr "Canal RSS: «{query}»"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Afegiu aquesta adreça a un lector de canals per seguir la cerca."
+
+msgid "Feed address"
+msgstr "Adreça del canal"
+
+msgid "Open in {instance}"
+msgstr "Obre a {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} cercador"
+msgstr[1] "{n} cercadors"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} instància està en línia."
+msgstr[1] "{n} instàncies estan en línia."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} fitxer"
+msgstr[1] "{n} fitxers"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Aproximadament {n} resultat"
+msgstr[1] "Aproximadament {n} resultats"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} cercador ha fallat"
+msgstr[1] "{n} cercadors han fallat"
+
+msgid "Definitions"
+msgstr "Definicions"
+
+msgid "close"
+msgstr "tanca"
+
+msgid "DOI Resolver"
+msgstr "Resolutor de DOI"
+
+msgid "Results"
+msgstr "Resultats"

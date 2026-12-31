@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- synthetic: bt4gprx.com answers 403 (Cloudflare) to the capture network; the RSS of the search as upstream reads it -->
+<rss version="2.0">
+<channel>
+<title>BT4G Search Results: ubuntu</title>
+<link>https://bt4gprx.com/search?q=ubuntu</link>
+<description>BT4G is a BitTorrent search engine</description>
+<item>
+<title>ubuntu-24.04.1-desktop-amd64.iso</title>
+<link>magnet:?xt=urn:btih:4a3f5e08bcef825718eda30637230585e3330599&amp;dn=ubuntu-24.04.1-desktop-amd64.iso</link>
+<guid>https://bt4gprx.com/magnet/4a3f5e08bcef825718eda30637230585e3330599</guid>
+<description>ubuntu-24.04.1-desktop-amd64.iso&lt;br&gt;5.69GB&lt;br&gt;1 files</description>
+<pubDate>Fri,30 Aug 2024 12:01:02 +0000</pubDate>
+</item>
+<item>
+<title>Ubuntu Linux Bible</title>
+<link>magnet:?xt=urn:btih:232cd67eb3ffbd7c37bf9ec3ee887417e5ae1ee6&amp;dn=Ubuntu+Linux+Bible</link>
+<guid>https://bt4gprx.com/magnet/232cd67eb3ffbd7c37bf9ec3ee887417e5ae1ee6</guid>
+<description><![CDATA[Ubuntu Linux Bible<br>8.16MB<br>2 files]]></description>
+<pubDate>Tue,12 Dec 2023 08:15:28 +0000</pubDate>
+</item>
+</channel>
+</rss>

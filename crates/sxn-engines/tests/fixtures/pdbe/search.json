@@ -1,0 +1,71 @@
+{
+ "responseHeader": {
+  "status": 0,
+  "QTime": 0,
+  "params": {
+   "q": "hemoglobin",
+   "wt": "json"
+  }
+ },
+ "response": {
+  "numFound": 1664,
+  "start": 0,
+  "docs": [
+   {
+    "citation_title": "Structure of Hemoglobin from flightless bird (Struthio camelus)",
+    "entry_author_list": [
+     "Jaimohan SM, Naresh MD, Mandal AB"
+    ],
+    "journal": "To be published",
+    "pdb_id": "3a59",
+    "release_year": 2009,
+    "status": "REL",
+    "title": "Structure of Hemoglobin from flightless bird (Struthio camelus)"
+   },
+   {
+    "citation_title": "Structure of Hemoglobin from flightless bird (Struthio camelus)",
+    "entry_author_list": [
+     "Jaimohan SM, Naresh MD, Mandal AB"
+    ],
+    "journal": "To be published",
+    "pdb_id": "3a59",
+    "release_year": 2009,
+    "status": "REL",
+    "title": "Structure of Hemoglobin from flightless bird (Struthio camelus)"
+   },
+   {
+    "citation_title": "Crystal structure determination of cat (Felis silvestris catus) hemoglobin at 2.9 angstrom resolution",
+    "entry_author_list": [
+     "Balasubramanian M, Sathya Moorthy P, Neelagandan K, Ponnuswamy MN"
+    ],
+    "journal": "To be published",
+    "pdb_id": "3gys",
+    "release_year": 2010,
+    "status": "REL",
+    "title": "Crystal structure determination of cat (Felis silvestris catus) hemoglobin at 2.9 angstrom resolution"
+   },
+   {
+    "citation_title": "Purification, Crystallization and X-ray Diffraction Studies of Pigeon Hemoglobin",
+    "entry_author_list": [
+     "Sathya Moorthy P, Neelagandan K, Balasubramanian M, Ponnuswamy MN"
+    ],
+    "journal": "To be published",
+    "pdb_id": "3dhr",
+    "release_year": 2009,
+    "status": "REL",
+    "title": "Crystal Structure Determination of Methemoglobin from Pigeon at 2 Angstrom Resolution (Columba livia)"
+   },
+   {
+    "pdb_id": "1abc",
+    "status": "OBS",
+    "title": "OLD HEMOGLOBIN",
+    "superseded_by": "2xyz"
+   },
+   {
+    "pdb_id": "9zzz",
+    "status": "HPUB",
+    "title": "ON HOLD"
+   }
+  ]
+ }
+}

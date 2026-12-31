@@ -1,0 +1,412 @@
+# miyami's own interface texts in ko (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: ko\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Skip to content"
+msgstr "본문으로 건너뛰기"
+
+msgid "Menu"
+msgstr "메뉴"
+
+msgid "Main"
+msgstr "주 메뉴"
+
+msgid "Switch theme"
+msgstr "테마 바꾸기"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "메타 검색엔진. 추적도, 프로필도, 광고도 없습니다."
+
+msgid "Footer"
+msgstr "바닥글"
+
+msgid "Search syntax"
+msgstr "검색 문법"
+
+msgid "Previous image"
+msgstr "이전 이미지"
+
+msgid "Next image"
+msgstr "다음 이미지"
+
+msgid "Visit page"
+msgstr "페이지 방문"
+
+msgid "Open image"
+msgstr "이미지 열기"
+
+msgid "Remove {host}"
+msgstr "{host} 제거"
+
+msgid "Loading more results…"
+msgstr "결과를 더 불러오는 중…"
+
+msgid "Page {n}"
+msgstr "{n}페이지"
+
+msgid "Page {n} loaded"
+msgstr "{n}페이지를 불러왔습니다"
+
+msgid "Retry"
+msgstr "다시 시도"
+
+msgid "loading…"
+msgstr "불러오는 중…"
+
+msgid "no preview"
+msgstr "미리보기 없음"
+
+msgid "The original could not be loaded"
+msgstr "원본을 불러올 수 없습니다"
+
+msgid "Error {status}"
+msgstr "오류 {status}"
+
+msgid "Search the web."
+msgstr "웹을 검색하세요."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} 검색엔진 선택"
+
+msgid "{bang} a category"
+msgstr "{bang} 카테고리"
+
+msgid "{lang} a language"
+msgstr "{lang} 언어"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} 제한 시간"
+
+msgid "Your feed"
+msgstr "내 피드"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "RSS 또는 Atom 피드 추가…"
+
+msgid "RSS or Atom feed URL"
+msgstr "RSS 또는 Atom 피드 URL"
+
+msgid "Add"
+msgstr "추가"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "아직 피드가 없습니다. RSS 또는 Atom 피드의 주소를 붙여 넣으세요."
+
+msgid "Recent searches"
+msgstr "최근 검색"
+
+msgid "Engine shortcuts ({n})"
+msgstr "검색엔진 단축키 ({n})"
+
+msgid "Pages"
+msgstr "페이지"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "지금 온라인 상태인 공개 SearXNG 인스턴스입니다(목록 출처: {link}). 하나를 열어 그곳에서 검색하거나, 여기서 {bang} 을(를) 사용하면 miyami가 대신 물어봅니다."
+
+msgid "Instance"
+msgstr "인스턴스"
+
+msgid "{seconds} s"
+msgstr "{seconds}초"
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "그곳에서 검색"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "지금은 searx.space 목록에 연결할 수 없습니다. 1분 후에 다시 시도하세요."
+
+msgid "Categories"
+msgstr "카테고리"
+
+msgid "Show details"
+msgstr "자세히 보기"
+
+msgid "More facts"
+msgstr "더 많은 정보"
+
+msgid "Official website"
+msgstr "공식 웹사이트"
+
+msgid "Found by"
+msgstr "찾은 곳:"
+
+msgid "Image results"
+msgstr "이미지 결과"
+
+msgid "Format"
+msgstr "형식"
+
+msgid "View image: {title}"
+msgstr "이미지 보기: {title}"
+
+msgid "No images for “{query}”"
+msgstr "‘{query}’에 대한 이미지 없음"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "이미지 검색엔진이 아무것도 찾지 못했습니다. 다른 단어를 사용하거나 다음에서 검색하세요:"
+
+msgid "Video results"
+msgstr "동영상 결과"
+
+msgid "Play {title}"
+msgstr "{title} 재생"
+
+msgid "No videos for “{query}”"
+msgstr "‘{query}’에 대한 동영상 없음"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "동영상 검색엔진이 아무것도 찾지 못했습니다. 다른 단어를 사용하거나 다음에서 검색하세요:"
+
+msgid "Search query"
+msgstr "검색어"
+
+msgid "Sections"
+msgstr "섹션"
+
+msgid "Plugins"
+msgstr "플러그인"
+
+msgid "Preferences saved."
+msgstr "설정을 저장했습니다."
+
+msgid "The tab a search starts in"
+msgstr "검색을 시작할 탭"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "논문의 오픈 액세스 버전이 있으면 엽니다"
+
+msgid "Limit the results by their age"
+msgstr "결과를 기간으로 제한합니다"
+
+msgid "Behaviour"
+msgstr "동작"
+
+msgid "Leaks"
+msgstr "정보 유출 방지"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "검색엔진을 한 카테고리에서는 끄고 다른 카테고리에서는 켜 둘 수 있습니다."
+
+msgid "Bangs"
+msgstr "뱅"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs}으로 한 번의 검색에 쓸 검색엔진을 고릅니다."
+
+msgid "pages"
+msgstr "페이지 넘김"
+
+msgid "{n} off"
+msgstr "{n}개 꺼짐"
+
+msgid "Supports"
+msgstr "지원"
+
+msgid "{engine} in {category}"
+msgstr "{category}의 {engine}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "항상 켜짐: 검색어의 첫 단어로 호출합니다."
+
+msgid "The same value, to paste below on another device"
+msgstr "같은 값입니다. 다른 기기에서 아래에 붙여 넣으세요"
+
+msgid "Paste a copied hash, then save"
+msgstr "복사한 해시를 붙여 넣고 저장하세요"
+
+msgid "Data"
+msgstr "데이터"
+
+msgid "Show all {n} rows"
+msgstr "{n}개 행 모두 보기"
+
+msgid "Coordinates"
+msgstr "좌표"
+
+msgid "Package"
+msgstr "패키지"
+
+msgid "Results for “{query}”"
+msgstr "‘{query}’ 검색 결과"
+
+msgid "Filters"
+msgstr "필터"
+
+msgid "No engine answered"
+msgstr "응답한 검색엔진이 없습니다"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "아래 검색엔진이 제시간에 응답하지 않았거나 오류를 반환했습니다."
+
+msgid "Try again"
+msgstr "다시 시도"
+
+msgid "Engine errors"
+msgstr "검색엔진 오류"
+
+msgid "No results for “{query}”"
+msgstr "‘{query}’에 대한 결과 없음"
+
+msgid "Check the spelling."
+msgstr "맞춤법을 확인하세요."
+
+msgid "Search all engines for “{query}”"
+msgstr "모든 검색엔진에서 ‘{query}’ 검색"
+
+msgid "Search in"
+msgstr "다음에서 검색:"
+
+msgid "Engines: {n} answered"
+msgstr "검색엔진: {n}개 응답"
+
+msgid "in {seconds} s"
+msgstr "{seconds}초"
+
+msgid "{n} failed"
+msgstr "{n}개 실패"
+
+msgid "Status"
+msgstr "상태"
+
+msgid "ok"
+msgstr "정상"
+
+msgid "Page"
+msgstr "페이지"
+
+msgid "Pagination"
+msgstr "페이지 이동"
+
+msgid "About this search"
+msgstr "이 검색 정보"
+
+msgid "Since the last restart of this instance."
+msgstr "이 인스턴스를 마지막으로 다시 시작한 이후."
+
+msgid "Searches"
+msgstr "검색"
+
+msgid "Success"
+msgstr "성공"
+
+msgid "Errors"
+msgstr "오류"
+
+msgid "Empty"
+msgstr "결과 없음"
+
+msgid "Total time"
+msgstr "총 시간"
+
+msgid "Last call"
+msgstr "마지막 호출"
+
+msgid "Last error"
+msgstr "마지막 오류"
+
+msgid "{n} in a row"
+msgstr "{n}회 연속"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "최근 검색에서 실패했거나, 중단되었거나, 여러 번 연속으로 아무것도 찾지 못한 검색엔진입니다."
+
+msgid "Empty in a row"
+msgstr "연속 결과 없음"
+
+msgid "No errors recorded since the last restart."
+msgstr "마지막으로 다시 시작한 이후 기록된 오류가 없습니다."
+
+msgid "{n} meanings"
+msgstr "뜻 {n}개"
+
+msgid "Details"
+msgstr "세부 정보"
+
+msgid "Forecast"
+msgstr "예보"
+
+msgid "Time"
+msgstr "시간"
+
+msgid "Random value generator"
+msgstr "무작위 값 생성기"
+
+msgid "Statistics functions"
+msgstr "통계 함수"
+
+msgid "books"
+msgstr "도서"
+
+msgid "shopping"
+msgstr "쇼핑"
+
+msgid "Stars"
+msgstr "별점"
+
+msgid "Downloads"
+msgstr "다운로드"
+
+msgid "Duration"
+msgstr "길이"
+
+msgid "Score"
+msgstr "점수"
+
+msgid "This instance does not answer this request."
+msgstr "이 인스턴스는 이 요청에 응답하지 않습니다."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "주소를 잘못 입력했거나 페이지가 이동했을 수 있습니다. 대신 찾으려던 내용을 검색해 보세요."
+
+msgid "Something went wrong"
+msgstr "문제가 발생했습니다"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "인스턴스가 이 페이지를 만들지 못했습니다. 잠시 후 다시 시도하세요."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "이 주소에서 인스턴스가 처리하는 것보다 많은 검색을 보냈습니다. {time} 후에 다시 시도하세요."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "검색엔진이 이 인스턴스를 차단하지 않도록 자동화된 요청을 제한합니다."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS 피드: ‘{query}’"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "이 주소를 피드 리더에 추가하면 이 검색을 구독할 수 있습니다."
+
+msgid "Feed address"
+msgstr "피드 주소"
+
+msgid "Open in {instance}"
+msgstr "{instance}에서 열기"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "검색엔진 {n}개"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "인스턴스 {n}개가 온라인 상태입니다."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "파일 {n}개"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "결과 약 {n}개"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "검색엔진 {n}개 실패"

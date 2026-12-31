@@ -1,0 +1,9 @@
+{% if result.price or result.merchant or result.shipping or result.source_country %}
+<p class="result__byline">
+  {%- if result.price %}<strong class="result__price">{{ result.price }}</strong>{% endif -%}
+  {%- if result.merchant %}<span>{{ result.merchant }}</span>{% endif -%}
+  {%- if result.shipping %}<span>{{ result.shipping }}</span>{% endif -%}
+  {%- if result.source_country %}<span>{{ result.source_country }}</span>{% endif -%}
+</p>
+{% endif %}
+{% if result.content %}<p class="result__snippet">{{ result.content }}</p>{% endif %}

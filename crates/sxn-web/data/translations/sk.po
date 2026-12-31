@@ -1,0 +1,1489 @@
+# Slovak translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# Jan Hovancik, 2017
+# Markus Heiser <markus.heiser@darmarit.de>, 2022.
+# Fero Novák <itzwowsmile@gmail.com>, 2022.
+# JohnyPeaN <johnypean@gmail.com>, 2022.
+# return42 <markus.heiser@darmarit.de>, 2023.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Vision <Vision@users.noreply.translate.codeberg.org>, 2024.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# Vision <vision@users.noreply.translate.codeberg.org>, 2025.
+# curtwheeler <curtwheeler@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+# whytf <whytf@noreply.codeberg.org>, 2025.
+# kolegacik <kolegacik@noreply.codeberg.org>, 2025.
+# lukisko <lukisko@noreply.codeberg.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version:  searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-08-21 20:55+0000\n"
+"Last-Translator: return42 <return42@noreply.codeberg.org>\n"
+"Language: sk\n"
+"Language-Team: Slovak "
+"<https://translate.codeberg.org/projects/searxng/searxng/sk/>\n"
+"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n == 1 ? 0 : n % 1 == 0 "
+"&& n >= 2 && n <= 4 ? 1 : n % 1 != 0 ? 2: 3);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "without further subgrouping"
+msgstr "bez ďalšieho zoskupenia"
+
+msgid "other"
+msgstr "ostatné"
+
+msgid "apps"
+msgstr "aplikácie"
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr "slovníky"
+
+msgid "files"
+msgstr "súbory"
+
+msgid "general"
+msgstr "všeobecné"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "obrázky"
+
+msgid "it"
+msgstr "technológia"
+
+msgid "lyrics"
+msgstr "texty piesní"
+
+msgid "map"
+msgstr "mapa"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "hudba"
+
+msgid "news"
+msgstr "správy"
+
+msgid "onions"
+msgstr "onions"
+
+msgid "packages"
+msgstr "programové balíčky"
+
+msgid "q&a"
+msgstr "otázky a odpovede"
+
+msgid "radio"
+msgstr "rádio"
+
+msgid "repos"
+msgstr "repozitáre"
+
+msgid "science"
+msgstr "veda"
+
+msgid "scientific publications"
+msgstr "vedecké publikácie"
+
+msgid "social media"
+msgstr "sociálne médiá"
+
+msgid "software wikis"
+msgstr "Dokumentácie aplikácií"
+
+msgid "stock images"
+msgstr ""
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr "tv"
+
+msgid "videos"
+msgstr "videá"
+
+msgid "weather"
+msgstr ""
+
+msgid "web"
+msgstr "web"
+
+msgid "auto"
+msgstr "automaticky"
+
+msgid "light"
+msgstr "svetlý"
+
+msgid "dark"
+msgstr "tmavý"
+
+msgid "black"
+msgstr "čierna"
+
+msgid "Uptime"
+msgstr "Doba prevádzky"
+
+msgid "About"
+msgstr "O nás"
+
+msgid "Average temp."
+msgstr "Priemerná teplota"
+
+msgid "Cloud cover"
+msgstr "Oblačnosť"
+
+msgid "Condition"
+msgstr "Podmienka"
+
+msgid "Current condition"
+msgstr "Aktuálna podmienka"
+
+msgid "Evening"
+msgstr "Večer"
+
+msgid "Feels like"
+msgstr "Pocitovo ako"
+
+msgid "Humidity"
+msgstr "Vlhkosť"
+
+msgid "Max temp."
+msgstr "Max teplota"
+
+msgid "Min temp."
+msgstr "Min teplota"
+
+msgid "Morning"
+msgstr "Ráno"
+
+msgid "Night"
+msgstr "Noc"
+
+msgid "Noon"
+msgstr "Poludnie"
+
+msgid "Pressure"
+msgstr "Tlak"
+
+msgid "Sunrise"
+msgstr "Východ slnka"
+
+msgid "Sunset"
+msgstr "Západ slnka"
+
+msgid "Temperature"
+msgstr "Teplota"
+
+msgid "UV index"
+msgstr "Index UV"
+
+msgid "Visibility"
+msgstr "Viditeľnosť"
+
+msgid "Wind"
+msgstr "Vietor"
+
+msgid "Clear sky"
+msgstr "Jasno"
+
+msgid "Partly cloudy"
+msgstr "Čiastočne zamračené"
+
+msgid "Cloudy"
+msgstr "Oblačno"
+
+msgid "Fair"
+msgstr "Polojasno"
+
+msgid "Fog"
+msgstr "Hmla"
+
+msgid "Light rain and thunder"
+msgstr "Slabý dážď a búrky"
+
+msgid "Light rain showers and thunder"
+msgstr "Slabé dažďové prehánky a búrky"
+
+msgid "Light rain showers"
+msgstr "Slabé dažďové prehánky"
+
+msgid "Light rain"
+msgstr "Slabý dážď"
+
+msgid "Rain and thunder"
+msgstr "Dážď a búrky"
+
+msgid "Rain showers and thunder"
+msgstr "Dažďové prehánky a búrky"
+
+msgid "Rain showers"
+msgstr "Dažďové prehánky"
+
+msgid "Rain"
+msgstr "Dážď"
+
+msgid "Heavy rain and thunder"
+msgstr "Silný dážď a búrky"
+
+msgid "Heavy rain showers and thunder"
+msgstr "Silné dažďové prehánky s búrkami"
+
+msgid "Heavy rain showers"
+msgstr "Silné dažďové prehánký"
+
+msgid "Heavy rain"
+msgstr "Silný dážď"
+
+msgid "Light sleet and thunder"
+msgstr "Slabý dážď so snehom a búrky"
+
+msgid "Light sleet showers and thunder"
+msgstr "Slabé prehánky dažďa so snehom a búrky"
+
+msgid "Light sleet showers"
+msgstr "Slabé prehánky dažda so snehom"
+
+msgid "Light sleet"
+msgstr "Slabý dážď so snehom"
+
+msgid "Sleet and thunder"
+msgstr "Dážď so snehom a búrky"
+
+msgid "Sleet showers and thunder"
+msgstr "Prehánky dažďu so snehom a búrky"
+
+msgid "Sleet showers"
+msgstr "Prehánky dažďa so snehom"
+
+msgid "Sleet"
+msgstr "Dážď so snehom"
+
+msgid "Heavy sleet and thunder"
+msgstr "Silný dážď so snehom a hromy"
+
+msgid "Heavy sleet showers and thunder"
+msgstr ""
+
+msgid "Heavy sleet showers"
+msgstr ""
+
+msgid "Heavy sleet"
+msgstr "Silný dážď so snehom"
+
+msgid "Light snow and thunder"
+msgstr "Slabé sneženie a búrky"
+
+msgid "Light snow showers and thunder"
+msgstr "Slabé snehové prehánky a búrky"
+
+msgid "Light snow showers"
+msgstr "Slabé snehové prehánky"
+
+msgid "Light snow"
+msgstr "Slabé sneženie"
+
+msgid "Snow and thunder"
+msgstr "Sneženie s búrkami"
+
+msgid "Snow showers and thunder"
+msgstr "Snehové prehánky s búrkami"
+
+msgid "Snow showers"
+msgstr "Snehové prehánky"
+
+msgid "Snow"
+msgstr "Sneženie"
+
+msgid "Heavy snow and thunder"
+msgstr "Silné sneženie a búrky"
+
+msgid "Heavy snow showers and thunder"
+msgstr "Silné snehové prehánky a búrky"
+
+msgid "Heavy snow showers"
+msgstr "Silné snehové prehánky"
+
+msgid "Heavy snow"
+msgstr "Silné sneženie"
+
+msgid "subscribers"
+msgstr "odberatelia"
+
+msgid "posts"
+msgstr "príspevky"
+
+msgid "active users"
+msgstr "aktívny používatelia"
+
+msgid "comments"
+msgstr "komentáre"
+
+msgid "user"
+msgstr "používateľ"
+
+msgid "community"
+msgstr "komunita"
+
+msgid "points"
+msgstr "body"
+
+msgid "title"
+msgstr "názov"
+
+msgid "author"
+msgstr "autor"
+
+msgid "open"
+msgstr "Otvoriť"
+
+msgid "closed"
+msgstr "Zatvoriť"
+
+msgid "answered"
+msgstr "Odpovedané"
+
+msgid "No item found"
+msgstr "Nič sa nenašlo"
+
+msgid "Source"
+msgstr "Zdroj"
+
+msgid "Error loading the next page"
+msgstr "Chyba pri načítaní ďalšej stránky"
+
+msgid "close"
+msgstr ""
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr ""
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr ""
+
+msgid "open search result"
+msgstr ""
+
+msgid "go to previous page"
+msgstr ""
+
+msgid "reload page from the server"
+msgstr ""
+
+msgid "open the result in a new tab"
+msgstr ""
+
+msgid "select previous search result"
+msgstr ""
+
+msgid "select next search result"
+msgstr ""
+
+msgid "scroll one page up"
+msgstr ""
+
+msgid "scroll half a page down"
+msgstr ""
+
+msgid "scroll one page down"
+msgstr ""
+
+msgid "scroll to the top of the page"
+msgstr ""
+
+msgid "scroll half a page up"
+msgstr ""
+
+msgid "scroll to the bottom of the page"
+msgstr ""
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Nesprávne nastavenia, prosím upravte svoje predvoľby"
+
+msgid "Invalid settings"
+msgstr "Nesprávne nastavenia"
+
+msgid "search error"
+msgstr "chyba vyhľadávania"
+
+msgid "timeout"
+msgstr "časový limit"
+
+msgid "parsing error"
+msgstr "chyba parsovania"
+
+msgid "HTTP protocol error"
+msgstr "chyba HTTP protokolu"
+
+msgid "network error"
+msgstr "chyba siete"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "SSL error: overenie certifikátu zlyhalo"
+
+msgid "unexpected crash"
+msgstr "neočakávaná chyba"
+
+msgid "HTTP error"
+msgstr "HTTP chyba"
+
+msgid "HTTP connection error"
+msgstr "chyba pripojenia cez HTTP"
+
+msgid "proxy error"
+msgstr "chyba proxy"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "priveľa žiadostí"
+
+msgid "access denied"
+msgstr "prístup bol odmietnutý"
+
+msgid "server API error"
+msgstr "API chyba servera"
+
+msgid "Suspended"
+msgstr "Pozastavené"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "pred {minutes} minútami"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "pred {hours} hodinami, {minutes} minútami"
+
+msgid "Generate different random values"
+msgstr "Vytvoriť rôzné náhodné hodnoty"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Vypočítať {func} z argumentov"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "Autor: {author}"
+
+msgid "Show route in map .."
+msgstr "Zobraziť trasu na mape .."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (ZASTARANÉ)"
+
+msgid "This entry has been superseded by"
+msgstr "Táto položka bola nahradená"
+
+msgid "Channel"
+msgstr "Kanál"
+
+msgid "bitrate"
+msgstr "bitrate"
+
+msgid "votes"
+msgstr "hlasy"
+
+msgid "clicks"
+msgstr "kliknutia"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} citácií od roku {firstCitationVelocityYear} do roku "
+"{lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Danú webovú adresu obrázka sa nepodarilo načítať. Môže to byť spôsobené "
+"nepodporovaným formátom súboru. TinEye podporuje iba obrázky JPEG, PNG, "
+"GIF, BMP, TIFF alebo WebP."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Obrázok je príliš nízkej kvality na to aby sa našla zhoda. TinEye "
+"vyžaduje vyššiu kvalitu detailov v obrázku na identifikáciu zhôd."
+
+msgid "The image could not be downloaded."
+msgstr "Obrázok nemohol byť stiahnutý."
+
+msgid "Language"
+msgstr "Jazyk"
+
+msgid "Book rating"
+msgstr "Hodnotenie knižky"
+
+msgid "File quality"
+msgstr "Kvalita súboru"
+
+msgid "Ahmia blacklist"
+msgstr "Čierna listina Ahmia"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "Odfiltruj výsledky onion, ktoré sa zobrazujú na čiernej listine Ahmia."
+
+msgid "Calculator"
+msgstr "Kalkulačka"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "Zpracováva a rieši matematické výrazy."
+
+msgid "Hash plugin"
+msgstr "Hash plugin"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"Previest text an rôzne hash digesty. Dostupné funkcie: md5, sha1, sha224,"
+" sha256, sha384, sha512."
+
+msgid "hash digest"
+msgstr "hash hodnota"
+
+msgid "Hostnames plugin"
+msgstr "Plugin názvov hostiteľov"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+"Prepíše názov hostitelov a odstráni alebo prioritizuje výsledky na "
+"základe názvu hostitela"
+
+msgid "Infinite scroll"
+msgstr "Nekonečné posúvanie"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"Automaticky načítať ďalšiu stránku pri posunutí na koniec aktuálnej "
+"stránky"
+
+msgid "Open Access DOI rewrite"
+msgstr "Otvoriť prístup k prepísaniu DOI"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Vyhnúť sa plateným bránam presmerovaním na verejne prístupné verzie "
+"publikácií ak sú k dispozícii"
+
+msgid "Self Information"
+msgstr "Vlastné informácie"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Zobrazí vašu IP, ak je dopyt „ip“, a váš user agent, ak je dopyt „user-"
+"agent“."
+
+msgid "Your IP is: "
+msgstr "Vaša IP adresa je: "
+
+msgid "Your user-agent is: "
+msgstr "Váš používateľský agent je: "
+
+msgid "Timezones plugin"
+msgstr "Doplnok časových pásiem"
+
+msgid "Display the current time on different time zones."
+msgstr "Zobraziť aktuálny čas v rozličných časových zónach."
+
+msgid "Tor check plugin"
+msgstr "Kontrola Tor plugin"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"Tento plugin kontroluje, či žiadaná adresa je výstupný bod TORu, a "
+"informuje používateľa ak je, ako check.torproject.org ale od SearXNG."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Nepodarilo sa stiahnuť zoznam výstupných uzlov Tor z"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Používate Tor a vyzerá to, že máte externú IP adresu"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Nepoužívate Tor a máte externú IP adresu"
+
+msgid "Tracker URL remover"
+msgstr "Odstraňovanie sledovacích argumentov"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Odstrániť sledovacie argumenty z vrátenej URL"
+
+msgid "Unit converter plugin"
+msgstr "Modul konvertora jednotiek"
+
+msgid "Convert between units"
+msgstr "Previesť medzi jednotkami"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Stránka sa nenašla"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Choď na %(search_page)s."
+
+msgid "search page"
+msgstr "stránka vyhľadávania"
+
+msgid "Donate"
+msgstr "Prispejte"
+
+msgid "Preferences"
+msgstr "Nastavenia"
+
+msgid "Powered by"
+msgstr "Používame"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "otvorený metavyhľadávač rešpektujúci súkromie"
+
+msgid "Source code"
+msgstr "Zdrojový kód"
+
+msgid "Issue tracker"
+msgstr "Sledovanie problémov"
+
+msgid "Engine stats"
+msgstr "Štatistiky vyhľadávača"
+
+msgid "Public instances"
+msgstr "Verejné inštancie"
+
+msgid "Privacy policy"
+msgstr "Ochrana súkromia"
+
+msgid "Contact instance maintainer"
+msgstr "Kontaktujte správcu inštancie"
+
+msgid "Click on the magnifier to perform search"
+msgstr "Kliknite na lupu pre vyhľadávanie"
+
+msgid "Length"
+msgstr "Dĺžka"
+
+msgid "Views"
+msgstr "Zobrazenia"
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "cached"
+msgstr "z vyrovnávacej pamäte"
+
+msgid "No HTTPS"
+msgstr "Žiadne HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "Zobraziť záznamy chýb a odoslať hlásenie o chybe"
+
+msgid "!bang for this engine"
+msgstr "!bang pre tento vyhľadávač"
+
+msgid "!bang for its categories"
+msgstr "!bang pre jeho kategórie"
+
+msgid "Median"
+msgstr "Medián"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Chyby:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+
+msgid "Press save to copy these preferences to your browser."
+msgstr "Stlačte uložiť na zkopírovanie týchto preferencií do vášho prehliadača."
+
+msgid "Click here to view your browser preferences instead:"
+msgstr "Kliknutím tu namiesto toho zobrazíte preferencie vášho prehliadača:"
+
+msgid "General"
+msgstr "Všeobecné"
+
+msgid "Default categories"
+msgstr "Predvolené kategórie"
+
+msgid "User interface"
+msgstr "Používateľské rozhranie"
+
+msgid "Privacy"
+msgstr "Súkromie"
+
+msgid "Engines"
+msgstr "Vyhľadávače"
+
+msgid "Currently used search engines"
+msgstr "List práve používaných vyhľadávačov"
+
+msgid "Special Queries"
+msgstr "Špeciálne vyhľadávania"
+
+msgid "Cookies"
+msgstr "Cookies"
+
+msgid "Info"
+msgstr "Informácie"
+
+msgid "Back to top"
+msgstr "Späť na začiatok"
+
+msgid "Previous page"
+msgstr "Predošlá strana"
+
+msgid "Next page"
+msgstr "Ďalšia strana"
+
+msgid "Display the front page"
+msgstr "Zobraz úvodnú stranu"
+
+msgid "Search for..."
+msgstr "Hľadať..."
+
+msgid "clear"
+msgstr "vyčistiť"
+
+msgid "search"
+msgstr "hľadať"
+
+msgid "There is currently no data available. "
+msgstr "Momentálne nie su dostupné žiadne dáta."
+
+msgid "Engine name"
+msgstr "Názov vyhľadávača"
+
+msgid "Scores"
+msgstr "Hodnotenia"
+
+msgid "Result count"
+msgstr "Počet výsledkov"
+
+msgid "Response time"
+msgstr "Doba odozvy"
+
+msgid "Reliability"
+msgstr "Spoľahlivosť"
+
+msgid "Total"
+msgstr "Celkom"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "Spracovávanie"
+
+msgid "Warnings"
+msgstr "Varovania"
+
+msgid "Errors and exceptions"
+msgstr "Chyby a výnimky"
+
+msgid "Exception"
+msgstr "Výnimka"
+
+msgid "Message"
+msgstr "Správa"
+
+msgid "Percentage"
+msgstr "Úroveň"
+
+msgid "Parameter"
+msgstr "Parameter"
+
+msgid "Filename"
+msgstr "Názov súboru"
+
+msgid "Function"
+msgstr "Funkcia"
+
+msgid "Code"
+msgstr "Kód"
+
+msgid "Examples"
+msgstr "Príklady"
+
+msgid "Definitions"
+msgstr "Definície"
+
+msgid "Synonyms"
+msgstr "Synonymá"
+
+msgid "Feels Like"
+msgstr "Pocitovo ako"
+
+msgid "Answers"
+msgstr "Odpovede"
+
+msgid "Download results"
+msgstr "Výsledky na stiahnutie"
+
+msgid "Try searching for:"
+msgstr "Skús hľadať:"
+
+msgid "Messages from the search engines"
+msgstr "Hlásenia z vyhľadávačov"
+
+msgid "seconds"
+msgstr "sekundy"
+
+msgid "Search URL"
+msgstr "Adresa URL vyhľadávania"
+
+msgid "Copied"
+msgstr "Skopírované"
+
+msgid "Copy"
+msgstr "Kopírovať"
+
+msgid "Suggestions"
+msgstr "Návrhy"
+
+msgid "Search language"
+msgstr "Jazyk vyhľadávania"
+
+msgid "Default language"
+msgstr "Predvolený jazyk"
+
+msgid "Auto-detect"
+msgstr "Auto-detekcia"
+
+msgid "SafeSearch"
+msgstr "Bezpečné vyhľadávanie"
+
+msgid "Strict"
+msgstr "Striktné"
+
+msgid "Moderate"
+msgstr "Mierne"
+
+msgid "None"
+msgstr "Žiadne"
+
+msgid "Time range"
+msgstr "Časový rozsah"
+
+msgid "Anytime"
+msgstr "Kedykoľvek"
+
+msgid "Last day"
+msgstr "Posledný deň"
+
+msgid "Last week"
+msgstr "Posledný týždeň"
+
+msgid "Last month"
+msgstr "Posledný mesiac"
+
+msgid "Last year"
+msgstr "Posledný rok"
+
+msgid "Information!"
+msgstr "Informácia!"
+
+msgid "currently, there are no cookies defined."
+msgstr "momentálne nie su definované žiadne cookies."
+
+msgid "Sorry!"
+msgstr "Je nám ľúto!"
+
+msgid "No results were found. You can try to:"
+msgstr "Nenašli sa žiadne výsledky. Môžete skúsiť:"
+
+msgid "There are no more results. You can try to:"
+msgstr "Nie sú k dispozícii žiadne ďalšie výsledky. Môžete skúsiť:"
+
+msgid "Refresh the page."
+msgstr "Obnovte stránku."
+
+msgid "Search for another query or select another category (above)."
+msgstr "Vyhľadajte inú požiadavku alebo vyberte inú kategóriu (vyššie)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "Zmeňte použitý vyhľadávač v preferenciách:"
+
+msgid "Switch to another instance:"
+msgstr "Prepnúť na inú inštanciu:"
+
+msgid "Search for another query or select another category."
+msgstr "Vyhľadajte inú požiadavku alebo vyberte inú kategóriu."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr ""
+"Vráťte sa na predchádzajúcu stránku pomocou tlačidla predchádzajúcej "
+"stránky."
+
+msgid "Allow"
+msgstr "Povoliť"
+
+msgid "Keywords (first word in query)"
+msgstr "Kľúčové slová (prvé slovo v dopyte)"
+
+msgid "Name"
+msgstr "Názov"
+
+msgid "Description"
+msgstr "Popis"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "Toto je zoznam modulov okamžitých odpovedí SearXNG."
+
+msgid "This is the list of plugins."
+msgstr "Toto je zoznam pluginov."
+
+msgid "Autocomplete"
+msgstr "Automatické dokončovanie"
+
+msgid "Show possible queries as you type"
+msgstr ""
+
+msgid "Center Alignment"
+msgstr "Zarovnanie na stred"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Zobrazenie výsledkov v strede stránky (Oscar layout)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"Toto je zoznam cookies a ich hodnôt, ktoré vo vašom počítači ukladá "
+"SearXNG."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr ""
+
+msgid "Cookie name"
+msgstr "Názov cookie"
+
+msgid "Value"
+msgstr "Hodnota"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "Vyhľadávacia adresa (URL) stávajúcich, uložených nastavení"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Poznámka: zadanie osobitých nastavení vo vyhľadávacej adrese (URL) môže "
+"zredukovať úroveň súkromia tým že poskytne doplňujúce údaje kliknutým "
+"adresám vo výsledkoch."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "Adresa (URL) pre obnovu nastavení v inom prehliadači"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"Adresa URL obsahujúca vaše preferencie. Túto adresu URL môžete použiť na "
+"obnovenie nastavení v inom zariadení."
+
+msgid "Copy preferences hash"
+msgstr "Kopírovať hash predvolieb"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "Vložte skopírovaný hash kód predvolieb (bez adresy URL) na obnovenie"
+
+msgid "Preferences hash"
+msgstr "Hash kód predvolieb"
+
+msgid "DOI Resolver"
+msgstr ""
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+
+msgid "Enable all"
+msgstr "Povoliť všetko"
+
+msgid "Disable all"
+msgstr "Zakázať všetko"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "Váha/Hmotnosť"
+
+msgid "Max time"
+msgstr "Maximálny čas"
+
+msgid "Favicon Resolver"
+msgstr "Riešiteľ favikón"
+
+msgid "Display favicons near search results"
+msgstr "Zobraziť favikóny pri výsledkoch vyhľadávania"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Tieto nastavenia sú uložené v cookies, čo nám umožňuje neukladať dáta o "
+"vás na našej strane."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Tieto cookies slúžia výhradné pre vaše pohodlie a nie sú používané na "
+"sledovanie."
+
+msgid "Save"
+msgstr "Uložiť"
+
+msgid "Reset defaults"
+msgstr "Obnoviť predvolené"
+
+msgid "Back"
+msgstr "Späť"
+
+msgid "Hotkeys"
+msgstr "Klávesové skratky"
+
+msgid "Vim-like"
+msgstr "Ako Vim"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Navigujte vo výsledkoch vyhľadávania pomocou klávesových skratiek "
+"(vyžaduje sa JavaScript). Stlačte klávesu \"h\" na hlavnej stránke alebo "
+"na stránke s výsledkami vyhľadávania pre získanie pomoci."
+
+msgid "Image proxy"
+msgstr "Proxy pre obrázky"
+
+msgid "Proxy image results through SearXNG"
+msgstr "Sprostredkovanie výsledkov snímok cez SearXNG"
+
+msgid "What language do you prefer for search?"
+msgstr "Aký jazyk preferujete pre vyhľadávanie?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+"Ak chcete, aby SearXNG zistil jazyk vášho vyhľadávania, vyberte možnosť "
+"Auto-detect (Automatické zisťovanie)."
+
+msgid "HTTP Method"
+msgstr "Metóda HTTP"
+
+msgid "Change how forms are submitted"
+msgstr "Zmena spôsobu odosielania formulárov"
+
+msgid "Query in the page's title"
+msgstr "Dotaz v názve stránky"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Ak je táto možnosť povolená, názov stránky s výsledkami obsahuje vašu "
+"požiadavku. Váš prehliadač môže tento názov zaznamenať"
+
+msgid "Results in new tabs"
+msgstr ""
+
+msgid "Open result links in new browser tabs"
+msgstr ""
+
+msgid "Filter content"
+msgstr "Filtrovanie obsahu"
+
+msgid "Search on category select"
+msgstr "Vyhľadávanie pri výbere kategórie"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Okamžité vykonanie vyhľadávania, ak je vybraná kategória. Zakážte pre "
+"výber viacerých kategórií"
+
+msgid "Theme"
+msgstr "Téma"
+
+msgid "Change the layout of SearXNG"
+msgstr ""
+
+msgid "Theme style"
+msgstr "Štýl témy"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "Vyberte možnosť auto, aby sa riadila nastaveniami vášho prehliadača"
+
+msgid "Engine tokens"
+msgstr "Engine tokeny"
+
+msgid "Access tokens for private engines"
+msgstr "Prístupové tokwny pre súkromné nástroje"
+
+msgid "Interface language"
+msgstr "Jazyk rozhrania"
+
+msgid "Change the language of the layout"
+msgstr "Zmena jazyku rozhrania"
+
+msgid "URL formatting"
+msgstr "Formátovanie URL"
+
+msgid "Pretty"
+msgstr "Pekné"
+
+msgid "Full"
+msgstr "Plné"
+
+msgid "Host"
+msgstr "Hostiteľ"
+
+msgid "Change result URL formatting"
+msgstr "Zmeniť formátovanie URL výsledku"
+
+msgid "Repository"
+msgstr "Repozitár"
+
+msgid "show media"
+msgstr "ukázať médiá"
+
+msgid "hide media"
+msgstr "skryť médiá"
+
+msgid "This site did not provide any description."
+msgstr "Táto stránka neposkytuje žiaden popis."
+
+msgid "Filesize"
+msgstr "Veľkosť súboru"
+
+msgid "Date"
+msgstr "Dátum"
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Download"
+msgstr ""
+
+msgid "Resolution"
+msgstr "Rozlíšenie"
+
+msgid "Image formats"
+msgstr ""
+
+msgid "original format"
+msgstr ""
+
+msgid "View source"
+msgstr "Zobraziť zdroj"
+
+msgid "address"
+msgstr "adresa"
+
+msgid "show map"
+msgstr "ukázať mapu"
+
+msgid "hide map"
+msgstr "skryť mapu"
+
+msgid "Version"
+msgstr "Verzia"
+
+msgid "Maintainer"
+msgstr "Správca"
+
+msgid "Updated at"
+msgstr "Aktualizované v"
+
+msgid "Tags"
+msgstr "Značky"
+
+msgid "Popularity"
+msgstr "Popularita"
+
+msgid "License"
+msgstr "Licencia"
+
+msgid "Project"
+msgstr "Projekt"
+
+msgid "Project homepage"
+msgstr "Domovská stránka projektu"
+
+msgid "Published date"
+msgstr "Dátum publikácie"
+
+msgid "Journal"
+msgstr "Žurnál"
+
+msgid "Editor"
+msgstr "Editor"
+
+msgid "Publisher"
+msgstr "Vydavateľ"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "odkaz na magnet"
+
+msgid "torrent file"
+msgstr "torrent súbor"
+
+msgid "Seeder"
+msgstr "Odosielateľ"
+
+msgid "Leecher"
+msgstr "Príjemca"
+
+msgid "Number of Files"
+msgstr "Počet súborov"
+
+msgid "show video"
+msgstr "ukázať video"
+
+msgid "hide video"
+msgstr "skryť video"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,12 @@
+{"data": [
+  {"type": "gif", "id": "abc123", "url": "https://giphy.com/gifs/cat-funny-abc123", "title": "Funny Cat GIF",
+   "username": "catlover", "source_tld": "tumblr.com", "tags": ["cat", "funny"],
+   "images": {
+     "original": {"url": "https://media.giphy.com/media/abc123/giphy.gif", "width": "480", "height": "270",
+                  "size": "1572864", "mp4": "https://media.giphy.com/media/abc123/giphy.mp4",
+                  "webp": "https://media.giphy.com/media/abc123/giphy.webp"},
+     "downsized": {"url": "https://media.giphy.com/media/abc123/giphy-downsized.gif"}}},
+  {"type": "gif", "id": "def456", "url": "https://giphy.com/gifs/def456", "title": "Cat",
+   "username": "", "images": {"original": {"url": "https://media.giphy.com/media/def456/giphy.gif",
+   "width": "200", "height": "200", "size": "2048"}}}
+], "pagination": {"total_count": 2, "count": 2, "offset": 0}, "meta": {"status": 200, "msg": "OK"}}

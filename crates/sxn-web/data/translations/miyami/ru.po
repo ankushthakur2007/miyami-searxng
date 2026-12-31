@@ -1,0 +1,436 @@
+# miyami's own interface texts in ru (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: ru\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);\n"
+
+msgid "Skip to content"
+msgstr "Перейти к содержимому"
+
+msgid "Menu"
+msgstr "Меню"
+
+msgid "Main"
+msgstr "Основная навигация"
+
+msgid "Switch theme"
+msgstr "Сменить тему"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "метапоисковая система. Без слежки, без профиля, без рекламы."
+
+msgid "Footer"
+msgstr "Нижний колонтитул"
+
+msgid "Search syntax"
+msgstr "Синтаксис поиска"
+
+msgid "Previous image"
+msgstr "Предыдущее изображение"
+
+msgid "Next image"
+msgstr "Следующее изображение"
+
+msgid "Visit page"
+msgstr "Перейти на страницу"
+
+msgid "Open image"
+msgstr "Открыть изображение"
+
+msgid "Remove {host}"
+msgstr "Удалить {host}"
+
+msgid "Loading more results…"
+msgstr "Загружаются следующие результаты…"
+
+msgid "Page {n}"
+msgstr "Страница {n}"
+
+msgid "Page {n} loaded"
+msgstr "Страница {n} загружена"
+
+msgid "Retry"
+msgstr "Повторить"
+
+msgid "loading…"
+msgstr "загрузка…"
+
+msgid "no preview"
+msgstr "нет предпросмотра"
+
+msgid "The original could not be loaded"
+msgstr "Не удалось загрузить оригинал"
+
+msgid "Error {status}"
+msgstr "Ошибка {status}"
+
+msgid "Search the web."
+msgstr "Поиск в интернете."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} выбирает поисковик"
+
+msgid "{bang} a category"
+msgstr "{bang} категорию"
+
+msgid "{lang} a language"
+msgstr "{lang} язык"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} время ожидания"
+
+msgid "Your feed"
+msgstr "Ваша лента"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Добавить ленту RSS или Atom…"
+
+msgid "RSS or Atom feed URL"
+msgstr "URL ленты RSS или Atom"
+
+msgid "Add"
+msgstr "Добавить"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Лент пока нет. Вставьте адрес ленты RSS или Atom."
+
+msgid "Recent searches"
+msgstr "Недавние запросы"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Сокращения поисковиков ({n})"
+
+msgid "Pages"
+msgstr "Страницы"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Публичные серверы SearXNG, которые сейчас в сети (список взят с {link}). Откройте любой, чтобы искать там, или используйте здесь {bang}, и miyami спросит их за вас."
+
+msgid "Instance"
+msgstr "Сервер"
+
+msgid "{seconds} s"
+msgstr "{seconds} с"
+
+msgid "{n} %"
+msgstr "{n} %"
+
+msgid "Search there"
+msgstr "Искать там"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "Каталог searx.space сейчас недоступен. Повторите попытку через минуту."
+
+msgid "Categories"
+msgstr "Категории"
+
+msgid "Show details"
+msgstr "Показать подробности"
+
+msgid "More facts"
+msgstr "Больше фактов"
+
+msgid "Official website"
+msgstr "Официальный сайт"
+
+msgid "Found by"
+msgstr "Найдено в"
+
+msgid "Image results"
+msgstr "Результаты: изображения"
+
+msgid "Format"
+msgstr "Формат"
+
+msgid "View image: {title}"
+msgstr "Просмотр изображения: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Нет изображений по запросу «{query}»"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Поиск изображений ничего не нашёл. Попробуйте другие слова или поищите в категории"
+
+msgid "Video results"
+msgstr "Результаты: видео"
+
+msgid "Play {title}"
+msgstr "Воспроизвести {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Нет видео по запросу «{query}»"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Поиск видео ничего не нашёл. Попробуйте другие слова или поищите в категории"
+
+msgid "Search query"
+msgstr "Поисковый запрос"
+
+msgid "Sections"
+msgstr "Разделы"
+
+msgid "Plugins"
+msgstr "Плагины"
+
+msgid "Preferences saved."
+msgstr "Настройки сохранены."
+
+msgid "The tab a search starts in"
+msgstr "Вкладка, с которой начинается поиск"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Открывает версию статьи в открытом доступе, если она есть"
+
+msgid "Limit the results by their age"
+msgstr "Ограничить результаты по давности"
+
+msgid "Behaviour"
+msgstr "Поведение"
+
+msgid "Leaks"
+msgstr "Утечки данных"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Поисковик можно отключить в одной категории и оставить включённым в другой."
+
+msgid "Bangs"
+msgstr "Бэнги"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} выбирают поисковики для одного запроса."
+
+msgid "pages"
+msgstr "страницы"
+
+msgid "{n} off"
+msgstr "отключено: {n}"
+
+msgid "Supports"
+msgstr "Поддерживает"
+
+msgid "{engine} in {category}"
+msgstr "{engine} в категории {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Всегда включены: их вызывает первое слово запроса."
+
+msgid "The same value, to paste below on another device"
+msgstr "То же значение, чтобы вставить ниже на другом устройстве"
+
+msgid "Paste a copied hash, then save"
+msgstr "Вставьте скопированный хеш и сохраните"
+
+msgid "Data"
+msgstr "Данные"
+
+msgid "Show all {n} rows"
+msgstr "Показать все строки ({n})"
+
+msgid "Coordinates"
+msgstr "Координаты"
+
+msgid "Package"
+msgstr "Пакет"
+
+msgid "Results for “{query}”"
+msgstr "Результаты по запросу «{query}»"
+
+msgid "Filters"
+msgstr "Фильтры"
+
+msgid "No engine answered"
+msgstr "Ни один поисковик не ответил"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Перечисленные ниже поисковики не ответили вовремя или вернули ошибку."
+
+msgid "Try again"
+msgstr "Повторить попытку"
+
+msgid "Engine errors"
+msgstr "Ошибки поисковиков"
+
+msgid "No results for “{query}”"
+msgstr "Нет результатов по запросу «{query}»"
+
+msgid "Check the spelling."
+msgstr "Проверьте правописание."
+
+msgid "Search all engines for “{query}”"
+msgstr "Искать «{query}» во всех поисковиках"
+
+msgid "Search in"
+msgstr "Искать в"
+
+msgid "Engines: {n} answered"
+msgstr "Поисковики: ответили {n}"
+
+msgid "in {seconds} s"
+msgstr "за {seconds} с"
+
+msgid "{n} failed"
+msgstr "с ошибкой: {n}"
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "ok"
+msgstr "ок"
+
+msgid "Page"
+msgstr "Страница"
+
+msgid "Pagination"
+msgstr "Навигация по страницам"
+
+msgid "About this search"
+msgstr "Об этом поиске"
+
+msgid "Since the last restart of this instance."
+msgstr "С последнего перезапуска этого сервера."
+
+msgid "Searches"
+msgstr "Запросы"
+
+msgid "Success"
+msgstr "Успешно"
+
+msgid "Errors"
+msgstr "Ошибки"
+
+msgid "Empty"
+msgstr "Пусто"
+
+msgid "Total time"
+msgstr "Общее время"
+
+msgid "Last call"
+msgstr "Последний вызов"
+
+msgid "Last error"
+msgstr "Последняя ошибка"
+
+msgid "{n} in a row"
+msgstr "{n} подряд"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Поисковики, которые в последних запросах завершились с ошибкой, приостановлены или несколько раз подряд ничего не нашли."
+
+msgid "Empty in a row"
+msgstr "Пусто подряд"
+
+msgid "No errors recorded since the last restart."
+msgstr "С последнего перезапуска ошибок не было."
+
+msgid "{n} meanings"
+msgstr "Значения: {n}"
+
+msgid "Details"
+msgstr "Подробности"
+
+msgid "Forecast"
+msgstr "Прогноз"
+
+msgid "Time"
+msgstr "Время"
+
+msgid "Random value generator"
+msgstr "Генератор случайных значений"
+
+msgid "Statistics functions"
+msgstr "Статистические функции"
+
+msgid "books"
+msgstr "книги"
+
+msgid "shopping"
+msgstr "покупки"
+
+msgid "Stars"
+msgstr "Звёзды"
+
+msgid "Downloads"
+msgstr "Загрузки"
+
+msgid "Duration"
+msgstr "Длительность"
+
+msgid "Score"
+msgstr "Оценка"
+
+msgid "This instance does not answer this request."
+msgstr "Этот сервер не отвечает на этот запрос."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Возможно, адрес введён с ошибкой или страница перемещена. Попробуйте найти то, что искали, с помощью поиска."
+
+msgid "Something went wrong"
+msgstr "Что-то пошло не так"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Серверу не удалось создать эту страницу. Повторите попытку чуть позже."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "С этого адреса пришло больше запросов, чем обслуживает сервер. Повторите попытку через {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Автоматические запросы ограничены, чтобы поисковые системы не заблокировали этот сервер."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS-лента: «{query}»"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Добавьте этот адрес в программу для чтения лент, чтобы следить за поиском."
+
+msgid "Feed address"
+msgstr "Адрес ленты"
+
+msgid "Open in {instance}"
+msgstr "Открыть в {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} поисковик"
+msgstr[1] "{n} поисковика"
+msgstr[2] "{n} поисковиков"
+msgstr[3] "{n} поисковика"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} сервер в сети."
+msgstr[1] "{n} сервера в сети."
+msgstr[2] "{n} серверов в сети."
+msgstr[3] "{n} сервера в сети."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} файл"
+msgstr[1] "{n} файла"
+msgstr[2] "{n} файлов"
+msgstr[3] "{n} файла"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Примерно {n} результат"
+msgstr[1] "Примерно {n} результата"
+msgstr[2] "Примерно {n} результатов"
+msgstr[3] "Примерно {n} результата"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} поисковик не ответил"
+msgstr[1] "{n} поисковика не ответили"
+msgstr[2] "{n} поисковиков не ответили"
+msgstr[3] "{n} поисковика не ответили"
+
+msgid "close"
+msgstr "закрыть"
+
+msgid "DOI Resolver"
+msgstr "DOI-резолвер"
+
+msgid "Results"
+msgstr "Результаты"

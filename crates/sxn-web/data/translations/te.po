@@ -1,0 +1,1476 @@
+# Telugu translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# Joseph Nuthalapati <njoseph@thoughtworks.com>, 2018
+# Markus Heiser <markus.heiser@darmarit.de>, 2022.
+# networkneil <shankyneil1@gmail.com>, 2022.
+# return42 <markus.heiser@darmarit.de>, 2023.
+# sushen23 <sushen23@users.noreply.translate.codeberg.org>, 2024, 2025.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# Harshith-10 <harshith-10@users.noreply.translate.codeberg.org>, 2025.
+# Kranthi294 <kranthi294@noreply.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+# krishna_medapati <krishna_medapati@noreply.codeberg.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version:  searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-05-19 12:08+0000\n"
+"Last-Translator: return42 <return42@noreply.codeberg.org>\n"
+"Language: te\n"
+"Language-Team: Telugu "
+"<https://translate.codeberg.org/projects/searxng/searxng/te/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "without further subgrouping"
+msgstr "తదుపరి ఉపసమితి లేకుండా"
+
+msgid "other"
+msgstr "ఇతర"
+
+msgid "apps"
+msgstr "యాప్‌లు"
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr "నిఘంటువులు"
+
+msgid "files"
+msgstr "ఫైళ్ళు"
+
+msgid "general"
+msgstr "సాధారణ"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "చిత్రాలు"
+
+msgid "it"
+msgstr "ఐటి"
+
+msgid "lyrics"
+msgstr "సాహిత్యం"
+
+msgid "map"
+msgstr "పటము"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "సంగీతం"
+
+msgid "news"
+msgstr "వార్తలు"
+
+msgid "onions"
+msgstr "ఉల్లిపాయ"
+
+msgid "packages"
+msgstr "ప్యాకేజీలు"
+
+msgid "q&a"
+msgstr "ప్రశ్నలు మరియు సమాధానాలు"
+
+msgid "radio"
+msgstr "రేడియో"
+
+msgid "repos"
+msgstr "రెపోలు"
+
+msgid "science"
+msgstr "విజ్ఞానశాస్త్రం"
+
+msgid "scientific publications"
+msgstr "శాస్త్రీయ ప్రచురణలు"
+
+msgid "social media"
+msgstr "సోషల్ మీడియా"
+
+msgid "software wikis"
+msgstr "సాఫ్ట్‌వేర్ వికీ"
+
+msgid "stock images"
+msgstr ""
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr "టీవీ"
+
+msgid "videos"
+msgstr "వీడియోలు"
+
+msgid "weather"
+msgstr ""
+
+msgid "web"
+msgstr "వెబ్"
+
+msgid "auto"
+msgstr "ఆటో"
+
+msgid "light"
+msgstr "వెలుగు"
+
+msgid "dark"
+msgstr "చీకటి"
+
+msgid "black"
+msgstr "నలుపు"
+
+msgid "Uptime"
+msgstr "సేవ లభ్యత సమయం"
+
+msgid "About"
+msgstr "గురించి"
+
+msgid "Average temp."
+msgstr "సగటు ఉష్ణోగ్రత"
+
+msgid "Cloud cover"
+msgstr "మేఘం కమ్మటం"
+
+msgid "Condition"
+msgstr "పరిస్థితి"
+
+msgid "Current condition"
+msgstr "ప్రస్తుత పరిస్థితి"
+
+msgid "Evening"
+msgstr "సాయంత్రం"
+
+msgid "Feels like"
+msgstr "అనిపిస్తుంది"
+
+msgid "Humidity"
+msgstr "తేమ"
+
+msgid "Max temp."
+msgstr "గరిష్ట ఉష్ణోగ్రత."
+
+msgid "Min temp."
+msgstr "కనిష్ట ఉష్ణోగ్రత."
+
+msgid "Morning"
+msgstr "ఉదయం"
+
+msgid "Night"
+msgstr "రాత్రి"
+
+msgid "Noon"
+msgstr "మధ్యాహ్నం"
+
+msgid "Pressure"
+msgstr "వాతావరణ పీడనం"
+
+msgid "Sunrise"
+msgstr "సూర్యోదయం"
+
+msgid "Sunset"
+msgstr "సూర్యాస్తమయం"
+
+msgid "Temperature"
+msgstr "ఉష్ణోగ్రత"
+
+msgid "UV index"
+msgstr "UV సూచిక"
+
+msgid "Visibility"
+msgstr "విసిబిలిటీ"
+
+msgid "Wind"
+msgstr "గాలి"
+
+msgid "Clear sky"
+msgstr "స్వచ్ఛమైన ఆకాశం"
+
+msgid "Partly cloudy"
+msgstr "కొద్దిగా మేఘావృతమై"
+
+msgid "Cloudy"
+msgstr "మేఘావృతమైన"
+
+msgid "Fair"
+msgstr "స్వచ్ఛమైన"
+
+msgid "Fog"
+msgstr "పొగ మంచు"
+
+msgid "Light rain and thunder"
+msgstr "తేలికపాటి వర్షం మరియు ఉరుములు"
+
+msgid "Light rain showers and thunder"
+msgstr "తేలికపాటి వర్షపుజల్లు మరియు ఉరుములు"
+
+msgid "Light rain showers"
+msgstr "తేలికపాటి వర్షపుజల్లు"
+
+msgid "Light rain"
+msgstr "తేలికపాటి వర్షం"
+
+msgid "Rain and thunder"
+msgstr "వర్షం మరియు ఉరుములు"
+
+msgid "Rain showers and thunder"
+msgstr "వర్షపుజల్లు మరియు ఉరుములు"
+
+msgid "Rain showers"
+msgstr "వర్షపుజల్లు"
+
+msgid "Rain"
+msgstr "వర్షం"
+
+msgid "Heavy rain and thunder"
+msgstr "తీవ్రమైన వర్షం మరియు ఉరుములు"
+
+msgid "Heavy rain showers and thunder"
+msgstr "తీవ్రమైన వర్షపుజల్లు మరియు ఉరుములు"
+
+msgid "Heavy rain showers"
+msgstr "తీవ్రమైన వర్షపుజల్లు"
+
+msgid "Heavy rain"
+msgstr "తీవ్రమైన వర్షం"
+
+msgid "Light sleet and thunder"
+msgstr "తేలికపాటి వడగళ్ళు మరియు ఉరుములు"
+
+msgid "Light sleet showers and thunder"
+msgstr "తేలికపాటి వడగళ్ళ వర్షాలు మరియు ఉరుములు"
+
+msgid "Light sleet showers"
+msgstr ""
+
+msgid "Light sleet"
+msgstr ""
+
+msgid "Sleet and thunder"
+msgstr ""
+
+msgid "Sleet showers and thunder"
+msgstr ""
+
+msgid "Sleet showers"
+msgstr ""
+
+msgid "Sleet"
+msgstr ""
+
+msgid "Heavy sleet and thunder"
+msgstr ""
+
+msgid "Heavy sleet showers and thunder"
+msgstr ""
+
+msgid "Heavy sleet showers"
+msgstr ""
+
+msgid "Heavy sleet"
+msgstr ""
+
+msgid "Light snow and thunder"
+msgstr "తేలికపాటి మంచు మరియు ఉరుములు"
+
+msgid "Light snow showers and thunder"
+msgstr "తేలికపాటి మంచుజల్లు మరియు ఉరుములు"
+
+msgid "Light snow showers"
+msgstr "తేలికపాటి మంచుజల్లు"
+
+msgid "Light snow"
+msgstr "తేలికపాటి మంచు"
+
+msgid "Snow and thunder"
+msgstr "మంచు మరియు ఉరుములు"
+
+msgid "Snow showers and thunder"
+msgstr "మంచుజల్లు మరియు ఉరుములు"
+
+msgid "Snow showers"
+msgstr "మంచుజల్లు"
+
+msgid "Snow"
+msgstr "మంచు"
+
+msgid "Heavy snow and thunder"
+msgstr "తీవ్రమైన మంచు మరియు ఉరుములు"
+
+msgid "Heavy snow showers and thunder"
+msgstr "తీవ్రమైన మంచుజల్లు మరియు ఉరుములు"
+
+msgid "Heavy snow showers"
+msgstr "తీవ్రమైన మంచుజల్లు"
+
+msgid "Heavy snow"
+msgstr "తీవ్రమైన మంచు"
+
+msgid "subscribers"
+msgstr "చందాదారులు"
+
+msgid "posts"
+msgstr "పోస్ట్ లు"
+
+msgid "active users"
+msgstr "ఆక్టివ్ యూసర్ లు"
+
+msgid "comments"
+msgstr "కామెంట్ లు"
+
+msgid "user"
+msgstr "యూసర్"
+
+msgid "community"
+msgstr "కమ్యూనిటీ"
+
+msgid "points"
+msgstr "పాయింట్ లు"
+
+msgid "title"
+msgstr "టైటిల్"
+
+msgid "author"
+msgstr "రచయిత"
+
+msgid "open"
+msgstr "ఓపెన్"
+
+msgid "closed"
+msgstr "క్లోస్డ్"
+
+msgid "answered"
+msgstr "సమాధానమిచ్చారు"
+
+msgid "No item found"
+msgstr "ఏమీ దొరకలేదు"
+
+msgid "Source"
+msgstr "మూలం"
+
+msgid "Error loading the next page"
+msgstr "తదుపరి పేజీని లోడ్ చేయడంలో లోపం"
+
+msgid "close"
+msgstr ""
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr ""
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr ""
+
+msgid "open search result"
+msgstr ""
+
+msgid "go to previous page"
+msgstr ""
+
+msgid "reload page from the server"
+msgstr ""
+
+msgid "open the result in a new tab"
+msgstr ""
+
+msgid "select previous search result"
+msgstr ""
+
+msgid "select next search result"
+msgstr ""
+
+msgid "scroll one page up"
+msgstr ""
+
+msgid "scroll half a page down"
+msgstr ""
+
+msgid "scroll one page down"
+msgstr ""
+
+msgid "scroll to the top of the page"
+msgstr ""
+
+msgid "scroll half a page up"
+msgstr ""
+
+msgid "scroll to the bottom of the page"
+msgstr ""
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "చెల్లని సెట్టింగ్‌లు, దయచేసి మీ ప్రాధాన్యతలను సవరించండి"
+
+msgid "Invalid settings"
+msgstr "చెల్లని అమరికలు"
+
+msgid "search error"
+msgstr "శోధనలో లోపము"
+
+msgid "timeout"
+msgstr "సమయం ముగిసినది"
+
+msgid "parsing error"
+msgstr "పార్సింగ్ లోపం"
+
+msgid "HTTP protocol error"
+msgstr "HTTP నియమాలలో లోపం"
+
+msgid "network error"
+msgstr "నెట్వర్క్ లోపం"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "SSL లోపం: సర్టిఫికేట్ ధ్రువీకరణ విఫలమైంది"
+
+msgid "unexpected crash"
+msgstr "ఊహించని లోపం"
+
+msgid "HTTP error"
+msgstr "HTTP లోపం"
+
+msgid "HTTP connection error"
+msgstr "HTTP కనెక్షన్ లోపం"
+
+msgid "proxy error"
+msgstr "ప్రాక్సీ లోపం"
+
+msgid "CAPTCHA"
+msgstr "క్యాప్చా"
+
+msgid "too many requests"
+msgstr "చాలా అభ్యర్థనలు"
+
+msgid "access denied"
+msgstr "అనుమతి లేదు"
+
+msgid "server API error"
+msgstr "సర్వర్ API లోపం"
+
+msgid "Suspended"
+msgstr "రద్ధు చెయ్యబడింది"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} నిమిషము(ల) క్రిందట"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} గంట(లు), {minutes} నిమిషం(లు) క్రితం"
+
+msgid "Generate different random values"
+msgstr "విభిన్న యాదృచ్ఛిక విలువలను రూపొందించండి"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr ""
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr ""
+
+msgid "Show route in map .."
+msgstr ""
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (వాడుకలో లేదు)"
+
+msgid "This entry has been superseded by"
+msgstr "దీని ద్వారా ఈ ఎంట్రీ భర్తీ చేయబడింది"
+
+msgid "Channel"
+msgstr "ఛానెల్"
+
+msgid "bitrate"
+msgstr "బిట్రేట్"
+
+msgid "votes"
+msgstr "ఓట్లు"
+
+msgid "clicks"
+msgstr "క్లిక్‌లు"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{firstCitationVelocityYear} సంవత్సరం నుండి {lastCitationVelocityYear} "
+"వరకు {numCitations}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"ఆ చిత్ర urlని చదవడం సాధ్యపడలేదు. ఇది సపోర్ట్ లేని ఫైల్ ఫార్మాట్ వల్ల అయి "
+"ఉండవచ్చు. TinEye JPEG, PNG, GIF, BMP, TIFF లేదా WebP చిత్రాలకు మాత్రమే "
+"సపోర్ట్ ఇస్తుంది."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"చిత్రం సరిపోలికలను కనుగొనడానికి చాలా సాధారణంగా ఉంది. మ్యాచ్‌లను సక్రమంగా "
+"గుర్తించడానికి TinEyeకి ప్రాథమిక స్థాయి దృశ్య వివరాలు అవసరం."
+
+msgid "The image could not be downloaded."
+msgstr "చిత్రాన్ని డౌన్‌లోడ్ చేయడం సాధ్యపడలేదు."
+
+msgid "Language"
+msgstr "భాష"
+
+msgid "Book rating"
+msgstr "పుస్తకం రేటింగు"
+
+msgid "File quality"
+msgstr "ఫైలు క్వాలిటీ"
+
+msgid "Ahmia blacklist"
+msgstr ""
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr ""
+
+msgid "Calculator"
+msgstr ""
+
+msgid "Parses and solves mathematical expressions."
+msgstr ""
+
+msgid "Hash plugin"
+msgstr ""
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+
+msgid "hash digest"
+msgstr "హాష్ డైజెస్ట్"
+
+msgid "Hostnames plugin"
+msgstr "హోస్ట్ పేర్ల ప్లగిన్"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+
+msgid "Infinite scroll"
+msgstr "అనంతమైన స్క్రోల్"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"ప్రస్తుత పేజీ దిగువకు స్క్రోల్ చేస్తున్నప్పుడు తదుపరి పేజీని స్వయంచాలకంగా"
+" లోడ్ చేయండి"
+
+msgid "Open Access DOI rewrite"
+msgstr "ఓపెన్ యాక్సెస్ DOI రీరైట్"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"అందుబాటులో ఉన్నప్పుడు ప్రచురణల యొక్క ఓపెన్-యాక్సెస్ వెర్షన్‌లకు దారి "
+"మళ్లించడం ద్వారా పేవాల్‌లను నివారించండి"
+
+msgid "Self Information"
+msgstr "స్వీయ సమాచారం"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+
+msgid "Your IP is: "
+msgstr "మీ ఐపీ: "
+
+msgid "Your user-agent is: "
+msgstr "మీ యూజర్-ఏజెంట్: "
+
+msgid "Timezones plugin"
+msgstr ""
+
+msgid "Display the current time on different time zones."
+msgstr ""
+
+msgid "Tor check plugin"
+msgstr "టోర్ చెక్ ప్లగిన్"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"ఈ ప్లగిన్ అభ్యర్థన చిరునామా టోర్ ఎగ్జిట్-నోడ్ అవునా కాదా అని తనిఖీ "
+"చేస్తుంది మరియు అది check.torproject.org లాగా, కానీ SearXNG నుండి "
+"వినియోగదారుకు తెలియజేస్తుంది."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr ""
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr ""
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr ""
+
+msgid "Tracker URL remover"
+msgstr "ట్రాకర్ URL రిమూవర్"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "తిరిగి వచ్చిన URL నుండి ట్రాకర్స్ ఆర్గ్యుమెంట్‌లను తీసివేయండి"
+
+msgid "Unit converter plugin"
+msgstr ""
+
+msgid "Convert between units"
+msgstr "యూనిట్లను మార్చండి"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "పుట దొరకలేదు"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "%(search_page)sకు వెళ్ళు"
+
+msgid "search page"
+msgstr "శోధన పుట"
+
+msgid "Donate"
+msgstr "దానం చేయండి"
+
+msgid "Preferences"
+msgstr "అభిరుచులు"
+
+msgid "Powered by"
+msgstr "ద్వారా ఆధారితం"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "గోప్యతను గౌరవించే, ఓపెన్ మెటా సెర్చ్ ఇంజిన్"
+
+msgid "Source code"
+msgstr "సోర్స్ కోడ్"
+
+msgid "Issue tracker"
+msgstr "ఇష్యూ ట్రాకర్"
+
+msgid "Engine stats"
+msgstr "ఇంజిన్ గణాంకాలు"
+
+msgid "Public instances"
+msgstr "పబ్లిక్ ఇన్స్తంచెస్"
+
+msgid "Privacy policy"
+msgstr "గోప్యతా విధానం"
+
+msgid "Contact instance maintainer"
+msgstr "నిర్వహించేవాడిని సంప్రదించండి"
+
+msgid "Click on the magnifier to perform search"
+msgstr "శోధనను నిర్వహించడానికి మాగ్నిఫైయర్‌పై క్లిక్ చేయండి"
+
+msgid "Length"
+msgstr "పొడవు"
+
+msgid "Views"
+msgstr "వ్యూస్"
+
+msgid "Author"
+msgstr "రచయిత"
+
+msgid "cached"
+msgstr "కాష్ చేయబడింది"
+
+msgid "No HTTPS"
+msgstr "HTTPS లేదు"
+
+msgid "View error logs and submit a bug report"
+msgstr "ఎర్రర్ లాగ్‌లను వీక్షించండి మరియు బగ్ నివేదికను సమర్పించండి"
+
+msgid "!bang for this engine"
+msgstr "ఈ ఇంజిన్ కి !bang"
+
+msgid "!bang for its categories"
+msgstr "దాని వర్గాలకు !bang"
+
+msgid "Median"
+msgstr "మధ్యస్థ"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "లోపాలు:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+
+msgid "Press save to copy these preferences to your browser."
+msgstr ""
+
+msgid "Click here to view your browser preferences instead:"
+msgstr ""
+
+msgid "General"
+msgstr "సాధారణ"
+
+msgid "Default categories"
+msgstr "నిష్క్రియ వర్గాలు"
+
+msgid "User interface"
+msgstr "వినియోగ మార్గము"
+
+msgid "Privacy"
+msgstr "ఆంతరంగికత"
+
+msgid "Engines"
+msgstr "యంత్రాలు"
+
+msgid "Currently used search engines"
+msgstr "ప్రస్తుతం ఉపయోగించబడుతున్న శోధన యంత్రాలు"
+
+msgid "Special Queries"
+msgstr "ప్రత్యేక ప్రశ్నలు"
+
+msgid "Cookies"
+msgstr "కుకీలు"
+
+msgid "Info"
+msgstr "సమాచారం"
+
+msgid "Back to top"
+msgstr "తిరిగి పైకి"
+
+msgid "Previous page"
+msgstr "ముందు పేజి"
+
+msgid "Next page"
+msgstr "తరువాతి పేజీ"
+
+msgid "Display the front page"
+msgstr "మొదటి పేజీని ప్రదర్శించండి"
+
+msgid "Search for..."
+msgstr "శోధించు..."
+
+msgid "clear"
+msgstr "తొలగించండి"
+
+msgid "search"
+msgstr "వెతకండి"
+
+msgid "There is currently no data available. "
+msgstr "ప్రస్తుతం డేటా అందుబాటులో లేదు."
+
+msgid "Engine name"
+msgstr "యంత్రం పేరు"
+
+msgid "Scores"
+msgstr "స్కోర్లు"
+
+msgid "Result count"
+msgstr "ఫలితాల గణన"
+
+msgid "Response time"
+msgstr "ప్రతిస్పందన సమయం"
+
+msgid "Reliability"
+msgstr "విశ్వసనీయత"
+
+msgid "Total"
+msgstr "మొత్తం"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "ప్రాసెసింగ్"
+
+msgid "Warnings"
+msgstr "హెచ్చరికలు"
+
+msgid "Errors and exceptions"
+msgstr "లోపాలు మరియు మినహాయింపులు"
+
+msgid "Exception"
+msgstr "మినహాయింపు"
+
+msgid "Message"
+msgstr "సందేశం"
+
+msgid "Percentage"
+msgstr "శాతం"
+
+msgid "Parameter"
+msgstr "పరిమితి"
+
+msgid "Filename"
+msgstr "ఫైల్ పేరు"
+
+msgid "Function"
+msgstr "ఫంక్షన్"
+
+msgid "Code"
+msgstr "కోడ్"
+
+msgid "Examples"
+msgstr "ఉదాహరణలు"
+
+msgid "Definitions"
+msgstr ""
+
+msgid "Synonyms"
+msgstr "పర్యాయపదాలు"
+
+msgid "Feels Like"
+msgstr ""
+
+msgid "Answers"
+msgstr "జవాబులు"
+
+msgid "Download results"
+msgstr "ఫలితాలను దింపుకోండి"
+
+msgid "Try searching for:"
+msgstr "దీనికొరకు శోధించండి:"
+
+msgid "Messages from the search engines"
+msgstr "శోధన ఇంజిన్ల నుండి సందేశాలు"
+
+msgid "seconds"
+msgstr "క్షణాలు"
+
+msgid "Search URL"
+msgstr "శోధన URL"
+
+msgid "Copied"
+msgstr "కాపీ చేయబడింది"
+
+msgid "Copy"
+msgstr "కాపీ"
+
+msgid "Suggestions"
+msgstr "సూచనలు"
+
+msgid "Search language"
+msgstr "శోధన భాష"
+
+msgid "Default language"
+msgstr "నిష్క్రియ భాష"
+
+msgid "Auto-detect"
+msgstr "ఆటో-డిటెక్ట్"
+
+msgid "SafeSearch"
+msgstr "సురక్షితశోధన"
+
+msgid "Strict"
+msgstr "కఠినమైన"
+
+msgid "Moderate"
+msgstr "మితమైన"
+
+msgid "None"
+msgstr "ఏమీ లేదు"
+
+msgid "Time range"
+msgstr "కాల శ్రేణి"
+
+msgid "Anytime"
+msgstr "ఎప్పుడైనా"
+
+msgid "Last day"
+msgstr "క్రిందటి రోజు"
+
+msgid "Last week"
+msgstr "క్రిందటి వారం"
+
+msgid "Last month"
+msgstr "క్రిందటి నెల"
+
+msgid "Last year"
+msgstr "క్రిందటి సంవత్సరం"
+
+msgid "Information!"
+msgstr "సమాచారం!"
+
+msgid "currently, there are no cookies defined."
+msgstr "ప్రస్తుతం, కుకీలు ఏవీ నిర్వచించబడలేదు."
+
+msgid "Sorry!"
+msgstr "క్షమించండి!"
+
+msgid "No results were found. You can try to:"
+msgstr "ఫలితాలు ఏవీ కనుగొనబడలేదు. మీరు వీటిని ప్రయత్నించవచ్చు:"
+
+msgid "There are no more results. You can try to:"
+msgstr "ఇక ఫలితాలు లేవు. మీరు వీటిని ప్రయత్నించవచ్చు:"
+
+msgid "Refresh the page."
+msgstr "పేజీని రిఫ్రెష్ చేయండి."
+
+msgid "Search for another query or select another category (above)."
+msgstr "మరొక ప్రశ్న కోసం శోధించండి లేదా మరొక వర్గాన్ని ఎంచుకోండి (పైన)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "ప్రాధాన్యతలలో ఉపయోగించే శోధన ఇంజిన్‌ను మార్చండి:"
+
+msgid "Switch to another instance:"
+msgstr "మరొక ఇంస్టాన్సుకు మారండి:"
+
+msgid "Search for another query or select another category."
+msgstr "మరొక ప్రశ్న కోసం శోధించండి లేదా మరొక వర్గాన్ని ఎంచుకోండి."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "మునుపటి పేజీ బటన్‌ను ఉపయోగించి మునుపటి పేజీకి తిరిగి వెళ్ళండి."
+
+msgid "Allow"
+msgstr "అనుమతించు"
+
+msgid "Keywords (first word in query)"
+msgstr ""
+
+msgid "Name"
+msgstr "పేరు"
+
+msgid "Description"
+msgstr "వర్ణన"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "ఇది SearXNG యొక్క తక్షణ సమాధాన మాడ్యూల్‌ల జాబితా."
+
+msgid "This is the list of plugins."
+msgstr "ఇది ప్లగిన్‌ల జాబితా."
+
+msgid "Autocomplete"
+msgstr "ఆటోకంప్లేటే"
+
+msgid "Show possible queries as you type"
+msgstr ""
+
+msgid "Center Alignment"
+msgstr "మధ్య అమరిక"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "పేజీ మధ్యలో ఫలితాలను ప్రదర్శిస్తుంది (ఆస్కార్ లేఅవుట్)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"ఇది మీ కంప్యూటర్‌లో SearXNG నిల్వ చేస్తున్న కుక్కీల జాబితా మరియు వాటి "
+"విలువలు."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr ""
+
+msgid "Cookie name"
+msgstr "కుకీ పేరు"
+
+msgid "Value"
+msgstr "విలువ"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "ప్రస్తుతం సేవ్ చేయబడిన ప్రాధాన్యతల URLని శోధించండి"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"గమనిక: శోధన URLలో అనుకూల సెట్టింగ్‌లను పేర్కొనడం క్లిక్ చేసిన ఫలితాల "
+"సైట్‌లకు డేటాను లీక్ చేయడం ద్వారా గోప్యతను తగ్గిస్తుంది."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "మరొక బ్రౌజర్‌లో మీ ప్రాధాన్యతలను పునరుద్ధరించడానికి URL"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+
+msgid "Copy preferences hash"
+msgstr "ప్రాధాన్యతల హాష్‌ను కాపీ చేయి"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr ""
+"పునరుద్ధరించడానికి కాపీ చేయబడిన ప్రాధాన్యతల హాష్ (URL లేకుండా) నమోదు "
+"చేయండి"
+
+msgid "Preferences hash"
+msgstr "ప్రాధాన్యతల హాష్"
+
+msgid "DOI Resolver"
+msgstr ""
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+
+msgid "Enable all"
+msgstr "అన్నిటిని ఎనేబుల్ చేయి"
+
+msgid "Disable all"
+msgstr "అన్నిటిని డిసేబుల్ చేయి"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "బరువు"
+
+msgid "Max time"
+msgstr "గరిష్ఠ సమయం"
+
+msgid "Favicon Resolver"
+msgstr "ఫేవికాన్ రిసాల్వర్"
+
+msgid "Display favicons near search results"
+msgstr "శోధన ఫలితాల దగ్గర ఫేవికాన్‌లను ప్రదర్శించు"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"ఈ సెట్టింగ్‌లు మీ కుక్కీలలో నిల్వ చేయబడ్డాయి, ఇది మీ గురించిన ఈ డేటాను "
+"నిల్వ చేయకుండా ఉండటానికి మాకు అనుమతిస్తుంది."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"ఈ కుక్కీలు మీ సౌకర్యార్థం, మిమ్మల్ని ట్రాక్ చేయడానికి మేము ఈ కుక్కీలను "
+"ఉపయోగించము."
+
+msgid "Save"
+msgstr "సేవ్ చేయండి"
+
+msgid "Reset defaults"
+msgstr "నిష్క్రియాలకు అమర్చు"
+
+msgid "Back"
+msgstr "వెనుకకు"
+
+msgid "Hotkeys"
+msgstr "హాట్‌కీలు"
+
+msgid "Vim-like"
+msgstr "విమ్-లాంటిది"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"హాట్‌కీలతో శోధన ఫలితాలను నావిగేట్ చేయండి (జావాస్క్రిప్ట్ అవసరం). సహాయం "
+"పొందడానికి ప్రధాన లేదా ఫలిత పేజీలో \"h\" కీని నొక్కండి."
+
+msgid "Image proxy"
+msgstr "చిత్రం ప్రాక్సీ"
+
+msgid "Proxy image results through SearXNG"
+msgstr "SearXNG ద్వారా ఇమేజ్ ఫలితాలను ప్రాక్సీ చేస్తోంది"
+
+msgid "What language do you prefer for search?"
+msgstr "శోధన కోసం మీరు ఏ భాషను ఇష్టపడతారు?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+"మీ ప్రశ్న యొక్క భాషను SearXNG గుర్తించేలా చేయడానికి ఆటో-డిటెక్ట్‌ను "
+"ఎంచుకోండి."
+
+msgid "HTTP Method"
+msgstr "HTTP పద్ధతి"
+
+msgid "Change how forms are submitted"
+msgstr "ఫారమ్‌లను ఎలా సమర్పించాలో మార్చండి"
+
+msgid "Query in the page's title"
+msgstr "పేజీ శీర్షికలో ప్రశ్న"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"ప్రారంభించబడినప్పుడు, ఫలిత పేజీ యొక్క శీర్షిక మీ ప్రశ్నను కలిగి ఉంటుంది. "
+"మీ బ్రౌజర్ ఈ శీర్షికను రికార్డ్ చేయగలదు"
+
+msgid "Results in new tabs"
+msgstr ""
+
+msgid "Open result links in new browser tabs"
+msgstr ""
+
+msgid "Filter content"
+msgstr "విషయాలను వడకట్టు"
+
+msgid "Search on category select"
+msgstr "వర్గం ఎంపికపై శోధించండి"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"ఒక వర్గం ఎంచుకోబడితే వెంటనే శోధనను నిర్వహించండి. బహుళ వర్గాలను ఎంచుకోవడం "
+"కోసం నిలిపివేయండి"
+
+msgid "Theme"
+msgstr "థీమ్"
+
+msgid "Change the layout of SearXNG"
+msgstr ""
+
+msgid "Theme style"
+msgstr "థీమ్ శైలి"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "మీ బ్రౌజర్ సెట్టింగ్‌లను అనుసరించడానికి ఆటో ఎంచుకోండి"
+
+msgid "Engine tokens"
+msgstr "ఇంజిన్ టోకెన్లు"
+
+msgid "Access tokens for private engines"
+msgstr "ప్రైవేట్ ఇంజిన్ల కోసం యాక్సెస్ టోకెన్లు"
+
+msgid "Interface language"
+msgstr "వినిమయసీమ భాష"
+
+msgid "Change the language of the layout"
+msgstr "వినిమయసీమ యొక్క భాషను మార్చు"
+
+msgid "URL formatting"
+msgstr "URL ఫార్మాటింగ్"
+
+msgid "Pretty"
+msgstr "ప్రెట్టి"
+
+msgid "Full"
+msgstr "పూర్తి"
+
+msgid "Host"
+msgstr "హోస్ట్"
+
+msgid "Change result URL formatting"
+msgstr "ఫలిత URL ఫార్మాటింగ్‌ను మార్చండి"
+
+msgid "Repository"
+msgstr ""
+
+msgid "show media"
+msgstr "మీడియా చూపించు"
+
+msgid "hide media"
+msgstr "మీడియాను దాచండి"
+
+msgid "This site did not provide any description."
+msgstr "ఈ సైట్ ఎలాంటి వివరణను అందించలేదు."
+
+msgid "Filesize"
+msgstr "ఫైల్ పరిమాణం"
+
+msgid "Date"
+msgstr "తేదీ"
+
+msgid "Type"
+msgstr "రకం"
+
+msgid "Download"
+msgstr ""
+
+msgid "Resolution"
+msgstr "స్పష్టత"
+
+msgid "Image formats"
+msgstr ""
+
+msgid "original format"
+msgstr ""
+
+msgid "View source"
+msgstr "మూలాన్ని వీక్షించండి"
+
+msgid "address"
+msgstr "చిరునామా"
+
+msgid "show map"
+msgstr "మ్యాప్ చూపించు"
+
+msgid "hide map"
+msgstr "మ్యాప్‌ను దాచండి"
+
+msgid "Version"
+msgstr "వెర్షన్"
+
+msgid "Maintainer"
+msgstr "నిర్వహణదారు"
+
+msgid "Updated at"
+msgstr "నవీకరించబడిన సమయం"
+
+msgid "Tags"
+msgstr "ట్యాగ్‌లు"
+
+msgid "Popularity"
+msgstr "ప్రజాదరణ"
+
+msgid "License"
+msgstr "లైసెన్స్"
+
+msgid "Project"
+msgstr "ప్రాజెక్ట్"
+
+msgid "Project homepage"
+msgstr "ప్రాజెక్ట్ హోమ్‌పేజీ"
+
+msgid "Published date"
+msgstr "ప్రచురించబడిన తేదీ"
+
+msgid "Journal"
+msgstr "జర్నల్"
+
+msgid "Editor"
+msgstr "ఎడిటర్"
+
+msgid "Publisher"
+msgstr "ప్రచురణకర్త"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "మాగ్నెట్ లింక్"
+
+msgid "torrent file"
+msgstr "టోరెంట్ ఫైల్"
+
+msgid "Seeder"
+msgstr "సీడర్"
+
+msgid "Leecher"
+msgstr "లీచర్"
+
+msgid "Number of Files"
+msgstr "ఫైళ్ళ సంఖ్య"
+
+msgid "show video"
+msgstr "వీడియో చూపించు"
+
+msgid "hide video"
+msgstr "వీడియోను దాచిపెట్టు"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

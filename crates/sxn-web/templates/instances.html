@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}{{ t(s="Public instances") }} — {{ instance_name }}{% endblock title %}
+{% block nav_instances %}aria-current="page"{% endblock nav_instances %}
+{% block page_class %} page--wide{% endblock page_class %}
+
+{% block content %}
+<div class="page-head">
+  <h1>{{ t(s="Public instances") }}</h1>
+  <p>
+    {{ t(s="The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you.", link='<a href="https://searx.space/" rel="noopener">searx.space</a>', bang="<code>!si</code>") | safe }}
+  </p>
+</div>
+
+{% if instances %}
+{# a table on a tablet and a desktop, a block per instance on a phone #}
+<div class="table-scroll" role="region" aria-label="{{ t(s='Public instances', en='Instances') }}" tabindex="0">
+<table class="table instances">
+  <thead>
+    <tr>
+      <th>{{ t(s="Instance") }}</th>
+      <th>{{ t(s="Version") }}</th>
+      <th class="num">{{ t(s="Response time") }}</th>
+      <th class="num">{{ t(s="Uptime", en="Availability") }}</th>
+      <th><span class="sr-only">{{ t(s="search", en="Search", cap=true) }}</span></th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for instance in instances %}
+    <tr>
+      <td class="instances__host"><a href="{{ instance.url }}" rel="noopener">{{ instance.url | host }}</a></td>
+      <td class="instances__version"><code title="{{ instance.version }}">{{ instance.version | split(pat="+") | first | truncate(length=12) }}</code></td>
+      <td class="num">{{ t(s="{seconds} s", seconds=instance.median) }}</td>
+      <td class="num">{{ t(s="{n} %", n=instance.on_time | round(precision=1)) }}<span class="instances__unit"> {{ t(s="Uptime", en="uptime") }}</span></td>
+      <td class="instances__go"><a href="{{ instance.url }}search?q=rust" rel="noopener">{{ t(s="Search there") }}</a></td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+</div>
+<p class="table-note">{{ t(s="{n} instance is online.", p="{n} instances are online.", n=count) }}</p>
+{% else %}
+<p class="page-empty">
+  {{ t(s="The catalogue of searx.space is not reachable right now. Try again in a minute.") }}
+</p>
+
+{% endif %}
+{% endblock content %}

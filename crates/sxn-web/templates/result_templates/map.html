@@ -1,0 +1,33 @@
+{% if result.address %}{% set address = result.address %}
+{% if address.locality or address.country %}<p class="result__byline">{{ address.locality }}{% if address.locality and address.country %}, {% endif %}{{ address.country }}</p>{% endif %}
+{% endif %}
+{% if result.content %}<p class="result__snippet">{{ result.content }}</p>{% endif %}
+{% if result.address or (result.latitude and result.longitude) %}
+<dl class="result__attrs">
+  {% if result.address %}{% set address = result.address %}
+  {% if address.road or address.postcode %}
+  <dt>{{ t(s="address", en="Address", cap=true) }}</dt>
+  <dd>
+    {%- if address.road %}{{ address.road }}{% if address.house_number %} {{ address.house_number }}{% endif %}{% endif -%}
+    {%- if address.road and (address.postcode or address.locality) %}, {% endif -%}
+    {%- if address.postcode %}{{ address.postcode }} {% endif %}{{ address.locality }}
+  </dd>
+  {% endif %}
+  {% endif %}
+  {% if result.latitude and result.longitude %}
+  <dt>{{ t(s="Coordinates") }}</dt><dd class="mono small">{{ result.latitude }}, {{ result.longitude }}</dd>
+  {% endif %}
+</dl>
+{% endif %}
+{% if result.latitude and result.longitude %}
+<p class="result__links">
+  {# no tiles of a third party are loaded before the user asks for the map #}
+  <button class="button button--small" type="button" aria-expanded="false"
+          data-map-lat="{{ result.latitude }}" data-map-lon="{{ result.longitude }}"
+          data-map-bbox="{{ result.boundingbox | join(sep=",") }}">
+    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" aria-hidden="true"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.3" stroke="currentColor" stroke-width="1.8"/></svg><span>{{ t(s="show map", en="Show map", cap=true) }}</span></button>
+
+  <a href="https://www.openstreetmap.org/?mlat={{ result.latitude | urlencode }}&amp;mlon={{ result.longitude | urlencode }}#map=16/{{ result.latitude | urlencode }}/{{ result.longitude | urlencode }}" rel="noreferrer">OpenStreetMap</a>
+</p>
+<div class="result__map" hidden></div>
+{% endif %}

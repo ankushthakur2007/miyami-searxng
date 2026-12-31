@@ -1,0 +1,14 @@
+{"count": 3, "results": [
+ {"recipe": {"id": "1", "title": "Pizzateig", "subtitle": "", "difficulty": 1, "preparationTime": 15, "ingredientCount": 5,
+   "isPremium": false, "isPlus": false, "submissionDate": "2004-05-25T13:46:19+02:00",
+   "siteUrl": "https://www.chefkoch.de/rezepte/1/Pizzateig.html",
+   "previewImageUrlTemplate": "https://img.chefkoch-cdn.de/rezepte/1/bilder/2/<format>/pizzateig.jpg"}},
+ {"recipe": {"id": "2", "title": "Pizza Margherita", "subtitle": "wie in Neapel", "difficulty": 2, "preparationTime": 30, "ingredientCount": 8,
+   "isPremium": false, "isPlus": false, "submissionDate": null,
+   "siteUrl": "https://www.chefkoch.de/rezepte/2/Pizza-Margherita.html",
+   "previewImageUrlTemplate": "https://img.chefkoch-cdn.de/rezepte/2/bilder/3/<format>/pizza-margherita.jpg"}},
+ {"recipe": {"id": "3", "title": "Plus-Pizza", "subtitle": "", "difficulty": 3, "preparationTime": 60, "ingredientCount": 12,
+   "isPremium": false, "isPlus": true, "submissionDate": "2020-01-01T00:00:00+01:00",
+   "siteUrl": "https://www.chefkoch.de/rezepte/3/Plus-Pizza.html",
+   "previewImageUrlTemplate": "https://img.chefkoch-cdn.de/rezepte/3/bilder/4/<format>/plus.jpg"}}
+]}

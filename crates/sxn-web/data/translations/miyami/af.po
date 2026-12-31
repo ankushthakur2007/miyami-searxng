@@ -1,0 +1,426 @@
+# miyami's own interface texts in af (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: af\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Skip to content"
+msgstr "Slaan oor na inhoud"
+
+msgid "Menu"
+msgstr "Kieslys"
+
+msgid "Main"
+msgstr "Hoofnavigasie"
+
+msgid "Switch theme"
+msgstr "Wissel tema"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "’n metasoekenjin. Geen opsporing, geen profiel, geen advertensies nie."
+
+msgid "Footer"
+msgstr "Voetskrif"
+
+msgid "Search syntax"
+msgstr "Soeksintaksis"
+
+msgid "Previous image"
+msgstr "Vorige beeld"
+
+msgid "Next image"
+msgstr "Volgende beeld"
+
+msgid "Visit page"
+msgstr "Besoek bladsy"
+
+msgid "Open image"
+msgstr "Maak beeld oop"
+
+msgid "Remove {host}"
+msgstr "Verwyder {host}"
+
+msgid "Loading more results…"
+msgstr "Laai tans meer resultate…"
+
+msgid "Page {n}"
+msgstr "Bladsy {n}"
+
+msgid "Page {n} loaded"
+msgstr "Bladsy {n} is gelaai"
+
+msgid "Retry"
+msgstr "Probeer weer"
+
+msgid "loading…"
+msgstr "laai tans…"
+
+msgid "no preview"
+msgstr "geen voorskou nie"
+
+msgid "The original could not be loaded"
+msgstr "Die oorspronklike kon nie gelaai word nie"
+
+msgid "Error {status}"
+msgstr "Fout {status}"
+
+msgid "Search the web."
+msgstr "Deursoek die web."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} kies ’n enjin"
+
+msgid "{bang} a category"
+msgstr "{bang} ’n kategorie"
+
+msgid "{lang} a language"
+msgstr "{lang} ’n taal"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} ’n tydgrens"
+
+msgid "Your feed"
+msgstr "Jou voer"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Voeg ’n RSS- of Atom-voer by…"
+
+msgid "RSS or Atom feed URL"
+msgstr "URL van RSS- of Atom-voer"
+
+msgid "Add"
+msgstr "Voeg by"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Nog geen voere nie. Plak die adres van ’n RSS- of Atom-voer."
+
+msgid "Recent searches"
+msgstr "Onlangse soektogte"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Enjinkortpaaie ({n})"
+
+msgid "Pages"
+msgstr "Bladsye"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Die openbare SearXNG-instansies wat nou aanlyn is (die lys kom van {link}). Maak een oop om daar te soek, of gebruik {bang} hier sodat miyami hulle namens jou vra."
+
+msgid "Instance"
+msgstr "Instansie"
+
+msgid "{seconds} s"
+msgstr "{seconds} s"
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "Soek daar"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "Die katalogus van searx.space is nou nie bereikbaar nie. Probeer weer oor ’n minuut."
+
+msgid "Categories"
+msgstr "Kategorieë"
+
+msgid "Show details"
+msgstr "Wys besonderhede"
+
+msgid "More facts"
+msgstr "Meer feite"
+
+msgid "Official website"
+msgstr "Amptelike webwerf"
+
+msgid "Found by"
+msgstr "Gevind deur"
+
+msgid "Image results"
+msgstr "Beeldresultate"
+
+msgid "Format"
+msgstr "Formaat"
+
+msgid "View image: {title}"
+msgstr "Bekyk beeld: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Geen beelde vir “{query}” nie"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Die beeldenjins het niks gevind nie. Probeer ander woorde, of soek in"
+
+msgid "Video results"
+msgstr "Videoresultate"
+
+msgid "Play {title}"
+msgstr "Speel {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Geen video’s vir “{query}” nie"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Die video-enjins het niks gevind nie. Probeer ander woorde, of soek in"
+
+msgid "Search query"
+msgstr "Soeknavraag"
+
+msgid "Sections"
+msgstr "Afdelings"
+
+msgid "Plugins"
+msgstr "Inproppe"
+
+msgid "Preferences saved."
+msgstr "Voorkeure is gestoor."
+
+msgid "The tab a search starts in"
+msgstr "Die oortjie waarin ’n soektog begin"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Maak die ooptoegangweergawe van ’n artikel oop as daar een is"
+
+msgid "Limit the results by their age"
+msgstr "Beperk die resultate volgens ouderdom"
+
+msgid "Behaviour"
+msgstr "Gedrag"
+
+msgid "Leaks"
+msgstr "Datalekkasies"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "’n Enjin kan in een kategorie af en in ’n ander aan wees."
+
+msgid "Bangs"
+msgstr "Bangs"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} kies enjins vir een soektog."
+
+msgid "pages"
+msgstr "bladsye"
+
+msgid "{n} off"
+msgstr "{n} af"
+
+msgid "Supports"
+msgstr "Ondersteun"
+
+msgid "{engine} in {category}"
+msgstr "{engine} in {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Altyd aan: die eerste woord van die navraag roep hulle."
+
+msgid "The same value, to paste below on another device"
+msgstr "Dieselfde waarde, om hieronder op ’n ander toestel te plak"
+
+msgid "Paste a copied hash, then save"
+msgstr "Plak ’n gekopieerde huts en stoor"
+
+msgid "Data"
+msgstr "Data"
+
+msgid "Show all {n} rows"
+msgstr "Wys al {n} rye"
+
+msgid "Coordinates"
+msgstr "Koördinate"
+
+msgid "Package"
+msgstr "Pakket"
+
+msgid "Results for “{query}”"
+msgstr "Resultate vir “{query}”"
+
+msgid "Filters"
+msgstr "Filters"
+
+msgid "No engine answered"
+msgstr "Geen enjin het geantwoord nie"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Die enjins hieronder het nie betyds geantwoord nie of het ’n fout teruggestuur."
+
+msgid "Try again"
+msgstr "Probeer weer"
+
+msgid "Engine errors"
+msgstr "Enjinfoute"
+
+msgid "No results for “{query}”"
+msgstr "Geen resultate vir “{query}” nie"
+
+msgid "Check the spelling."
+msgstr "Kyk na die spelling."
+
+msgid "Search all engines for “{query}”"
+msgstr "Soek “{query}” in alle enjins"
+
+msgid "Search in"
+msgstr "Soek in"
+
+msgid "Engines: {n} answered"
+msgstr "Enjins: {n} het geantwoord"
+
+msgid "in {seconds} s"
+msgstr "in {seconds} s"
+
+msgid "{n} failed"
+msgstr "{n} het misluk"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "ok"
+msgstr "goed"
+
+msgid "Page"
+msgstr "Bladsy"
+
+msgid "Pagination"
+msgstr "Paginering"
+
+msgid "About this search"
+msgstr "Oor hierdie soektog"
+
+msgid "Since the last restart of this instance."
+msgstr "Sedert hierdie instansie laas herbegin is."
+
+msgid "Searches"
+msgstr "Soektogte"
+
+msgid "Success"
+msgstr "Geslaag"
+
+msgid "Errors"
+msgstr "Foute"
+
+msgid "Empty"
+msgstr "Leeg"
+
+msgid "Total time"
+msgstr "Totale tyd"
+
+msgid "Last call"
+msgstr "Laaste oproep"
+
+msgid "Last error"
+msgstr "Laaste fout"
+
+msgid "{n} in a row"
+msgstr "{n} agtereenvolgens"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Enjins wat tydens die laaste soektogte misluk het, opgeskort is of verskeie kere agtereenvolgens niks gevind het nie."
+
+msgid "Empty in a row"
+msgstr "Leeg agtereenvolgens"
+
+msgid "No errors recorded since the last restart."
+msgstr "Geen foute aangeteken sedert die laaste herbegin nie."
+
+msgid "{n} meanings"
+msgstr "{n} betekenisse"
+
+msgid "Details"
+msgstr "Besonderhede"
+
+msgid "Forecast"
+msgstr "Voorspelling"
+
+msgid "Time"
+msgstr "Tyd"
+
+msgid "Random value generator"
+msgstr "Ewekansigewaardegenerator"
+
+msgid "Statistics functions"
+msgstr "Statistiese funksies"
+
+msgid "books"
+msgstr "boeke"
+
+msgid "shopping"
+msgstr "inkopies"
+
+msgid "Stars"
+msgstr "Sterre"
+
+msgid "Downloads"
+msgstr "Aflaaie"
+
+msgid "Duration"
+msgstr "Duur"
+
+msgid "Score"
+msgstr "Telling"
+
+msgid "This instance does not answer this request."
+msgstr "Hierdie instansie beantwoord nie hierdie versoek nie."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Die adres is dalk verkeerd getik, of die bladsy is geskuif. Soek eerder na wat jy wou vind."
+
+msgid "Something went wrong"
+msgstr "Iets het verkeerd geloop"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Die instansie kon nie hierdie bladsy skep nie. Probeer weer oor ’n oomblik."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Hierdie adres het meer soektogte gestuur as wat die instansie beantwoord. Probeer weer oor {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Outomatiese versoeke word beperk sodat die soekenjins nie hierdie instansie blokkeer nie."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS-voer: “{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Voeg hierdie adres by ’n voerleser om die soektog te volg."
+
+msgid "Feed address"
+msgstr "Voeradres"
+
+msgid "Open in {instance}"
+msgstr "Maak oop in {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} enjin"
+msgstr[1] "{n} enjins"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} instansie is aanlyn."
+msgstr[1] "{n} instansies is aanlyn."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} lêer"
+msgstr[1] "{n} lêers"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Ongeveer {n} resultaat"
+msgstr[1] "Ongeveer {n} resultate"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} enjin het misluk"
+msgstr[1] "{n} enjins het misluk"
+
+msgid "close"
+msgstr "sluit"
+
+msgid "DOI Resolver"
+msgstr "DOI-oplosser"
+
+msgid "Results"
+msgstr "Resultate"

@@ -1,0 +1,1490 @@
+# Filipino translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# gr01d, 2018
+# Markus Heiser <markus.heiser@darmarit.de>, 2022.
+# Hachiki <ninonakano408@gmail.com>, 2022.
+# return42 <markus.heiser@darmarit.de>, 2023, 2024.
+# johnmartzbuntia <johnmartibuntia@jmtb.xyz>, 2024.
+# hankskyjames777 <iamjuanz30312@gmail.com>, 2024.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Kita Ikuyo <searinminecraft@courvix.com>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# hankskyjames777 <hankskyjames777@users.noreply.translate.codeberg.org>,
+# 2025.
+# johnmartzbuntia <johnmartzbuntia@users.noreply.translate.codeberg.org>,
+# marc-lopez <marc-lopez@noreply.codeberg.org>, 2025, 2026.
+# Kita Ikuyo <kitakita@disroot.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-10-20 12:27+0000\n"
+"Last-Translator: marc-lopez <marc-lopez@noreply.codeberg.org>\n"
+"Language: fil\n"
+"Language-Team: Filipino <https://translate.codeberg.org/projects/searxng/"
+"searxng/fil/>\n"
+"Plural-Forms: nplurals=2; plural=(n == 1 || n==2 || n==3) || (n % 10 != 4 || "
+"n % 10 != 6 || n % 10 != 9);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Weblate 2026.10.1\n"
+
+msgid "without further subgrouping"
+msgstr "nang walang karagdagang pagbubuklod ng data"
+
+msgid "other"
+msgstr "iba pa"
+
+msgid "apps"
+msgstr "mga aplikasyon"
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr "diksyonaryo"
+
+msgid "files"
+msgstr "file"
+
+msgid "general"
+msgstr "pangkalahatan"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "mga larawan"
+
+msgid "it"
+msgstr "it"
+
+msgid "lyrics"
+msgstr "mga liriko"
+
+msgid "map"
+msgstr "mapa"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "musika"
+
+msgid "news"
+msgstr "mga balita"
+
+msgid "onions"
+msgstr "mga onion links"
+
+msgid "packages"
+msgstr "Packages"
+
+msgid "q&a"
+msgstr "Katanungan at Sagot"
+
+msgid "radio"
+msgstr "radyo"
+
+msgid "repos"
+msgstr "repositoryo"
+
+msgid "science"
+msgstr "agham't siyénsiyá"
+
+msgid "scientific publications"
+msgstr "mga lathalaing pang agham't siyénsiyá"
+
+msgid "social media"
+msgstr "social media"
+
+msgid "software wikis"
+msgstr "mga software wikis"
+
+msgid "stock images"
+msgstr "mga larawang stock"
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr "tv"
+
+msgid "videos"
+msgstr "mga bidyo"
+
+msgid "weather"
+msgstr ""
+
+msgid "web"
+msgstr "web"
+
+msgid "auto"
+msgstr "Awto"
+
+msgid "light"
+msgstr "maliwanag"
+
+msgid "dark"
+msgstr "madilim"
+
+msgid "black"
+msgstr "itim"
+
+msgid "Uptime"
+msgstr "\"uptime\""
+
+msgid "About"
+msgstr "Tungkol"
+
+msgid "Average temp."
+msgstr "Karaniwang temp."
+
+msgid "Cloud cover"
+msgstr "sakop ng mga ulap"
+
+msgid "Condition"
+msgstr "Kondisyon"
+
+msgid "Current condition"
+msgstr "Kasalukuyang kondisyon"
+
+msgid "Evening"
+msgstr "Hapon"
+
+msgid "Feels like"
+msgstr "parang pakiramdam ng"
+
+msgid "Humidity"
+msgstr "halumimig"
+
+msgid "Max temp."
+msgstr "pinakamataas na temperatura"
+
+msgid "Min temp."
+msgstr "pinikamababang temperatura"
+
+msgid "Morning"
+msgstr "Umaga"
+
+msgid "Night"
+msgstr "Gabi"
+
+msgid "Noon"
+msgstr "Tanghali"
+
+msgid "Pressure"
+msgstr "presyon"
+
+msgid "Sunrise"
+msgstr "silang ng araw"
+
+msgid "Sunset"
+msgstr "sibsib ng araw"
+
+msgid "Temperature"
+msgstr "temperatura"
+
+msgid "UV index"
+msgstr "index ng UV"
+
+msgid "Visibility"
+msgstr "bisibílidád"
+
+msgid "Wind"
+msgstr "hangin"
+
+msgid "Clear sky"
+msgstr "Malinaw na kalangitan"
+
+msgid "Partly cloudy"
+msgstr "Bahagyang maulap"
+
+msgid "Cloudy"
+msgstr "Maulap"
+
+msgid "Fair"
+msgstr "Mabuting panahon"
+
+msgid "Fog"
+msgstr "Hamog"
+
+msgid "Light rain and thunder"
+msgstr "Banayad na ambon at kulog"
+
+msgid "Light rain showers and thunder"
+msgstr "Banayad na pag-ulan at kulog"
+
+msgid "Light rain showers"
+msgstr "Banayad na pag-ulan"
+
+msgid "Light rain"
+msgstr "Banayad na ulan"
+
+msgid "Rain and thunder"
+msgstr "Ulan at kulog"
+
+msgid "Rain showers and thunder"
+msgstr ""
+
+msgid "Rain showers"
+msgstr ""
+
+msgid "Rain"
+msgstr ""
+
+msgid "Heavy rain and thunder"
+msgstr ""
+
+msgid "Heavy rain showers and thunder"
+msgstr ""
+
+msgid "Heavy rain showers"
+msgstr ""
+
+msgid "Heavy rain"
+msgstr ""
+
+msgid "Light sleet and thunder"
+msgstr ""
+
+msgid "Light sleet showers and thunder"
+msgstr ""
+
+msgid "Light sleet showers"
+msgstr ""
+
+msgid "Light sleet"
+msgstr ""
+
+msgid "Sleet and thunder"
+msgstr ""
+
+msgid "Sleet showers and thunder"
+msgstr ""
+
+msgid "Sleet showers"
+msgstr ""
+
+msgid "Sleet"
+msgstr ""
+
+msgid "Heavy sleet and thunder"
+msgstr ""
+
+msgid "Heavy sleet showers and thunder"
+msgstr ""
+
+msgid "Heavy sleet showers"
+msgstr ""
+
+msgid "Heavy sleet"
+msgstr ""
+
+msgid "Light snow and thunder"
+msgstr ""
+
+msgid "Light snow showers and thunder"
+msgstr ""
+
+msgid "Light snow showers"
+msgstr ""
+
+msgid "Light snow"
+msgstr ""
+
+msgid "Snow and thunder"
+msgstr ""
+
+msgid "Snow showers and thunder"
+msgstr ""
+
+msgid "Snow showers"
+msgstr ""
+
+msgid "Snow"
+msgstr ""
+
+msgid "Heavy snow and thunder"
+msgstr ""
+
+msgid "Heavy snow showers and thunder"
+msgstr ""
+
+msgid "Heavy snow showers"
+msgstr ""
+
+msgid "Heavy snow"
+msgstr ""
+
+msgid "subscribers"
+msgstr "mga suskritor"
+
+msgid "posts"
+msgstr "mga post"
+
+msgid "active users"
+msgstr "mga aktibong gumagamit"
+
+msgid "comments"
+msgstr "mga komento"
+
+msgid "user"
+msgstr "tagagamit"
+
+msgid "community"
+msgstr "pamayanan"
+
+msgid "points"
+msgstr "mga punto"
+
+msgid "title"
+msgstr "titulo"
+
+msgid "author"
+msgstr "maykatha"
+
+msgid "open"
+msgstr "bukas"
+
+msgid "closed"
+msgstr "sarado"
+
+msgid "answered"
+msgstr "sinagot"
+
+msgid "No item found"
+msgstr "Walang nakita na aytem"
+
+msgid "Source"
+msgstr "Pinagmulan"
+
+msgid "Error loading the next page"
+msgstr "Error sa paglo-load ng susunod na pahina"
+
+msgid "close"
+msgstr "I-sara"
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr "Paano mag-navigate sa SearXNG gamit ang hotkeys"
+
+msgid "Control"
+msgstr "Kontrol"
+
+msgid "Results"
+msgstr "Mga Resulta"
+
+msgid "Navigation"
+msgstr "Nabigasyon"
+
+msgid "Other"
+msgstr "Iba Pa"
+
+msgid "remove focus from the focused input"
+msgstr "tanggalin ang pagtutok sa tinutukan na input"
+
+msgid "copy url of the selected result to the clipboard"
+msgstr "i-kopya ang url ng napiling resulta sa clipboard"
+
+msgid "toggle help window"
+msgstr "i-bukas/i-sara ang help window"
+
+msgid "focus on the search input"
+msgstr "tumutok sa input para sa paghahanap"
+
+msgid "go to next page"
+msgstr "lipat patungo sa susunod na pahina"
+
+msgid "open search result"
+msgstr "buksan ang resulta ng paghahanap"
+
+msgid "go to previous page"
+msgstr "lipat sa nakalipas na pahina"
+
+msgid "reload page from the server"
+msgstr "i-load ulit ang pahina galing sa server"
+
+msgid "open the result in a new tab"
+msgstr "buksan ang resulta sa panibagong tab"
+
+msgid "select previous search result"
+msgstr "piliin ang nakalipas na resulta ng paghahanap"
+
+msgid "select next search result"
+msgstr "piliin ang susunod na resulta ng paghahanap"
+
+msgid "scroll one page up"
+msgstr "i-scroll pataas ng isang pahina"
+
+msgid "scroll half a page down"
+msgstr "i-scroll pababa ng kalahating pahina"
+
+msgid "scroll one page down"
+msgstr "i-scroll pababa ng isang pahina"
+
+msgid "scroll to the top of the page"
+msgstr "I-scroll patungo sa tuktok ng pahina"
+
+msgid "scroll half a page up"
+msgstr "i-scroll pataas ng kalahating pahina"
+
+msgid "scroll to the bottom of the page"
+msgstr "i-scroll patungo sa ilalim ng pahina"
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Di-wastong mga setting, pakibago ang iyong mga kagustuhan"
+
+msgid "Invalid settings"
+msgstr "Di-wastong mga setting"
+
+msgid "search error"
+msgstr "nagkaproblema sa paghahanap ng mga resulta"
+
+msgid "timeout"
+msgstr "panandaliang pagtigil"
+
+msgid "parsing error"
+msgstr "error sa pag-parse ng mga resulta"
+
+msgid "HTTP protocol error"
+msgstr "Error sa HTTPS protokol"
+
+msgid "network error"
+msgstr "Network Error"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "SSL error: Nabigo ang pagpapatunay ng sertipiko"
+
+msgid "unexpected crash"
+msgstr "Hindi inaasahang pagbagsak"
+
+msgid "HTTP error"
+msgstr "HTTP error"
+
+msgid "HTTP connection error"
+msgstr "Error sa koneksyong HTTP"
+
+msgid "proxy error"
+msgstr "Proxy Error"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "masyadong maraming mga kahilingan"
+
+msgid "access denied"
+msgstr "tinanggihan ang access"
+
+msgid "server API error"
+msgstr "pagkakamali sa server API"
+
+msgid "Suspended"
+msgstr "Suspendido"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} na minuto ang nakalipas"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} oras at {minutes} na minto ang nakalipas"
+
+msgid "Generate different random values"
+msgstr "Maglabas ng iba't ibang halaga"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Ikwenta ang {func} ng mga argumento"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr ""
+
+msgid "Show route in map .."
+msgstr "Pakita sa mapa ang ruta .."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (Luma)"
+
+msgid "This entry has been superseded by"
+msgstr "Ang tala na ito ay ipinagpaliban ng"
+
+msgid "Channel"
+msgstr "Tyanel"
+
+msgid "bitrate"
+msgstr "bitrate"
+
+msgid "votes"
+msgstr "mga boto"
+
+msgid "clicks"
+msgstr "mga click"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} mga sipi mula sa taon {firstCitationVelocityYear} at "
+"{lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Hindi mabasa ang url ng imahe. Baka ang format ay hindi suportado. JPEG, "
+"PNG, GIF, BMP, TIFF o WebP lamang ang tinatanggap ng TinEye."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Masyadong payak ang imahe. Gusto ni TinEye ng higit pang detalye para "
+"makahanap ng katugma."
+
+msgid "The image could not be downloaded."
+msgstr "Hindi ma-download ang imahe na ito."
+
+msgid "Language"
+msgstr "Wika"
+
+msgid "Book rating"
+msgstr "rating ng libro"
+
+msgid "File quality"
+msgstr "Kalidad ng file"
+
+msgid "Ahmia blacklist"
+msgstr "Blacklist ng Ahmia"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "Alisin ang mga onion na resulta na lumalabas sa blacklist ng Ahmia."
+
+msgid "Calculator"
+msgstr ""
+
+msgid "Parses and solves mathematical expressions."
+msgstr ""
+
+msgid "Hash plugin"
+msgstr "Plugin na hash"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+
+msgid "hash digest"
+msgstr "Hash digest"
+
+msgid "Hostnames plugin"
+msgstr "Hostnames plugin"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+
+msgid "Infinite scroll"
+msgstr "Walang hanggan na pag-scroll"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"Awtomatiko na ikarga ang sumunod na pahina kapag nakarating na sa dulo ng"
+" kasalukuyang pahina"
+
+msgid "Open Access DOI rewrite"
+msgstr "Malayang akses sa muling pagsulat ng DOI"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Iwasan ang paywall sa pag-redirect sa open-access na bersyon ng "
+"pahahayagan kapagmakukuha"
+
+msgid "Self Information"
+msgstr "Pansariling impormasyon"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Ipapakita ang iyong IP kung ang query ay \"ip\" at ang iyong user agent "
+"kung ang query ay \"user-agent\"."
+
+msgid "Your IP is: "
+msgstr "Ang iyong IP ay: "
+
+msgid "Your user-agent is: "
+msgstr "Ang iyong user-agent ay: "
+
+msgid "Timezones plugin"
+msgstr ""
+
+msgid "Display the current time on different time zones."
+msgstr ""
+
+msgid "Tor check plugin"
+msgstr "Plugin na pang-suri ng Tor"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"Ang plugin na ito ay tsini-check kung ang address ng request ay isang TOR"
+" exit node, at i-iinform ang user kung oo, gaya ng check.torproject.org "
+"ngunit SearXNG."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Hindi madownload ang listahan ng Tor exit-nodes mula sa"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Ikaw ay gumagamit ng Tor at mukhang meron kang pang-labas na IP address"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Ikaw ay hindi gumagamit ng Tor at meron kang pang-labas na IP address"
+
+msgid "Tracker URL remover"
+msgstr "Alisin ang URL tracker"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Alisin ang tracker sa ibabalik na URL"
+
+msgid "Unit converter plugin"
+msgstr "Converter ng Yunit na plugin"
+
+msgid "Convert between units"
+msgstr "ipalit sa pamamagitan ng mga yunit"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Hindi natagpuan ang pahina"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Pumunta sa %(search_page)s."
+
+msgid "search page"
+msgstr "ang pahina ng paghahanap"
+
+msgid "Donate"
+msgstr "Magbigay"
+
+msgid "Preferences"
+msgstr "Mga Kagustuhan"
+
+msgid "Powered by"
+msgstr "Pinapatakbo ng"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "isang nagrerespeto sa privacy, at open na metasearch engine"
+
+msgid "Source code"
+msgstr "sors kowd"
+
+msgid "Issue tracker"
+msgstr "Tagasubaybay ng isyu"
+
+msgid "Engine stats"
+msgstr "Engine stats"
+
+msgid "Public instances"
+msgstr "Pampublikong instances"
+
+msgid "Privacy policy"
+msgstr "Polisiyang pampribado"
+
+msgid "Contact instance maintainer"
+msgstr "Kontakin ang iyong instance maintainer"
+
+msgid "Click on the magnifier to perform search"
+msgstr "Pindutin ang magnifier para maghanap"
+
+msgid "Length"
+msgstr "Haba"
+
+msgid "Views"
+msgstr "mga pananaw"
+
+msgid "Author"
+msgstr "Awtor"
+
+msgid "cached"
+msgstr "naka-cache"
+
+msgid "No HTTPS"
+msgstr "Walang HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "Tignan ang error logs at magsumite ng bug report"
+
+msgid "!bang for this engine"
+msgstr "!bang para sa engine"
+
+msgid "!bang for its categories"
+msgstr "!bang para sa katerogidad"
+
+msgid "Median"
+msgstr "Gitna"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Mga error:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+
+msgid "Press save to copy these preferences to your browser."
+msgstr ""
+
+msgid "Click here to view your browser preferences instead:"
+msgstr ""
+
+msgid "General"
+msgstr "Pangkalahatan"
+
+msgid "Default categories"
+msgstr "Ang mga default na uri"
+
+msgid "User interface"
+msgstr "Ang User interface"
+
+msgid "Privacy"
+msgstr "Pagiging Pribado"
+
+msgid "Engines"
+msgstr "Engines"
+
+msgid "Currently used search engines"
+msgstr "Ang ginagamit natin na search engines"
+
+msgid "Special Queries"
+msgstr "Mga Espesyal na Queries"
+
+msgid "Cookies"
+msgstr "Cookies"
+
+msgid "Info"
+msgstr "Impormasyon"
+
+msgid "Back to top"
+msgstr "Balik sa taas"
+
+msgid "Previous page"
+msgstr "Kaninang Pahina"
+
+msgid "Next page"
+msgstr "Susunod na page"
+
+msgid "Display the front page"
+msgstr "Ipakita ang front page"
+
+msgid "Search for..."
+msgstr "Maghanap ng..."
+
+msgid "clear"
+msgstr "Malinaw"
+
+msgid "search"
+msgstr "maghanap"
+
+msgid "There is currently no data available. "
+msgstr "Wala pa sa ngayon na makitang datos."
+
+msgid "Engine name"
+msgstr "Pangalan ng engine"
+
+msgid "Scores"
+msgstr "Iskor"
+
+msgid "Result count"
+msgstr "bilang ng mga resulta"
+
+msgid "Response time"
+msgstr "Oras ng pagtugon"
+
+msgid "Reliability"
+msgstr "pagiging maaasahan"
+
+msgid "Total"
+msgstr "Kabuuan"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "prumoproseso"
+
+msgid "Warnings"
+msgstr "Mga babala"
+
+msgid "Errors and exceptions"
+msgstr "Mga error at exceptions"
+
+msgid "Exception"
+msgstr "pagkakabigo/eksepsyon"
+
+msgid "Message"
+msgstr "Mensahe"
+
+msgid "Percentage"
+msgstr "porsyento"
+
+msgid "Parameter"
+msgstr "pamantayan"
+
+msgid "Filename"
+msgstr "pangalan ng file"
+
+msgid "Function"
+msgstr "gawain"
+
+msgid "Code"
+msgstr "code"
+
+msgid "Examples"
+msgstr "Mga halimbawa"
+
+msgid "Definitions"
+msgstr "Mga Kahulugan"
+
+msgid "Synonyms"
+msgstr "síngkahulugán"
+
+msgid "Feels Like"
+msgstr ""
+
+msgid "Answers"
+msgstr "Mga sagot"
+
+msgid "Download results"
+msgstr "I-download ang mga resulta"
+
+msgid "Try searching for:"
+msgstr "Subukan maghanap ng:"
+
+msgid "Messages from the search engines"
+msgstr "Mga mensahe mula sa mga search engine"
+
+msgid "seconds"
+msgstr "mga segundo"
+
+msgid "Search URL"
+msgstr "URL ng Search"
+
+msgid "Copied"
+msgstr "nakopya"
+
+msgid "Copy"
+msgstr "kopyahin"
+
+msgid "Suggestions"
+msgstr "Mga mungkahi"
+
+msgid "Search language"
+msgstr "Ang wika ng paghahanap"
+
+msgid "Default language"
+msgstr "Default na wika"
+
+msgid "Auto-detect"
+msgstr "awtomatikong pangdedetekta"
+
+msgid "SafeSearch"
+msgstr "Ligtas na Paghahanap"
+
+msgid "Strict"
+msgstr "Mahigpit"
+
+msgid "Moderate"
+msgstr "Banayad"
+
+msgid "None"
+msgstr "Wala"
+
+msgid "Time range"
+msgstr "Agwat ng oras"
+
+msgid "Anytime"
+msgstr "Kahit anong oras"
+
+msgid "Last day"
+msgstr "Nakaraang araw"
+
+msgid "Last week"
+msgstr "Nakaraang linggo"
+
+msgid "Last month"
+msgstr "Nakaraang buwan"
+
+msgid "Last year"
+msgstr "Nakaraang taon"
+
+msgid "Information!"
+msgstr "Impormasyon!"
+
+msgid "currently, there are no cookies defined."
+msgstr "wala pang cookies na naka-define sa ngayon."
+
+msgid "Sorry!"
+msgstr "Paumanhin!"
+
+msgid "No results were found. You can try to:"
+msgstr "Walang mga resultang nahanap. Pwede mong subukang:"
+
+msgid "There are no more results. You can try to:"
+msgstr "Walang karagdagang mga resulta. Maaari mong subukan ang:"
+
+msgid "Refresh the page."
+msgstr "I-refresh ang pahina."
+
+msgid "Search for another query or select another category (above)."
+msgstr "Hanapin ang iba pang query o pumili ng ibang kategorya (sa itaas)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "Baguhin ang ginagamit na search engine sa mga nais:"
+
+msgid "Switch to another instance:"
+msgstr "Lumipat sa ibang \"instance\":"
+
+msgid "Search for another query or select another category."
+msgstr "Humanap ng ibang query o pumili ng ibang kategorya."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "Bumalik sa nakaraang pahina gamit ang button ng nakaraang pahina."
+
+msgid "Allow"
+msgstr "Payagan"
+
+msgid "Keywords (first word in query)"
+msgstr "Mga mahahalagang salita (unang salita sa query)"
+
+msgid "Name"
+msgstr "Pangalan"
+
+msgid "Description"
+msgstr "Paglalarawan"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "Ito ang listahan ng mga instant answering module ng SearXNG."
+
+msgid "This is the list of plugins."
+msgstr "Ito ang listahan ng mga plugin."
+
+msgid "Autocomplete"
+msgstr "Kusang tinatapos"
+
+msgid "Show possible queries as you type"
+msgstr "Ipakita ang mga posible na query habang nagta-type"
+
+msgid "Center Alignment"
+msgstr "Pag-align sa Gitnang"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Ipakita ang mga resulta sa gitna ng pahina (layout na Oscar)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"Ito ang listahan ng mga cookies at values na ini-store ng SearXNG sa "
+"i'yong computer."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr ""
+"Sa pamamagitan ng listahan na ito, maaaring siyasatin ang katapatan ng "
+"SearXNG."
+
+msgid "Cookie name"
+msgstr "Pangalan ng cookie"
+
+msgid "Value"
+msgstr "Nilalaman"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "Search URL ng kasalukuyan na naka-save sa preferences"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Tandaan: kapag gumawa ng sariling settings sa search URL mababawasan ang "
+"pagiging pribado dahil magkakaroon ng butas sa datos dahil sa pag-pindot "
+"sa resulta na sites."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "URL para ibalik ang iyong mga preference sa ibang browser"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"URL na naglalaman ng iyong mga kagustuhan. Maaaring gamitin ang URL na "
+"ito para i-restore ang mga setting sa ibang device."
+
+msgid "Copy preferences hash"
+msgstr "Kopyahin ang hash ng mga preference"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr ""
+"Ilagay ang kinopyahang hash ng mga preference (walang URL) upang mag-"
+"restore"
+
+msgid "Preferences hash"
+msgstr "Hash ng mga preference"
+
+msgid "DOI Resolver"
+msgstr "DOI solver"
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Wala ang tab na ito sa user interface, pero makakahanap ka sa mga makinang "
+"ito gamit ang !bangs."
+
+msgid "Enable all"
+msgstr "paganahin ang lahat"
+
+msgid "Disable all"
+msgstr "huwag paganahin ang lahat"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "Timbang"
+
+msgid "Max time"
+msgstr "Ang max na oras"
+
+msgid "Favicon Resolver"
+msgstr "favicon solver"
+
+msgid "Display favicons near search results"
+msgstr "Ipakita ang mga favicon malapit sa mga resulta ng paghahanap"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Ang settings ay nakalagay sa cookies upang hindi kami makakuha ng datos "
+"mula sa iyo."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Hindi namin ginagamit ang cookies para i-track ka, ito ay para maging "
+"maayos ang paggamit mo."
+
+msgid "Save"
+msgstr "I-save"
+
+msgid "Reset defaults"
+msgstr "I-reset ang defaults"
+
+msgid "Back"
+msgstr "Bumalik"
+
+msgid "Hotkeys"
+msgstr "Mga Hotkeys"
+
+msgid "Vim-like"
+msgstr "Katulad ng Vim"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Mag-navigate sa mga resulta ng paghahanap gamit ang mga hotkey "
+"(JavaScript ay kinakailangan). Pindutin ang \"h\" na key sa pangunahin o "
+"resultang pahina para sa tulong."
+
+msgid "Image proxy"
+msgstr "Proxy ng larawan"
+
+msgid "Proxy image results through SearXNG"
+msgstr "Ang pag-proxy ng mga resulta ng imahe sa pamamagitan ng SearXNG"
+
+msgid "What language do you prefer for search?"
+msgstr "Ano ang gusto mong wika sa paghahanap?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+"Pumili ng Auto-detect upang payagan ang SearXNG na matukoy ang wika ng "
+"iyong query."
+
+msgid "HTTP Method"
+msgstr "Paraan ng HTTP"
+
+msgid "Change how forms are submitted"
+msgstr "Ipalit panong i-submit ang mga form"
+
+msgid "Query in the page's title"
+msgstr "Query sa pamagat ng page"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Kapag pinagana, ang pamagat ng pahina ng resulta ay naglalaman ng iyong "
+"query. Maaaring i-record ng iyong browser ang pamagat na ito"
+
+msgid "Results in new tabs"
+msgstr ""
+
+msgid "Open result links in new browser tabs"
+msgstr ""
+
+msgid "Filter content"
+msgstr "Salain ang mga nilalaman"
+
+msgid "Search on category select"
+msgstr "Maghanap kapag nakapili ng uri"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Isagawa ang paghahanap kaagad kung may kategoryang pinili. I-disable "
+"upang pumili ng maramihang mga kategorya"
+
+msgid "Theme"
+msgstr "Tema"
+
+msgid "Change the layout of SearXNG"
+msgstr ""
+
+msgid "Theme style"
+msgstr "Stilo ng theme"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "Pumili ng auto para sundin ang mga setting ng iyong browser"
+
+msgid "Engine tokens"
+msgstr "Mga token ng makina"
+
+msgid "Access tokens for private engines"
+msgstr "I-access ang mga token para sa mga pribadong makina"
+
+msgid "Interface language"
+msgstr "Ang wika ng Interface"
+
+msgid "Change the language of the layout"
+msgstr "Ibahin ang layout pangwika"
+
+msgid "URL formatting"
+msgstr "Format ng URL"
+
+msgid "Pretty"
+msgstr "Maganda"
+
+msgid "Full"
+msgstr "Puno"
+
+msgid "Host"
+msgstr "Host"
+
+msgid "Change result URL formatting"
+msgstr "Palitan ang pag-format ng URL ng resulta"
+
+msgid "Repository"
+msgstr "Repositoryo"
+
+msgid "show media"
+msgstr "ipakita ang media"
+
+msgid "hide media"
+msgstr "itago ang media"
+
+msgid "This site did not provide any description."
+msgstr "Ang site na ito ay hindi nagbigay ng deskripsyon."
+
+msgid "Filesize"
+msgstr "Laki ng file"
+
+msgid "Date"
+msgstr "Petsa"
+
+msgid "Type"
+msgstr "Uri"
+
+msgid "Download"
+msgstr "I-download"
+
+msgid "Resolution"
+msgstr "Resolusyon"
+
+msgid "Image formats"
+msgstr "Mga format ng larawan"
+
+msgid "original format"
+msgstr "orihinal na format"
+
+msgid "View source"
+msgstr "Tignan ang source"
+
+msgid "address"
+msgstr "address"
+
+msgid "show map"
+msgstr "ipakita ang mapa"
+
+msgid "hide map"
+msgstr "itago ang mapa"
+
+msgid "Version"
+msgstr "Bersyon"
+
+msgid "Maintainer"
+msgstr "Tagapangasiwa"
+
+msgid "Updated at"
+msgstr "Na-update sa"
+
+msgid "Tags"
+msgstr "Mga Tag/Tatak"
+
+msgid "Popularity"
+msgstr "Kasikatan"
+
+msgid "License"
+msgstr "Lisensya"
+
+msgid "Project"
+msgstr "proyekto"
+
+msgid "Project homepage"
+msgstr "homepage ng proyekto"
+
+msgid "Published date"
+msgstr "Petsa ng Paglathala"
+
+msgid "Journal"
+msgstr "Talaan"
+
+msgid "Editor"
+msgstr "Patnugot"
+
+msgid "Publisher"
+msgstr "tagapaglathala"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "i-magnet ang link"
+
+msgid "torrent file"
+msgstr "file na torrent"
+
+msgid "Seeder"
+msgstr "Seeder"
+
+msgid "Leecher"
+msgstr "Leecher"
+
+msgid "Number of Files"
+msgstr "Bilang ng mga files"
+
+msgid "show video"
+msgstr "ipakita ang video"
+
+msgid "hide video"
+msgstr "itago ang video"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

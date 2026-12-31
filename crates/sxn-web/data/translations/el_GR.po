@@ -1,0 +1,1503 @@
+# Greek (Greece) translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# xinomilo <dimitris@stinpriza.org>, 2017-2018
+# xinomilo <dimitris@stinpriza.org>, 2015
+# Markus Heiser <markus.heiser@darmarit.de>, 2022, 2023.
+# Constantine Giannopoulos <K.Giannopoulos@acg.edu>, 2022.
+# Alexandre Flament <alex@al-f.net>, 2022.
+# return42 <markus.heiser@darmarit.de>, 2023.
+# KDesp73 <kdesp2003@gmail.com>, 2023.
+# RaptaG <george-raptis@tutamail.com>, 2023.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# notlmutsaers <notlmutsaers@users.noreply.translate.codeberg.org>, 2024,
+# 2025.
+# silukyo <silukyo@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# RaptaG <raptag@users.noreply.translate.codeberg.org>, 2025.
+# KDesp73 <kdesp73@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+# sakistzimas <sakistzimas@noreply.codeberg.org>, 2025.
+# gkalathas <gkalathas@noreply.codeberg.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version:  searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-06-17 20:19+0000\n"
+"Last-Translator: return42 <return42@noreply.codeberg.org>\n"
+"Language: el_GR\n"
+"Language-Team: Greek "
+"<https://translate.codeberg.org/projects/searxng/searxng/el/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "without further subgrouping"
+msgstr "χωρίς περαιτέρω ομαδοποίηση"
+
+msgid "other"
+msgstr "λοιπά"
+
+msgid "apps"
+msgstr "Εφαρμογές"
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr "λεξικά"
+
+msgid "files"
+msgstr "αρχεία"
+
+msgid "general"
+msgstr "γενικά"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "εικόνες"
+
+msgid "it"
+msgstr "Πληροφορική"
+
+msgid "lyrics"
+msgstr "Στίχοι"
+
+msgid "map"
+msgstr "χάρτης"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "μουσική"
+
+msgid "news"
+msgstr "νέα"
+
+msgid "onions"
+msgstr "Σελίδες .onion (tor)"
+
+msgid "packages"
+msgstr "πακέτα"
+
+msgid "q&a"
+msgstr "ερωταπαντήσεις"
+
+msgid "radio"
+msgstr "ράδιο"
+
+msgid "repos"
+msgstr "αποθετήρια"
+
+msgid "science"
+msgstr "επιστήμη"
+
+msgid "scientific publications"
+msgstr "Επιστημονικά δημοσιεύματα"
+
+msgid "social media"
+msgstr "κοινωνικά δίκτυα"
+
+msgid "software wikis"
+msgstr "Wiki λογισμικού"
+
+msgid "stock images"
+msgstr ""
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr "Τηλεόραση"
+
+msgid "videos"
+msgstr "Βίντεο"
+
+msgid "weather"
+msgstr ""
+
+msgid "web"
+msgstr "Ιστός"
+
+msgid "auto"
+msgstr "Αυτόματα"
+
+msgid "light"
+msgstr "φωτεινό"
+
+msgid "dark"
+msgstr "σκοτεινό"
+
+msgid "black"
+msgstr "μαύρο"
+
+msgid "Uptime"
+msgstr "χρόνο λειτουργίας"
+
+msgid "About"
+msgstr "Σχετικά με το SearXNG"
+
+msgid "Average temp."
+msgstr "Μέση θερμοκρασία."
+
+msgid "Cloud cover"
+msgstr "Νεφοκάλυψη"
+
+msgid "Condition"
+msgstr "Κατάσταση"
+
+msgid "Current condition"
+msgstr "Τωρινή κατάσταση"
+
+msgid "Evening"
+msgstr "Βράδυ"
+
+msgid "Feels like"
+msgstr "Αίσθηση"
+
+msgid "Humidity"
+msgstr "Υγρασία"
+
+msgid "Max temp."
+msgstr "Μέγιστη θερμοκρασία."
+
+msgid "Min temp."
+msgstr "Ελάχιστη Θερμοκρασία"
+
+msgid "Morning"
+msgstr "Πρωί"
+
+msgid "Night"
+msgstr "Βράδι"
+
+msgid "Noon"
+msgstr "Μεσημέρι"
+
+msgid "Pressure"
+msgstr "Πίεση"
+
+msgid "Sunrise"
+msgstr "Ανατολή ηλίου"
+
+msgid "Sunset"
+msgstr "Η δυση του ηλιου"
+
+msgid "Temperature"
+msgstr "Θερμοκρασία"
+
+msgid "UV index"
+msgstr "Δείκτης UV"
+
+msgid "Visibility"
+msgstr "Ορατότητα"
+
+msgid "Wind"
+msgstr "Ανεμος"
+
+msgid "Clear sky"
+msgstr "Καθαρός Ουρανός"
+
+msgid "Partly cloudy"
+msgstr "Μερική Συννεφιά"
+
+msgid "Cloudy"
+msgstr "Συννεφιασμένος"
+
+msgid "Fair"
+msgstr "Δίκαιος"
+
+msgid "Fog"
+msgstr "Ομίχλη"
+
+msgid "Light rain and thunder"
+msgstr "ψιλή βροχή με κεραυνούς"
+
+msgid "Light rain showers and thunder"
+msgstr "Ελαφριές βροχές και καταιγίδες"
+
+msgid "Light rain showers"
+msgstr "Ασθενείς βροχές"
+
+msgid "Light rain"
+msgstr "Ελαφριά βροχή"
+
+msgid "Rain and thunder"
+msgstr "Βροχές και καταιγίδες"
+
+msgid "Rain showers and thunder"
+msgstr "Βροχές και καταιγίδες"
+
+msgid "Rain showers"
+msgstr "Μπόρες βροχής"
+
+msgid "Rain"
+msgstr "Βροχή"
+
+msgid "Heavy rain and thunder"
+msgstr "Ισχυρές βροχές και καταιγίδες"
+
+msgid "Heavy rain showers and thunder"
+msgstr "Ισχυρές βροχοπτώσεις και καταιγίδες"
+
+msgid "Heavy rain showers"
+msgstr "Ισχυρές βροχοπτώσεις"
+
+msgid "Heavy rain"
+msgstr "Δυνατή βροχή"
+
+msgid "Light sleet and thunder"
+msgstr "Ελαφρύ χιονόνερο και βροντές"
+
+msgid "Light sleet showers and thunder"
+msgstr "Ελαφρύ χιονόνερο και καταιγίδες"
+
+msgid "Light sleet showers"
+msgstr "Ελαφρύ χιονόνερο"
+
+msgid "Light sleet"
+msgstr "Ελαφρύ χιονόνερο"
+
+msgid "Sleet and thunder"
+msgstr "Χιονόνερο και βροντές"
+
+msgid "Sleet showers and thunder"
+msgstr "Χιονόνερο και βροντές"
+
+msgid "Sleet showers"
+msgstr "Χιονόνερο"
+
+msgid "Sleet"
+msgstr "Χιονόνερο"
+
+msgid "Heavy sleet and thunder"
+msgstr "Ισχυρό χιονόνερο και βροντές"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "Έντονες χαλαζοπτώσεις και καταιγίδα"
+
+msgid "Heavy sleet showers"
+msgstr "Ισχυρές χιονόνερες"
+
+msgid "Heavy sleet"
+msgstr "Ισχυρό χιονόνερο"
+
+msgid "Light snow and thunder"
+msgstr "Ασθενής χιονόπτωση και βροντές"
+
+msgid "Light snow showers and thunder"
+msgstr "Ασθενείς χιονοπτώσεις με συνοδεία βροντών"
+
+msgid "Light snow showers"
+msgstr "Ασθενείς χιονοπτώσεις"
+
+msgid "Light snow"
+msgstr "Ψιλό Χιόνι"
+
+msgid "Snow and thunder"
+msgstr "Χιόνι και βροντές"
+
+msgid "Snow showers and thunder"
+msgstr "χιονοπτώσεις και βροντές"
+
+msgid "Snow showers"
+msgstr "χιονοπτώσεις"
+
+msgid "Snow"
+msgstr "Χιόνι"
+
+msgid "Heavy snow and thunder"
+msgstr "Ισχυρές χιονοπτώσεις και βροντές"
+
+msgid "Heavy snow showers and thunder"
+msgstr "Ισχυρές χιονοπτώσεις και βροντές"
+
+msgid "Heavy snow showers"
+msgstr "Ισχυρές χιονοπτώσεις"
+
+msgid "Heavy snow"
+msgstr "Πυκνό χιόνι"
+
+msgid "subscribers"
+msgstr "συνδρομητές"
+
+msgid "posts"
+msgstr "αναρτήσεις"
+
+msgid "active users"
+msgstr "ενεργούς χρήστες"
+
+msgid "comments"
+msgstr "σχόλια"
+
+msgid "user"
+msgstr "χρήστης"
+
+msgid "community"
+msgstr "κοινότητα"
+
+msgid "points"
+msgstr "σημεία"
+
+msgid "title"
+msgstr "τίτλος"
+
+msgid "author"
+msgstr "συγγραφέας"
+
+msgid "open"
+msgstr "Άνοιξε"
+
+msgid "closed"
+msgstr "κλειστό"
+
+msgid "answered"
+msgstr "απάντησε"
+
+msgid "No item found"
+msgstr "Δεν βρέθηκαν αντικείμενα"
+
+msgid "Source"
+msgstr "Πηγή"
+
+msgid "Error loading the next page"
+msgstr "Σφάλμα φόρτωσης της επόμενης σελίδας"
+
+msgid "close"
+msgstr ""
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr ""
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr ""
+
+msgid "open search result"
+msgstr ""
+
+msgid "go to previous page"
+msgstr ""
+
+msgid "reload page from the server"
+msgstr ""
+
+msgid "open the result in a new tab"
+msgstr ""
+
+msgid "select previous search result"
+msgstr ""
+
+msgid "select next search result"
+msgstr ""
+
+msgid "scroll one page up"
+msgstr ""
+
+msgid "scroll half a page down"
+msgstr ""
+
+msgid "scroll one page down"
+msgstr ""
+
+msgid "scroll to the top of the page"
+msgstr ""
+
+msgid "scroll half a page up"
+msgstr ""
+
+msgid "scroll to the bottom of the page"
+msgstr ""
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Μη έγκυρες ρυθμίσεις, παρακαλούμε ελέγξτε τις προτιμήσεις σας"
+
+msgid "Invalid settings"
+msgstr "Μη έγκυρες ρυθμίσεις"
+
+msgid "search error"
+msgstr "σφάλμα αναζήτησης"
+
+msgid "timeout"
+msgstr "Λήξη χρόνου"
+
+msgid "parsing error"
+msgstr "σφάλμα ανάλυσης"
+
+msgid "HTTP protocol error"
+msgstr "Σφάλμα πρωτοκόλλου HTTP"
+
+msgid "network error"
+msgstr "Σφάλμα δικτύου"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "Σφάλμα SSL: η επικύρωση του πιστοποιητικού απέτυχε"
+
+msgid "unexpected crash"
+msgstr "Απροσδόκητο σφάλμα"
+
+msgid "HTTP error"
+msgstr "Σφάλμα HTTP"
+
+msgid "HTTP connection error"
+msgstr "Σφάλμα σύνδεσης HTTP"
+
+msgid "proxy error"
+msgstr "Σφάλμα διακομιστή μεσολάβησης"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "υπέρβαση ορίου αιτημάτων"
+
+msgid "access denied"
+msgstr "Άρνηση πρόσβασης"
+
+msgid "server API error"
+msgstr "Σφάλμα API διακομιστή"
+
+msgid "Suspended"
+msgstr "Σε αναστολή"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} λεπτά πριν"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} ώρα(-ες), {minutes} λεπτό(-ά) πριν"
+
+msgid "Generate different random values"
+msgstr "Δημιουργία διαφορετικών τυχαίων τιμών"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Υπολογίστε τη {func} των ορισμάτων"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "Δημοσιεύτηκε απο {author}"
+
+msgid "Show route in map .."
+msgstr "Εμφάνιση διαδρομής στον χάρτη .."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (ΠΑΡΩΧΗΜΕΝΟΣ)"
+
+msgid "This entry has been superseded by"
+msgstr "Αυτή η καταχώριση έχει αντικατασταθεί από"
+
+msgid "Channel"
+msgstr "Κανάλι"
+
+msgid "bitrate"
+msgstr "ρυθμός μετάδοσης"
+
+msgid "votes"
+msgstr "ψήφους"
+
+msgid "clicks"
+msgstr "κλικ"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} αναφορές απο τα έτη {firstCitationVelocityYear} εώς "
+"{lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Αποτυχία ανάγνωσης του συνδέσμου της εικόνας. Αυτό μπορεί να οφείλεται σε"
+" μη υποστηριζόμενη μορφή αρχείου. Το TinEye υποστηρίζει μόνο εικόνες που "
+"είναι JPEG, PNG, GIF, BMP, TIFF ή WebP."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Η εικόνα είναι πολύ απλή για να βρεθούν αντιστοιχίες. Το TinEye απαιτεί "
+"ένα στοιχειώδης επίπεδο λεπτομέρειας για τον επιτυχή εντοπισμό "
+"αντιστοιχιών."
+
+msgid "The image could not be downloaded."
+msgstr "Αποτυχία μεταφόρτωσης εικόνας."
+
+msgid "Language"
+msgstr "Γλώσσα"
+
+msgid "Book rating"
+msgstr "Βαθμολογία βιβλίου"
+
+msgid "File quality"
+msgstr "Ποιότητα αρχείου"
+
+msgid "Ahmia blacklist"
+msgstr "Η μαύρη λίστα της Ahmia"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr ""
+"Φιλτράρισμα των αποτελεσμάτων onion που εμφανίζονται στη μάυρη λίστα της "
+"Ahmia."
+
+msgid "Calculator"
+msgstr "Αριθμομηχανή"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "Κάνει συντακτική ανάλυση και λύνει μαθηματικές εκφράσεις"
+
+msgid "Hash plugin"
+msgstr "Hash plugin"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"Μετατρέπει συμβολοσειρές σε διαφορετικά hash digests. Διαθέσιμες "
+"συναρτήσεις: md5, sha1, sha224, sha256, sha384, sha512."
+
+msgid "hash digest"
+msgstr "συνάρτηση κατατεμαχισμού"
+
+msgid "Hostnames plugin"
+msgstr "Προσθήκη ονομάτων κεντρικού υπολογιστή"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+"Ξαναγράψτε τα ονόματα κεντρικών υπολογιστών και καταργήστε ή ιεραρχήστε "
+"τα αποτελέσματα με βάση το όνομα κεντρικού υπολογιστή"
+
+msgid "Infinite scroll"
+msgstr "Άπειρη κύλιση"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"Αυτόματη φόρτωση της επόμενης σελίδας κατά την κύλιση στο κάτω μέρος της "
+"τρέχουσας σελίδας"
+
+msgid "Open Access DOI rewrite"
+msgstr "Ανοίξτε την επανεγγραφή DOI της Access"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Αποφυγή τοίχων πληρωμής με ανακατεύθυνση σε ανοικτές εκδόσεις των "
+"δημοσιεύσεων όταν είναι διαθέσιμες"
+
+msgid "Self Information"
+msgstr "Αυτοπληροφορίες"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Εμφανίζει την IP σας εάν το ερώτημα είναι \"ip\" και τον παράγοντα χρήστη"
+" σας εάν το ερώτημα είναι \"user-agent\"."
+
+msgid "Your IP is: "
+msgstr "Η IP σας είναι: "
+
+msgid "Your user-agent is: "
+msgstr "Ο χρήστης-πράκτοράς σας είναι: "
+
+msgid "Timezones plugin"
+msgstr ""
+
+msgid "Display the current time on different time zones."
+msgstr ""
+
+msgid "Tor check plugin"
+msgstr "Πρόσθετο ελέγχου Tor"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"Αυτό το πρόσθετο ελέγχει εάν η διεύθυνση του χρήστη είναι διεύθυνση "
+"εξόδου του δικτύου Tor και ενημερώνει τον χρήστη εάν είναι έτσι. Όπως στο"
+" check.torproject.org, αλλά από το SearXNG."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Δεν ήταν δυνατή η λήψη της λίστας των κόμβων εξόδου Tor από"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Χρησιμοποιείτε Tor και φαίνεται ότι έχετε την εξωτερική διεύθυνση IP"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Δεν χρησιμοποιείτε Tor και έχετε την εξωτερική διεύθυνση IP"
+
+msgid "Tracker URL remover"
+msgstr "Αφαίρεση ιχνηλατών από συνδέσμους"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Αφαίρεση ιχνηλατών από τους επιστρεφόμενους συνδέσμους"
+
+msgid "Unit converter plugin"
+msgstr "Πρόσθετο μετατροπέας μονάδων"
+
+msgid "Convert between units"
+msgstr "Μετατροπή μεταξύ μονάδων"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Η σελίδα δεν βρέθηκε"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Μετάβαση στο %(search_page)s."
+
+msgid "search page"
+msgstr "σελίδα αναζήτησης"
+
+msgid "Donate"
+msgstr "Κάνε δωρεά"
+
+msgid "Preferences"
+msgstr "Προτιμήσεις"
+
+msgid "Powered by"
+msgstr "Με την υποστήριξη του"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "μια ανοικτή μηχανή μετα-αναζήτησης που σέβεται την ιδιωτικότητα"
+
+msgid "Source code"
+msgstr "Πηγαίος κώδικας"
+
+msgid "Issue tracker"
+msgstr "Παρακολούθηση ζητημάτων"
+
+msgid "Engine stats"
+msgstr "Στατιστικά μηχανής"
+
+msgid "Public instances"
+msgstr "Δημόσιες εκφάνσεις"
+
+msgid "Privacy policy"
+msgstr "Πολιτική απορρήτου"
+
+msgid "Contact instance maintainer"
+msgstr "Επικοινωνήστε με τον συντηρητή αυτής της σελίδας"
+
+msgid "Click on the magnifier to perform search"
+msgstr "Κάντε κλικ στο μεγεθυντικό φακό για να πραγματοποιήσετε αναζήτηση"
+
+msgid "Length"
+msgstr "Μήκος"
+
+msgid "Views"
+msgstr "Προβολές"
+
+msgid "Author"
+msgstr "Συγγραφέας"
+
+msgid "cached"
+msgstr "προσωρινά αποθηκευμένο"
+
+msgid "No HTTPS"
+msgstr "Όχι HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "Προβολή αρχείων καταγραφής σφαλμάτων και υποβολή αναφοράς σφάλματος"
+
+msgid "!bang for this engine"
+msgstr "!bang γι' αυτή τη μαχανή αναζήτησης"
+
+msgid "!bang for its categories"
+msgstr "!bang για τις κατηγορίες της"
+
+msgid "Median"
+msgstr "Διάμεσος"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Σφάλματα:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+
+msgid "Press save to copy these preferences to your browser."
+msgstr ""
+
+msgid "Click here to view your browser preferences instead:"
+msgstr ""
+
+msgid "General"
+msgstr "Γενικά"
+
+msgid "Default categories"
+msgstr "Προεπιλεγμένες κατηγορίες"
+
+msgid "User interface"
+msgstr "Διεπαφή χρήστη"
+
+msgid "Privacy"
+msgstr "Ιδιωτικότητα"
+
+msgid "Engines"
+msgstr "Μηχανές"
+
+msgid "Currently used search engines"
+msgstr "Μηχανές αναζήτησης που χρησιμοποιούνται"
+
+msgid "Special Queries"
+msgstr "Ειδικά Ερωτήματα"
+
+msgid "Cookies"
+msgstr "Cookies"
+
+msgid "Info"
+msgstr "Πληροφορίες"
+
+msgid "Back to top"
+msgstr "Επιστροφή στην κορυφή"
+
+msgid "Previous page"
+msgstr "Προηγούμενη σελίδα"
+
+msgid "Next page"
+msgstr "Επόμενη σελίδα"
+
+msgid "Display the front page"
+msgstr "Εμφάνιση της αρχικής σελίδας"
+
+msgid "Search for..."
+msgstr "Αναζήτηση για..."
+
+msgid "clear"
+msgstr "καθαρισμός"
+
+msgid "search"
+msgstr "αναζήτηση"
+
+msgid "There is currently no data available. "
+msgstr "Δεν υπάρχουν διαθέσιμα δεδομένα. "
+
+msgid "Engine name"
+msgstr "Όνομα μηχανής"
+
+msgid "Scores"
+msgstr "Βαθμολογίες"
+
+msgid "Result count"
+msgstr "Αριθμός αποτελεσμάτων"
+
+msgid "Response time"
+msgstr "Χρόνος απόκρισης"
+
+msgid "Reliability"
+msgstr "Αξιοπιστία"
+
+msgid "Total"
+msgstr "Σύνολο"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "Επεξεργασία"
+
+msgid "Warnings"
+msgstr "Προειδοποιήσεις"
+
+msgid "Errors and exceptions"
+msgstr "Σφάλματα και εξαιρέσεις"
+
+msgid "Exception"
+msgstr "Εξαίρεση"
+
+msgid "Message"
+msgstr "Μήνυμα"
+
+msgid "Percentage"
+msgstr "Ποσοστό"
+
+msgid "Parameter"
+msgstr "Παράμετρος"
+
+msgid "Filename"
+msgstr "Όνομα αρχείου"
+
+msgid "Function"
+msgstr "Συνάρτηση"
+
+msgid "Code"
+msgstr "Κώδικας"
+
+msgid "Examples"
+msgstr "Παραδείγματα"
+
+msgid "Definitions"
+msgstr "Ορισμοί"
+
+msgid "Synonyms"
+msgstr "Συνώνυμα"
+
+msgid "Feels Like"
+msgstr "Αίσθηση σαν"
+
+msgid "Answers"
+msgstr "Απαντήσεις"
+
+msgid "Download results"
+msgstr "Λήψη αποτελεσμάτων"
+
+msgid "Try searching for:"
+msgstr "Δοκιμάστε αναζήτηση για:"
+
+msgid "Messages from the search engines"
+msgstr "Μηνύματα από μηχανές αναζήτησης"
+
+msgid "seconds"
+msgstr "s"
+
+msgid "Search URL"
+msgstr "Σύνδεσμος αναζήτησης"
+
+msgid "Copied"
+msgstr "Αντιγράφηκε"
+
+msgid "Copy"
+msgstr "Αντιγραφή"
+
+msgid "Suggestions"
+msgstr "Προτάσεις"
+
+msgid "Search language"
+msgstr "Γλώσσα αναζήτησης"
+
+msgid "Default language"
+msgstr "Προεπιλεγμένη γλώσσα"
+
+msgid "Auto-detect"
+msgstr "Αυτόματη αναγνώριση της γλώσσας"
+
+msgid "SafeSearch"
+msgstr "Ασφαλής Αναζήτηση"
+
+msgid "Strict"
+msgstr "Αυστηρό"
+
+msgid "Moderate"
+msgstr "Μέτριο"
+
+msgid "None"
+msgstr "Κανένα"
+
+msgid "Time range"
+msgstr "Εύρος χρόνου"
+
+msgid "Anytime"
+msgstr "Οποιαδήποτε στιγμή"
+
+msgid "Last day"
+msgstr "Τελευταία μέρα"
+
+msgid "Last week"
+msgstr "Τελευταία βδομάδα"
+
+msgid "Last month"
+msgstr "Τελευταίος μήνας"
+
+msgid "Last year"
+msgstr "Τελευταίο έτος"
+
+msgid "Information!"
+msgstr "Πληροφορίες!"
+
+msgid "currently, there are no cookies defined."
+msgstr "προς το παρόν, δεν έχουν οριστεί cookies."
+
+msgid "Sorry!"
+msgstr "Συγνώμη!"
+
+msgid "No results were found. You can try to:"
+msgstr "Δεν βρέθηκαν αποτελέσματα. Μπορείτε να δοκιμάσετε:"
+
+msgid "There are no more results. You can try to:"
+msgstr "Δεν υπάρχουν άλλα αποτελέσματα. Μπορείτε να προσπαθήσετε να:"
+
+msgid "Refresh the page."
+msgstr "Ανανέωση σελίδας."
+
+msgid "Search for another query or select another category (above)."
+msgstr "Υποβάλετε νέα αναζήτηση ή επιλέξτε άλλη κατηγορία (επάνω)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "Αλλάξτε την μηχανή αναζήτησης που χρησιμοποιείται στις ρυθμίσεις:"
+
+msgid "Switch to another instance:"
+msgstr "Αλλαγή σε άλλη έκδοση:"
+
+msgid "Search for another query or select another category."
+msgstr "Αναζητήστε άλλο ερώτημα ή επιλέξτε άλλη κατηγορία."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr ""
+"Επιστρέψτε στην προηγούμενη σελίδα χρησιμοποιώντας το κουμπί της "
+"προηγούμενης σελίδας."
+
+msgid "Allow"
+msgstr "Επέτρεψε"
+
+msgid "Keywords (first word in query)"
+msgstr "Λέξεις-κλειδιά (πρώτη λέξη στο ερώτημα)"
+
+msgid "Name"
+msgstr "Όνομα"
+
+msgid "Description"
+msgstr "Περιγραφή"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "Αυτός είναι ο κατάλογος των ενοτήτων άμεσης απάντησης του SearXNG."
+
+msgid "This is the list of plugins."
+msgstr "Αυτός είναι ο κατάλογος των πρόσθετων."
+
+msgid "Autocomplete"
+msgstr "Αυτόματη συμπλήρωση"
+
+msgid "Show possible queries as you type"
+msgstr "Εμφάνιση πιθανών ερωτημάτων καθώς πληκτρολογείτε"
+
+msgid "Center Alignment"
+msgstr "Κεντρική ευθυγράμμιση"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Εμφάνιση αποτελεσμάτων στο κέντρο της σελίδας (διάταξη Oscar)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"Αυτός είναι ο κατάλογος των cookies και των τιμών τους που αποθηκεύει η "
+"SearXNG στον υπολογιστή σας."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "Με αυτήν τη λίστα, μπορείτε να αξιολογήσετε τη διαφάνεια του SearXNG."
+
+msgid "Cookie name"
+msgstr "Όνομα cookie"
+
+msgid "Value"
+msgstr "Τιμή"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "Σύνδεσμος αναζήτησης των αποθηκευμένων προτιμήσεων"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Σημείωση: ο καθορισμός προσαρμοσμένων ρυθμίσεων στη διεύθυνση URL "
+"αναζήτησης μπορεί να μειώσει την ιδιωτικότητα διαρρέοντας δεδομένα στους "
+"ιστότοπους των αποτελεσμάτων που εσείς κάνετε κλίκ."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "Σύνδεσμος για επαναφορά προτιμήσεων σε διαφορετικό περιηγητή"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"Ένα URL που περιέχει τις προτιμήσεις σας. Αυτό το URL μπορεί να "
+"χρησιμοποιηθεί για να επαναφέρει τις ρυθμίσεις σας σε διαφορετική "
+"συσκευή."
+
+msgid "Copy preferences hash"
+msgstr "Αντιγραφή κατακερματισμού προτιμήσεων"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr ""
+"Εισαγάγετε αντιγραμμένο κατακερματισμό προτιμήσεων (χωρίς URL) για "
+"επαναφορά"
+
+msgid "Preferences hash"
+msgstr "Κατακερματισμός προτιμήσεων"
+
+msgid "DOI Resolver"
+msgstr ""
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Αυτή η καρτέλα δεν υπάρχει στο περιβάλλον χρήστη, αλλά μπορείτε να κάνετε"
+" αναζήτηση με αυτές τις μηχανές αναζήτησης μέσω του !bangs."
+
+msgid "Enable all"
+msgstr "Ενεργοποίηση όλων"
+
+msgid "Disable all"
+msgstr "Απενεργοποίηση όλων"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "Βάρος"
+
+msgid "Max time"
+msgstr "Μέγιστος χρόνος"
+
+msgid "Favicon Resolver"
+msgstr "Ευρετής Εικόνων Σελιδών"
+
+msgid "Display favicons near search results"
+msgstr "Εμφάνιση εικονιδίων σελιδών δίπλα από τα αποτελέσματα αναζήτησης"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Αυτές οι ρυθμίσεις αποθηκεύονται στα cookies σας. Αυτό μας επιτρέπει να "
+"μην αποθηκεύουμε αυτά τα δεδομένα που σας αφορούν."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Αυτά τα cookies εξυπηρετούν αποκλειστικά την δική σας ευκολία. Δεν τα "
+"χρησιμοποιούμε για να σας παρακολουθούμε"
+
+msgid "Save"
+msgstr "Αποθήκευση"
+
+msgid "Reset defaults"
+msgstr "Επαναφορά προεπιλογών"
+
+msgid "Back"
+msgstr "Πίσω"
+
+msgid "Hotkeys"
+msgstr "Πλήκτρα συντόμευσης"
+
+msgid "Vim-like"
+msgstr "Σαν του Vim"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Πλοήγηση αποτελεσμάτων με πλήκτρα συντόμευσης (αναγκαία η χρήση "
+"Javascript). Πατήστε το πλήκτρο\"h\" στην κύρια σελίδα ή την σελίδα "
+"αποτελεσμάτων για οδηγίες."
+
+msgid "Image proxy"
+msgstr "Διακομιστής μεσολάβησης εικόνων"
+
+msgid "Proxy image results through SearXNG"
+msgstr "Αποτελέσματα εικόνας proxy μέσω του SearXNG"
+
+msgid "What language do you prefer for search?"
+msgstr "Τι γλώσσα προτιμάτε για αναζήτηση;"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+"Επιλέξτε αυτόματη αναγνώριση για να αφήσετε το SearXNG να αναγνωρίσει την"
+" γλώσσα του ερωτήματος σας αυτόματα."
+
+msgid "HTTP Method"
+msgstr "Μέθοδος HTTP"
+
+msgid "Change how forms are submitted"
+msgstr "Αλλαγή τρόπου υποβολής φόρμας"
+
+msgid "Query in the page's title"
+msgstr "Ερώτημα στον τίτλο της σελίδας"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Όταν ενεργό, ο τίτλος της σελίδας αποτελεσμάτων περιέχει το ερώτημά σας. "
+"Το πρόγραμμα περιήγησής σας μπορεί να καταγράψει αυτόν τον τίτλο"
+
+msgid "Results in new tabs"
+msgstr "Αποτελέσματα σε νέες καρτέλες"
+
+msgid "Open result links in new browser tabs"
+msgstr "Άνοιγμα συνδέσμων αποτελεσμάτων σε νέες καρτέλες προγράμματος περιήγησης"
+
+msgid "Filter content"
+msgstr "Φιλτράρισμα περιεχομένου"
+
+msgid "Search on category select"
+msgstr "Αναζήτηση κατά την επιλογή κατηγορίας"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Εκτελέστε αμέσως αναζήτηση εάν επιλεγεί μια κατηγορία. Απενεργοποιήστε "
+"την επιλογή πολλαπλών κατηγοριών"
+
+msgid "Theme"
+msgstr "Θέμα"
+
+msgid "Change the layout of SearXNG"
+msgstr "Αλλαγή της διάταξης του SearXNG"
+
+msgid "Theme style"
+msgstr "Στυλ θέματος"
+
+msgid "Choose auto to follow your browser settings"
+msgstr ""
+"Επιλέξτε αυτόματο για να τηρήσετε τις ρυθμίσεις του προγράμματος "
+"περιήγησης"
+
+msgid "Engine tokens"
+msgstr "Tokens μηχανών αναζήτησης"
+
+msgid "Access tokens for private engines"
+msgstr "Tokens πρόσβασης για ιδιωτικές μηχανές"
+
+msgid "Interface language"
+msgstr "Γλώσσα διεπαφής"
+
+msgid "Change the language of the layout"
+msgstr "Αλλαγή γλώσσας της διάταξης"
+
+msgid "URL formatting"
+msgstr "Τρόπος εμφάνισης ηλεκτρονικού συνδέσμου"
+
+msgid "Pretty"
+msgstr "Όμορφο"
+
+msgid "Full"
+msgstr "Πλήρες"
+
+msgid "Host"
+msgstr "Διακομιστής"
+
+msgid "Change result URL formatting"
+msgstr "Αλλαγή τρόπου εμφάνισης ηλεκτρονικών συνδέσμων"
+
+msgid "Repository"
+msgstr "Repository"
+
+msgid "show media"
+msgstr "προβολή πολυμέσων"
+
+msgid "hide media"
+msgstr "απόκρυψη πολυμέσων"
+
+msgid "This site did not provide any description."
+msgstr "Αυτός ο ιστότοπος δεν παρείχε καμία περιγραφή."
+
+msgid "Filesize"
+msgstr "Μέγεθος αρχείου"
+
+msgid "Date"
+msgstr "Ημερομηνία"
+
+msgid "Type"
+msgstr "Τύπος"
+
+msgid "Download"
+msgstr "Λήψη"
+
+msgid "Resolution"
+msgstr "Ανάλυση"
+
+msgid "Image formats"
+msgstr ""
+
+msgid "original format"
+msgstr ""
+
+msgid "View source"
+msgstr "Προβολή πηγής"
+
+msgid "address"
+msgstr "διεύθυνση"
+
+msgid "show map"
+msgstr "προβολή χάρτη"
+
+msgid "hide map"
+msgstr "απόκρυψη χάρτη"
+
+msgid "Version"
+msgstr "Έκδοση"
+
+msgid "Maintainer"
+msgstr "Συντηρητής"
+
+msgid "Updated at"
+msgstr "Ενημερώθηκε στις"
+
+msgid "Tags"
+msgstr "Σημάνσεις"
+
+msgid "Popularity"
+msgstr "Δημοτικότητα"
+
+msgid "License"
+msgstr "Άδεια"
+
+msgid "Project"
+msgstr "Έργο"
+
+msgid "Project homepage"
+msgstr "Αρχική σελίδα του έργου"
+
+msgid "Published date"
+msgstr "Ημερομηνία δημοσίευσης"
+
+msgid "Journal"
+msgstr "Περιοδικό"
+
+msgid "Editor"
+msgstr "Συντάκτης"
+
+msgid "Publisher"
+msgstr "Εκδότης"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "Σύνδεσμος magnet"
+
+msgid "torrent file"
+msgstr "Αρχείο torrent"
+
+msgid "Seeder"
+msgstr "Seeder"
+
+msgid "Leecher"
+msgstr "Leecher"
+
+msgid "Number of Files"
+msgstr "Αριθμός Αρχείων"
+
+msgid "show video"
+msgstr "προβολή βίντεο"
+
+msgid "hide video"
+msgstr "απόκρυψη βίντεο"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

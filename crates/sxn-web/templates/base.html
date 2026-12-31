@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="{{ html_lang | default(value='en') }}"{% if rtl %} dir="rtl"{% endif %} data-theme="{{ theme | default(value='auto') }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>{% block title %}{{ instance_name }}{% endblock title %}</title>
+  <meta name="description" content="{{ instance_name }} — {{ t(s='a privacy-respecting, open metasearch engine', en='a fast, privacy friendly metasearch engine') }}">
+  <link rel="stylesheet" href="/static/style.css?v={{ asset_version() }}">
+  {% if link_token %}<link rel="stylesheet" href="/client{{ link_token }}.css" type="text/css">{% endif %}
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/static/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="search" type="application/opensearchdescription+xml" href="/opensearch.xml" title="{{ instance_name }}">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f0f12" media="(prefers-color-scheme: dark)">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="{{ instance_name }}">
+</head>
+<body{% if preferences.center_alignment %} class="center-alignment"{% endif %}{% if preferences.search_on_category_select %} data-search-on-category-select{% endif %}>
+<a class="skip-link" href="#main">{{ t(s="Skip to content") }}</a>
+
+<header class="topbar">
+  <div class="topbar__inner frame">
+    <a class="brand" href="/">
+      <span class="brand__mark" aria-hidden="true">M</span>
+      <span class="brand__name">{{ instance_name }}</span>
+      <span class="brand__version">v{{ version }}</span>
+    </a>
+    <details class="menu" data-menu>
+      <summary>
+        <svg class="menu__open" viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <svg class="menu__close" viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+          <path d="m6 6 12 12M18 6 6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span class="sr-only">{{ t(s="Menu") }}</span>
+      </summary>
+    </details>
+    <nav class="topbar__nav" aria-label="{{ t(s='Main') }}">
+      <a href="/" {% block nav_home %}{% endblock %}>{{ t(s="search", en="Search", cap=true) }}</a>
+      <a href="/preferences" {% block nav_prefs %}{% endblock %}>{{ t(s="Preferences") }}</a>
+      <a href="/instances" {% block nav_instances %}{% endblock %}>{{ t(s="Public instances", en="Instances") }}</a>
+      <a href="/stats" {% block nav_stats %}{% endblock %}>{{ t(s="Engine stats", en="Stats") }}</a>
+    </nav>
+    {% set theme_now = theme | default(value='auto') %}
+    {% set theme_label = t(s="Theme") ~ ": " ~ t(s=theme_now) %}
+    <button class="theme-toggle" type="button" data-theme-toggle title="{{ theme_label }}" aria-label="{{ theme_label }}. {{ t(s='Switch theme') }}">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none" aria-hidden="true">
+        <circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.6"/>
+        <path d="M12 4a8 8 0 0 0 0 16z" fill="currentColor"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main class="page frame{% block page_class %}{% endblock page_class %}" id="main" tabindex="-1">
+  {% block content %}{% endblock content %}
+</main>
+
+<footer class="footer">
+  <div class="footer__inner frame">
+    <p class="footer__about">{{ instance_name }} — {{ t(s="a metasearch engine. No tracking, no profile, no ads.") }}
+      <span class="footer__meta">{{ t(s="{n} engine", p="{n} engines", n=engines_enabled) }} · v{{ version }}</span></p>
+    <nav class="footer__nav" aria-label="{{ t(s='Footer') }}">
+      <a href="/info/{{ locale }}/search-syntax">{{ t(s="Search syntax") }}</a>
+      <a href="/preferences">{{ t(s="Preferences") }}</a>
+      <a href="/stats">{{ t(s="Engine stats", en="Stats") }}</a>
+      <a href="/instances">{{ t(s="Public instances", en="Instances") }}</a>
+    </nav>
+  </div>
+</footer>
+
+{# the texts of app.js in the language of the page #}
+<script src="/static/app.js?v={{ asset_version() }}" data-sw="/static/sw.js?v={{ asset_version() }}" defer
+        data-t-theme="{{ t(s='Theme') }}" data-t-auto="{{ t(s='auto') }}" data-t-light="{{ t(s='light') }}"
+        data-t-dark="{{ t(s='dark') }}" data-t-black="{{ t(s='black') }}" data-t-switch-theme="{{ t(s='Switch theme') }}"
+        data-t-copied="{{ t(s='Copied', cap=true) }}"
+ data-t-back-to-top="{{ t(s='Back to top') }}"
+        data-t-previous-image="{{ t(s='Previous image') }}" data-t-next-image="{{ t(s='Next image') }}"
+        data-t-close="{{ t(s='close', en='Close', cap=true) }}" data-t-visit-page="{{ t(s='Visit page') }}"
+        data-t-open-image="{{ t(s='Open image') }}" data-t-show-map="{{ t(s='show map', en='Show map', cap=true) }}"
+        data-t-hide-map="{{ t(s='hide map', en='Hide map', cap=true) }}" data-t-remove="{{ t(s='Remove {host}') }}"
+        data-t-loading="{{ t(s='Loading more results…') }}" data-t-page="{{ t(s='Page {n}') }}"
+        data-t-page-loaded="{{ t(s='Page {n} loaded') }}" data-t-page-failed="{{ t(s='Error loading the next page', en='Could not load page {n}.') }}"
+        data-t-retry="{{ t(s='Retry') }}" data-t-preview-loading="{{ t(s='loading…') }}"
+        data-t-no-preview="{{ t(s='no preview') }}" data-t-original-failed="{{ t(s='The original could not be loaded') }}"></script>
+
+</body>
+</html>

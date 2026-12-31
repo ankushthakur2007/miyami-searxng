@@ -1,0 +1,81 @@
+{
+ "ads": [],
+ "next": "v.js?q=paris&o=json&p=1&s=55&vqd=4-5142778359149555431456453475544023465&l=us-en",
+ "query": "paris",
+ "queryEncoded": "paris",
+ "response_type": "videos",
+ "results": [
+  {
+   "content": "https://www.youtube.com/watch?v=uPQOKJDIRw0",
+   "description": "🇫🇷 PARIS FRANCE 🇫🇷 | BEAUTIFUL STREET WALKING TOUR | GALERIES LAFAYETTE, PLACE VENDÔME & AVENUE MONTAIGNE | 2026 Welcome to beautiful Paris, France! ️ Join me on a wonderful walking tour through some of the most elegant and fashionable streets of the French capital. In this beautiful Paris city walk, we explore the famous ...",
+   "duration": "50:27",
+   "embed_html": "<iframe width=\"1280\" height=\"720\" src=\"https://www.youtube.com/embed/uPQOKJDIRw0?autoplay=1\" frameborder=\"0\" allowfullscreen></iframe>",
+   "embed_url": "https://www.youtube.com/embed/uPQOKJDIRw0?autoplay=1",
+   "image_token": "b3d5a0d40974689d1f047dcd584b27ef84a1376e0260c2debc4902b9bc8aadf6",
+   "images": {
+    "large": "https://tse4.mm.bing.net/th/id/OVP.dJeTiP4QnBsa62cdwIpbGwHgFo?pid=Api",
+    "medium": "https://tse4.mm.bing.net/th/id/OVP.dJeTiP4QnBsa62cdwIpbGwHgFo?pid=Api",
+    "motion": "",
+    "small": "https://tse4.mm.bing.net/th/id/OVP.dJeTiP4QnBsa62cdwIpbGwHgFo?pid=Api"
+   },
+   "provider": "Bing",
+   "published": "2026-11-22T11:27:23.0000000",
+   "publisher": "YouTube",
+   "statistics": {
+    "viewCount": 17455
+   },
+   "thumbnail_height": 360,
+   "thumbnail_width": 480,
+   "title": "22 November 2026 PARIS 🇫🇷 FRANCE WORLD FAMOUS CITY AVENUE WALK TOUR FRENCH CAPITAL FASHIONABLE STREE",
+   "uploader": "POSH TRAVELLER"
+  },
+  {
+   "content": "https://www.youtube.com/watch?v=ZZWf9EVYqEA",
+   "description": "We made it back to Paris France. Paris is a city that has been rapidly going downhill for years, but still manages to be one of the most visited cities on earth. In this video, we explore Paris together and show you a side of the city that rarely gets shown in tourism advertisements. 🚨HELP US REACH 400K SUBSCRIBERS🚨 Subscribe to our ...",
+   "duration": "30:02",
+   "embed_html": "<iframe width=\"1280\" height=\"720\" src=\"https://www.youtube.com/embed/ZZWf9EVYqEA?autoplay=1\" frameborder=\"0\" allowfullscreen></iframe>",
+   "embed_url": "https://www.youtube.com/embed/ZZWf9EVYqEA?autoplay=1",
+   "image_token": "cbea398d6608c58132705ab6a6df35ac02dda8adc5e2acbe8d2a8fb8dc5543d9",
+   "images": {
+    "large": "https://tse1.mm.bing.net/th/id/OVP.LwjpEI0GrDrYzBO0jZpOuwEsDh?pid=Api",
+    "medium": "https://tse1.mm.bing.net/th/id/OVP.LwjpEI0GrDrYzBO0jZpOuwEsDh?pid=Api",
+    "motion": "",
+    "small": "https://tse1.mm.bing.net/th/id/OVP.LwjpEI0GrDrYzBO0jZpOuwEsDh?pid=Api"
+   },
+   "provider": "Bing",
+   "published": "2026-11-13T14:00:17.0000000",
+   "publisher": "YouTube",
+   "statistics": {
+    "viewCount": 1247420
+   },
+   "thumbnail_height": 225,
+   "thumbnail_width": 300,
+   "title": "What Happened to Paris?! …",
+   "uploader": "Two Mad Explorers"
+  },
+  {
+   "content": "https://www.youtube.com/watch?v=OPA8v0AwX2o",
+   "description": "Walking through Paris after the October 17 and 18 riots was truly heartbreaking. Seeing the streets of a city I love in such a state left me shocked and saddened. This personal 4K Paris walk captures an atmosphere I never imagined witnessing. 🎧 Real city sounds - no added music 🎥 4K HDR with captions for every place 🌇 Featuring ...",
+   "duration": "1:47:47",
+   "embed_html": "<iframe width=\"1280\" height=\"720\" src=\"https://www.youtube.com/embed/OPA8v0AwX2o?autoplay=1\" frameborder=\"0\" allowfullscreen></iframe>",
+   "embed_url": "https://www.youtube.com/embed/OPA8v0AwX2o?autoplay=1",
+   "image_token": "5d01bd4806edce8878727878fe8a706770973b7310b7e44ba8675a6dadcf0ecc",
+   "images": {
+    "large": "https://tse4.mm.bing.net/th/id/OVP.v-nmPLEs-nRzSp--ZLsbZQHgFo?pid=Api",
+    "medium": "https://tse4.mm.bing.net/th/id/OVP.v-nmPLEs-nRzSp--ZLsbZQHgFo?pid=Api",
+    "motion": "https://tse4.mm.bing.net/th/id/OM.TX0pjKu4PNN6fA?pid=Api",
+    "small": "https://tse4.mm.bing.net/th/id/OVP.v-nmPLEs-nRzSp--ZLsbZQHgFo?pid=Api"
+   },
+   "provider": "Bing",
+   "published": "2026-10-19T10:00:26.0000000",
+   "publisher": "YouTube",
+   "statistics": {
+    "viewCount": 1019151
+   },
+   "thumbnail_height": 360,
+   "thumbnail_width": 480,
+   "title": "Paris After the Chaos — I Was Shocked by What I Saw",
+   "uploader": "Visiting POV - The Paris Guide"
+  }
+ ]
+}

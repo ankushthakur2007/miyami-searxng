@@ -1,0 +1,1490 @@
+# Bulgarian translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# ubone <van_ds_ff@mail.bg>, 2015
+# ubone <van_ds_ff@mail.bg>, 2016-2017
+# Markus Heiser <markus.heiser@darmarit.de>, 2022.
+# NxOne14 <kiril2315@gmail.com>, 2022.
+# vynaaa <stefanovpower@abv.bg>, 2022.
+# return42 <markus.heiser@darmarit.de>, 2023, 2024.
+# Salif Mehmed <mail@salif.eu>, 2023, 2024, 2025.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# krlsk <krlsk@users.noreply.translate.codeberg.org>, 2024, 2025.
+# stoychevww <stoychevww@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# thenack0 <thenack0@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+# devrimer <devrimer@noreply.codeberg.org>, 2025.
+# thenack0 <thenack0@noreply.codeberg.org>, 2025.
+# muha7a <muha7a@noreply.codeberg.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version:  searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-08-21 20:54+0000\n"
+"Last-Translator: return42 <return42@noreply.codeberg.org>\n"
+"Language: bg\n"
+"Language-Team: Bulgarian "
+"<https://translate.codeberg.org/projects/searxng/searxng/bg/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "without further subgrouping"
+msgstr "без още подгрупиране"
+
+msgid "other"
+msgstr "други"
+
+msgid "apps"
+msgstr "приложения"
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr "речници"
+
+msgid "files"
+msgstr "файлове"
+
+msgid "general"
+msgstr "общо"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "изображения"
+
+msgid "it"
+msgstr "IT"
+
+msgid "lyrics"
+msgstr "текстове на песни"
+
+msgid "map"
+msgstr "карта"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "музика"
+
+msgid "news"
+msgstr "новини"
+
+msgid "onions"
+msgstr "onions"
+
+msgid "packages"
+msgstr "пакети"
+
+msgid "q&a"
+msgstr "въпроси и отговори"
+
+msgid "radio"
+msgstr "радио"
+
+msgid "repos"
+msgstr "репозиторита"
+
+msgid "science"
+msgstr "наука"
+
+msgid "scientific publications"
+msgstr "научни публикации"
+
+msgid "social media"
+msgstr "социална мрежа"
+
+msgid "software wikis"
+msgstr "софтуерни уикита"
+
+msgid "stock images"
+msgstr ""
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr "телевизия"
+
+msgid "videos"
+msgstr "видео"
+
+msgid "weather"
+msgstr ""
+
+msgid "web"
+msgstr "мрежа"
+
+msgid "auto"
+msgstr "автоматичен"
+
+msgid "light"
+msgstr "светло"
+
+msgid "dark"
+msgstr "тъмно"
+
+msgid "black"
+msgstr "черно"
+
+msgid "Uptime"
+msgstr "Време на работа"
+
+msgid "About"
+msgstr "Относно"
+
+msgid "Average temp."
+msgstr "Средна темп."
+
+msgid "Cloud cover"
+msgstr "Облачно"
+
+msgid "Condition"
+msgstr "Обстановка"
+
+msgid "Current condition"
+msgstr "Сегашна обстановка"
+
+msgid "Evening"
+msgstr "Вечер"
+
+msgid "Feels like"
+msgstr "Усеща се като"
+
+msgid "Humidity"
+msgstr "Влажност"
+
+msgid "Max temp."
+msgstr "Максилмална темп."
+
+msgid "Min temp."
+msgstr "Минимална темп."
+
+msgid "Morning"
+msgstr "Сутрин"
+
+msgid "Night"
+msgstr "Нощ"
+
+msgid "Noon"
+msgstr "Обяд"
+
+msgid "Pressure"
+msgstr "Налягане"
+
+msgid "Sunrise"
+msgstr "Изгрев"
+
+msgid "Sunset"
+msgstr "Залез"
+
+msgid "Temperature"
+msgstr "Температура"
+
+msgid "UV index"
+msgstr "UV индекс"
+
+msgid "Visibility"
+msgstr "Видимост"
+
+msgid "Wind"
+msgstr "Вятър"
+
+msgid "Clear sky"
+msgstr "Ясно небе"
+
+msgid "Partly cloudy"
+msgstr "Разкъсана облачност"
+
+msgid "Cloudy"
+msgstr "Облачно"
+
+msgid "Fair"
+msgstr "Ясно"
+
+msgid "Fog"
+msgstr "Мъгла"
+
+msgid "Light rain and thunder"
+msgstr "Слаб дъжд и гръмотевици"
+
+msgid "Light rain showers and thunder"
+msgstr "Слаби превалявания от дъжд и гръмотевици"
+
+msgid "Light rain showers"
+msgstr "Слаби превалявания от дъжд"
+
+msgid "Light rain"
+msgstr "Слаб дъжд"
+
+msgid "Rain and thunder"
+msgstr "Дъжд и гръмотевици"
+
+msgid "Rain showers and thunder"
+msgstr "Дъждовни превалявания и грамотевици"
+
+msgid "Rain showers"
+msgstr "Ръмеж"
+
+msgid "Rain"
+msgstr "Дъжд"
+
+msgid "Heavy rain and thunder"
+msgstr "Проливен дъжд и гръмотевици"
+
+msgid "Heavy rain showers and thunder"
+msgstr "Проливен дъжд и гръмотевици"
+
+msgid "Heavy rain showers"
+msgstr "Проливен дъжд"
+
+msgid "Heavy rain"
+msgstr "Силен дъжд"
+
+msgid "Light sleet and thunder"
+msgstr "Слаба суграшица и гръмотевици"
+
+msgid "Light sleet showers and thunder"
+msgstr "Слаби превалявания от суграшица и гръмотевици"
+
+msgid "Light sleet showers"
+msgstr "Слаби превалявания от суграшица"
+
+msgid "Light sleet"
+msgstr "Слаба суграшица"
+
+msgid "Sleet and thunder"
+msgstr "Суграшица и гръмотевици"
+
+msgid "Sleet showers and thunder"
+msgstr "Преваляване от суграшица и гръмотевици"
+
+msgid "Sleet showers"
+msgstr "Суграшица"
+
+msgid "Sleet"
+msgstr "Суграшица/Киша"
+
+msgid "Heavy sleet and thunder"
+msgstr "Силна суграшица и гръмотевици"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "Силен валеж от суграшица и гръмотевици"
+
+msgid "Heavy sleet showers"
+msgstr "Силна суграшица"
+
+msgid "Heavy sleet"
+msgstr "Силна суграшица"
+
+msgid "Light snow and thunder"
+msgstr "Слаб сняг и гръмотевици"
+
+msgid "Light snow showers and thunder"
+msgstr "Слаби превалявания от сняг с гръмотевици"
+
+msgid "Light snow showers"
+msgstr "Слаби превалявания от сняг"
+
+msgid "Light snow"
+msgstr "Слаб сняг"
+
+msgid "Snow and thunder"
+msgstr "Сняг и гръмотевици"
+
+msgid "Snow showers and thunder"
+msgstr "Валежи от сняг и гръмотевици"
+
+msgid "Snow showers"
+msgstr "Валеж от сняг"
+
+msgid "Snow"
+msgstr "Сняг"
+
+msgid "Heavy snow and thunder"
+msgstr "Силен снеговалеж и гръмотевици"
+
+msgid "Heavy snow showers and thunder"
+msgstr "Силен снеговалеж и гръмотевици"
+
+msgid "Heavy snow showers"
+msgstr "Силен снеговалеж"
+
+msgid "Heavy snow"
+msgstr "Силен снеговалеж"
+
+msgid "subscribers"
+msgstr "Абонати"
+
+msgid "posts"
+msgstr "Публикации"
+
+msgid "active users"
+msgstr "активни потребители"
+
+msgid "comments"
+msgstr "Коментари"
+
+msgid "user"
+msgstr "Потребител"
+
+msgid "community"
+msgstr "общност"
+
+msgid "points"
+msgstr "Точки"
+
+msgid "title"
+msgstr "Заглавие"
+
+msgid "author"
+msgstr "Автор"
+
+msgid "open"
+msgstr "отворено"
+
+msgid "closed"
+msgstr "Затворено"
+
+msgid "answered"
+msgstr "Отговорено"
+
+msgid "No item found"
+msgstr "Не е намерен артикул"
+
+msgid "Source"
+msgstr "Източник"
+
+msgid "Error loading the next page"
+msgstr "Грешка при зареждането на следващата страница"
+
+msgid "close"
+msgstr ""
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr ""
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr ""
+
+msgid "open search result"
+msgstr ""
+
+msgid "go to previous page"
+msgstr ""
+
+msgid "reload page from the server"
+msgstr ""
+
+msgid "open the result in a new tab"
+msgstr ""
+
+msgid "select previous search result"
+msgstr ""
+
+msgid "select next search result"
+msgstr ""
+
+msgid "scroll one page up"
+msgstr ""
+
+msgid "scroll half a page down"
+msgstr ""
+
+msgid "scroll one page down"
+msgstr ""
+
+msgid "scroll to the top of the page"
+msgstr ""
+
+msgid "scroll half a page up"
+msgstr ""
+
+msgid "scroll to the bottom of the page"
+msgstr ""
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Неправилни настройки, моля редактирайте предпочитанията си"
+
+msgid "Invalid settings"
+msgstr "Невалидни настройки"
+
+msgid "search error"
+msgstr "Грешка при търсенето"
+
+msgid "timeout"
+msgstr "изчакване"
+
+msgid "parsing error"
+msgstr "грешка при анализа"
+
+msgid "HTTP protocol error"
+msgstr "Грешка в протокола HTTP"
+
+msgid "network error"
+msgstr "мрежова грешка"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "SSL грешка: проверката на сертификата е неуспешна"
+
+msgid "unexpected crash"
+msgstr "неочакван срив"
+
+msgid "HTTP error"
+msgstr "HTTP грешка"
+
+msgid "HTTP connection error"
+msgstr "HTTP грешка във връзката"
+
+msgid "proxy error"
+msgstr "прокси грешка"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "твърде много повиквания"
+
+msgid "access denied"
+msgstr "отказан достъп"
+
+msgid "server API error"
+msgstr "грешка в API на сървъра"
+
+msgid "Suspended"
+msgstr "преустановен"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "преди {minutes} минута(минути)"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "преди {hours} час(ове), {minutes} минута(минути)"
+
+msgid "Generate different random values"
+msgstr "Генерирайте различни произволни стойности"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Изчислете {func} на аргументите"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr ""
+
+msgid "Show route in map .."
+msgstr "Покажи маршрута в картата.."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (ОСТАРЯЛО)"
+
+msgid "This entry has been superseded by"
+msgstr "Този запис е заменен от"
+
+msgid "Channel"
+msgstr "Канал"
+
+msgid "bitrate"
+msgstr "Скорост"
+
+msgid "votes"
+msgstr "Гласове"
+
+msgid "clicks"
+msgstr "клика"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} цитати от годината {firstCitationVelocityYear} до "
+"{lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"URL адресът на изображението не можа да бъде прочетен. Това може да се "
+"дължи на неподдържан файлов формат. TinEye поддържа само изображения, "
+"които са JPEG, PNG, GIF, BMP, TIFF или WebP."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Изображението е твърде просто за намиране на съвпадения. TinEye изисква "
+"основно ниво на визуална детайлност за успешно идентифициране на "
+"съвпадения."
+
+msgid "The image could not be downloaded."
+msgstr "Снимката не може да бъде свалена."
+
+msgid "Language"
+msgstr "Език"
+
+msgid "Book rating"
+msgstr "Рейтинг на книги"
+
+msgid "File quality"
+msgstr "Качество на файл"
+
+msgid "Ahmia blacklist"
+msgstr "Черен списък от Ahmia"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr ""
+"Филтриране на резултати от onion, които присъстват в черния списък на "
+"Ahmia."
+
+msgid "Calculator"
+msgstr "Калкулатор"
+
+msgid "Parses and solves mathematical expressions."
+msgstr ""
+
+msgid "Hash plugin"
+msgstr ""
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+
+msgid "hash digest"
+msgstr "хеш извлечение"
+
+msgid "Hostnames plugin"
+msgstr "Добавка за Хостинг имена"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+
+msgid "Infinite scroll"
+msgstr "Списък без страници"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr "Автоматично зареждане на следващата страница"
+
+msgid "Open Access DOI rewrite"
+msgstr "Отворен достъп DOI пренаписване"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Избягвайте заплатите, като пренасочвате към версии с отворен достъп на "
+"публикации, когато са налични"
+
+msgid "Self Information"
+msgstr "Лична информация"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Показва твоят IP адрес и твоят потребителски агент, ако заявката е "
+"\"потребителски агент\"."
+
+msgid "Your IP is: "
+msgstr "Твоето IP е: "
+
+msgid "Your user-agent is: "
+msgstr "Вашият потребителски агент е: "
+
+msgid "Timezones plugin"
+msgstr ""
+
+msgid "Display the current time on different time zones."
+msgstr ""
+
+msgid "Tor check plugin"
+msgstr "Проверка на Tor приставката"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"Тази добавка проверява дали адресът на заявката е изходен възел на TOR и "
+"осведомява потребителя ако е - като check.torproject.org, но от SearXNG."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Не може да се изтегли списъкът с изходни възли на Tor от"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Използвате Tor и изглежда, че имате външен IP адрес"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Не използвате Tor и имате външен IP адрес"
+
+msgid "Tracker URL remover"
+msgstr "Премахвач на URL тракери"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Премахни следящите аргументи от върнатия URL"
+
+msgid "Unit converter plugin"
+msgstr ""
+
+msgid "Convert between units"
+msgstr "Превръщане между единици"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Страницата не е намерена"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Отиди на %(search_page)s."
+
+msgid "search page"
+msgstr "търси страница"
+
+msgid "Donate"
+msgstr "Дарете"
+
+msgid "Preferences"
+msgstr "Предпочитания"
+
+msgid "Powered by"
+msgstr "С подкрепата на"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "отворена метатърсачка, уважаваща поверителността на потребителя"
+
+msgid "Source code"
+msgstr "Код на SearXNG"
+
+msgid "Issue tracker"
+msgstr "Търсачка на проблеми"
+
+msgid "Engine stats"
+msgstr "Статистика на търсачката"
+
+msgid "Public instances"
+msgstr "Публични сървъри"
+
+msgid "Privacy policy"
+msgstr "Политика за поверителност"
+
+msgid "Contact instance maintainer"
+msgstr "Контакт за връзка с поддържащия публичния сървър"
+
+msgid "Click on the magnifier to perform search"
+msgstr "Кликнете лупичката, за да изпълните търсене"
+
+msgid "Length"
+msgstr "Дължина"
+
+msgid "Views"
+msgstr "Изгледи"
+
+msgid "Author"
+msgstr "Автор"
+
+msgid "cached"
+msgstr "кеширана"
+
+msgid "No HTTPS"
+msgstr "Без HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "Виж грешката и я докладвай"
+
+msgid "!bang for this engine"
+msgstr "!bang за тази търсачка"
+
+msgid "!bang for its categories"
+msgstr "!bang за категориите"
+
+msgid "Median"
+msgstr "Медиaна"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Грешки:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+
+msgid "Press save to copy these preferences to your browser."
+msgstr ""
+
+msgid "Click here to view your browser preferences instead:"
+msgstr ""
+
+msgid "General"
+msgstr "Общи"
+
+msgid "Default categories"
+msgstr "Първоначални категории"
+
+msgid "User interface"
+msgstr "Потребителски интерфейс"
+
+msgid "Privacy"
+msgstr "Поверителност"
+
+msgid "Engines"
+msgstr "Търсачки"
+
+msgid "Currently used search engines"
+msgstr "Използвани търсачки в момента"
+
+msgid "Special Queries"
+msgstr "Специални Запитвания"
+
+msgid "Cookies"
+msgstr "Бисквитки"
+
+msgid "Info"
+msgstr "Инф."
+
+msgid "Back to top"
+msgstr "Обратно към началото"
+
+msgid "Previous page"
+msgstr "Предишна страница"
+
+msgid "Next page"
+msgstr "Следваща страница"
+
+msgid "Display the front page"
+msgstr "Покажи начална страница"
+
+msgid "Search for..."
+msgstr "Търси за..."
+
+msgid "clear"
+msgstr "изчисти"
+
+msgid "search"
+msgstr "търси"
+
+msgid "There is currently no data available. "
+msgstr "Няма налична достъпна информация."
+
+msgid "Engine name"
+msgstr "Име на търсачка"
+
+msgid "Scores"
+msgstr "Резултати"
+
+msgid "Result count"
+msgstr "Брой резултати"
+
+msgid "Response time"
+msgstr "Време за отговор"
+
+msgid "Reliability"
+msgstr "Надеждност"
+
+msgid "Total"
+msgstr "Общо"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "Обработка"
+
+msgid "Warnings"
+msgstr "Предупреждения"
+
+msgid "Errors and exceptions"
+msgstr "Грешки и изключения"
+
+msgid "Exception"
+msgstr "Изключение"
+
+msgid "Message"
+msgstr "Съобщение"
+
+msgid "Percentage"
+msgstr "Процент"
+
+msgid "Parameter"
+msgstr "Параметър"
+
+msgid "Filename"
+msgstr "Име на файла"
+
+msgid "Function"
+msgstr "Функция"
+
+msgid "Code"
+msgstr "Код"
+
+msgid "Examples"
+msgstr "Примери"
+
+msgid "Definitions"
+msgstr "Дефиниции"
+
+msgid "Synonyms"
+msgstr "Синоними"
+
+msgid "Feels Like"
+msgstr "Чувства се като"
+
+msgid "Answers"
+msgstr "Отговори"
+
+msgid "Download results"
+msgstr "Свали резултатите"
+
+msgid "Try searching for:"
+msgstr "Пробвайте да потърсите:"
+
+msgid "Messages from the search engines"
+msgstr "Съобщения от търсачките"
+
+msgid "seconds"
+msgstr "секунди"
+
+msgid "Search URL"
+msgstr "Адрес на търсенето"
+
+msgid "Copied"
+msgstr "копирано"
+
+msgid "Copy"
+msgstr "Копирайте"
+
+msgid "Suggestions"
+msgstr "Предложения"
+
+msgid "Search language"
+msgstr "Език на търсене"
+
+msgid "Default language"
+msgstr "Основен език"
+
+msgid "Auto-detect"
+msgstr "Автоматично разпознаване"
+
+msgid "SafeSearch"
+msgstr "Безопасно търсене"
+
+msgid "Strict"
+msgstr "Стриктно"
+
+msgid "Moderate"
+msgstr "Умерено"
+
+msgid "None"
+msgstr "Нищо"
+
+msgid "Time range"
+msgstr "Времева зона"
+
+msgid "Anytime"
+msgstr "По всяко време"
+
+msgid "Last day"
+msgstr "Последен ден"
+
+msgid "Last week"
+msgstr "Миналата седмица"
+
+msgid "Last month"
+msgstr "Миналия месец"
+
+msgid "Last year"
+msgstr "Миналата година"
+
+msgid "Information!"
+msgstr "Информация!"
+
+msgid "currently, there are no cookies defined."
+msgstr "В момента няма налични бисквитки."
+
+msgid "Sorry!"
+msgstr "Съжалявам!"
+
+msgid "No results were found. You can try to:"
+msgstr "Няма намерени резултати. Може да опитате да:"
+
+msgid "There are no more results. You can try to:"
+msgstr "Няма повече резултати. Може да опитате да:"
+
+msgid "Refresh the page."
+msgstr "Опресни страницата."
+
+msgid "Search for another query or select another category (above)."
+msgstr "Направете друго търсене или изберете друга категория (по-отгоре)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "Сменете използваната търсачка от Предпочитания:"
+
+msgid "Switch to another instance:"
+msgstr "Премини на друг сървър:"
+
+msgid "Search for another query or select another category."
+msgstr "Потърсете друга заявка или изберете друга категория."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr ""
+"Върнете се към предишната страница, като използвате бутона \"Предишна "
+"страница\"."
+
+msgid "Allow"
+msgstr "Позволи"
+
+msgid "Keywords (first word in query)"
+msgstr "Ключови думи (първата дума в заявката)"
+
+msgid "Name"
+msgstr "Име"
+
+msgid "Description"
+msgstr "Описание"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "Това е листа, съдържащ моментално-отговарящите модули на SearXNG."
+
+msgid "This is the list of plugins."
+msgstr "Това е листа с добавки."
+
+msgid "Autocomplete"
+msgstr "Автоматично допълване"
+
+msgid "Show possible queries as you type"
+msgstr "Показване на възможните търсения докато пишете"
+
+msgid "Center Alignment"
+msgstr "Централно подреждане"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Показване на резултатите в средата на страницата (оформлението на Oscar)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"Това е листът с бисквитките и техните стойност които SearXNG запазва на "
+"компютъра ви."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "С този лист е възможно да достъпите прозрачността на SearXNG."
+
+msgid "Cookie name"
+msgstr "Име на бисквитката"
+
+msgid "Value"
+msgstr "Стойност"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "Потърсете URL на запазените предпочитания"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Бележка: специфичните персонализирани настройки в URL-то за търсене може "
+"да намалят поверителността Ви като издадат данни към кликнатите сайтове "
+"при търсене."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "URL да възстановите предпочитанията си в друг браузър"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"URL съдържащ вашите предпочитания. Този URL може да бъде използван за "
+"възстановяване на настройките Ви на различно устройство."
+
+msgid "Copy preferences hash"
+msgstr "Копиране на хеш на предпочитанията"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "Вмъкнете копирания хеш на предпочитанията (без URL), за да ги възстановите"
+
+msgid "Preferences hash"
+msgstr "Хеш на предпочитанията"
+
+msgid "DOI Resolver"
+msgstr ""
+
+#, fuzzy
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Този таб не съществува в потребителския интерфейс, но е възможно да "
+"търсите с тези търсачки използвайки !bangs."
+
+msgid "Enable all"
+msgstr "Разрешаване на всички"
+
+msgid "Disable all"
+msgstr "Деактивиране на всички"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "Тегло"
+
+msgid "Max time"
+msgstr "Максимално време"
+
+msgid "Favicon Resolver"
+msgstr ""
+
+msgid "Display favicons near search results"
+msgstr ""
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Тези настройки се съхраняват във вашите бисквитки. Това ни позволява да "
+"не съхраняваме тази информация за вас."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Тези бисквитки служат за ваше удобство. Ние не ги използваме, за да ви "
+"следим."
+
+msgid "Save"
+msgstr "Запази"
+
+msgid "Reset defaults"
+msgstr "Върни първоначалните"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Hotkeys"
+msgstr "Клавишни комбинации"
+
+msgid "Vim-like"
+msgstr "Подобно на Vim"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Навигирай резултати чрез клавишни комбинации (необходим е JavaScript). За"
+" помощ натисни клавиша \"h\" на главната страница или на страницата с "
+"резултатите."
+
+msgid "Image proxy"
+msgstr "Прокси на изображения"
+
+msgid "Proxy image results through SearXNG"
+msgstr "Прекарване на получените изображения през прокси на SearXNG"
+
+msgid "What language do you prefer for search?"
+msgstr "Кой език предпочитате за търсене?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+"Избери автоматично разпознаване, за да може SearXNG да разпознае езика на"
+" който пишеш."
+
+msgid "HTTP Method"
+msgstr "HTTP Метод"
+
+msgid "Change how forms are submitted"
+msgstr "Промени как формуларите да бъдат изпращани"
+
+msgid "Query in the page's title"
+msgstr "Запитване в заглавието на страницата"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Когато включено, резултата от заглавието на страницата съдържа вашето "
+"запитване. Браузърът ви може да записва това"
+
+msgid "Results in new tabs"
+msgstr ""
+
+msgid "Open result links in new browser tabs"
+msgstr ""
+
+msgid "Filter content"
+msgstr "Филтрирай съдържание"
+
+msgid "Search on category select"
+msgstr "Търси при избор на категория"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Извършване на търсене веднага, ако е избрана категория. Деактивирайте, за"
+" да изберете няколко категории"
+
+msgid "Theme"
+msgstr "Тема"
+
+msgid "Change the layout of SearXNG"
+msgstr ""
+
+msgid "Theme style"
+msgstr "Тематичен стил"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "Изберете автоматични настойки, за да следвате настройките на браузъра си"
+
+msgid "Engine tokens"
+msgstr "Жетони на търсачката"
+
+msgid "Access tokens for private engines"
+msgstr "Жетони за достъп до частни търсачки"
+
+msgid "Interface language"
+msgstr "Език на интерфейса"
+
+msgid "Change the language of the layout"
+msgstr "Промени езика на оформлението"
+
+msgid "URL formatting"
+msgstr ""
+
+msgid "Pretty"
+msgstr "Красиво"
+
+msgid "Full"
+msgstr "Пълно"
+
+msgid "Host"
+msgstr ""
+
+msgid "Change result URL formatting"
+msgstr ""
+
+msgid "Repository"
+msgstr "Хранилище"
+
+msgid "show media"
+msgstr "покажи медия"
+
+msgid "hide media"
+msgstr "скрий медия"
+
+msgid "This site did not provide any description."
+msgstr "Този сайт не предостави никакво описание."
+
+msgid "Filesize"
+msgstr "Размер на файла"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Type"
+msgstr "Тип"
+
+msgid "Download"
+msgstr "Изтегляне"
+
+msgid "Resolution"
+msgstr "Резолюция"
+
+msgid "Image formats"
+msgstr "формат на изображението"
+
+msgid "original format"
+msgstr "оригинален формат"
+
+msgid "View source"
+msgstr "Покажи източник"
+
+msgid "address"
+msgstr "адрес"
+
+msgid "show map"
+msgstr "покажи карта"
+
+msgid "hide map"
+msgstr "скрий картата"
+
+msgid "Version"
+msgstr "Версия"
+
+msgid "Maintainer"
+msgstr "Поддържащ"
+
+msgid "Updated at"
+msgstr "Обновено в"
+
+msgid "Tags"
+msgstr "Етикети"
+
+msgid "Popularity"
+msgstr "Популярност"
+
+msgid "License"
+msgstr "Лиценз"
+
+msgid "Project"
+msgstr "Проект"
+
+msgid "Project homepage"
+msgstr "Начална страница на проекта"
+
+msgid "Published date"
+msgstr "Дата на публикуване"
+
+msgid "Journal"
+msgstr "Дневник"
+
+msgid "Editor"
+msgstr "Редактор"
+
+msgid "Publisher"
+msgstr "Издател"
+
+msgid "DOI"
+msgstr "Дигитален идентификатор на обекти"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "магнитна връзка"
+
+msgid "torrent file"
+msgstr "торент файл"
+
+msgid "Seeder"
+msgstr "Сийдър"
+
+msgid "Leecher"
+msgstr "Лийчър"
+
+msgid "Number of Files"
+msgstr "Брой на Файлове"
+
+msgid "show video"
+msgstr "покажи видео"
+
+msgid "hide video"
+msgstr "скрий видеото"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

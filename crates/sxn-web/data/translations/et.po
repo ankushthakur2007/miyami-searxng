@@ -1,0 +1,1487 @@
+# Estonian translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# Madis Otenurm, 2020
+# Madis Otenurm, 2019
+# Markus Heiser <markus.heiser@darmarit.de>, 2022.
+# dogyx <aaronloit@tuta.io>, 2022.
+# dom1torii <djmdmitri.a@gmail.com>, 2023.
+# return42 <markus.heiser@darmarit.de>, 2023.
+# pixrobot <pixrobot@users.noreply.translate.codeberg.org>, 2024.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Priit Jõerüüt <jrtcdbrg@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# dom1torii <dom1torii@users.noreply.translate.codeberg.org>, 2025.
+# pxrb <pxrb@users.noreply.translate.codeberg.org>, 2025.
+# Priit Jõerüüt <jrtcdbrg@noreply.codeberg.org>, 2025, 2026.
+# return42 <return42@noreply.codeberg.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-10-12 06:27+0000\n"
+"Last-Translator: Priit Jõerüüt <jrtcdbrg@noreply.codeberg.org>\n"
+"Language: et\n"
+"Language-Team: Estonian <https://translate.codeberg.org/projects/searxng/"
+"searxng/et/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Weblate 2026.10.1\n"
+
+msgid "without further subgrouping"
+msgstr "ilma edasise alagrupeerimiseta"
+
+msgid "other"
+msgstr "muu"
+
+msgid "apps"
+msgstr "rakendused"
+
+msgid "blogs"
+msgstr "ajaveebid"
+
+msgid "dictionaries"
+msgstr "sõnastikud"
+
+msgid "files"
+msgstr "failid"
+
+msgid "general"
+msgstr "üldine"
+
+msgid "icons"
+msgstr "ikoonid"
+
+msgid "images"
+msgstr "pildid"
+
+msgid "it"
+msgstr "tehnoloogia"
+
+msgid "lyrics"
+msgstr "laulusõnad"
+
+msgid "map"
+msgstr "kaardid"
+
+msgid "movies"
+msgstr "filmid"
+
+msgid "music"
+msgstr "muusika"
+
+msgid "news"
+msgstr "uudised"
+
+msgid "onions"
+msgstr "onion-võrgu lingid"
+
+msgid "packages"
+msgstr "paketid"
+
+msgid "q&a"
+msgstr "k&v"
+
+msgid "radio"
+msgstr "raadio"
+
+msgid "repos"
+msgstr "hoidlad"
+
+msgid "science"
+msgstr "teadus"
+
+msgid "scientific publications"
+msgstr "teadusväljaanded"
+
+msgid "social media"
+msgstr "sotsiaalmeedia"
+
+msgid "software wikis"
+msgstr "tarkvara vikid"
+
+msgid "stock images"
+msgstr "pildipanga pildid"
+
+msgid "translate"
+msgstr "tõlkimine"
+
+msgid "tv"
+msgstr "tv"
+
+msgid "videos"
+msgstr "videod"
+
+msgid "weather"
+msgstr "ilmaennustus"
+
+msgid "web"
+msgstr "veeb"
+
+msgid "auto"
+msgstr "automaatne"
+
+msgid "light"
+msgstr "hele"
+
+msgid "dark"
+msgstr "tume"
+
+msgid "black"
+msgstr "must"
+
+msgid "Uptime"
+msgstr "Töövõimeaeg"
+
+msgid "About"
+msgstr "SearXNG teave"
+
+msgid "Average temp."
+msgstr "Keskmine temperatuur"
+
+msgid "Cloud cover"
+msgstr "Pilvekate"
+
+msgid "Condition"
+msgstr "Olud"
+
+msgid "Current condition"
+msgstr "Praegused olud"
+
+msgid "Evening"
+msgstr "Õhtu"
+
+msgid "Feels like"
+msgstr "Tundub nagu"
+
+msgid "Humidity"
+msgstr "Niiskus"
+
+msgid "Max temp."
+msgstr "Maksimaalne temp."
+
+msgid "Min temp."
+msgstr "Minimaalne temp."
+
+msgid "Morning"
+msgstr "Hommik"
+
+msgid "Night"
+msgstr "Öö"
+
+msgid "Noon"
+msgstr "Keskpäev"
+
+msgid "Pressure"
+msgstr "Õhurõhk"
+
+msgid "Sunrise"
+msgstr "Päikesetõus"
+
+msgid "Sunset"
+msgstr "Päikeseloojang"
+
+msgid "Temperature"
+msgstr "Temperatuur"
+
+msgid "UV index"
+msgstr "UV indeks"
+
+msgid "Visibility"
+msgstr "Nähtavus"
+
+msgid "Wind"
+msgstr "Tuul"
+
+msgid "Clear sky"
+msgstr "Selge taevas"
+
+msgid "Partly cloudy"
+msgstr "Osaline pilvisus"
+
+msgid "Cloudy"
+msgstr "Pilvine"
+
+msgid "Fair"
+msgstr "Ilus ilm"
+
+msgid "Fog"
+msgstr "Udu"
+
+msgid "Light rain and thunder"
+msgstr "Kerge vihmasadu koos äiksega"
+
+msgid "Light rain showers and thunder"
+msgstr "Kerge hoogvihm koos äiksega"
+
+msgid "Light rain showers"
+msgstr "Kerge hoogvihm"
+
+msgid "Light rain"
+msgstr "Kerge vihm"
+
+msgid "Rain and thunder"
+msgstr "Vihm koos äiksega"
+
+msgid "Rain showers and thunder"
+msgstr "Hoogvihm koos äiksega"
+
+msgid "Rain showers"
+msgstr "Hoogvihm"
+
+msgid "Rain"
+msgstr "Vihmasadu"
+
+msgid "Heavy rain and thunder"
+msgstr "Tugev vihmasadu koos äiksega"
+
+msgid "Heavy rain showers and thunder"
+msgstr "Tugev hoogvihm koos äiksega"
+
+msgid "Heavy rain showers"
+msgstr "Tugev hoogvihm"
+
+msgid "Heavy rain"
+msgstr "Tugev vihm"
+
+msgid "Light sleet and thunder"
+msgstr "Kerge lörts koos äiksega"
+
+msgid "Light sleet showers and thunder"
+msgstr "Kerge lauslörts koos äiksega"
+
+msgid "Light sleet showers"
+msgstr "Kerge lauslörts"
+
+msgid "Light sleet"
+msgstr "Kerge lörts"
+
+msgid "Sleet and thunder"
+msgstr "Lörts koos äiksega"
+
+msgid "Sleet showers and thunder"
+msgstr "Hooglörts koos äiksega"
+
+msgid "Sleet showers"
+msgstr "Hooglörts"
+
+msgid "Sleet"
+msgstr "Lörts"
+
+msgid "Heavy sleet and thunder"
+msgstr "Tugev lauslörts koos äiksega"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "Hoogne lauslörts koos äiksega"
+
+msgid "Heavy sleet showers"
+msgstr "Hoogne lörts"
+
+msgid "Heavy sleet"
+msgstr "Tugev lauslörts"
+
+msgid "Light snow and thunder"
+msgstr "Kerge lumesadu koos äiksega"
+
+msgid "Light snow showers and thunder"
+msgstr "Kerge hooglumi koos äiksega"
+
+msgid "Light snow showers"
+msgstr "Kerge hooglumi"
+
+msgid "Light snow"
+msgstr "Kerge lumesadu"
+
+msgid "Snow and thunder"
+msgstr "Lumesadu koos äiksega"
+
+msgid "Snow showers and thunder"
+msgstr "Hooglumi koos äiksega"
+
+msgid "Snow showers"
+msgstr "Hooglumi"
+
+msgid "Snow"
+msgstr "Lumesadu"
+
+msgid "Heavy snow and thunder"
+msgstr "Tugev lumesadu koos äiksega"
+
+msgid "Heavy snow showers and thunder"
+msgstr "Tugev hooglumi koos äiksega"
+
+msgid "Heavy snow showers"
+msgstr "Tugev hooglumi"
+
+msgid "Heavy snow"
+msgstr "Tugev lumesadu"
+
+msgid "subscribers"
+msgstr "tellijaid"
+
+msgid "posts"
+msgstr "postitusi"
+
+msgid "active users"
+msgstr "aktiivseid kasutajaid"
+
+msgid "comments"
+msgstr "kommentaare"
+
+msgid "user"
+msgstr "kasutaja"
+
+msgid "community"
+msgstr "kogukond"
+
+msgid "points"
+msgstr "punkte"
+
+msgid "title"
+msgstr "pealkiri"
+
+msgid "author"
+msgstr "Autor"
+
+msgid "open"
+msgstr "ava"
+
+msgid "closed"
+msgstr "suletud"
+
+msgid "answered"
+msgstr "vastatud"
+
+msgid "No item found"
+msgstr "Üksust ei leitud"
+
+msgid "Source"
+msgstr "Allikas"
+
+msgid "Error loading the next page"
+msgstr "Viga järgmise lehekülje laadimisel"
+
+msgid "close"
+msgstr "sulge"
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr "Kiirklahvide kasutus SearXNG-s"
+
+msgid "Control"
+msgstr "Tegevuste juhtimine"
+
+msgid "Results"
+msgstr "Tulemused"
+
+msgid "Navigation"
+msgstr "Liikumine lehel"
+
+msgid "Other"
+msgstr "Muu"
+
+msgid "remove focus from the focused input"
+msgstr "eemalda hetkel kehtiv fookus"
+
+msgid "copy url of the selected result to the clipboard"
+msgstr "kopeeri valitud otsingutulemuse võrguaadress lõikelauale"
+
+msgid "toggle help window"
+msgstr "lülita abiteave sisse/välja"
+
+msgid "focus on the search input"
+msgstr "säti fookus otsingukastile"
+
+msgid "go to next page"
+msgstr "ava järgmine leht"
+
+msgid "open search result"
+msgstr "ava otsingutulemused"
+
+msgid "go to previous page"
+msgstr "ava eelmine leht"
+
+msgid "reload page from the server"
+msgstr "laadi leht serverist uuesti"
+
+msgid "open the result in a new tab"
+msgstr "ava otsingutulemus uuel vahekaardil"
+
+msgid "select previous search result"
+msgstr "vali eelmine otsingutulemus"
+
+msgid "select next search result"
+msgstr "vali järgmine otsingutulemus"
+
+msgid "scroll one page up"
+msgstr "keri lehe jagu ülespoole"
+
+msgid "scroll half a page down"
+msgstr "keri poole lehe jagu allapoole"
+
+msgid "scroll one page down"
+msgstr "keri lehe jagu allapoole"
+
+msgid "scroll to the top of the page"
+msgstr "keri lehe ülaäärde"
+
+msgid "scroll half a page up"
+msgstr "keri poole lehe jagu ülespoole"
+
+msgid "scroll to the bottom of the page"
+msgstr "keri lehe alaäärde"
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Vigased seadistused, palun muuda oma eelistusi"
+
+msgid "Invalid settings"
+msgstr "Vigased seadistused"
+
+msgid "search error"
+msgstr "otsingu viga"
+
+msgid "timeout"
+msgstr "päring aegus"
+
+msgid "parsing error"
+msgstr "parsimise viga"
+
+msgid "HTTP protocol error"
+msgstr "HTTP-protokolli viga"
+
+msgid "network error"
+msgstr "võrguviga"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "SSL viga: sertifikaadi valideerimine ei õnnestunud"
+
+msgid "unexpected crash"
+msgstr "ootamatu kokkujooksmine"
+
+msgid "HTTP error"
+msgstr "HTTP-viga"
+
+msgid "HTTP connection error"
+msgstr "HTTP-ühenduse viga"
+
+msgid "proxy error"
+msgstr "proksiserveri viga"
+
+msgid "CAPTCHA"
+msgstr "ROBOTILÕKS"
+
+msgid "too many requests"
+msgstr "liiga palju päringuid"
+
+msgid "access denied"
+msgstr "ligipääs keelatud"
+
+msgid "server API error"
+msgstr "serveri API viga"
+
+msgid "Suspended"
+msgstr "Peatatud"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} minut(it) tagasi"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} tund(i), {minutes} minut(it) tagasi"
+
+msgid "Generate different random values"
+msgstr "Genereeri erinevaid juhuslikke väärtusi"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Arvuta argumentidest {func}"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "Postituse autor on {author}"
+
+msgid "Show route in map .."
+msgstr "Näita teekonda kaardil..."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (VANANENUD)"
+
+msgid "This entry has been superseded by"
+msgstr "See üksus on asendatud"
+
+msgid "Channel"
+msgstr "Kanal"
+
+msgid "bitrate"
+msgstr "bitikiirus"
+
+msgid "votes"
+msgstr "hääled"
+
+msgid "clicks"
+msgstr "klikid"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} aasta tsitaadid {firstCitationVelocityYear} kuni "
+"{lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Ei saanud lugeda selle pildi linki. Võib-olla pole failivorming toetatud."
+" TinEye ainult lubab kasutada ainult järgmisi vorminguid: JPEG, PNG, GIF,"
+" BMP, TIFF või WebP."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Pilt on liiga lihtne, et leida vasteid. TinEye nõuab vastete edukaks "
+"tuvastamiseks elementaarseid visuaalseid üksikasju."
+
+msgid "The image could not be downloaded."
+msgstr "Pilti ei saanud alla laadida."
+
+msgid "Language"
+msgstr "Keel"
+
+msgid "Book rating"
+msgstr "Raamatu hinnang"
+
+msgid "File quality"
+msgstr "Faili kvaliteet"
+
+msgid "Ahmia blacklist"
+msgstr "Ahmia keeluloend"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr ""
+"Jäta onioni võrgust tehtud otsingute puhul välja vastused, mis leiduvad "
+"Ahmia keeluloendis."
+
+msgid "Calculator"
+msgstr "Taskuarvuti"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "Töötleb ja lahendab matemaatilisi avaldisi."
+
+msgid "Hash plugin"
+msgstr "Räsiarvutuse lisamoodul"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"Teisendab etteantud teksti räsideks. Kasutatavad räsifunktsioonid: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+
+msgid "hash digest"
+msgstr "räsitud sõnumilühend"
+
+msgid "Hostnames plugin"
+msgstr "Hostide lisamoodul"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+"Asenda hostide nimesid ning eemalda või muuda tulemuste järjestust "
+"hostinimede alusel"
+
+msgid "Infinite scroll"
+msgstr "Lõputu kerimine"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr "Käesoleva lehe lõppu kerimisel laadib automaatselt järgmise lehe"
+
+msgid "Open Access DOI rewrite"
+msgstr "Avatud juurdepääsu DOI ümberkirjutamine"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Väldi maksumüüre, suunates võimalusel väljaannete avatud ligipääsuga "
+"versioonidele"
+
+msgid "Self Information"
+msgstr "Eneseteave"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Päring „ip“ kuvab vastuseks sinu arvuti või seadme ip-aadressi ning "
+"„user-agent“ brauseri tunnuse."
+
+msgid "Your IP is: "
+msgstr "Sinu arvuti või seadme IP-aadress on: "
+
+msgid "Your user-agent is: "
+msgstr "Sinu kasutatava brauseri tunnus on: "
+
+msgid "Timezones plugin"
+msgstr "Ajavööndite lisamoodul"
+
+msgid "Display the current time on different time zones."
+msgstr "Korrektse aja kuvamine eri ajavööndites."
+
+msgid "Tor check plugin"
+msgstr "Tor kontrollplugin"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"See plugin kontrollib, kas päringu aadress on Tor'i väljumissõlm ja "
+"teavitab kasutajat, kui see on nii: nagu check.torproject.org, aga alates"
+" SearXNG."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Tori võrgu väljundsõlmede loendi allalaadimine ei õnnestunud allikast"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Sa kasutad Tori võrku ja tundub, et olemas on väline ip-aadress"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Sa ei kasuta Tori võrku ja sinu arvutil/nutiseadmel on väline ip-aadress"
+
+msgid "Tracker URL remover"
+msgstr "Jälitajate eemaldus URList"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Eemaldab jälitavad argumendid tagastatud URList"
+
+msgid "Unit converter plugin"
+msgstr "Ühikute konverteerimise lisamoodul"
+
+msgid "Convert between units"
+msgstr "Konverteeri eri ühikute vahel"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Lehte ei leidu"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Mine lehele %(search_page)s."
+
+msgid "search page"
+msgstr "otsinguleht"
+
+msgid "Donate"
+msgstr "Anneta"
+
+msgid "Preferences"
+msgstr "Eelistused"
+
+msgid "Powered by"
+msgstr "Põhineb tarkvaral"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "üks privaatsust austav, vaba metaotsingumootor"
+
+msgid "Source code"
+msgstr "Lähtekood"
+
+msgid "Issue tracker"
+msgstr "Veahaldus"
+
+msgid "Engine stats"
+msgstr "Mootori statistika"
+
+msgid "Public instances"
+msgstr "Avalikud serverid"
+
+msgid "Privacy policy"
+msgstr "Andmekaitsepõhimõtted"
+
+msgid "Contact instance maintainer"
+msgstr "Võta ühendust serveri haldajaga"
+
+msgid "Click on the magnifier to perform search"
+msgstr "Otsingu teostamiseks klõpsa luubile"
+
+msgid "Length"
+msgstr "Pikkus"
+
+msgid "Views"
+msgstr "Vaateid"
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "cached"
+msgstr "vahemälus"
+
+msgid "No HTTPS"
+msgstr "HTTPS puudub"
+
+msgid "View error logs and submit a bug report"
+msgstr "Vaata vealogisid ja esita veateade"
+
+msgid "!bang for this engine"
+msgstr "!bang selle otsingumootori jaoks"
+
+msgid "!bang for its categories"
+msgstr "!bang selle kategooriate jaoks"
+
+msgid "Median"
+msgstr "Mediaan"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Vead:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+"See on valiku „Otsingu võrguaadress“ seadistuste eelvaade (samal viisil "
+"jõudsid ka siia)."
+
+msgid "Press save to copy these preferences to your browser."
+msgstr "Klõpsi salvestusnuppu nende eelistuse kopeerimiseks veebibrauserisse."
+
+msgid "Click here to view your browser preferences instead:"
+msgstr "Klõpsides siin võid vaadata brauseri seadistusi:"
+
+msgid "General"
+msgstr "Üldine"
+
+msgid "Default categories"
+msgstr "Vaikimisi kategooriad"
+
+msgid "User interface"
+msgstr "Kasutajaliides"
+
+msgid "Privacy"
+msgstr "Privaatsus"
+
+msgid "Engines"
+msgstr "Otsingumootorid"
+
+msgid "Currently used search engines"
+msgstr "Hetkel kasutatud otsingumootorid"
+
+msgid "Special Queries"
+msgstr "Spetsiaalsed päringud"
+
+msgid "Cookies"
+msgstr "Küpsised"
+
+msgid "Info"
+msgstr "Teave"
+
+msgid "Back to top"
+msgstr "Tagasi üles"
+
+msgid "Previous page"
+msgstr "Eelmine lehekülg"
+
+msgid "Next page"
+msgstr "Järgmine lehekülg"
+
+msgid "Display the front page"
+msgstr "Esilehe kuvamine"
+
+msgid "Search for..."
+msgstr "Otsi..."
+
+msgid "clear"
+msgstr "selge"
+
+msgid "search"
+msgstr "otsing"
+
+msgid "There is currently no data available. "
+msgstr "Hetkel andmed puuduvad."
+
+msgid "Engine name"
+msgstr "Otsingumootori nimi"
+
+msgid "Scores"
+msgstr "Skoorid"
+
+msgid "Result count"
+msgstr "Tulemuste arv"
+
+msgid "Response time"
+msgstr "Vastamise aeg"
+
+msgid "Reliability"
+msgstr "Usaldusväärsus"
+
+msgid "Total"
+msgstr "Kokku"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "Töötleme"
+
+msgid "Warnings"
+msgstr "Hoiatused"
+
+msgid "Errors and exceptions"
+msgstr "Vead ja erandid"
+
+msgid "Exception"
+msgstr "Erand"
+
+msgid "Message"
+msgstr "Sõnum"
+
+msgid "Percentage"
+msgstr "Protsentuaalne osakaal"
+
+msgid "Parameter"
+msgstr "Parameeter"
+
+msgid "Filename"
+msgstr "Failinimi"
+
+msgid "Function"
+msgstr "Funktsioon"
+
+msgid "Code"
+msgstr "Kood"
+
+msgid "Examples"
+msgstr "Näited"
+
+msgid "Definitions"
+msgstr "Määratlused"
+
+msgid "Synonyms"
+msgstr "Sünonüümid"
+
+msgid "Feels Like"
+msgstr "Tundub nagu"
+
+msgid "Answers"
+msgstr "Vastused"
+
+msgid "Download results"
+msgstr "Laadi tulemused alla"
+
+msgid "Try searching for:"
+msgstr "Proovi otsida:"
+
+msgid "Messages from the search engines"
+msgstr "Sõnumid otsingumootorist"
+
+msgid "seconds"
+msgstr "sekundit"
+
+msgid "Search URL"
+msgstr "Otsingu võrguaadress"
+
+msgid "Copied"
+msgstr "Kopeeritud"
+
+msgid "Copy"
+msgstr "Kopeeri"
+
+msgid "Suggestions"
+msgstr "Soovitused"
+
+msgid "Search language"
+msgstr "Otsingukeel"
+
+msgid "Default language"
+msgstr "Vaikimisi keel"
+
+msgid "Auto-detect"
+msgstr "Tuvasta automaatselt"
+
+msgid "SafeSearch"
+msgstr "Ohutu otsing"
+
+msgid "Strict"
+msgstr "Range"
+
+msgid "Moderate"
+msgstr "Mõõdukas"
+
+msgid "None"
+msgstr "Puudub"
+
+msgid "Time range"
+msgstr "Ajavahemik"
+
+msgid "Anytime"
+msgstr "Millal iganes"
+
+msgid "Last day"
+msgstr "Viimase päeva jooksul"
+
+msgid "Last week"
+msgstr "Eelmisel nädalal"
+
+msgid "Last month"
+msgstr "Eelmisel kuul"
+
+msgid "Last year"
+msgstr "Eelmisel aastal"
+
+msgid "Information!"
+msgstr "Tähelepanu!"
+
+msgid "currently, there are no cookies defined."
+msgstr "hetkel pole ühtegi küpsist määratud."
+
+msgid "Sorry!"
+msgstr "Vabandust!"
+
+msgid "No results were found. You can try to:"
+msgstr "Tulemusi ei leitud. Võid proovida:"
+
+msgid "There are no more results. You can try to:"
+msgstr "Rohkem tulemusi ei ole. Võid proovida:"
+
+msgid "Refresh the page."
+msgstr "Värskenda lehekülge."
+
+msgid "Search for another query or select another category (above)."
+msgstr "Tee muu päringu või vali muu kategooria (üleval)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "Muuda eelistustes kasutatud otsingumootorit:"
+
+msgid "Switch to another instance:"
+msgstr "Kasuta muud SearxNG serverit:"
+
+msgid "Search for another query or select another category."
+msgstr "Tee uus otsing või vali muu kategooria."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "Mine tagasi eelmisele lehele, kasutades nuppu eelmine lehekülg."
+
+msgid "Allow"
+msgstr "Luba"
+
+msgid "Keywords (first word in query)"
+msgstr "Märksõnad (esimene sõna päringus)"
+
+msgid "Name"
+msgstr "Nimi"
+
+msgid "Description"
+msgstr "Kirjeldus"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "See on SearXNGi kohese kiirvastuste moodulite loend."
+
+msgid "This is the list of plugins."
+msgstr "See on pluginate nimekiri."
+
+msgid "Autocomplete"
+msgstr "Automaattäide"
+
+msgid "Show possible queries as you type"
+msgstr "Sisestamise ajal näita võimalikke päringuid"
+
+msgid "Center Alignment"
+msgstr "Keskele joondamine"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Näita tulemusi lehe keskel (Oskari paigutus)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"See on nimekiri küpsistest ja nende väärtustest, mida SearXNG sinu "
+"arvutisse salvestab."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "Selle loendi alusel saad hinnata SearXNG läbipaistvust või korrektsust."
+
+msgid "Cookie name"
+msgstr "Küpsise nimi"
+
+msgid "Value"
+msgstr "Väärtus"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "Hetkel salvestatud eelistuste otsingu võrguaadress"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Märkus: lekitades andmed klõpsatud tulemuste saitidele võib täpsemate "
+"seadete määramine otsingu võrguaadressis vähendada privaatsust."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "URL et taastada oma eelistused teises brauseris"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"Võrguaadress, kus leiduvad sinu eelistused. Saad seda kasutada oma "
+"seadistuste tõstmisel teise nutiseadmesse või arvutisse."
+
+msgid "Copy preferences hash"
+msgstr "Kopeeri eelistuste räsi"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "Taastamiseks sisesta kopeeritud eelistuste räsi (ilma URL-aadressita)"
+
+msgid "Preferences hash"
+msgstr "Eelistuste räsi"
+
+msgid "DOI Resolver"
+msgstr "DOI nimeotsing"
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Seda vahekaarti kasutajaliideses ei leidu, aga neid otsingumootoreid saad"
+" kasutada !bang käskudega."
+
+msgid "Enable all"
+msgstr "Luba kõik"
+
+msgid "Disable all"
+msgstr "Keela kõik"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "Kaal"
+
+msgid "Max time"
+msgstr "Maksimaalne aeg"
+
+msgid "Favicon Resolver"
+msgstr "Saidiikoonide kuvamine"
+
+msgid "Display favicons near search results"
+msgstr "Kuva otsingutulemuste kõrval saidiikoone"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Need seadistused on salvestatud küpsistes. See tagab, et me ei pea sinu "
+"kohta andmeid koguma."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Need küpsised on kasutusel mugavuse mõttes - me ei kasuta neid sinu "
+"jälitamiseks."
+
+msgid "Save"
+msgstr "Salvesta"
+
+msgid "Reset defaults"
+msgstr "Lähtesta vaikeseaded"
+
+msgid "Back"
+msgstr "Tagasi"
+
+msgid "Hotkeys"
+msgstr "Kiirklahvid"
+
+msgid "Vim-like"
+msgstr "Vim-taoline"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Otsingutulemustes navigeerimine kiirklahvide abil (vajalik JavaScript). "
+"Abi saamiseks vajuta põhi või tulemuslehel klahvi \"h\"."
+
+msgid "Image proxy"
+msgstr "Pildiproksi"
+
+msgid "Proxy image results through SearXNG"
+msgstr "SearXNG pildiotsingu tulemused läbi proksi"
+
+msgid "What language do you prefer for search?"
+msgstr "Mis keelt sa otsinguks eelistad?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr "Rt SearXNG tuvastaks sinu päringu keele vali \"Automaatne tuvastamine\"."
+
+msgid "HTTP Method"
+msgstr "HTTP-meetod"
+
+msgid "Change how forms are submitted"
+msgstr "Muuda vormide esitamise viisi"
+
+msgid "Query in the page's title"
+msgstr "Päring lehekülje pealkirjas"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Kui see on lubatud, sisaldab tulemuslehe pealkiri sinu päringut. Sinu "
+"brauser võib selle pealkirja salvestada"
+
+msgid "Results in new tabs"
+msgstr "Tulemused uutel vahekaartidel"
+
+msgid "Open result links in new browser tabs"
+msgstr "Ava otsingutulemused brauseri uutel vahekaartidel"
+
+msgid "Filter content"
+msgstr "Filtreeri sisu"
+
+msgid "Search on category select"
+msgstr "Otsi kategooria valimisel"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Kategooria valimisel käivitub otsing automaatselt. Kui soovid valida "
+"mitut kategooriat, siis lülita see valik välja"
+
+msgid "Theme"
+msgstr "Kujundus"
+
+msgid "Change the layout of SearXNG"
+msgstr "Muuda SearXNG lehe paigutust"
+
+msgid "Theme style"
+msgstr "Teema stiil"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "Oma brauseri seadistuste järgimiseks vali \"automaatne\""
+
+msgid "Engine tokens"
+msgstr "Otsingumootori tunnusload"
+
+msgid "Access tokens for private engines"
+msgstr "Ligipääsu tunnusload privaatsetele otsingumootoritele"
+
+msgid "Interface language"
+msgstr "Kasutajaliidese keel"
+
+msgid "Change the language of the layout"
+msgstr "Muuda paigutuse keelt"
+
+msgid "URL formatting"
+msgstr "Võrguaadressi vorming"
+
+msgid "Pretty"
+msgstr "Ilus"
+
+msgid "Full"
+msgstr "Terviklik"
+
+msgid "Host"
+msgstr "Hostikohane"
+
+msgid "Change result URL formatting"
+msgstr "Muuda võrguaadressi vormingut otsinguvastustes"
+
+msgid "Repository"
+msgstr "Hoidla"
+
+msgid "show media"
+msgstr "kuva meedia"
+
+msgid "hide media"
+msgstr "peida meedia"
+
+msgid "This site did not provide any description."
+msgstr "See sait ei andnud mingit kirjeldust."
+
+msgid "Filesize"
+msgstr "Failisuurus"
+
+msgid "Date"
+msgstr "Kuupäev"
+
+msgid "Type"
+msgstr "Tüüp"
+
+msgid "Download"
+msgstr "Laadi alla"
+
+msgid "Resolution"
+msgstr "Resolutsioon"
+
+msgid "Image formats"
+msgstr "Pildivormingud"
+
+msgid "original format"
+msgstr "algne vorming"
+
+msgid "View source"
+msgstr "Vaata lähtekoodi"
+
+msgid "address"
+msgstr "aadress"
+
+msgid "show map"
+msgstr "näita kaarti"
+
+msgid "hide map"
+msgstr "peida kaart"
+
+msgid "Version"
+msgstr "Versioon"
+
+msgid "Maintainer"
+msgstr "Haldaja"
+
+msgid "Updated at"
+msgstr "Uuendatud"
+
+msgid "Tags"
+msgstr "Sildid"
+
+msgid "Popularity"
+msgstr "Populaarsus"
+
+msgid "License"
+msgstr "Litsents"
+
+msgid "Project"
+msgstr "Projekt"
+
+msgid "Project homepage"
+msgstr "Projekti koduleht"
+
+msgid "Published date"
+msgstr "Avaldamise kuupäev"
+
+msgid "Journal"
+msgstr "Ajakiri"
+
+msgid "Editor"
+msgstr "Toimetaja"
+
+msgid "Publisher"
+msgstr "Väljaandja"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "magnet-link"
+
+msgid "torrent file"
+msgstr "torrentifail"
+
+msgid "Seeder"
+msgstr "Seemendaja"
+
+msgid "Leecher"
+msgstr "Kaanija"
+
+msgid "Number of Files"
+msgstr "Failide arv"
+
+msgid "show video"
+msgstr "näita videot"
+
+msgid "hide video"
+msgstr "peida video"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

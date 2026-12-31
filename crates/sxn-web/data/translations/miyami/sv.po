@@ -1,0 +1,420 @@
+# miyami's own interface texts in sv (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: sv\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Skip to content"
+msgstr "Hoppa till innehållet"
+
+msgid "Menu"
+msgstr "Meny"
+
+msgid "Main"
+msgstr "Huvudnavigering"
+
+msgid "Switch theme"
+msgstr "Byt tema"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "en metasökmotor. Ingen spårning, ingen profil, inga annonser."
+
+msgid "Footer"
+msgstr "Sidfot"
+
+msgid "Search syntax"
+msgstr "Söksyntax"
+
+msgid "Previous image"
+msgstr "Föregående bild"
+
+msgid "Next image"
+msgstr "Nästa bild"
+
+msgid "Visit page"
+msgstr "Besök sidan"
+
+msgid "Open image"
+msgstr "Öppna bilden"
+
+msgid "Remove {host}"
+msgstr "Ta bort {host}"
+
+msgid "Loading more results…"
+msgstr "Läser in fler resultat…"
+
+msgid "Page {n}"
+msgstr "Sida {n}"
+
+msgid "Page {n} loaded"
+msgstr "Sida {n} har lästs in"
+
+msgid "Retry"
+msgstr "Försök igen"
+
+msgid "loading…"
+msgstr "läser in…"
+
+msgid "no preview"
+msgstr "ingen förhandsvisning"
+
+msgid "The original could not be loaded"
+msgstr "Originalet kunde inte läsas in"
+
+msgid "Error {status}"
+msgstr "Fel {status}"
+
+msgid "Search the web."
+msgstr "Sök på webben."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} väljer en sökmotor"
+
+msgid "{bang} a category"
+msgstr "{bang} en kategori"
+
+msgid "{lang} a language"
+msgstr "{lang} ett språk"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} en tidsgräns"
+
+msgid "Your feed"
+msgstr "Ditt flöde"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Lägg till ett RSS- eller Atom-flöde…"
+
+msgid "RSS or Atom feed URL"
+msgstr "URL till RSS- eller Atom-flöde"
+
+msgid "Add"
+msgstr "Lägg till"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Inga flöden ännu. Klistra in adressen till ett RSS- eller Atom-flöde."
+
+msgid "Recent searches"
+msgstr "Senaste sökningar"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Sökmotorernas genvägar ({n})"
+
+msgid "Pages"
+msgstr "Sidor"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "De offentliga SearXNG-instanser som är online just nu (listan kommer från {link}). Öppna en för att söka där, eller använd {bang} här så frågar miyami dem åt dig."
+
+msgid "Instance"
+msgstr "Instans"
+
+msgid "{seconds} s"
+msgstr "{seconds} s"
+
+msgid "{n} %"
+msgstr "{n} %"
+
+msgid "Search there"
+msgstr "Sök där"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "Katalogen på searx.space kan inte nås just nu. Försök igen om en minut."
+
+msgid "Categories"
+msgstr "Kategorier"
+
+msgid "Show details"
+msgstr "Visa detaljer"
+
+msgid "More facts"
+msgstr "Fler fakta"
+
+msgid "Official website"
+msgstr "Officiell webbplats"
+
+msgid "Found by"
+msgstr "Hittades av"
+
+msgid "Image results"
+msgstr "Bildresultat"
+
+msgid "Format"
+msgstr "Format"
+
+msgid "View image: {title}"
+msgstr "Visa bild: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Inga bilder för ”{query}”"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Bildsökmotorerna hittade inget. Prova andra ord, eller sök i"
+
+msgid "Video results"
+msgstr "Videoresultat"
+
+msgid "Play {title}"
+msgstr "Spela upp {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Inga videor för ”{query}”"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Videosökmotorerna hittade inget. Prova andra ord, eller sök i"
+
+msgid "Search query"
+msgstr "Sökfråga"
+
+msgid "Sections"
+msgstr "Avsnitt"
+
+msgid "Plugins"
+msgstr "Insticksprogram"
+
+msgid "Preferences saved."
+msgstr "Inställningarna har sparats."
+
+msgid "The tab a search starts in"
+msgstr "Fliken som en sökning börjar i"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Öppnar den fritt tillgängliga versionen av en artikel när det finns en"
+
+msgid "Limit the results by their age"
+msgstr "Begränsa resultaten efter ålder"
+
+msgid "Behaviour"
+msgstr "Beteende"
+
+msgid "Leaks"
+msgstr "Dataläckor"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "En sökmotor kan vara avstängd i en kategori och på i en annan."
+
+msgid "Bangs"
+msgstr "Bangs"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} väljer sökmotorer för en enda sökning."
+
+msgid "pages"
+msgstr "sidor"
+
+msgid "{n} off"
+msgstr "{n} av"
+
+msgid "Supports"
+msgstr "Stöder"
+
+msgid "{engine} in {category}"
+msgstr "{engine} i {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Alltid på: det första ordet i sökfrågan anropar dem."
+
+msgid "The same value, to paste below on another device"
+msgstr "Samma värde, att klistra in nedan på en annan enhet"
+
+msgid "Paste a copied hash, then save"
+msgstr "Klistra in en kopierad hash och spara"
+
+msgid "Data"
+msgstr "Data"
+
+msgid "Show all {n} rows"
+msgstr "Visa alla {n} rader"
+
+msgid "Coordinates"
+msgstr "Koordinater"
+
+msgid "Package"
+msgstr "Paket"
+
+msgid "Results for “{query}”"
+msgstr "Resultat för ”{query}”"
+
+msgid "Filters"
+msgstr "Filter"
+
+msgid "No engine answered"
+msgstr "Ingen sökmotor svarade"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Sökmotorerna nedan svarade inte i tid eller returnerade ett fel."
+
+msgid "Try again"
+msgstr "Försök igen"
+
+msgid "Engine errors"
+msgstr "Sökmotorfel"
+
+msgid "No results for “{query}”"
+msgstr "Inga resultat för ”{query}”"
+
+msgid "Check the spelling."
+msgstr "Kontrollera stavningen."
+
+msgid "Search all engines for “{query}”"
+msgstr "Sök efter ”{query}” i alla sökmotorer"
+
+msgid "Search in"
+msgstr "Sök i"
+
+msgid "Engines: {n} answered"
+msgstr "Sökmotorer: {n} svarade"
+
+msgid "in {seconds} s"
+msgstr "på {seconds} s"
+
+msgid "{n} failed"
+msgstr "{n} misslyckades"
+
+msgid "Status"
+msgstr "Status"
+
+msgid "ok"
+msgstr "ok"
+
+msgid "Page"
+msgstr "Sida"
+
+msgid "Pagination"
+msgstr "Sidnumrering"
+
+msgid "About this search"
+msgstr "Om den här sökningen"
+
+msgid "Since the last restart of this instance."
+msgstr "Sedan instansen senast startades om."
+
+msgid "Searches"
+msgstr "Sökningar"
+
+msgid "Success"
+msgstr "Lyckade"
+
+msgid "Errors"
+msgstr "Fel"
+
+msgid "Empty"
+msgstr "Tomma"
+
+msgid "Total time"
+msgstr "Total tid"
+
+msgid "Last call"
+msgstr "Senaste anrop"
+
+msgid "Last error"
+msgstr "Senaste fel"
+
+msgid "{n} in a row"
+msgstr "{n} i rad"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Sökmotorer som misslyckades, är avstängda eller inte hittade något flera gånger i rad under de senaste sökningarna."
+
+msgid "Empty in a row"
+msgstr "Tomma i rad"
+
+msgid "No errors recorded since the last restart."
+msgstr "Inga fel har registrerats sedan senaste omstarten."
+
+msgid "{n} meanings"
+msgstr "{n} betydelser"
+
+msgid "Details"
+msgstr "Detaljer"
+
+msgid "Forecast"
+msgstr "Prognos"
+
+msgid "Time"
+msgstr "Tid"
+
+msgid "Random value generator"
+msgstr "Generator för slumpvärden"
+
+msgid "Statistics functions"
+msgstr "Statistikfunktioner"
+
+msgid "books"
+msgstr "böcker"
+
+msgid "shopping"
+msgstr "shopping"
+
+msgid "Stars"
+msgstr "Stjärnor"
+
+msgid "Downloads"
+msgstr "Nedladdningar"
+
+msgid "Duration"
+msgstr "Längd"
+
+msgid "Score"
+msgstr "Poäng"
+
+msgid "This instance does not answer this request."
+msgstr "Den här instansen svarar inte på den här förfrågan."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Adressen kan vara felskriven, eller så har sidan flyttats. Sök efter det du letade efter i stället."
+
+msgid "Something went wrong"
+msgstr "Något gick fel"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Instansen kunde inte skapa sidan. Försök igen om en stund."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Den här adressen skickade fler sökningar än instansen besvarar. Försök igen om {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Automatiserade förfrågningar begränsas för att sökmotorerna inte ska blockera den här instansen."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS-flöde: ”{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Lägg till den här adressen i en flödesläsare för att följa sökningen."
+
+msgid "Feed address"
+msgstr "Flödets adress"
+
+msgid "Open in {instance}"
+msgstr "Öppna i {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} sökmotor"
+msgstr[1] "{n} sökmotorer"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} instans är online."
+msgstr[1] "{n} instanser är online."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} fil"
+msgstr[1] "{n} filer"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Ungefär {n} resultat"
+msgstr[1] "Ungefär {n} resultat"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} sökmotor misslyckades"
+msgstr[1] "{n} sökmotorer misslyckades"
+
+msgid "DOI Resolver"
+msgstr "DOI-uppslagning"

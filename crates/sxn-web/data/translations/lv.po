@@ -1,0 +1,1409 @@
+# Latvian translations for PROJECT.
+# Copyright (C) 2022 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2022.
+# visiks-vs <vls@visiks.lv>, 2022.
+# Markus Heiser <markus.heiser@darmarit.de>, 2022.
+# wldkwl <gayisurdad@hotmail.com>, 2023.
+# return42 <markus.heiser@darmarit.de>, 2023.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Obligate <Obligate@users.noreply.translate.codeberg.org>, 2024.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# Obligate <obligate@users.noreply.translate.codeberg.org>, 2025.
+# sandijs <sandijs@noreply.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+# EmilyOrSomething <emilyorsomething@noreply.codeberg.org>, 2025.
+# codebergnew2 <codebergnew2@noreply.codeberg.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-09-19 15:25+0000\n"
+"Last-Translator: return42 <return42@noreply.codeberg.org>\n"
+"Language: lv\n"
+"Language-Team: Latvian "
+"<https://translate.codeberg.org/projects/searxng/searxng/lv/>\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100"
+" <= 19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "without further subgrouping"
+msgstr "bez turpinošas grupēšanas"
+
+msgid "other"
+msgstr "cits"
+
+msgid "apps"
+msgstr "aplikācijas"
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr "vārdnīcas"
+
+msgid "files"
+msgstr "faili"
+
+msgid "general"
+msgstr "viss"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "attēli"
+
+msgid "it"
+msgstr "it"
+
+msgid "lyrics"
+msgstr "dziesmu vārdi"
+
+msgid "map"
+msgstr "karte"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "mūzika"
+
+msgid "news"
+msgstr "ziņas"
+
+msgid "onions"
+msgstr "sīpoli"
+
+msgid "packages"
+msgstr "pakotnes"
+
+msgid "q&a"
+msgstr "j&a"
+
+msgid "radio"
+msgstr "radio"
+
+msgid "repos"
+msgstr "repo"
+
+msgid "science"
+msgstr "zinātne"
+
+msgid "scientific publications"
+msgstr "zinātnisku publikāciji"
+
+msgid "social media"
+msgstr "sociālie tīkli"
+
+msgid "software wikis"
+msgstr "programmatūras wiki"
+
+msgid "stock images"
+msgstr ""
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr "tv"
+
+msgid "videos"
+msgstr "video"
+
+msgid "weather"
+msgstr ""
+
+msgid "web"
+msgstr "tīmeklis"
+
+msgid "auto"
+msgstr "auto"
+
+msgid "light"
+msgstr "gaišs"
+
+msgid "dark"
+msgstr "tumšs"
+
+msgid "black"
+msgstr "melns"
+
+msgid "Uptime"
+msgstr "Darbspējas laiks"
+
+msgid "About"
+msgstr "Par"
+
+msgid "Average temp."
+msgstr "Vidējā temp."
+
+msgid "Cloud cover"
+msgstr "Mākoņu klājums"
+
+msgid "Condition"
+msgstr "Stāvoklis"
+
+msgid "Current condition"
+msgstr "Pašreizējais stāvoklis"
+
+msgid "Evening"
+msgstr "Vakara"
+
+msgid "Feels like"
+msgstr "Pēc sajūtām"
+
+msgid "Humidity"
+msgstr "Mitrums"
+
+msgid "Max temp."
+msgstr "Maksimālā temp."
+
+msgid "Min temp."
+msgstr "Minimālā temp."
+
+msgid "Morning"
+msgstr "Rīts"
+
+msgid "Night"
+msgstr "Nakts"
+
+msgid "Noon"
+msgstr "Pusdiena"
+
+msgid "Pressure"
+msgstr "Spiediens"
+
+msgid "Sunrise"
+msgstr "Saullēkts"
+
+msgid "Sunset"
+msgstr "Saulriets"
+
+msgid "Temperature"
+msgstr "Temperatūra"
+
+msgid "UV index"
+msgstr "UV indekss"
+
+msgid "Visibility"
+msgstr "Redzamība"
+
+msgid "Wind"
+msgstr "Vējš"
+
+msgid "Clear sky"
+msgstr "Skaidras debesis"
+
+msgid "Partly cloudy"
+msgstr "Nedaudz apmācies"
+
+msgid "Cloudy"
+msgstr "Apmācies"
+
+msgid "Fair"
+msgstr "Labvēlīgs laiks"
+
+msgid "Fog"
+msgstr "Migla"
+
+msgid "Light rain and thunder"
+msgstr "Neliels lietus un pērkons"
+
+msgid "Light rain showers and thunder"
+msgstr "Nelielas lietus nogāzes un pērkons"
+
+msgid "Light rain showers"
+msgstr "Nelielas lietus nogāzes"
+
+msgid "Light rain"
+msgstr "Neliels lietus"
+
+msgid "Rain and thunder"
+msgstr "Lietus un pērkons"
+
+msgid "Rain showers and thunder"
+msgstr "Lietus nogāzes un pērkons"
+
+msgid "Rain showers"
+msgstr "Lietus nogāzes"
+
+msgid "Rain"
+msgstr "Lietus"
+
+msgid "Heavy rain and thunder"
+msgstr "Stiprs lietus un pērkons"
+
+msgid "Heavy rain showers and thunder"
+msgstr "Stipras lietus nogāzes un pērkons"
+
+msgid "Heavy rain showers"
+msgstr "Stipras lietus nogāzes"
+
+msgid "Heavy rain"
+msgstr "Stiprs lietus"
+
+msgid "Light sleet and thunder"
+msgstr "Nelieli sniega graudu nokrišņi un pērkons"
+
+msgid "Light sleet showers and thunder"
+msgstr "Nelielas sniega graudu nogāzes un pērkons"
+
+msgid "Light sleet showers"
+msgstr "Nelielas sniega graudu nogāzes"
+
+msgid "Light sleet"
+msgstr "Nelieli sniega graudu nokrišņi"
+
+msgid "Sleet and thunder"
+msgstr "Sniega graudi un pērkons"
+
+msgid "Sleet showers and thunder"
+msgstr "Sniega graudu nogāzes un pērkons"
+
+msgid "Sleet showers"
+msgstr "Sniega graudu nogāzes"
+
+msgid "Sleet"
+msgstr "Sniega graudi"
+
+msgid "Heavy sleet and thunder"
+msgstr "Stipri sniega graudu nokrišņi un pērkons"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "Stipras sniega graudu nogāzes un pērkons"
+
+msgid "Heavy sleet showers"
+msgstr "Stipras sniega graudu nogāzes"
+
+msgid "Heavy sleet"
+msgstr "Stipri sniega graudu nokrišņi"
+
+msgid "Light snow and thunder"
+msgstr "Neliels sniegs un pērkons"
+
+msgid "Light snow showers and thunder"
+msgstr "Nelielas sniega nogāzes un pērkons"
+
+msgid "Light snow showers"
+msgstr "Nelielas sniega nogāzes"
+
+msgid "Light snow"
+msgstr "Neliels sniegs"
+
+msgid "Snow and thunder"
+msgstr "Sniegs un pērkons"
+
+msgid "Snow showers and thunder"
+msgstr "Sniega nogāzes un pērkons"
+
+msgid "Snow showers"
+msgstr "Sniega nogāzes"
+
+msgid "Snow"
+msgstr "Sniegs"
+
+msgid "Heavy snow and thunder"
+msgstr "Stiprs sniegs un pērkons"
+
+msgid "Heavy snow showers and thunder"
+msgstr "Stipras sniega nogāzes un pērkons"
+
+msgid "Heavy snow showers"
+msgstr "Stipras sniega nogāzes"
+
+msgid "Heavy snow"
+msgstr "Stiprs sniegs"
+
+msgid "subscribers"
+msgstr "abonenti"
+
+msgid "posts"
+msgstr "ziņojumi"
+
+msgid "active users"
+msgstr "aktīvi lietotāji"
+
+msgid "comments"
+msgstr "komentāri"
+
+msgid "user"
+msgstr "lietotājs"
+
+msgid "community"
+msgstr "kopiena"
+
+msgid "points"
+msgstr "punkti"
+
+msgid "title"
+msgstr "virsraksts"
+
+msgid "author"
+msgstr "autors"
+
+msgid "open"
+msgstr "atvērts"
+
+msgid "closed"
+msgstr "aizvērts"
+
+msgid "answered"
+msgstr "atbildēja"
+
+msgid "No item found"
+msgstr "Nav atrasts neviens vienums"
+
+msgid "Source"
+msgstr "Avots"
+
+msgid "Error loading the next page"
+msgstr "Kļūda lādējot nākošo lapu"
+
+msgid "close"
+msgstr ""
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr ""
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr ""
+
+msgid "open search result"
+msgstr ""
+
+msgid "go to previous page"
+msgstr ""
+
+msgid "reload page from the server"
+msgstr ""
+
+msgid "open the result in a new tab"
+msgstr ""
+
+msgid "select previous search result"
+msgstr ""
+
+msgid "select next search result"
+msgstr ""
+
+msgid "scroll one page up"
+msgstr ""
+
+msgid "scroll half a page down"
+msgstr ""
+
+msgid "scroll one page down"
+msgstr ""
+
+msgid "scroll to the top of the page"
+msgstr ""
+
+msgid "scroll half a page up"
+msgstr ""
+
+msgid "scroll to the bottom of the page"
+msgstr ""
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Nepareizi iestatījumi, lūdzu rediģējiet savas preferences"
+
+msgid "Invalid settings"
+msgstr "Nederīgi iestatījumi"
+
+msgid "search error"
+msgstr "meklēšanas kļūda"
+
+msgid "timeout"
+msgstr "noildze"
+
+msgid "parsing error"
+msgstr "parsēšanas kļūda"
+
+msgid "HTTP protocol error"
+msgstr "HTTP protokola kļūda"
+
+msgid "network error"
+msgstr "tīkla kļūda"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "SSL kļūda: certifikāta validācija neizdevās"
+
+msgid "unexpected crash"
+msgstr "negaidīta avārija"
+
+msgid "HTTP error"
+msgstr "HTTP kļūda"
+
+msgid "HTTP connection error"
+msgstr "HTTP savienojuma kļūda"
+
+msgid "proxy error"
+msgstr "starpniekservera kļūda"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "pārāk daudz pieprasījumu"
+
+msgid "access denied"
+msgstr "piekļuve aizliegta"
+
+msgid "server API error"
+msgstr "servera API kļūda"
+
+msgid "Suspended"
+msgstr "Apturēts"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "pirms {minutes} minūtes(-ēm)"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "pirms {hours} stundas(-ām) un {minutes} minūtēm(-es)"
+
+msgid "Generate different random values"
+msgstr "Ģenerēt citas nejaušas vērtības"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Izpildīt funkciju {func} ar dotajiem argumentiem"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "Ievietoja {author}"
+
+msgid "Show route in map .."
+msgstr "Rādīt maršrutu kartē .."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (NOVECOJIS)"
+
+msgid "This entry has been superseded by"
+msgstr "Šis ieraksts ir ticis aizstāts ar"
+
+msgid "Channel"
+msgstr "Kanāls"
+
+msgid "bitrate"
+msgstr "bitu pārraide"
+
+msgid "votes"
+msgstr "balsis"
+
+msgid "clicks"
+msgstr "klikšķi"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} citāti no {firstCitationVelocityYear} līdz "
+"{lastCitationVelocityYear} gada"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Nevar nolasīt šo attēla url. Tas var būt saistīts ar neatbalstītu faila "
+"formātu. TinEye atbalsta tikai JPEG, PNG, GIF, BMP, TIFF vai WebP "
+"attēlus."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Attēls ir pārāk vienkāršs, lai atrastu atbilstību. Lai veiksmīgi noteiktu"
+" sakritības, TinEye ir nepieciešams pamata vizuālo detaļu līmenis."
+
+msgid "The image could not be downloaded."
+msgstr "Attēlu neizdevās lejupielādēt."
+
+msgid "Language"
+msgstr "Valoda"
+
+msgid "Book rating"
+msgstr "grāmatu vērtējums"
+
+msgid "File quality"
+msgstr "Failu kvalitāte"
+
+msgid "Ahmia blacklist"
+msgstr "Ahmia melnais saraksts"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "Izfiltrēt \"sīpolu\" rezultātus, kas parādās Ahmia melnajā sarakstā."
+
+msgid "Calculator"
+msgstr "Kalkulators"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "Parsē un atrisina matemātiskas izteiksmes."
+
+msgid "Hash plugin"
+msgstr "Jaucējvērtības spraudnis"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"Pārveido teksta virknes dažādos šifra rezultātos. Pieejamās funkcijas: "
+"md5, sha1, sha224, sha256, sha384, sha512."
+
+msgid "hash digest"
+msgstr "jaucējkoda sašķelšana"
+
+msgid "Hostnames plugin"
+msgstr "Saimniekvārdu spraudnis"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+"Pārraksta ierīces tīkla nosaukumu un noņem vai prioritizē rezultātu "
+"balstoties uz ierīces tīkla nosaukumu"
+
+msgid "Infinite scroll"
+msgstr "Bezgalīgā ritināšana"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr "Automātiski ielādēt nākamo lappusi, ritinot uz pašreizējās lappuses beigām"
+
+msgid "Open Access DOI rewrite"
+msgstr "Atvērtās piekļuves DOI pārrakstīšana"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Izvairieties no maksas sienām, novirzot uz publikāciju atvērtās piekļuves"
+" versijām, ja tās ir pieejamas"
+
+msgid "Self Information"
+msgstr "Informācija par sevi"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Tiek izvadīta Jūsu IP, ja pieprasījumā norādīts “ip”, un Jūsu "
+"lietotājaģents, ja pieprasījumā norādīts “user-agent”."
+
+msgid "Your IP is: "
+msgstr "Jūsu IP ir: "
+
+msgid "Your user-agent is: "
+msgstr "Jūsu lietotājaģents ir: "
+
+msgid "Timezones plugin"
+msgstr "Laika zonas papildfunkcija"
+
+msgid "Display the current time on different time zones."
+msgstr "Parāda pašreizējo laiku dažādās laika joslās."
+
+msgid "Tor check plugin"
+msgstr "Pārbaudiet Tor spraudni"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"Šis spraudnis pārbauda vai pieprasītā adrese ir Tor izejas mezgls un "
+"informē lietotāju, ja tas tā ir; piemēram, check.torproject.org, bet no "
+"SearXNG."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Nevarēja lejupielādēt Tor izejas mezglu sarakstu no"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Jūs lietojat Tor un izskatās, ka Jums ir ārējā IP adrese"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Jūs nelietojat Tor un Jums ir ārējā IP adrese"
+
+msgid "Tracker URL remover"
+msgstr "Izsekošanas URL noņemšanas līdzeklis"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Noņemt izsekotāju argumentus no atgrieztā URL"
+
+msgid "Unit converter plugin"
+msgstr "Vienību pārveidotāja spraudnis"
+
+msgid "Convert between units"
+msgstr "Konvertēt starp vienībām"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Lapa nav atrasta"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Doties uz %(search_page)s."
+
+msgid "search page"
+msgstr "meklēšanas lapa"
+
+msgid "Donate"
+msgstr "Ziedo"
+
+msgid "Preferences"
+msgstr "Opcijas"
+
+msgid "Powered by"
+msgstr "Darbojas ar"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "privātumu respektējoša, atvērta meta-meklētājprogramma"
+
+msgid "Source code"
+msgstr "Pirmkods"
+
+msgid "Issue tracker"
+msgstr "Problēmu izsekotājs"
+
+msgid "Engine stats"
+msgstr "Dzinēja statistika"
+
+msgid "Public instances"
+msgstr "Publiskās instances"
+
+msgid "Privacy policy"
+msgstr "Privātuma politika"
+
+msgid "Contact instance maintainer"
+msgstr "Sazināties ar instances uzturētāju"
+
+msgid "Click on the magnifier to perform search"
+msgstr "Noklikšķiniet uz lupas, lai veiktu meklēšanu"
+
+msgid "Length"
+msgstr "Garums"
+
+msgid "Views"
+msgstr "Skatījumi"
+
+msgid "Author"
+msgstr "Autors"
+
+msgid "cached"
+msgstr "Saglabāts kešatmiņā"
+
+msgid "No HTTPS"
+msgstr "Bez HTTPS"
+
+#, fuzzy
+msgid "View error logs and submit a bug report"
+msgstr "Skatīt kļūdu žurnālus un ziņot par kļūdu"
+
+#, fuzzy
+msgid "!bang for this engine"
+msgstr "Šīs meklētājprogrammas !bang"
+
+#, fuzzy
+msgid "!bang for its categories"
+msgstr "Kategoriju !bang"
+
+msgid "Median"
+msgstr "Mediāna"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Kļūdas:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+"Šis ir to iestatījumu priekšskatījums, kuri tika izmantoti “Meklēšanas "
+"URL”, ar kuru jūs nokļuvāt šeit."
+
+msgid "Press save to copy these preferences to your browser."
+msgstr ""
+"Nospiediet “Saglabāt”, lai kopētu šos iestatījumus uz savu "
+"pārlūkprogrammu."
+
+#, fuzzy
+msgid "Click here to view your browser preferences instead:"
+msgstr ""
+"Noklikšķiniet šeit, lai tā vietā skatītu savas pārlūkprogrammas "
+"iestatījumus:"
+
+msgid "General"
+msgstr "Vispārīgi"
+
+msgid "Default categories"
+msgstr "Noklusējuma kategorijas"
+
+msgid "User interface"
+msgstr "Lietotāja saskarne"
+
+msgid "Privacy"
+msgstr "Privātums"
+
+msgid "Engines"
+msgstr "Dzinēji"
+
+msgid "Currently used search engines"
+msgstr "Pašlaik izmantotās meklētājprogrammas"
+
+msgid "Special Queries"
+msgstr "Īpašie vaicājumi"
+
+msgid "Cookies"
+msgstr "Sīkdatnes"
+
+msgid "Info"
+msgstr "Informācija"
+
+msgid "Back to top"
+msgstr "Atpakaļ uz augšu"
+
+msgid "Previous page"
+msgstr "Iepriekšējā lapa"
+
+msgid "Next page"
+msgstr "Nākamā lapa"
+
+msgid "Display the front page"
+msgstr "Rādīt sākuma lapu"
+
+msgid "Search for..."
+msgstr "Meklēt..."
+
+msgid "clear"
+msgstr "notīrīt"
+
+msgid "search"
+msgstr "meklēt"
+
+msgid "There is currently no data available. "
+msgstr "Dati šobrīd nav pieejami. "
+
+msgid "Engine name"
+msgstr "Meklētāja nosaukums"
+
+#, fuzzy
+msgid "Scores"
+msgstr "Rezultāti"
+
+msgid "Result count"
+msgstr "Rezultātu skaits"
+
+msgid "Response time"
+msgstr "Atbildes laiks"
+
+msgid "Reliability"
+msgstr "Uzticamība"
+
+msgid "Total"
+msgstr "Kopā"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+#, fuzzy
+msgid "Processing"
+msgstr "Notiek apstrāde"
+
+msgid "Warnings"
+msgstr "Brīdinājumi"
+
+msgid "Errors and exceptions"
+msgstr "Kļūdas un izņēmumi"
+
+msgid "Exception"
+msgstr ""
+
+msgid "Message"
+msgstr ""
+
+msgid "Percentage"
+msgstr ""
+
+msgid "Parameter"
+msgstr ""
+
+msgid "Filename"
+msgstr ""
+
+msgid "Function"
+msgstr ""
+
+msgid "Code"
+msgstr ""
+
+msgid "Examples"
+msgstr "Piemēri"
+
+msgid "Definitions"
+msgstr ""
+
+msgid "Synonyms"
+msgstr ""
+
+msgid "Feels Like"
+msgstr ""
+
+msgid "Answers"
+msgstr "Atbildes"
+
+msgid "Download results"
+msgstr "Lejupielādes rezultāti"
+
+msgid "Try searching for:"
+msgstr "Mēģiniet meklēt:"
+
+msgid "Messages from the search engines"
+msgstr ""
+
+msgid "seconds"
+msgstr ""
+
+msgid "Search URL"
+msgstr "Meklēšanas URL"
+
+msgid "Copied"
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Suggestions"
+msgstr "Ieteikumi"
+
+msgid "Search language"
+msgstr "Meklēšanas valoda"
+
+msgid "Default language"
+msgstr ""
+
+msgid "Auto-detect"
+msgstr ""
+
+msgid "SafeSearch"
+msgstr ""
+
+msgid "Strict"
+msgstr "Stingrs"
+
+msgid "Moderate"
+msgstr ""
+
+msgid "None"
+msgstr "Neviens"
+
+msgid "Time range"
+msgstr "Laika diapazons"
+
+msgid "Anytime"
+msgstr ""
+
+msgid "Last day"
+msgstr ""
+
+msgid "Last week"
+msgstr ""
+
+msgid "Last month"
+msgstr ""
+
+msgid "Last year"
+msgstr ""
+
+msgid "Information!"
+msgstr ""
+
+msgid "currently, there are no cookies defined."
+msgstr ""
+
+msgid "Sorry!"
+msgstr ""
+
+msgid "No results were found. You can try to:"
+msgstr ""
+
+msgid "There are no more results. You can try to:"
+msgstr ""
+
+msgid "Refresh the page."
+msgstr ""
+
+msgid "Search for another query or select another category (above)."
+msgstr ""
+
+msgid "Change the search engine used in the preferences:"
+msgstr ""
+
+msgid "Switch to another instance:"
+msgstr ""
+
+msgid "Search for another query or select another category."
+msgstr ""
+
+msgid "Go back to the previous page using the previous page button."
+msgstr ""
+
+msgid "Allow"
+msgstr "Atļaut"
+
+msgid "Keywords (first word in query)"
+msgstr ""
+
+msgid "Name"
+msgstr "Vārds"
+
+msgid "Description"
+msgstr "Apraksts"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "Šis ir SearXNG tūlītējās atbildēšanas moduļu saraksts."
+
+msgid "This is the list of plugins."
+msgstr "Šis ir spraudņu saraksts."
+
+msgid "Autocomplete"
+msgstr "Automātiskā pabeigšana"
+
+msgid "Show possible queries as you type"
+msgstr ""
+
+msgid "Center Alignment"
+msgstr "Centra līdzinājums"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr ""
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr ""
+
+msgid "Cookie name"
+msgstr ""
+
+msgid "Value"
+msgstr "Vērtība"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "Pašlaik saglabāto preferenču meklēšanas URL"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Piezīme: Nosakot pielāgotus iestatījumus meklēšanas URL, var samazināt "
+"konfidencialitāti (privātumu), izplūstot datiem uz rezultātu vietnēm, uz "
+"kurām tika noklikšķināts."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "URL, lai atjaunotu savas preferences citā pārlūkprogrammā"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+
+msgid "Copy preferences hash"
+msgstr ""
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr ""
+
+msgid "Preferences hash"
+msgstr ""
+
+msgid "DOI Resolver"
+msgstr ""
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+
+msgid "Enable all"
+msgstr ""
+
+msgid "Disable all"
+msgstr ""
+
+msgid "!bang"
+msgstr ""
+
+msgid "Weight"
+msgstr ""
+
+msgid "Max time"
+msgstr "Maksimālais laiks"
+
+msgid "Favicon Resolver"
+msgstr ""
+
+msgid "Display favicons near search results"
+msgstr ""
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+
+msgid "Save"
+msgstr "Saglabāt"
+
+msgid "Reset defaults"
+msgstr "Atiestatīt noklusējuma"
+
+msgid "Back"
+msgstr "Atpakaļ"
+
+msgid "Hotkeys"
+msgstr ""
+
+msgid "Vim-like"
+msgstr ""
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+
+msgid "Image proxy"
+msgstr "Attēla starpniekserveris"
+
+msgid "Proxy image results through SearXNG"
+msgstr "Attēlu rezultātu starpniekservera izmantošana, caur SearXNG"
+
+msgid "What language do you prefer for search?"
+msgstr "Kādai valodai dodat priekšroku priekš meklēšanas?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+
+msgid "HTTP Method"
+msgstr "HTTP Metode"
+
+msgid "Change how forms are submitted"
+msgstr ""
+
+msgid "Query in the page's title"
+msgstr ""
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+
+msgid "Results in new tabs"
+msgstr ""
+
+msgid "Open result links in new browser tabs"
+msgstr ""
+
+msgid "Filter content"
+msgstr ""
+
+msgid "Search on category select"
+msgstr ""
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Nekavējoties veikt meklēšanu, ja ir atlasīta kategorija. Atspējot, lai "
+"atlasītu vairākas kategorijas"
+
+msgid "Theme"
+msgstr "Tēma"
+
+msgid "Change the layout of SearXNG"
+msgstr ""
+
+msgid "Theme style"
+msgstr "Tēmas stils"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "Izvēlies auto, lai sekotu saviem pārluka iestatījumiem"
+
+msgid "Engine tokens"
+msgstr ""
+
+msgid "Access tokens for private engines"
+msgstr ""
+
+msgid "Interface language"
+msgstr ""
+
+msgid "Change the language of the layout"
+msgstr "Izkārtojuma valodas maiņa"
+
+msgid "URL formatting"
+msgstr ""
+
+msgid "Pretty"
+msgstr ""
+
+msgid "Full"
+msgstr ""
+
+msgid "Host"
+msgstr ""
+
+msgid "Change result URL formatting"
+msgstr ""
+
+msgid "Repository"
+msgstr "Glabātava"
+
+msgid "show media"
+msgstr ""
+
+msgid "hide media"
+msgstr ""
+
+msgid "This site did not provide any description."
+msgstr ""
+
+msgid "Filesize"
+msgstr "Faila lielums"
+
+msgid "Date"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid "Resolution"
+msgstr ""
+
+msgid "Image formats"
+msgstr ""
+
+msgid "original format"
+msgstr ""
+
+msgid "View source"
+msgstr ""
+
+msgid "address"
+msgstr ""
+
+msgid "show map"
+msgstr ""
+
+msgid "hide map"
+msgstr ""
+
+msgid "Version"
+msgstr ""
+
+msgid "Maintainer"
+msgstr ""
+
+msgid "Updated at"
+msgstr ""
+
+msgid "Tags"
+msgstr ""
+
+msgid "Popularity"
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Project"
+msgstr "Projektus"
+
+msgid "Project homepage"
+msgstr ""
+
+msgid "Published date"
+msgstr ""
+
+msgid "Journal"
+msgstr ""
+
+msgid "Editor"
+msgstr ""
+
+#, fuzzy
+msgid "Publisher"
+msgstr "Publicētājs"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr ""
+
+msgid "torrent file"
+msgstr ""
+
+msgid "Seeder"
+msgstr "Sēklotājs"
+
+msgid "Leecher"
+msgstr "Sūcējs"
+
+msgid "Number of Files"
+msgstr "Failu skaits"
+
+msgid "show video"
+msgstr "rādīt video"
+
+msgid "hide video"
+msgstr "slēpt video"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

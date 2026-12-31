@@ -1,0 +1,1515 @@
+# Dutch translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# André Koot <meneer@tken.net>, 2014-2018,2020
+# Issa1552 <fairfull.playing@gmail.com>, 2020
+# Nathan Follens, 2015-2018
+# Rejo Zenger <rejo@zenger.nl>, 2016-2017
+# Markus Heiser <markus.heiser@darmarit.de>, 2022.
+# Chris Capisce <christof1588@gmail.com>, 2022.
+# SecularSteve <fairfull.playing@gmail.com>, 2022, 2023.
+# Sweder doc <swederdvl@gmail.com>, 2022.
+# Peter Martin <weblate@pe7er.com>, 2022.
+# Max Westen <max@maxwesten.nl>, 2023.
+# gjveld <gjveld@gmail.com>, 2023.
+# Vistaus <vistausss@fastmail.com>, 2023.
+# return42 <markus.heiser@darmarit.de>, 2023, 2024.
+# microsoftocsharp <kottiberyu@gmail.com>, 2023.
+# marcelStangenberger <codeberg@xo.nl>, 2024.
+# yannickmaes <yannickmaes@users.noreply.translate.codeberg.org>, 2024,
+# 2025.
+# MVDW-Java <MVDW-Java@users.noreply.translate.codeberg.org>, 2024.
+# notlmutsaers <notlmutsaers@users.noreply.translate.codeberg.org>, 2024,
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# ljansen <ljansen@users.noreply.translate.codeberg.org>, 2024, 2025.
+# zarlin <zarlin@users.noreply.translate.codeberg.org>, 2024, 2025.
+# artens <artens@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# Vistaus <vistaus@users.noreply.translate.codeberg.org>, 2025.
+# MVDW-Java <mvdw-java@users.noreply.translate.codeberg.org>, 2025.
+# gjveld <gjveld@users.noreply.translate.codeberg.org>, 2025.
+# marcelStangenberger
+# <marcelstangenberger@users.noreply.translate.codeberg.org>, 2025.
+# SecularSteve <secularsteve@users.noreply.translate.codeberg.org>, 2025.
+# microsoftocsharp <microsoftocsharp@users.noreply.translate.codeberg.org>,
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+# artens <artens@noreply.codeberg.org>, 2025.
+# SecularSteve <secularsteve@noreply.codeberg.org>, 2025.
+# Stephan-P <stephan-p@noreply.codeberg.org>, 2026.
+# zarlin <zarlin@noreply.codeberg.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-10-10 22:27+0000\n"
+"Last-Translator: Stephan-P <stephan-p@noreply.codeberg.org>\n"
+"Language: nl\n"
+"Language-Team: Dutch <https://translate.codeberg.org/projects/searxng/"
+"searxng/nl/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Weblate 2026.10.1\n"
+
+msgid "without further subgrouping"
+msgstr "zonder verdere onderverdeling"
+
+msgid "other"
+msgstr "overig"
+
+msgid "apps"
+msgstr "apps"
+
+msgid "blogs"
+msgstr "blogs"
+
+msgid "dictionaries"
+msgstr "woordenboeken"
+
+msgid "files"
+msgstr "bestanden"
+
+msgid "general"
+msgstr "algemeen"
+
+msgid "icons"
+msgstr "pictogrammen"
+
+msgid "images"
+msgstr "afbeeldingen"
+
+msgid "it"
+msgstr "IT"
+
+msgid "lyrics"
+msgstr "liedteksten"
+
+msgid "map"
+msgstr "kaart"
+
+msgid "movies"
+msgstr "films"
+
+msgid "music"
+msgstr "muziek"
+
+msgid "news"
+msgstr "nieuws"
+
+msgid "onions"
+msgstr "onions"
+
+msgid "packages"
+msgstr "pakketten"
+
+msgid "q&a"
+msgstr "vraag en antwoord"
+
+msgid "radio"
+msgstr "radio"
+
+msgid "repos"
+msgstr "opslag (code)"
+
+msgid "science"
+msgstr "wetenschap"
+
+msgid "scientific publications"
+msgstr "wetenschapelijke publicaties"
+
+msgid "social media"
+msgstr "sociale media"
+
+msgid "software wikis"
+msgstr "software wiki's"
+
+msgid "stock images"
+msgstr "stock images"
+
+msgid "translate"
+msgstr "vertalen"
+
+msgid "tv"
+msgstr "televisie"
+
+msgid "videos"
+msgstr "video’s"
+
+msgid "weather"
+msgstr "weer"
+
+msgid "web"
+msgstr "web"
+
+msgid "auto"
+msgstr "automatisch"
+
+msgid "light"
+msgstr "licht"
+
+msgid "dark"
+msgstr "donker"
+
+msgid "black"
+msgstr "zwart"
+
+msgid "Uptime"
+msgstr "bedrijfstijd"
+
+msgid "About"
+msgstr "Over"
+
+msgid "Average temp."
+msgstr "Gemiddelde temp."
+
+msgid "Cloud cover"
+msgstr "Bewolking"
+
+msgid "Condition"
+msgstr "Omstandigheden"
+
+msgid "Current condition"
+msgstr "Huidige weersomstandigheden"
+
+msgid "Evening"
+msgstr "Avond"
+
+msgid "Feels like"
+msgstr "Voelt als"
+
+msgid "Humidity"
+msgstr "Luchtvochtigheid"
+
+msgid "Max temp."
+msgstr "Maximum temp."
+
+msgid "Min temp."
+msgstr "Minimum temp."
+
+msgid "Morning"
+msgstr "Ochtend"
+
+msgid "Night"
+msgstr "Nacht"
+
+msgid "Noon"
+msgstr "Middaguur"
+
+msgid "Pressure"
+msgstr "Luchtdruk"
+
+msgid "Sunrise"
+msgstr "Zonsopkomst"
+
+msgid "Sunset"
+msgstr "Zonsondergang"
+
+msgid "Temperature"
+msgstr "Temperatuur"
+
+msgid "UV index"
+msgstr "UV-index"
+
+msgid "Visibility"
+msgstr "Zichtbaarheid"
+
+msgid "Wind"
+msgstr "Wind"
+
+msgid "Clear sky"
+msgstr "Heldere hemel"
+
+msgid "Partly cloudy"
+msgstr "Gedeeltelijk bewolkt"
+
+msgid "Cloudy"
+msgstr "Bewolkt"
+
+msgid "Fair"
+msgstr "Mooi"
+
+msgid "Fog"
+msgstr "Mist"
+
+msgid "Light rain and thunder"
+msgstr "Lichte regen met onweer"
+
+msgid "Light rain showers and thunder"
+msgstr "Lichte regen- en onweersbuien"
+
+msgid "Light rain showers"
+msgstr "Lichte regenbuien"
+
+msgid "Light rain"
+msgstr "Lichte regenval"
+
+msgid "Rain and thunder"
+msgstr "Regen en onweer"
+
+msgid "Rain showers and thunder"
+msgstr "Regen- en onweersbuien"
+
+msgid "Rain showers"
+msgstr "Regenbuien"
+
+msgid "Rain"
+msgstr "Regen"
+
+msgid "Heavy rain and thunder"
+msgstr "Hevige regen en onweer"
+
+msgid "Heavy rain showers and thunder"
+msgstr "Hevige regen- en onweersbuien"
+
+msgid "Heavy rain showers"
+msgstr "Hevige regenbuien"
+
+msgid "Heavy rain"
+msgstr "Hevige regen"
+
+msgid "Light sleet and thunder"
+msgstr "Lichte natte sneeuw en onweer"
+
+msgid "Light sleet showers and thunder"
+msgstr "Lichte natte sneeuw- en onweersbuien"
+
+msgid "Light sleet showers"
+msgstr "Lichte natte sneeuwbuien"
+
+msgid "Light sleet"
+msgstr "Lichte natte sneeuw"
+
+msgid "Sleet and thunder"
+msgstr "Natte sneeuw en onweer"
+
+msgid "Sleet showers and thunder"
+msgstr "Natte sneeuw- en onweersbuien"
+
+msgid "Sleet showers"
+msgstr "Natte sneeuwbuien"
+
+msgid "Sleet"
+msgstr "Natte sneeuw"
+
+msgid "Heavy sleet and thunder"
+msgstr "Zware natte sneeuw en onweer"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "Zware natte sneeuw- en onweersbuien"
+
+msgid "Heavy sleet showers"
+msgstr "Zware natte sneeuwbuien"
+
+msgid "Heavy sleet"
+msgstr "Zware natte sneeuw"
+
+msgid "Light snow and thunder"
+msgstr "Lichte sneeuwval en onweer"
+
+msgid "Light snow showers and thunder"
+msgstr "Lichte sneeuw- en onweersbuien"
+
+msgid "Light snow showers"
+msgstr "Lichte sneeuwbuien"
+
+msgid "Light snow"
+msgstr "Lichte sneeuwval"
+
+msgid "Snow and thunder"
+msgstr "Sneeuw en onweer"
+
+msgid "Snow showers and thunder"
+msgstr "Sneeuw- en onweersbuien"
+
+msgid "Snow showers"
+msgstr "Sneeuwbuien"
+
+msgid "Snow"
+msgstr "Sneeuw"
+
+msgid "Heavy snow and thunder"
+msgstr "Zware sneeuwval en onweer"
+
+msgid "Heavy snow showers and thunder"
+msgstr "Zware sneeuw- en onweersbuien"
+
+msgid "Heavy snow showers"
+msgstr "Zware sneeuwbuien"
+
+msgid "Heavy snow"
+msgstr "Zware sneeuwval"
+
+msgid "subscribers"
+msgstr "abonnees"
+
+msgid "posts"
+msgstr "berichten"
+
+msgid "active users"
+msgstr "actieve gebruikers"
+
+msgid "comments"
+msgstr "reacties"
+
+msgid "user"
+msgstr "gebruiker"
+
+msgid "community"
+msgstr "gemeenschap"
+
+msgid "points"
+msgstr "punten"
+
+msgid "title"
+msgstr "titel"
+
+msgid "author"
+msgstr "auteur"
+
+msgid "open"
+msgstr "open"
+
+msgid "closed"
+msgstr "gesloten"
+
+msgid "answered"
+msgstr "beantwoord"
+
+msgid "No item found"
+msgstr "Geen resultaat gevonden"
+
+msgid "Source"
+msgstr "Bron"
+
+msgid "Error loading the next page"
+msgstr "Fout bij het laden volgende pagina"
+
+msgid "close"
+msgstr "sluiten"
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr "SearXNG navigeren met sneltoetsen"
+
+msgid "Control"
+msgstr "Controle"
+
+msgid "Results"
+msgstr "Resultaten"
+
+msgid "Navigation"
+msgstr "Navigatie"
+
+msgid "Other"
+msgstr "Overig"
+
+msgid "remove focus from the focused input"
+msgstr "focus verwijderen van het geselecteerde invoerveld"
+
+msgid "copy url of the selected result to the clipboard"
+msgstr "url van het geselecteerde resultaat kopiëren naar het klembord"
+
+msgid "toggle help window"
+msgstr "hulpvenster in-/uitschakelen"
+
+msgid "focus on the search input"
+msgstr "focus op het zoekveld"
+
+msgid "go to next page"
+msgstr "naar volgende pagina"
+
+msgid "open search result"
+msgstr "zoekresultaat openen"
+
+msgid "go to previous page"
+msgstr "naar vorige pagina"
+
+msgid "reload page from the server"
+msgstr "pagina opnieuw laden van server"
+
+msgid "open the result in a new tab"
+msgstr "resultaat openen in nieuw tabblad"
+
+msgid "select previous search result"
+msgstr "vorig zoekresultaat selecteren"
+
+msgid "select next search result"
+msgstr "volgend zoekresultaat selecteren"
+
+msgid "scroll one page up"
+msgstr "een pagina omhoog bladeren"
+
+msgid "scroll half a page down"
+msgstr "halve pagina omlaag bladeren"
+
+msgid "scroll one page down"
+msgstr "een pagina omlaag bladeren"
+
+msgid "scroll to the top of the page"
+msgstr "naar bovenaan de pagina bladeren"
+
+msgid "scroll half a page up"
+msgstr "halve pagina omhoog bladeren"
+
+msgid "scroll to the bottom of the page"
+msgstr "naar onderaan de pagina bladeren"
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Ongeldige instellingswaarde, controleer invoer"
+
+msgid "Invalid settings"
+msgstr "Ongeldige instellingen"
+
+msgid "search error"
+msgstr "zoekfout"
+
+msgid "timeout"
+msgstr "verlopen"
+
+msgid "parsing error"
+msgstr "verwerkingsfout"
+
+msgid "HTTP protocol error"
+msgstr "HTTP-protocolfout"
+
+msgid "network error"
+msgstr "netwerkfout"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "SSL-fout: de certificaatvalidatie is mislukt"
+
+msgid "unexpected crash"
+msgstr "onverwachte crash"
+
+msgid "HTTP error"
+msgstr "HTTP-fout"
+
+msgid "HTTP connection error"
+msgstr "HTTP-verbindingsfout"
+
+msgid "proxy error"
+msgstr "proxyfout"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "teveel verzoeken"
+
+msgid "access denied"
+msgstr "toegang geweigerd"
+
+msgid "server API error"
+msgstr "server-api-fout"
+
+msgid "Suspended"
+msgstr "Geschorst"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} minu(u)t(en) geleden"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} u(u)r(en), {minutes} minu(u)t(en) geleden"
+
+msgid "Generate different random values"
+msgstr "Genereer verschillende willekeurige waarden"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Bereken {func} van de variabelen"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "Geplaatst door {author}"
+
+msgid "Show route in map .."
+msgstr "Toon route op kaart..."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (VEROUDERD)"
+
+msgid "This entry has been superseded by"
+msgstr "Dit object is vervangen door"
+
+msgid "Channel"
+msgstr "Kanaal"
+
+msgid "bitrate"
+msgstr "bitrate"
+
+msgid "votes"
+msgstr "stemmen"
+
+msgid "clicks"
+msgstr "klikken"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} citaties sinds jaar {firstCitationVelocityYear} tot "
+"{lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Kan die afbeeldings-URL niet lezen. Dit kan komen door een niet "
+"ondersteunde bestandsindeling. TinEye ondersteunt alleen afbeeldingtypes "
+"JPEG, PNG, GIF, BMP, TIFF of WebP."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"De afbeelding bevat te weinig details om overeenkomsten te vinden. TinEye"
+" vereist een basisniveau van visuele details om overeenkomsten succesvol "
+"te identificeren."
+
+msgid "The image could not be downloaded."
+msgstr "De afbeelding kon niet worden gedownload."
+
+msgid "Language"
+msgstr "Taal"
+
+msgid "Book rating"
+msgstr "Boekbeoordelingswaarde"
+
+msgid "File quality"
+msgstr "Bestandskwaliteit"
+
+msgid "Ahmia blacklist"
+msgstr "Ahmia's zwarte lijst"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "Toon resultaten zonder onion links die op de Ahmia's zwarte lijst staan"
+
+msgid "Calculator"
+msgstr "Rekenmachine"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "Verwerkt en lost wiskundige uitdrukkingen op."
+
+msgid "Hash plugin"
+msgstr "Validatie waarde (hash) voor plugin"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"Zet inhoud om naar hash-waarden. Beschikbare functies: md5, sha1, sha224,"
+" sha256, sha384, sha512."
+
+msgid "hash digest"
+msgstr "validatiewaarde"
+
+msgid "Hostnames plugin"
+msgstr "Hostnamen plug-in"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+"Hostnamen herschrijven en resultaten verwijderen of prioriteit geven op "
+"basis van de hostnaam"
+
+msgid "Infinite scroll"
+msgstr "Oneindige lijst"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"Laadt automatisch de volgende pagina wanneer je naar de onderkant van de "
+"huidige pagina scrolt"
+
+msgid "Open Access DOI rewrite"
+msgstr "Open Access DOI bewerken"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Omzeil betaalde bronsites met een doorverwijzing naar vrij toegankelijke "
+"versies van publicaties indien beschikbaar"
+
+msgid "Self Information"
+msgstr "Informatie over jezelf"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Toont je IP wanneer de query \"ip\" is en je browser user agent wanneer "
+"de query \"user-agent\" is."
+
+msgid "Your IP is: "
+msgstr "Jouw IP is: "
+
+msgid "Your user-agent is: "
+msgstr "Jouw user-agent is: "
+
+msgid "Timezones plugin"
+msgstr "Tijdzone plugin"
+
+msgid "Display the current time on different time zones."
+msgstr "De uidige tijd weergeven in verschillende tijdzones."
+
+msgid "Tor check plugin"
+msgstr "Tor controle plug-in"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"Deze plug-in controleert of het adres van de verzochte URL een Tor exit-"
+"node is en informeert de gebruiker als dit zo is; net als bij "
+"check.torproject.org, maar dan van SearXNG."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Het downloaden van de lijst met Tor exit-nodes is mislukt vanaf de bron"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Je gebruikt Tor en het lijkt er op dat het externe IP adres is"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Je gebruikt geen Tor en hebt het externe IP adres"
+
+msgid "Tracker URL remover"
+msgstr "Tracker-URL-verwijderaar"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Verwijdert trackerargumenten van de gekregen URL"
+
+msgid "Unit converter plugin"
+msgstr "Eenheden conversie plugin"
+
+msgid "Convert between units"
+msgstr "Converteren tussen eenheden"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Pagina niet gevonden"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Ga naar %(search_page)s."
+
+msgid "search page"
+msgstr "zoekpagina"
+
+msgid "Donate"
+msgstr "Doneren"
+
+msgid "Preferences"
+msgstr "Voorkeuren"
+
+msgid "Powered by"
+msgstr "Verzorgd door"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "een privacy respecterende meta zoek machine"
+
+msgid "Source code"
+msgstr "Broncode"
+
+msgid "Issue tracker"
+msgstr "Probleem-tracker"
+
+msgid "Engine stats"
+msgstr "Zoekmachinestatistieken"
+
+msgid "Public instances"
+msgstr "Openbare instanties"
+
+msgid "Privacy policy"
+msgstr "Privacybeleid"
+
+msgid "Contact instance maintainer"
+msgstr "Neem contact op met beheerder instantie"
+
+msgid "Click on the magnifier to perform search"
+msgstr "Klik op het vergrootglas om te zoeken"
+
+msgid "Length"
+msgstr "Lengte"
+
+msgid "Views"
+msgstr "Aantal keer bekeken"
+
+msgid "Author"
+msgstr "Auteur"
+
+msgid "cached"
+msgstr "gecachet"
+
+msgid "No HTTPS"
+msgstr "Geen HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "Bekijk foutenlogboek en verstuur een probleemrapport"
+
+msgid "!bang for this engine"
+msgstr "!bang voor deze zoekmachine"
+
+msgid "!bang for its categories"
+msgstr "!bang voor diens categorieën"
+
+msgid "Median"
+msgstr "Mediaan"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Fouten:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+"Dit is een voorbeeld van de toegepaste instellingen door de 'Zoek URL' "
+"die je gebruikte om hier te komen."
+
+msgid "Press save to copy these preferences to your browser."
+msgstr "Gebruik 'opslaan' om deze voorkeuren over te nemen in je browser."
+
+msgid "Click here to view your browser preferences instead:"
+msgstr "Klik hier om als alternatief je browserinstellingen te bekijken:"
+
+msgid "General"
+msgstr "Algemeen"
+
+msgid "Default categories"
+msgstr "Standaardcategorieën"
+
+msgid "User interface"
+msgstr "Gebruikersinterface"
+
+msgid "Privacy"
+msgstr "Privacy"
+
+msgid "Engines"
+msgstr "Zoekmachines"
+
+msgid "Currently used search engines"
+msgstr "Momenteel gebruikte zoekmachines"
+
+msgid "Special Queries"
+msgstr "Speciale Zoekopdrachten"
+
+msgid "Cookies"
+msgstr "Cookies"
+
+msgid "Info"
+msgstr "Informatie"
+
+msgid "Back to top"
+msgstr "Terug naar boven"
+
+msgid "Previous page"
+msgstr "Vorige pagina"
+
+msgid "Next page"
+msgstr "Volgende pagina"
+
+msgid "Display the front page"
+msgstr "Toon homepagina"
+
+msgid "Search for..."
+msgstr "Zoeken naar..."
+
+msgid "clear"
+msgstr "wissen"
+
+msgid "search"
+msgstr "zoeken"
+
+msgid "There is currently no data available. "
+msgstr "Er zijn momenteel geen gegevens beschikbaar. "
+
+msgid "Engine name"
+msgstr "Naam zoekmachine"
+
+msgid "Scores"
+msgstr "Scores"
+
+msgid "Result count"
+msgstr "Aantal resultaten"
+
+msgid "Response time"
+msgstr "Responstijd"
+
+msgid "Reliability"
+msgstr "Betrouwbaarheid"
+
+msgid "Total"
+msgstr "Totaal"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "Verwerken"
+
+msgid "Warnings"
+msgstr "Waarschuwingen"
+
+msgid "Errors and exceptions"
+msgstr "Foutmeldingen en uitzonderingen"
+
+msgid "Exception"
+msgstr "Uitzondering"
+
+msgid "Message"
+msgstr "Bericht"
+
+msgid "Percentage"
+msgstr "Percentage"
+
+msgid "Parameter"
+msgstr "Parameter"
+
+msgid "Filename"
+msgstr "Bestandsnaam"
+
+msgid "Function"
+msgstr "Functie"
+
+msgid "Code"
+msgstr "Code"
+
+msgid "Examples"
+msgstr "Voorbeelden"
+
+msgid "Definitions"
+msgstr "Definities"
+
+msgid "Synonyms"
+msgstr "Synoniemen"
+
+msgid "Feels Like"
+msgstr "Voelt als"
+
+msgid "Answers"
+msgstr "Antwoorden"
+
+msgid "Download results"
+msgstr "Zoekresultaten downloaden"
+
+msgid "Try searching for:"
+msgstr "Probeer te zoeken naar:"
+
+msgid "Messages from the search engines"
+msgstr "Berichten van de zoekmachines"
+
+msgid "seconds"
+msgstr "seconden"
+
+msgid "Search URL"
+msgstr "Zoek-URL"
+
+msgid "Copied"
+msgstr "Gekopieerd"
+
+msgid "Copy"
+msgstr "Kopieer"
+
+msgid "Suggestions"
+msgstr "Suggesties"
+
+msgid "Search language"
+msgstr "Zoektaal"
+
+msgid "Default language"
+msgstr "Standaardtaal"
+
+msgid "Auto-detect"
+msgstr "Automatisch herkennen"
+
+msgid "SafeSearch"
+msgstr "VeiligZoeken"
+
+msgid "Strict"
+msgstr "Strikt"
+
+msgid "Moderate"
+msgstr "Gemiddeld"
+
+msgid "None"
+msgstr "Geen"
+
+msgid "Time range"
+msgstr "Tijdspanne"
+
+msgid "Anytime"
+msgstr "Enig moment"
+
+msgid "Last day"
+msgstr "Gisteren"
+
+msgid "Last week"
+msgstr "Afgelopen week"
+
+msgid "Last month"
+msgstr "Afgelopen maand"
+
+msgid "Last year"
+msgstr "Afgelopen jaar"
+
+msgid "Information!"
+msgstr "Informatie!"
+
+msgid "currently, there are no cookies defined."
+msgstr "er zijn momenteel geen cookies gedefinieerd."
+
+msgid "Sorry!"
+msgstr "Sorry!"
+
+msgid "No results were found. You can try to:"
+msgstr "Geen zoekresultaten. Probeer:"
+
+msgid "There are no more results. You can try to:"
+msgstr "Er zijn geen resultaten meer. U kunt proberen om:"
+
+msgid "Refresh the page."
+msgstr "Ververs de pagina."
+
+msgid "Search for another query or select another category (above)."
+msgstr "Zoek op iets anders of selecteer een andere categorie (zie boven)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "Verander de zoekmachine gebruikt in de voorkeuren:"
+
+msgid "Switch to another instance:"
+msgstr "Verbind met een ander bronsysteem:"
+
+msgid "Search for another query or select another category."
+msgstr "Zoek naar een andere zoekopdracht of selecteer een andere categorie."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "Ga terug naar de vorige pagina met de knop Vorige pagina."
+
+msgid "Allow"
+msgstr "Toestaan"
+
+msgid "Keywords (first word in query)"
+msgstr "Sleutelwoorden (eerste woord in zoekopdracht)"
+
+msgid "Name"
+msgstr "Naam"
+
+msgid "Description"
+msgstr "Beschrijving"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "Dit is de lijst met SearXNG's \"direct antwoord\"-modules."
+
+msgid "This is the list of plugins."
+msgstr "Dit is de lijst met plug-ins."
+
+msgid "Autocomplete"
+msgstr "Auto-aanvullen"
+
+msgid "Show possible queries as you type"
+msgstr "Toon mogelijke zoekopdrachten tijdens het intypen"
+
+msgid "Center Alignment"
+msgstr "Centreren"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Resultaten in het midden van de pagina weergeven (Oscar opmaak)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"Dit is de lijst met cookies en hun waarden die SearXNG op je computer "
+"opslaat."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "Met deze lijst kunt u de transparantie van SearXNG beoordelen."
+
+msgid "Cookie name"
+msgstr "Cookienaam"
+
+msgid "Value"
+msgstr "Waarde"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "Zoek-URL van de huidig opgeslagen voorkeuren"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Let op: aangepaste instellingen opgeven in de zoek-URL kan privacy "
+"verminderen, omdat het gegevens door kan geven aan de aangeklikte "
+"resultaatwebsites."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "URL om uw instellingen te herstellen in een andere browser"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"Een URL met jouw instellings voorkeuren. Deze URL kan gebruikt worden om "
+"jouw instellingen op een ander apparaat te herstellen."
+
+msgid "Copy preferences hash"
+msgstr "Kopieer sleutelwaarde (hash) instellingen"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr ""
+"Voeg gekopieerde sleutelwaarde instellingen (zonder de URL) in om te "
+"herstellen"
+
+msgid "Preferences hash"
+msgstr "Instellingen sleutelwaarde (hash)"
+
+msgid "DOI Resolver"
+msgstr "DOI-oplosser"
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Dit tabblad bestaat niet in de gebruikersomgeving, maar je kunt met deze "
+"machines zoeken via !bangs."
+
+msgid "Enable all"
+msgstr "Alles inschakelen"
+
+msgid "Disable all"
+msgstr "Alles uitschakelen"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "Gewicht"
+
+msgid "Max time"
+msgstr "Max. duur"
+
+msgid "Favicon Resolver"
+msgstr "Favicon bronzoeker"
+
+msgid "Display favicons near search results"
+msgstr "Toon favicons naast zoekresultaten"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Deze instellingen worden opgeslagen in uw koekjes. Hierdoor kunnen we "
+"deze gegevens niet over u opslaan."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Deze koekjes dienen uitsluitend uw gemak; wij gebruiken ze niet om u te "
+"volgen."
+
+msgid "Save"
+msgstr "Opslaan"
+
+msgid "Reset defaults"
+msgstr "Herstel standaardinstellingen"
+
+msgid "Back"
+msgstr "Terug"
+
+msgid "Hotkeys"
+msgstr "Sneltoetsen"
+
+msgid "Vim-like"
+msgstr "zoals Vim"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Navigeer resultaten met sneltoetsen (vereist JavaScript). Gebruik de “h” "
+"toets op de start- of resultatenpagina voor hulp."
+
+msgid "Image proxy"
+msgstr "Afbeeldingenproxy"
+
+msgid "Proxy image results through SearXNG"
+msgstr "Proxy-afbeeldingsresultaten via SearXNG"
+
+msgid "What language do you prefer for search?"
+msgstr "Met welke taalinstelling wil je zoeken?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+"Kies 'Automatisch herkennen' om SearXNG de taal van uw zoekopdracht te "
+"laten herkennen."
+
+msgid "HTTP Method"
+msgstr "HTTP Methode"
+
+msgid "Change how forms are submitted"
+msgstr "Wijzig hoe formulieren worden ingediend"
+
+msgid "Query in the page's title"
+msgstr "Toon de zoekopdracht in paginatitel"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Indien aangevinkt, toont de paginatitel je zoekopdracht. Je browser kan "
+"deze titel mogelijk opslaan"
+
+msgid "Results in new tabs"
+msgstr "Resultaten in nieuwe tabbladen"
+
+msgid "Open result links in new browser tabs"
+msgstr "Open link zoekresultaat in nieuw tabblad"
+
+msgid "Filter content"
+msgstr "Filteren op inhoud"
+
+msgid "Search on category select"
+msgstr "Zoeken bij selecteren van categorie"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Voer onmiddellijk een zoekopdracht uit als een categorie is geselecteerd."
+" Uitschakelen om meerdere categorieën te selecteren"
+
+msgid "Theme"
+msgstr "Thema"
+
+msgid "Change the layout of SearXNG"
+msgstr "De opmaak van SearXNG wijzigen"
+
+msgid "Theme style"
+msgstr "Themastijl"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "Kies auto om je browserinstellingen te gebruiken"
+
+msgid "Engine tokens"
+msgstr "Engine tokens"
+
+msgid "Access tokens for private engines"
+msgstr "Toegangstokens voor privé-engines"
+
+msgid "Interface language"
+msgstr "Interfacetaal"
+
+msgid "Change the language of the layout"
+msgstr "Wijzig de taal van de lay-out"
+
+msgid "URL formatting"
+msgstr "URL opmaak"
+
+msgid "Pretty"
+msgstr "Mooi"
+
+msgid "Full"
+msgstr "Volledig(e)"
+
+msgid "Host"
+msgstr "Host"
+
+msgid "Change result URL formatting"
+msgstr "Pas de resultaat URL opmaak aan"
+
+msgid "Repository"
+msgstr "Opslagplaats"
+
+msgid "show media"
+msgstr "toon media"
+
+msgid "hide media"
+msgstr "verberg media"
+
+msgid "This site did not provide any description."
+msgstr "Deze site heeft geen beschrijving gegeven."
+
+msgid "Filesize"
+msgstr "Bestandsgrootte"
+
+msgid "Date"
+msgstr "Datum"
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Download"
+msgstr "Downloaden"
+
+msgid "Resolution"
+msgstr "Resolutie"
+
+msgid "Image formats"
+msgstr "Afbeeldingsformaten"
+
+msgid "original format"
+msgstr "origineel formaat"
+
+msgid "View source"
+msgstr "Bekijk brongegevens"
+
+msgid "address"
+msgstr "adres"
+
+msgid "show map"
+msgstr "toon kaart"
+
+msgid "hide map"
+msgstr "verberg kaart"
+
+msgid "Version"
+msgstr "Versie"
+
+msgid "Maintainer"
+msgstr "Beheerder"
+
+msgid "Updated at"
+msgstr "Bijgewerkt op"
+
+msgid "Tags"
+msgstr "Labels"
+
+msgid "Popularity"
+msgstr "Populariteit"
+
+msgid "License"
+msgstr "Licentie"
+
+msgid "Project"
+msgstr "Project"
+
+msgid "Project homepage"
+msgstr "Projectpagina"
+
+msgid "Published date"
+msgstr "Publicatie datum"
+
+msgid "Journal"
+msgstr "Dagboek"
+
+msgid "Editor"
+msgstr "Redacteur"
+
+msgid "Publisher"
+msgstr "Uitgever"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "magnetlink"
+
+msgid "torrent file"
+msgstr "torrentbestand"
+
+msgid "Seeder"
+msgstr "Seeders"
+
+msgid "Leecher"
+msgstr "Leecher"
+
+msgid "Number of Files"
+msgstr "Aantal bestanden"
+
+msgid "show video"
+msgstr "toon video"
+
+msgid "hide video"
+msgstr "verberg video"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

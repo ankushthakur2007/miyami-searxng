@@ -1,0 +1,854 @@
+# pap translations for PROJECT.
+# Copyright (C) 2022 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2022.
+# Angelo B. J. Luidens <aluidens@stargue.com>, 2022.
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2022-10-14 14:11+0000\n"
+"PO-Revision-Date: 2022-07-06 00:21+0000\n"
+"Last-Translator: Angelo B. J. Luidens <aluidens@stargue.com>\n"
+"Language: pap\n"
+"Language-Team: Papiamento "
+"<https://weblate.bubu1.eu/projects/searxng/searxng/pap/>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.10.3\n"
+
+msgid "others"
+msgstr "otronan"
+
+msgid "other"
+msgstr "otro"
+
+msgid "files"
+msgstr "filenan"
+
+msgid "general"
+msgstr "general"
+
+msgid "music"
+msgstr "muzik"
+
+msgid "social media"
+msgstr "media sosial"
+
+msgid "images"
+msgstr "imagenan"
+
+msgid "videos"
+msgstr "videonan"
+
+msgid "it"
+msgstr ""
+
+msgid "news"
+msgstr "notisia"
+
+msgid "map"
+msgstr "mapa"
+
+msgid "onions"
+msgstr "siboyonan"
+
+msgid "science"
+msgstr "siensia"
+
+msgid "apps"
+msgstr "apps"
+
+msgid "dictionaries"
+msgstr "dikshonario"
+
+msgid "lyrics"
+msgstr "letranan"
+
+msgid "packages"
+msgstr "paketenan"
+
+msgid "q&a"
+msgstr "q&a"
+
+msgid "repos"
+msgstr "repos"
+
+msgid "software wikis"
+msgstr "software wikinan"
+
+msgid "web"
+msgstr "web"
+
+msgid "scientific publications"
+msgstr ""
+
+msgid "auto"
+msgstr "outo"
+
+msgid "light"
+msgstr "lus"
+
+msgid "dark"
+msgstr "skur"
+
+msgid "timeout"
+msgstr "timeout"
+
+msgid "parsing error"
+msgstr ""
+
+msgid "HTTP protocol error"
+msgstr ""
+
+msgid "network error"
+msgstr ""
+
+msgid "SSL error: certificate validation has failed"
+msgstr ""
+
+msgid "unexpected crash"
+msgstr ""
+
+msgid "HTTP error"
+msgstr ""
+
+msgid "HTTP connection error"
+msgstr ""
+
+msgid "proxy error"
+msgstr ""
+
+msgid "CAPTCHA"
+msgstr ""
+
+msgid "too many requests"
+msgstr "demasiado petishon"
+
+msgid "access denied"
+msgstr "akseso ninga"
+
+msgid "server API error"
+msgstr ""
+
+msgid "No item found"
+msgstr ""
+
+msgid "Source"
+msgstr "Fuente"
+
+msgid "Error loading the next page"
+msgstr ""
+"Ora skroling ta aktivá, e mensahe aki ta aparesé abou riba e página ora e"
+" siguiente página no por wòrdu di presentá."
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "E settingnan ta inválido, por fabor kambia bo preferensianan"
+
+msgid "Invalid settings"
+msgstr "Settingnan ta inválido"
+
+msgid "search error"
+msgstr ""
+
+msgid "Suspended"
+msgstr "Suspendé"
+
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} minüt awor ei"
+
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} ora, {minutes} minüt awor ei"
+
+msgid "Random value generator"
+msgstr "Generado di sifra"
+
+msgid "Generate different random values"
+msgstr "Generá un sifra diferente"
+
+msgid "Statistics functions"
+msgstr "Funshon nan estadístiko"
+
+msgid "Compute {functions} of the arguments"
+msgstr ""
+
+msgid "Get directions"
+msgstr ""
+
+msgid "{title} (OBSOLETE)"
+msgstr ""
+
+msgid "This entry has been superseded by"
+msgstr ""
+
+msgid "Channel"
+msgstr ""
+
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+
+msgid "The image could not be downloaded."
+msgstr ""
+
+msgid "Morning"
+msgstr ""
+
+msgid "Noon"
+msgstr ""
+
+msgid "Evening"
+msgstr ""
+
+msgid "Night"
+msgstr ""
+
+msgid "Converts strings to different hash digests."
+msgstr ""
+
+msgid "hash digest"
+msgstr ""
+
+msgid "Hostname replace"
+msgstr ""
+
+msgid "Rewrite result hostnames or remove results based on the hostname"
+msgstr ""
+
+msgid "Open Access DOI rewrite"
+msgstr ""
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+
+msgid "Search on category select"
+msgstr ""
+
+msgid ""
+"Perform search immediately if a category selected. Disable to select "
+"multiple categories. (JavaScript required)"
+msgstr ""
+
+msgid "Self Information"
+msgstr ""
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"contains \"user agent\"."
+msgstr ""
+
+msgid "Tor check plugin"
+msgstr ""
+
+msgid ""
+"This plugin checks if the address of the request is a TOR exit node, and "
+"informs the user if it is, like check.torproject.org but from searxng."
+msgstr ""
+
+msgid ""
+"The TOR exit node list (https://check.torproject.org/exit-addresses) is "
+"unreachable."
+msgstr ""
+
+msgid "You are using TOR. Your IP address seems to be: {ip_address}."
+msgstr ""
+
+msgid "You are not using TOR. Your IP address seems to be: {ip_address}."
+msgstr ""
+
+msgid "Tracker URL remover"
+msgstr ""
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr ""
+
+msgid "Vim-like hotkeys"
+msgstr ""
+
+msgid ""
+"Navigate search results with Vim-like hotkeys (JavaScript required). "
+"Press \"h\" key on main or result page to get help."
+msgstr ""
+
+msgid "Page not found"
+msgstr ""
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr ""
+
+msgid "search page"
+msgstr ""
+
+msgid "About"
+msgstr ""
+
+msgid "Donate"
+msgstr ""
+
+msgid "Preferences"
+msgstr ""
+
+msgid "Powered by"
+msgstr ""
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr ""
+
+msgid "Source code"
+msgstr ""
+
+msgid "Issue tracker"
+msgstr ""
+
+msgid "Engine stats"
+msgstr ""
+
+msgid "Public instances"
+msgstr ""
+
+msgid "Privacy policy"
+msgstr ""
+
+msgid "Contact instance maintainer"
+msgstr ""
+
+msgid "Click on the magnifier to perform search"
+msgstr ""
+
+msgid "Length"
+msgstr ""
+
+msgid "Author"
+msgstr ""
+
+msgid "cached"
+msgstr ""
+
+msgid "proxied"
+msgstr ""
+
+msgid "Start submiting a new issue on GitHub"
+msgstr ""
+
+msgid "Please check for existing bugs about this engine on GitHub"
+msgstr ""
+
+msgid "I confirm there is no existing bug about the issue I encounter"
+msgstr ""
+
+msgid "If this is a public instance, please specify the URL in the bug report"
+msgstr ""
+
+msgid "Submit a new issue on Github including the above information"
+msgstr ""
+
+msgid "No HTTPS"
+msgstr ""
+
+msgid "View error logs and submit a bug report"
+msgstr ""
+
+msgid "Median"
+msgstr ""
+
+msgid "P80"
+msgstr ""
+
+msgid "P95"
+msgstr ""
+
+msgid "Failed checker test(s): "
+msgstr ""
+
+msgid "Errors:"
+msgstr ""
+
+msgid "General"
+msgstr ""
+
+msgid "Default categories"
+msgstr ""
+
+msgid "Search language"
+msgstr ""
+
+msgid "Default language"
+msgstr ""
+
+msgid "What language do you prefer for search?"
+msgstr ""
+
+msgid "Autocomplete"
+msgstr ""
+
+msgid "Find stuff as you type"
+msgstr ""
+
+msgid "SafeSearch"
+msgstr ""
+
+msgid "Strict"
+msgstr ""
+
+msgid "Moderate"
+msgstr ""
+
+msgid "None"
+msgstr ""
+
+msgid "Filter content"
+msgstr ""
+
+msgid "Open Access DOI resolver"
+msgstr ""
+
+msgid ""
+"Redirect to open-access versions of publications when available (plugin "
+"required)"
+msgstr ""
+
+msgid "Engine tokens"
+msgstr ""
+
+msgid "Access tokens for private engines"
+msgstr ""
+
+msgid "User interface"
+msgstr ""
+
+msgid "Interface language"
+msgstr ""
+
+msgid "Change the language of the layout"
+msgstr ""
+
+msgid "Theme"
+msgstr ""
+
+msgid "Change SearXNG layout"
+msgstr ""
+
+msgid "Theme style"
+msgstr ""
+
+msgid "Choose auto to follow your browser settings"
+msgstr ""
+
+msgid "Center Alignment"
+msgstr ""
+
+msgid "On"
+msgstr ""
+
+msgid "Off"
+msgstr ""
+
+msgid "Displays results in the center of the page (Oscar layout)."
+msgstr ""
+
+msgid "Results on new tabs"
+msgstr ""
+
+msgid "Open result links on new browser tabs"
+msgstr ""
+
+msgid "Infinite scroll"
+msgstr ""
+
+msgid "Automatically load next page when scrolling to bottom of current page"
+msgstr ""
+
+msgid "Privacy"
+msgstr ""
+
+msgid "HTTP Method"
+msgstr ""
+
+msgid ""
+"Change how forms are submitted, <a "
+"href=\"http://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol#Request_methods\""
+" rel=\"external\">learn more about request methods</a>"
+msgstr ""
+
+msgid "Image proxy"
+msgstr ""
+
+msgid "Enabled"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Proxying image results through SearXNG"
+msgstr ""
+
+msgid "Query in the page's title"
+msgstr ""
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+
+msgid "Engines"
+msgstr ""
+
+msgid "Currently used search engines"
+msgstr ""
+
+msgid ""
+"This tab does not show up for search results, but you can search the "
+"engines listed here via bangs."
+msgstr ""
+
+msgid "Allow"
+msgstr ""
+
+msgid "Engine name"
+msgstr ""
+
+msgid "Shortcut"
+msgstr ""
+
+msgid "Supports selected language"
+msgstr ""
+
+msgid "Time range"
+msgstr ""
+
+msgid "Response time"
+msgstr ""
+
+msgid "Max time"
+msgstr ""
+
+msgid "Reliability"
+msgstr ""
+
+msgid "Special Queries"
+msgstr ""
+
+msgid "Keywords"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "Examples"
+msgstr ""
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr ""
+
+msgid "This is the list of plugins."
+msgstr ""
+
+msgid "Cookies"
+msgstr ""
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+
+msgid "With that list, you can assess SearXNG transparency."
+msgstr ""
+
+msgid "Cookie name"
+msgstr ""
+
+msgid "Value"
+msgstr ""
+
+msgid "Search URL of the currently saved preferences"
+msgstr ""
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+
+msgid "URL to restore your preferences in another browser"
+msgstr ""
+
+msgid ""
+"Specifying custom settings in the preferences URL can be used to sync "
+"preferences across devices."
+msgstr ""
+
+msgid ""
+"These settings are stored in your cookies, this allows us not to store "
+"this data about you."
+msgstr ""
+
+msgid ""
+"These cookies serve your sole convenience, we don't use these cookies to "
+"track you."
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Reset defaults"
+msgstr ""
+
+msgid "Back"
+msgstr ""
+
+msgid "Answers"
+msgstr ""
+
+msgid "Number of results"
+msgstr ""
+
+msgid "Error!"
+msgstr ""
+
+msgid "Engines cannot retrieve results"
+msgstr ""
+
+msgid "Suggestions"
+msgstr ""
+
+msgid "Search URL"
+msgstr ""
+
+msgid "Download results"
+msgstr ""
+
+msgid "Try searching for:"
+msgstr ""
+
+msgid "Back to top"
+msgstr ""
+
+msgid "Previous page"
+msgstr ""
+
+msgid "Next page"
+msgstr ""
+
+msgid "Display the front page"
+msgstr ""
+
+msgid "Search for..."
+msgstr ""
+
+msgid "clear"
+msgstr ""
+
+msgid "search"
+msgstr ""
+
+msgid "There is currently no data available. "
+msgstr ""
+
+msgid "Scores"
+msgstr ""
+
+msgid "Result count"
+msgstr ""
+
+msgid "Total"
+msgstr ""
+
+msgid "HTTP"
+msgstr ""
+
+msgid "Processing"
+msgstr ""
+
+msgid "Warnings"
+msgstr ""
+
+msgid "Errors and exceptions"
+msgstr ""
+
+msgid "Exception"
+msgstr ""
+
+msgid "Message"
+msgstr ""
+
+msgid "Percentage"
+msgstr ""
+
+msgid "Parameter"
+msgstr ""
+
+msgid "Filename"
+msgstr ""
+
+msgid "Function"
+msgstr ""
+
+msgid "Code"
+msgstr ""
+
+msgid "Checker"
+msgstr ""
+
+msgid "Failed test"
+msgstr ""
+
+msgid "Comment(s)"
+msgstr ""
+
+msgid "Anytime"
+msgstr ""
+
+msgid "Last day"
+msgstr ""
+
+msgid "Last week"
+msgstr ""
+
+msgid "Last month"
+msgstr ""
+
+msgid "Last year"
+msgstr ""
+
+msgid "Information!"
+msgstr ""
+
+msgid "currently, there are no cookies defined."
+msgstr ""
+
+msgid "Engines cannot retrieve results."
+msgstr ""
+
+msgid "Please, try again later or find another SearXNG instance."
+msgstr ""
+
+msgid "Sorry!"
+msgstr ""
+
+msgid ""
+"we didn't find any results. Please use another query or search in more "
+"categories."
+msgstr ""
+
+msgid "show media"
+msgstr ""
+
+msgid "hide media"
+msgstr ""
+
+msgid "This site did not provide any description."
+msgstr ""
+
+msgid "Format"
+msgstr ""
+
+msgid "Engine"
+msgstr ""
+
+msgid "View source"
+msgstr ""
+
+msgid "address"
+msgstr ""
+
+msgid "show map"
+msgstr ""
+
+msgid "hide map"
+msgstr ""
+
+msgid "Published date"
+msgstr ""
+
+msgid "Journal"
+msgstr ""
+
+msgid "Editor"
+msgstr ""
+
+msgid "Publisher"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Tags"
+msgstr ""
+
+msgid "DOI"
+msgstr ""
+
+msgid "ISSN"
+msgstr ""
+
+msgid "ISBN"
+msgstr ""
+
+msgid "PDF"
+msgstr ""
+
+msgid "HTML"
+msgstr ""
+
+msgid "magnet link"
+msgstr ""
+
+msgid "torrent file"
+msgstr ""
+
+msgid "Seeder"
+msgstr ""
+
+msgid "Leecher"
+msgstr ""
+
+msgid "Filesize"
+msgstr ""
+
+msgid "Bytes"
+msgstr ""
+
+msgid "kiB"
+msgstr ""
+
+msgid "MiB"
+msgstr ""
+
+msgid "GiB"
+msgstr ""
+
+msgid "TiB"
+msgstr ""
+
+msgid "Number of Files"
+msgstr ""
+
+msgid "show video"
+msgstr ""
+
+msgid "hide video"
+msgstr ""
+
+
+
+
+
+

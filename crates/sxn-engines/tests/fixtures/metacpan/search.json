@@ -1,0 +1,276 @@
+{
+   "_shards" : {
+      "failed" : 0,
+      "skipped" : 0,
+      "successful" : 1,
+      "total" : 1
+   },
+   "hits" : {
+      "hits" : [
+         {
+            "_id" : "MujM_gzmLe_Tie1sXf6fZzWEHUA",
+            "_index" : "file_01",
+            "_score" : 42.821045,
+            "_source" : {
+               "abstract" : "JSON (JavaScript Object Notation) encoder/decoder",
+               "documentation" : "JSON"
+            },
+            "sort" : [
+               42.821045,
+               1774148402000
+            ]
+         },
+         {
+            "_id" : "9iBubioP5_bqaQo6kv_Ak5M9N5o",
+            "_index" : "file_01",
+            "_score" : 32.0103,
+            "_source" : {
+               "abstract" : "compact, readable JSON formatting",
+               "documentation" : "JSON::JSONFold"
+            },
+            "sort" : [
+               32.0103,
+               1782990713000
+            ]
+         },
+         {
+            "_id" : "_47ooeRPhJk9gw_WjqIKmjdOmsg",
+            "_index" : "file_01",
+            "_score" : 32.0103,
+            "_source" : {
+               "abstract" : "Perl Runtime for JSON Model",
+               "documentation" : "JSON::JsonModel"
+            },
+            "sort" : [
+               32.0103,
+               1754823860000
+            ]
+         },
+         {
+            "_id" : "lf7UOpEkiFfVqAw8qoOnFdxbDBA",
+            "_index" : "file_01",
+            "_score" : 30.082283,
+            "_source" : {
+               "abstract" : "Wraps a model with a JSON builder",
+               "documentation" : "Valiant::JSON::JSONBuilder"
+            },
+            "sort" : [
+               30.082283,
+               1784223063000
+            ]
+         },
+         {
+            "_id" : "2exJsHUJJ8OAY7Nbwuuw3uxzBBA",
+            "_index" : "file_01",
+            "_score" : 30.082283,
+            "_source" : {
+               "abstract" : "formatting statistics for JSON::JSONFold",
+               "documentation" : "JSON::JSONFold::Stats"
+            },
+            "sort" : [
+               30.082283,
+               1782990713000
+            ]
+         },
+         {
+            "_id" : "6Q__vnmuCqxNp8F054xUVANAmX0",
+            "_index" : "file_01",
+            "_score" : 30.082283,
+            "_source" : {
+               "abstract" : "streaming formatter for JSON::JSONFold",
+               "documentation" : "JSON::JSONFold::Writer"
+            },
+            "sort" : [
+               30.082283,
+               1782990713000
+            ]
+         },
+         {
+            "_id" : "ynNUPybAADtwKTGDoLcerXULE14",
+            "_index" : "file_01",
+            "_score" : 29.508656,
+            "_source" : {
+               "abstract" : "Internal: JSON for the SDK's payloads",
+               "documentation" : "Sentry::JSON"
+            },
+            "sort" : [
+               29.508656,
+               1796375482000
+            ]
+         },
+         {
+            "_id" : "l7a9rybV8h_rNIR8iPAweaeOM18",
+            "_index" : "file_01",
+            "_score" : 29.508656,
+            "_source" : {
+               "abstract" : "JSON Structure validation library for Perl",
+               "documentation" : "JSON::Structure"
+            },
+            "sort" : [
+               29.508656,
+               1796103648000
+            ]
+         },
+         {
+            "_id" : "iATFoYiGNelwequ5UJO9ZCQ4nnE",
+            "_index" : "file_01",
+            "_score" : 29.508656,
+            "_source" : {
+               "abstract" : "Retired stub, see Skilletor",
+               "documentation" : "Skilletor::JSON"
+            },
+            "sort" : [
+               29.508656,
+               1795581616000
+            ]
+         },
+         {
+            "_id" : "aXrVsq_VR6qReFwHeYtYB_hI6KE",
+            "_index" : "file_01",
+            "_score" : 29.508656,
+            "_source" : {
+               "abstract" : "JSON serialising/deserialising, done correctly and fast",
+               "documentation" : "JSON::XS"
+            },
+            "sort" : [
+               29.508656,
+               1794987487000
+            ]
+         },
+         {
+            "_id" : "BEgTIlp6DR2afQQkheNvw5oi1G8",
+            "_index" : "file_01",
+            "_score" : 29.508656,
+            "_source" : {
+               "abstract" : "JSON encoding for this library",
+               "documentation" : "Twilio::Json"
+            },
+            "sort" : [
+               29.508656,
+               1794637449000
+            ]
+         },
+         {
+            "_id" : "VtDCI8wBoR_X7lLjcPX8InWOk0Y",
+            "_index" : "file_01",
+            "_score" : 29.508656,
+            "_source" : {
+               "abstract" : "Minimalistic JSON",
+               "documentation" : "Mojo::JSON"
+            },
+            "sort" : [
+               29.508656,
+               1794058033000
+            ]
+         },
+         {
+            "_id" : "vS65LRjb3n_m_uhzauWT5uXrCV0",
+            "_index" : "file_01",
+            "_score" : 29.508656,
+            "_source" : {
+               "abstract" : "JSON serialising/deserialising, done correctly and faster",
+               "documentation" : "JSON::SIMD"
+            },
+            "sort" : [
+               29.508656,
+               1793484083000
+            ]
+         },
+         {
+            "_id" : "wEMpbFmUorMIc_v6bRfqaFXMbAc",
+            "_index" : "file_01",
+            "_score" : 29.508656,
+            "_source" : {
+               "abstract" : "Fast JSON encoder/decoder with document manipulation API, backed by yyjson",
+               "documentation" : "JSON::YY"
+            },
+            "sort" : [
+               29.508656,
+               1792692484000
+            ]
+         },
+         {
+            "_id" : "llPsDn3imrqd0_cI2SnpCrG_w6s",
+            "_index" : "file_01",
+            "_score" : 29.508656,
+            "_source" : {
+               "abstract" : "Parse JSONLines with perl.",
+               "documentation" : "JSON::Lines"
+            },
+            "sort" : [
+               29.508656,
+               1792271494000
+            ]
+         },
+         {
+            "_id" : "lfuu1_Q8zTe_Z3ou8Lb_d9H_BJs",
+            "_index" : "file_01",
+            "_score" : 29.508656,
+            "_source" : {
+               "abstract" : "Operationen auf JSON Code",
+               "documentation" : "Quiq::Json"
+            },
+            "sort" : [
+               29.508656,
+               1790509892000
+            ]
+         },
+         {
+            "_id" : "O_NS2gw702W8zjOLBqXOVDvWi0s",
+            "_index" : "file_01",
+            "_score" : 29.508656,
+            "_source" : {
+               "abstract" : "JSON encode/decode for multibyte (UTF-8) strings",
+               "documentation" : "mb::JSON"
+            },
+            "sort" : [
+               29.508656,
+               1785046095000
+            ]
+         },
+         {
+            "_id" : "fdWBe0LmYfbF7HFAkB4sVQUG6ek",
+            "_index" : "file_01",
+            "_score" : 29.508656,
+            "_source" : {
+               "abstract" : "A conditional language within a JSON struct",
+               "documentation" : "JSON::Conditional"
+            },
+            "sort" : [
+               29.508656,
+               1784474762000
+            ]
+         },
+         {
+            "_id" : "4B8W8TSgQ5kw7vEiR_4mj0DbjiU",
+            "_index" : "file_01",
+            "_score" : 29.508656,
+            "_source" : {
+               "abstract" : "no nonsense JSON encoding/decoding as method calls on data",
+               "documentation" : "JSON::Meth"
+            },
+            "sort" : [
+               29.508656,
+               1783964254000
+            ]
+         },
+         {
+            "_id" : "YUOaw_DCwJFSG8AKDgjlbCULbCw",
+            "_index" : "file_01",
+            "_score" : 29.508656,
+            "_source" : {
+               "abstract" : "JSON is YAML (but consider using JSON::XS instead!)",
+               "documentation" : "JSON::Syck"
+            },
+            "sort" : [
+               29.508656,
+               1783961115000
+            ]
+         }
+      ],
+      "max_score" : null,
+      "total" : 1182
+   },
+   "timed_out" : false,
+   "took" : 75
+}

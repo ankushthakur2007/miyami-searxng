@@ -1,0 +1,423 @@
+# miyami's own interface texts in bn (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: bn\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+
+msgid "Skip to content"
+msgstr "মূল বিষয়ে যান"
+
+msgid "Menu"
+msgstr "মেনু"
+
+msgid "Main"
+msgstr "প্রধান নেভিগেশন"
+
+msgid "Switch theme"
+msgstr "থিম বদলান"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "একটি মেটাসার্চ ইঞ্জিন। কোনো ট্র্যাকিং নেই, প্রোফাইল নেই, বিজ্ঞাপন নেই।"
+
+msgid "Footer"
+msgstr "ফুটার"
+
+msgid "Search syntax"
+msgstr "সার্চের সিনট্যাক্স"
+
+msgid "Previous image"
+msgstr "আগের ছবি"
+
+msgid "Next image"
+msgstr "পরের ছবি"
+
+msgid "Visit page"
+msgstr "পৃষ্ঠায় যান"
+
+msgid "Open image"
+msgstr "ছবি খুলুন"
+
+msgid "Remove {host}"
+msgstr "{host} সরান"
+
+msgid "Loading more results…"
+msgstr "আরও ফলাফল লোড হচ্ছে…"
+
+msgid "Page {n}"
+msgstr "পৃষ্ঠা {n}"
+
+msgid "Page {n} loaded"
+msgstr "পৃষ্ঠা {n} লোড হয়েছে"
+
+msgid "Retry"
+msgstr "আবার চেষ্টা"
+
+msgid "loading…"
+msgstr "লোড হচ্ছে…"
+
+msgid "no preview"
+msgstr "প্রিভিউ নেই"
+
+msgid "The original could not be loaded"
+msgstr "মূল ছবিটি লোড করা যায়নি"
+
+msgid "Error {status}"
+msgstr "ত্রুটি {status}"
+
+msgid "Search the web."
+msgstr "ওয়েবে খুঁজুন।"
+
+msgid "{bang} picks an engine"
+msgstr "{bang} ইঞ্জিন বাছাই করে"
+
+msgid "{bang} a category"
+msgstr "{bang} বিভাগ"
+
+msgid "{lang} a language"
+msgstr "{lang} ভাষা"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} সময়সীমা"
+
+msgid "Your feed"
+msgstr "আপনার ফিড"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "RSS বা Atom ফিড যোগ করুন…"
+
+msgid "RSS or Atom feed URL"
+msgstr "RSS বা Atom ফিডের URL"
+
+msgid "Add"
+msgstr "যোগ করুন"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "এখনও কোনো ফিড নেই। একটি RSS বা Atom ফিডের ঠিকানা পেস্ট করুন।"
+
+msgid "Recent searches"
+msgstr "সাম্প্রতিক সার্চ"
+
+msgid "Engine shortcuts ({n})"
+msgstr "ইঞ্জিনের শর্টকাট ({n})"
+
+msgid "Pages"
+msgstr "পৃষ্ঠাসমূহ"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "এই মুহূর্তে অনলাইনে থাকা পাবলিক SearXNG ইন্সট্যান্স (তালিকাটি {link} থেকে নেওয়া)। সেখানে খুঁজতে একটি খুলুন, অথবা এখানে {bang} ব্যবহার করুন, miyami আপনার হয়ে তাদের জিজ্ঞাসা করবে।"
+
+msgid "Instance"
+msgstr "ইন্সট্যান্স"
+
+msgid "{seconds} s"
+msgstr "{seconds} সে."
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "সেখানে খুঁজুন"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "searx.space-এর তালিকায় এখন পৌঁছানো যাচ্ছে না। এক মিনিট পরে আবার চেষ্টা করুন।"
+
+msgid "Categories"
+msgstr "বিভাগসমূহ"
+
+msgid "Show details"
+msgstr "বিস্তারিত দেখান"
+
+msgid "More facts"
+msgstr "আরও তথ্য"
+
+msgid "Official website"
+msgstr "অফিসিয়াল ওয়েবসাইট"
+
+msgid "Found by"
+msgstr "খুঁজে পেয়েছে"
+
+msgid "Image results"
+msgstr "ছবির ফলাফল"
+
+msgid "Format"
+msgstr "ফরম্যাট"
+
+msgid "View image: {title}"
+msgstr "ছবি দেখুন: {title}"
+
+msgid "No images for “{query}”"
+msgstr "“{query}”-এর কোনো ছবি নেই"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "ছবির ইঞ্জিনগুলো কিছু খুঁজে পায়নি। অন্য শব্দ দিয়ে চেষ্টা করুন, অথবা এখানে খুঁজুন:"
+
+msgid "Video results"
+msgstr "ভিডিওর ফলাফল"
+
+msgid "Play {title}"
+msgstr "{title} চালান"
+
+msgid "No videos for “{query}”"
+msgstr "“{query}”-এর কোনো ভিডিও নেই"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "ভিডিওর ইঞ্জিনগুলো কিছু খুঁজে পায়নি। অন্য শব্দ দিয়ে চেষ্টা করুন, অথবা এখানে খুঁজুন:"
+
+msgid "Search query"
+msgstr "সার্চের শব্দ"
+
+msgid "Sections"
+msgstr "অংশসমূহ"
+
+msgid "Plugins"
+msgstr "প্লাগইন"
+
+msgid "Preferences saved."
+msgstr "পছন্দসমূহ সংরক্ষিত হয়েছে।"
+
+msgid "The tab a search starts in"
+msgstr "যে ট্যাবে সার্চ শুরু হয়"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "গবেষণাপত্রের উন্মুক্ত সংস্করণ থাকলে সেটি খোলে"
+
+msgid "Limit the results by their age"
+msgstr "বয়স অনুযায়ী ফলাফল সীমিত করুন"
+
+msgid "Behaviour"
+msgstr "আচরণ"
+
+msgid "Leaks"
+msgstr "তথ্য ফাঁস"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "একটি ইঞ্জিন এক বিভাগে বন্ধ আর অন্য বিভাগে চালু রাখা যায়।"
+
+msgid "Bangs"
+msgstr "ব্যাং"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} একটি সার্চের জন্য ইঞ্জিন বাছাই করে।"
+
+msgid "pages"
+msgstr "পৃষ্ঠা"
+
+msgid "{n} off"
+msgstr "{n}টি বন্ধ"
+
+msgid "Supports"
+msgstr "সমর্থন করে"
+
+msgid "{engine} in {category}"
+msgstr "{category}-এ {engine}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "সবসময় চালু: সার্চের প্রথম শব্দটি এগুলোকে ডাকে।"
+
+msgid "The same value, to paste below on another device"
+msgstr "একই মান, অন্য ডিভাইসে নিচে পেস্ট করার জন্য"
+
+msgid "Paste a copied hash, then save"
+msgstr "কপি করা হ্যাশ পেস্ট করুন, তারপর সংরক্ষণ করুন"
+
+msgid "Data"
+msgstr "তথ্য"
+
+msgid "Show all {n} rows"
+msgstr "সব {n}টি সারি দেখান"
+
+msgid "Coordinates"
+msgstr "স্থানাঙ্ক"
+
+msgid "Package"
+msgstr "প্যাকেজ"
+
+msgid "Results for “{query}”"
+msgstr "“{query}”-এর ফলাফল"
+
+msgid "Filters"
+msgstr "ফিল্টার"
+
+msgid "No engine answered"
+msgstr "কোনো ইঞ্জিন সাড়া দেয়নি"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "নিচের ইঞ্জিনগুলো সময়মতো সাড়া দেয়নি বা ত্রুটি ফেরত দিয়েছে।"
+
+msgid "Try again"
+msgstr "আবার চেষ্টা করুন"
+
+msgid "Engine errors"
+msgstr "ইঞ্জিনের ত্রুটি"
+
+msgid "No results for “{query}”"
+msgstr "“{query}”-এর কোনো ফলাফল নেই"
+
+msgid "Check the spelling."
+msgstr "বানান পরীক্ষা করুন।"
+
+msgid "Search all engines for “{query}”"
+msgstr "সব ইঞ্জিনে “{query}” খুঁজুন"
+
+msgid "Search in"
+msgstr "এখানে খুঁজুন:"
+
+msgid "Engines: {n} answered"
+msgstr "ইঞ্জিন: {n}টি সাড়া দিয়েছে"
+
+msgid "in {seconds} s"
+msgstr "{seconds} সেকেন্ডে"
+
+msgid "{n} failed"
+msgstr "{n}টি ব্যর্থ"
+
+msgid "Status"
+msgstr "অবস্থা"
+
+msgid "ok"
+msgstr "ঠিক আছে"
+
+msgid "Page"
+msgstr "পৃষ্ঠা"
+
+msgid "Pagination"
+msgstr "পৃষ্ঠা বিন্যাস"
+
+msgid "About this search"
+msgstr "এই সার্চ সম্পর্কে"
+
+msgid "Since the last restart of this instance."
+msgstr "এই ইন্সট্যান্স সর্বশেষ পুনরায় চালুর পর থেকে।"
+
+msgid "Searches"
+msgstr "সার্চ"
+
+msgid "Success"
+msgstr "সফল"
+
+msgid "Errors"
+msgstr "ত্রুটি"
+
+msgid "Empty"
+msgstr "ফাঁকা"
+
+msgid "Total time"
+msgstr "মোট সময়"
+
+msgid "Last call"
+msgstr "সর্বশেষ কল"
+
+msgid "Last error"
+msgstr "সর্বশেষ ত্রুটি"
+
+msgid "{n} in a row"
+msgstr "পরপর {n}"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "যেসব ইঞ্জিন সাম্প্রতিক সার্চে ব্যর্থ হয়েছে, স্থগিত আছে বা পরপর কয়েকবার কিছু খুঁজে পায়নি।"
+
+msgid "Empty in a row"
+msgstr "পরপর ফাঁকা"
+
+msgid "No errors recorded since the last restart."
+msgstr "সর্বশেষ পুনরায় চালুর পর থেকে কোনো ত্রুটি নেই।"
+
+msgid "{n} meanings"
+msgstr "{n}টি অর্থ"
+
+msgid "Details"
+msgstr "বিস্তারিত"
+
+msgid "Forecast"
+msgstr "পূর্বাভাস"
+
+msgid "Time"
+msgstr "সময়"
+
+msgid "Random value generator"
+msgstr "এলোমেলো মান তৈরিকারক"
+
+msgid "Statistics functions"
+msgstr "পরিসংখ্যান ফাংশন"
+
+msgid "books"
+msgstr "বই"
+
+msgid "shopping"
+msgstr "কেনাকাটা"
+
+msgid "Stars"
+msgstr "তারকা"
+
+msgid "Downloads"
+msgstr "ডাউনলোড"
+
+msgid "Duration"
+msgstr "দৈর্ঘ্য"
+
+msgid "Score"
+msgstr "স্কোর"
+
+msgid "This instance does not answer this request."
+msgstr "এই ইন্সট্যান্স এই অনুরোধের উত্তর দেয় না।"
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "ঠিকানাটি হয়তো ভুল লেখা হয়েছে, অথবা পৃষ্ঠাটি সরানো হয়েছে। এর বদলে আপনি যা খুঁজছিলেন তা সার্চ করুন।"
+
+msgid "Something went wrong"
+msgstr "কিছু একটা ভুল হয়েছে"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "ইন্সট্যান্সটি এই পৃষ্ঠা তৈরি করতে পারেনি। একটু পরে আবার চেষ্টা করুন।"
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "এই ঠিকানা থেকে ইন্সট্যান্সের সীমার চেয়ে বেশি সার্চ এসেছে। {time} পরে আবার চেষ্টা করুন।"
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "সার্চ ইঞ্জিনগুলো যাতে এই ইন্সট্যান্সকে ব্লক না করে, সেজন্য স্বয়ংক্রিয় অনুরোধ সীমিত।"
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS ফিড: “{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "সার্চটি অনুসরণ করতে এই ঠিকানা একটি ফিড রিডারে যোগ করুন।"
+
+msgid "Feed address"
+msgstr "ফিডের ঠিকানা"
+
+msgid "Open in {instance}"
+msgstr "{instance}-এ খুলুন"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n}টি ইঞ্জিন"
+msgstr[1] "{n}টি ইঞ্জিন"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n}টি ইন্সট্যান্স অনলাইনে আছে।"
+msgstr[1] "{n}টি ইন্সট্যান্স অনলাইনে আছে।"
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n}টি ফাইল"
+msgstr[1] "{n}টি ফাইল"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "প্রায় {n}টি ফলাফল"
+msgstr[1] "প্রায় {n}টি ফলাফল"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n}টি ইঞ্জিন ব্যর্থ"
+msgstr[1] "{n}টি ইঞ্জিন ব্যর্থ"
+
+msgid "close"
+msgstr "বন্ধ করুন"
+
+msgid "Results"
+msgstr "ফলাফল"

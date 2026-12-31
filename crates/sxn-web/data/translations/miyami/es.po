@@ -1,0 +1,417 @@
+# miyami's own interface texts in es (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: es\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Skip to content"
+msgstr "Saltar al contenido"
+
+msgid "Menu"
+msgstr "Menú"
+
+msgid "Main"
+msgstr "Navegación principal"
+
+msgid "Switch theme"
+msgstr "Cambiar tema"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "un metabuscador. Sin rastreo, sin perfil, sin anuncios."
+
+msgid "Footer"
+msgstr "Pie de página"
+
+msgid "Search syntax"
+msgstr "Sintaxis de búsqueda"
+
+msgid "Previous image"
+msgstr "Imagen anterior"
+
+msgid "Next image"
+msgstr "Imagen siguiente"
+
+msgid "Visit page"
+msgstr "Visitar la página"
+
+msgid "Open image"
+msgstr "Abrir imagen"
+
+msgid "Remove {host}"
+msgstr "Quitar {host}"
+
+msgid "Loading more results…"
+msgstr "Cargando más resultados…"
+
+msgid "Page {n}"
+msgstr "Página {n}"
+
+msgid "Page {n} loaded"
+msgstr "Página {n} cargada"
+
+msgid "Retry"
+msgstr "Reintentar"
+
+msgid "loading…"
+msgstr "cargando…"
+
+msgid "no preview"
+msgstr "sin vista previa"
+
+msgid "The original could not be loaded"
+msgstr "No se pudo cargar el original"
+
+msgid "Error {status}"
+msgstr "Error {status}"
+
+msgid "Search the web."
+msgstr "Busca en la web."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} elige un buscador"
+
+msgid "{bang} a category"
+msgstr "{bang} una categoría"
+
+msgid "{lang} a language"
+msgstr "{lang} un idioma"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} un tiempo límite"
+
+msgid "Your feed"
+msgstr "Tu feed"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Añade un feed RSS o Atom…"
+
+msgid "RSS or Atom feed URL"
+msgstr "URL del feed RSS o Atom"
+
+msgid "Add"
+msgstr "Añadir"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Aún no hay feeds. Pega la dirección de un feed RSS o Atom."
+
+msgid "Recent searches"
+msgstr "Búsquedas recientes"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Atajos de los buscadores ({n})"
+
+msgid "Pages"
+msgstr "Páginas"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Las instancias públicas de SearXNG que están en línea ahora mismo (la lista procede de {link}). Abre una para buscar en ella, o usa {bang} aquí para que miyami les pregunte por ti."
+
+msgid "Instance"
+msgstr "Instancia"
+
+msgid "{seconds} s"
+msgstr "{seconds} s"
+
+msgid "{n} %"
+msgstr "{n} %"
+
+msgid "Search there"
+msgstr "Buscar allí"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "El catálogo de searx.space no está accesible en este momento. Inténtalo de nuevo en un minuto."
+
+msgid "Categories"
+msgstr "Categorías"
+
+msgid "Show details"
+msgstr "Mostrar detalles"
+
+msgid "More facts"
+msgstr "Más datos"
+
+msgid "Official website"
+msgstr "Sitio web oficial"
+
+msgid "Found by"
+msgstr "Encontrado por"
+
+msgid "Image results"
+msgstr "Resultados de imágenes"
+
+msgid "Format"
+msgstr "Formato"
+
+msgid "View image: {title}"
+msgstr "Ver imagen: {title}"
+
+msgid "No images for “{query}”"
+msgstr "No hay imágenes para «{query}»"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Los buscadores de imágenes no encontraron nada. Prueba con otras palabras o busca en"
+
+msgid "Video results"
+msgstr "Resultados de vídeo"
+
+msgid "Play {title}"
+msgstr "Reproducir {title}"
+
+msgid "No videos for “{query}”"
+msgstr "No hay vídeos para «{query}»"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Los buscadores de vídeos no encontraron nada. Prueba con otras palabras o busca en"
+
+msgid "Search query"
+msgstr "Consulta de búsqueda"
+
+msgid "Sections"
+msgstr "Secciones"
+
+msgid "Plugins"
+msgstr "Complementos"
+
+msgid "Preferences saved."
+msgstr "Preferencias guardadas."
+
+msgid "The tab a search starts in"
+msgstr "La pestaña en la que empieza una búsqueda"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Abre la versión de acceso abierto de un artículo cuando existe"
+
+msgid "Limit the results by their age"
+msgstr "Limita los resultados por su antigüedad"
+
+msgid "Behaviour"
+msgstr "Comportamiento"
+
+msgid "Leaks"
+msgstr "Fugas de datos"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Un buscador puede estar desactivado en una categoría y activo en otra."
+
+msgid "Bangs"
+msgstr "Bangs"
+
+msgid "{bangs} pick engines for one search."
+msgstr "Los {bangs} eligen buscadores para una sola búsqueda."
+
+msgid "pages"
+msgstr "páginas"
+
+msgid "{n} off"
+msgstr "{n} desactivados"
+
+msgid "Supports"
+msgstr "Admite"
+
+msgid "{engine} in {category}"
+msgstr "{engine} en {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Siempre activas: la primera palabra de la consulta las activa."
+
+msgid "The same value, to paste below on another device"
+msgstr "El mismo valor, para pegarlo abajo en otro dispositivo"
+
+msgid "Paste a copied hash, then save"
+msgstr "Pega un hash copiado y guarda"
+
+msgid "Data"
+msgstr "Datos"
+
+msgid "Show all {n} rows"
+msgstr "Mostrar las {n} filas"
+
+msgid "Coordinates"
+msgstr "Coordenadas"
+
+msgid "Package"
+msgstr "Paquete"
+
+msgid "Results for “{query}”"
+msgstr "Resultados para «{query}»"
+
+msgid "Filters"
+msgstr "Filtros"
+
+msgid "No engine answered"
+msgstr "Ningún buscador respondió"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Los buscadores de abajo no respondieron a tiempo o devolvieron un error."
+
+msgid "Try again"
+msgstr "Intentar de nuevo"
+
+msgid "Engine errors"
+msgstr "Errores de los buscadores"
+
+msgid "No results for “{query}”"
+msgstr "No hay resultados para «{query}»"
+
+msgid "Check the spelling."
+msgstr "Comprueba la ortografía."
+
+msgid "Search all engines for “{query}”"
+msgstr "Buscar «{query}» en todos los buscadores"
+
+msgid "Search in"
+msgstr "Buscar en"
+
+msgid "Engines: {n} answered"
+msgstr "Buscadores: {n} respondieron"
+
+msgid "in {seconds} s"
+msgstr "en {seconds} s"
+
+msgid "{n} failed"
+msgstr "{n} fallaron"
+
+msgid "Status"
+msgstr "Estado"
+
+msgid "ok"
+msgstr "ok"
+
+msgid "Page"
+msgstr "Página"
+
+msgid "Pagination"
+msgstr "Paginación"
+
+msgid "About this search"
+msgstr "Acerca de esta búsqueda"
+
+msgid "Since the last restart of this instance."
+msgstr "Desde el último reinicio de esta instancia."
+
+msgid "Searches"
+msgstr "Búsquedas"
+
+msgid "Success"
+msgstr "Correctas"
+
+msgid "Errors"
+msgstr "Errores"
+
+msgid "Empty"
+msgstr "Vacías"
+
+msgid "Total time"
+msgstr "Tiempo total"
+
+msgid "Last call"
+msgstr "Última llamada"
+
+msgid "Last error"
+msgstr "Último error"
+
+msgid "{n} in a row"
+msgstr "{n} seguidas"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Buscadores que fallaron, están suspendidos o no encontraron nada varias veces seguidas en las últimas búsquedas."
+
+msgid "Empty in a row"
+msgstr "Vacías seguidas"
+
+msgid "No errors recorded since the last restart."
+msgstr "No se han registrado errores desde el último reinicio."
+
+msgid "{n} meanings"
+msgstr "{n} significados"
+
+msgid "Details"
+msgstr "Detalles"
+
+msgid "Forecast"
+msgstr "Pronóstico"
+
+msgid "Time"
+msgstr "Hora"
+
+msgid "Random value generator"
+msgstr "Generador de valores aleatorios"
+
+msgid "Statistics functions"
+msgstr "Funciones estadísticas"
+
+msgid "books"
+msgstr "libros"
+
+msgid "shopping"
+msgstr "compras"
+
+msgid "Stars"
+msgstr "Estrellas"
+
+msgid "Downloads"
+msgstr "Descargas"
+
+msgid "Duration"
+msgstr "Duración"
+
+msgid "Score"
+msgstr "Puntuación"
+
+msgid "This instance does not answer this request."
+msgstr "Esta instancia no responde a esta solicitud."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Puede que la dirección esté mal escrita o que la página se haya movido. Busca en su lugar lo que querías encontrar."
+
+msgid "Something went wrong"
+msgstr "Algo salió mal"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "La instancia no pudo generar esta página. Inténtalo de nuevo en un momento."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Esta dirección ha enviado más búsquedas de las que la instancia responde. Inténtalo de nuevo en {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Las solicitudes automatizadas están limitadas para evitar que los buscadores bloqueen esta instancia."
+
+msgid "RSS feed: “{query}”"
+msgstr "Feed RSS: «{query}»"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Añade esta dirección a un lector de feeds para seguir la búsqueda."
+
+msgid "Feed address"
+msgstr "Dirección del feed"
+
+msgid "Open in {instance}"
+msgstr "Abrir en {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} buscador"
+msgstr[1] "{n} buscadores"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} instancia está en línea."
+msgstr[1] "{n} instancias están en línea."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} archivo"
+msgstr[1] "{n} archivos"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Aproximadamente {n} resultado"
+msgstr[1] "Aproximadamente {n} resultados"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} buscador falló"
+msgstr[1] "{n} buscadores fallaron"

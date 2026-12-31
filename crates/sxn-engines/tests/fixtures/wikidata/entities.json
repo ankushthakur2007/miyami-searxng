@@ -1,0 +1,256 @@
+{
+ "entities": {
+  "Q90": {
+   "type": "item",
+   "id": "Q90",
+   "labels": {
+    "en": {
+     "language": "en",
+     "value": "Paris"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "capital and most populous city in France"
+    }
+   },
+   "claims": {
+    "P18": [
+     {
+      "mainsnak": {
+       "datavalue": {
+        "value": "La Tour Eiffel vue de la Tour Saint-Jacques, Paris août 2014 (2).jpg",
+        "type": "string"
+       }
+      }
+     }
+    ],
+    "P571": [
+     {
+      "mainsnak": {
+       "datavalue": {
+        "value": {
+         "time": "-0300-00-00T00:00:00Z",
+         "timezone": 0,
+         "before": 0,
+         "after": 0,
+         "precision": 7,
+         "calendarmodel": "http://www.wikidata.org/entity/Q1985786"
+        },
+        "type": "time"
+       }
+      }
+     }
+    ],
+    "P856": [
+     {
+      "mainsnak": {
+       "datavalue": {
+        "value": "https://www.paris.fr/",
+        "type": "string"
+       }
+      }
+     }
+    ],
+    "P17": [
+     {
+      "mainsnak": {
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 142,
+         "id": "Q142"
+        },
+        "type": "wikibase-entityid"
+       }
+      }
+     }
+    ]
+   },
+   "sitelinks": {
+    "enwiki": {
+     "site": "enwiki",
+     "title": "Paris"
+    },
+    "abstractwiki": {
+     "site": "abstractwiki",
+     "title": "Q90"
+    },
+    "acewiki": {
+     "site": "acewiki",
+     "title": "Paris"
+    },
+    "adywiki": {
+     "site": "adywiki",
+     "title": "Париж"
+    },
+    "afwiki": {
+     "site": "afwiki",
+     "title": "Parys"
+    },
+    "alswiki": {
+     "site": "alswiki",
+     "title": "Paris"
+    }
+   }
+  },
+  "Q483020": {
+   "type": "item",
+   "id": "Q483020",
+   "labels": {
+    "en": {
+     "language": "en",
+     "value": "Paris Saint-Germain FC"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "association football club in Paris, France having two UCL"
+    }
+   },
+   "claims": {
+    "P571": [
+     {
+      "mainsnak": {
+       "datavalue": {
+        "value": {
+         "time": "+1970-08-12T00:00:00Z",
+         "timezone": 0,
+         "before": 0,
+         "after": 0,
+         "precision": 11,
+         "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        },
+        "type": "time"
+       }
+      }
+     }
+    ],
+    "P856": [
+     {
+      "mainsnak": {
+       "datavalue": {
+        "value": "https://www.psg.fr",
+        "type": "string"
+       }
+      }
+     }
+    ],
+    "P17": [
+     {
+      "mainsnak": {
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 142,
+         "id": "Q142"
+        },
+        "type": "wikibase-entityid"
+       }
+      }
+     }
+    ]
+   },
+   "sitelinks": {
+    "enwiki": {
+     "site": "enwiki",
+     "title": "Paris Saint-Germain FC"
+    },
+    "abstractwiki": {
+     "site": "abstractwiki",
+     "title": "Q483020"
+    },
+    "afwiki": {
+     "site": "afwiki",
+     "title": "Paris Saint-Germain"
+    },
+    "amwiki": {
+     "site": "amwiki",
+     "title": "ፓሪስ ሴንት-ጀርሜይን የእግር ኳስ ክለብ"
+    }
+   }
+  },
+  "Q830149": {
+   "type": "item",
+   "id": "Q830149",
+   "labels": {
+    "en": {
+     "language": "en",
+     "value": "Paris"
+    }
+   },
+   "descriptions": {
+    "en": {
+     "language": "en",
+     "value": "city in and county seat of Lamar County, Texas, United States"
+    }
+   },
+   "claims": {
+    "P18": [
+     {
+      "mainsnak": {
+       "datavalue": {
+        "value": "Main Street at The Plaza Paris Texas DSC 0620 ad.jpg",
+        "type": "string"
+       }
+      }
+     }
+    ],
+    "P571": [
+     {
+      "mainsnak": {
+       "datavalue": {
+        "value": {
+         "time": "+1845-00-00T00:00:00Z",
+         "timezone": 0,
+         "before": 0,
+         "after": 0,
+         "precision": 9,
+         "calendarmodel": "http://www.wikidata.org/entity/Q1985727"
+        },
+        "type": "time"
+       }
+      }
+     }
+    ],
+    "P856": [
+     {
+      "mainsnak": {
+       "datavalue": {
+        "value": "http://www.paristexas.gov/",
+        "type": "string"
+       }
+      }
+     }
+    ],
+    "P17": [
+     {
+      "mainsnak": {
+       "datavalue": {
+        "value": {
+         "entity-type": "item",
+         "numeric-id": 30,
+         "id": "Q30"
+        },
+        "type": "wikibase-entityid"
+       }
+      }
+     }
+    ]
+   },
+   "sitelinks": {
+    "enwiki": {
+     "site": "enwiki",
+     "title": "Paris, Texas"
+    },
+    "arwiki": {
+     "site": "arwiki",
+     "title": "باريس (تكساس)"
+    }
+   }
+  }
+ },
+ "success": 1
+}

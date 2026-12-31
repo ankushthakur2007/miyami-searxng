@@ -1,0 +1,423 @@
+# miyami's own interface texts in si (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: si\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+
+msgid "Skip to content"
+msgstr "අන්තර්ගතයට යන්න"
+
+msgid "Menu"
+msgstr "මෙනුව"
+
+msgid "Main"
+msgstr "ප්‍රධාන සංචාලනය"
+
+msgid "Switch theme"
+msgstr "තේමාව මාරු කරන්න"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "පාර-සෙවුම් යන්ත්‍රයකි. ලුහුබැඳීම් නැත, පැතිකඩ නැත, දැන්වීම් නැත."
+
+msgid "Footer"
+msgstr "පාදකය"
+
+msgid "Search syntax"
+msgstr "සෙවුම් කාරක රීති"
+
+msgid "Previous image"
+msgstr "පෙර රූපය"
+
+msgid "Next image"
+msgstr "ඊළඟ රූපය"
+
+msgid "Visit page"
+msgstr "පිටුවට යන්න"
+
+msgid "Open image"
+msgstr "රූපය අරින්න"
+
+msgid "Remove {host}"
+msgstr "{host} ඉවත් කරන්න"
+
+msgid "Loading more results…"
+msgstr "තවත් ප්‍රතිඵල පූරණය වෙමින්…"
+
+msgid "Page {n}"
+msgstr "පිටුව {n}"
+
+msgid "Page {n} loaded"
+msgstr "පිටුව {n} පූරණය විය"
+
+msgid "Retry"
+msgstr "යළි උත්සාහ කරන්න"
+
+msgid "loading…"
+msgstr "පූරණය වෙමින්…"
+
+msgid "no preview"
+msgstr "පෙරදසුනක් නැත"
+
+msgid "The original could not be loaded"
+msgstr "මුල් රූපය පූරණය කළ නොහැකි විය"
+
+msgid "Error {status}"
+msgstr "දෝෂය {status}"
+
+msgid "Search the web."
+msgstr "වියමනේ සොයන්න."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} යන්ත්‍රයක් තෝරයි"
+
+msgid "{bang} a category"
+msgstr "{bang} ප්‍රවර්ගයක්"
+
+msgid "{lang} a language"
+msgstr "{lang} භාෂාවක්"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} කාල සීමාවක්"
+
+msgid "Your feed"
+msgstr "ඔබගේ පෝෂකය"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "RSS හෝ Atom පෝෂකයක් එක් කරන්න…"
+
+msgid "RSS or Atom feed URL"
+msgstr "RSS හෝ Atom පෝෂකයේ URL"
+
+msgid "Add"
+msgstr "එක් කරන්න"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "තවම පෝෂක නැත. RSS හෝ Atom පෝෂකයක ලිපිනය අලවන්න."
+
+msgid "Recent searches"
+msgstr "මෑත සෙවීම්"
+
+msgid "Engine shortcuts ({n})"
+msgstr "යන්ත්‍ර කෙටිමං ({n})"
+
+msgid "Pages"
+msgstr "පිටු"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "දැන් මාර්ගගතව සිටින පොදු SearXNG සේවාදායක (ලැයිස්තුව {link} වෙතින්). එහි සෙවීමට එකක් අරින්න, නැතහොත් miyami ඔබ වෙනුවෙන් ඒවායින් විමසීමට මෙහි {bang} යොදන්න."
+
+msgid "Instance"
+msgstr "සේවාදායකය"
+
+msgid "{seconds} s"
+msgstr "තත්. {seconds}"
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "එහි සොයන්න"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "searx.space නාමාවලියට දැන් ළඟා විය නොහැක. විනාඩියකින් යළි උත්සාහ කරන්න."
+
+msgid "Categories"
+msgstr "ප්‍රවර්ග"
+
+msgid "Show details"
+msgstr "විස්තර පෙන්වන්න"
+
+msgid "More facts"
+msgstr "තවත් තොරතුරු"
+
+msgid "Official website"
+msgstr "නිල වියමන අඩවිය"
+
+msgid "Found by"
+msgstr "සොයාගත්තේ"
+
+msgid "Image results"
+msgstr "රූප ප්‍රතිඵල"
+
+msgid "Format"
+msgstr "ආකෘතිය"
+
+msgid "View image: {title}"
+msgstr "රූපය බලන්න: {title}"
+
+msgid "No images for “{query}”"
+msgstr "“{query}” සඳහා රූප නැත"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "රූප යන්ත්‍රවලට කිසිවක් හමු නොවීය. වෙනත් වචන උත්සාහ කරන්න, නැතහොත් මෙහි සොයන්න:"
+
+msgid "Video results"
+msgstr "දෘශ්‍යක ප්‍රතිඵල"
+
+msgid "Play {title}"
+msgstr "{title} වාදනය කරන්න"
+
+msgid "No videos for “{query}”"
+msgstr "“{query}” සඳහා දෘශ්‍යක නැත"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "දෘශ්‍යක යන්ත්‍රවලට කිසිවක් හමු නොවීය. වෙනත් වචන උත්සාහ කරන්න, නැතහොත් මෙහි සොයන්න:"
+
+msgid "Search query"
+msgstr "සෙවුම් පදය"
+
+msgid "Sections"
+msgstr "කොටස්"
+
+msgid "Plugins"
+msgstr "ප්ලගීන"
+
+msgid "Preferences saved."
+msgstr "අභිප්‍රේත සුරැකිණි."
+
+msgid "The tab a search starts in"
+msgstr "සෙවුමක් ආරම්භ වන පටිත්ත"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "ලිපියක විවෘත ප්‍රවේශ අනුවාදයක් ඇත්නම් එය අරියි"
+
+msgid "Limit the results by their age"
+msgstr "ප්‍රතිඵල ඒවායේ වයස අනුව සීමා කරන්න"
+
+msgid "Behaviour"
+msgstr "හැසිරීම"
+
+msgid "Leaks"
+msgstr "දත්ත කාන්දු"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "යන්ත්‍රයක් එක් ප්‍රවර්ගයක අක්‍රියව තබා තවෙකක සක්‍රියව තැබිය හැක."
+
+msgid "Bangs"
+msgstr "බෑන්ග්"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} එක් සෙවුමකට යන්ත්‍ර තෝරයි."
+
+msgid "pages"
+msgstr "පිටු"
+
+msgid "{n} off"
+msgstr "{n} අක්‍රියයි"
+
+msgid "Supports"
+msgstr "සහාය දක්වයි"
+
+msgid "{engine} in {category}"
+msgstr "{category} හි {engine}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "සැමවිට සක්‍රියයි: විමසුමේ පළමු වචනය ඒවා කැඳවයි."
+
+msgid "The same value, to paste below on another device"
+msgstr "එම අගයම, වෙනත් උපාංගයක පහත ඇලවීමට"
+
+msgid "Paste a copied hash, then save"
+msgstr "පිටපත් කළ හෑෂ් එක අලවා, සුරකින්න"
+
+msgid "Data"
+msgstr "දත්ත"
+
+msgid "Show all {n} rows"
+msgstr "පේළි {n} ම පෙන්වන්න"
+
+msgid "Coordinates"
+msgstr "ඛණ්ඩාංක"
+
+msgid "Package"
+msgstr "ඇසුරුම"
+
+msgid "Results for “{query}”"
+msgstr "“{query}” සඳහා ප්‍රතිඵල"
+
+msgid "Filters"
+msgstr "පෙරහන්"
+
+msgid "No engine answered"
+msgstr "කිසිදු යන්ත්‍රයක් පිළිතුරු දුන්නේ නැත"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "පහත යන්ත්‍ර නියමිත වේලාවට පිළිතුරු දුන්නේ නැත, නැතහොත් දෝෂයක් ලබා දුන්නේය."
+
+msgid "Try again"
+msgstr "නැවත උත්සාහ කරන්න"
+
+msgid "Engine errors"
+msgstr "යන්ත්‍ර දෝෂ"
+
+msgid "No results for “{query}”"
+msgstr "“{query}” සඳහා ප්‍රතිඵල නැත"
+
+msgid "Check the spelling."
+msgstr "අක්ෂර වින්‍යාසය බලන්න."
+
+msgid "Search all engines for “{query}”"
+msgstr "සියලු යන්ත්‍රවල “{query}” සොයන්න"
+
+msgid "Search in"
+msgstr "මෙහි සොයන්න:"
+
+msgid "Engines: {n} answered"
+msgstr "යන්ත්‍ර: {n} ක් පිළිතුරු දුන්නේය"
+
+msgid "in {seconds} s"
+msgstr "තත්. {seconds} කින්"
+
+msgid "{n} failed"
+msgstr "{n} ක් අසාර්ථකයි"
+
+msgid "Status"
+msgstr "තත්වය"
+
+msgid "ok"
+msgstr "හරි"
+
+msgid "Page"
+msgstr "පිටුව"
+
+msgid "Pagination"
+msgstr "පිටු අංකනය"
+
+msgid "About this search"
+msgstr "මෙම සෙවුම ගැන"
+
+msgid "Since the last restart of this instance."
+msgstr "මෙම සේවාදායකය අවසන් වරට යළි ඇරඹූ දා සිට."
+
+msgid "Searches"
+msgstr "සෙවීම්"
+
+msgid "Success"
+msgstr "සාර්ථක"
+
+msgid "Errors"
+msgstr "දෝෂ"
+
+msgid "Empty"
+msgstr "හිස්"
+
+msgid "Total time"
+msgstr "මුළු කාලය"
+
+msgid "Last call"
+msgstr "අවසන් ඇමතුම"
+
+msgid "Last error"
+msgstr "අවසන් දෝෂය"
+
+msgid "{n} in a row"
+msgstr "පිට පිට {n}"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "මෑත සෙවීම්වලදී අසාර්ථක වූ, අත්හිටුවා ඇති හෝ කිහිප වරක් පිට පිට කිසිවක් සොයා නොගත් යන්ත්‍ර."
+
+msgid "Empty in a row"
+msgstr "පිට පිට හිස්"
+
+msgid "No errors recorded since the last restart."
+msgstr "අවසන් යළි ඇරඹීමෙන් පසු දෝෂ වාර්තා වී නැත."
+
+msgid "{n} meanings"
+msgstr "තේරුම් {n}"
+
+msgid "Details"
+msgstr "විස්තර"
+
+msgid "Forecast"
+msgstr "පුරෝකථනය"
+
+msgid "Time"
+msgstr "වේලාව"
+
+msgid "Random value generator"
+msgstr "අහඹු අගය උත්පාදකය"
+
+msgid "Statistics functions"
+msgstr "සංඛ්‍යාන ශ්‍රිත"
+
+msgid "books"
+msgstr "පොත්"
+
+msgid "shopping"
+msgstr "සාප්පු සවාරි"
+
+msgid "Stars"
+msgstr "තරු"
+
+msgid "Downloads"
+msgstr "බාගැනීම්"
+
+msgid "Duration"
+msgstr "කාල සීමාව"
+
+msgid "Score"
+msgstr "ලකුණු"
+
+msgid "This instance does not answer this request."
+msgstr "මෙම සේවාදායකය මෙම ඉල්ලීමට පිළිතුරු නොදේ."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "ලිපිනය වැරදියට ලියා ඇතුවා විය හැක, නැතහොත් පිටුව ගෙන ගොස් ඇත. ඒ වෙනුවට ඔබ සෙවූ දේ සොයන්න."
+
+msgid "Something went wrong"
+msgstr "යමක් වැරදී ඇත"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "සේවාදායකයට මෙම පිටුව තැනීමට නොහැකි විය. මොහොතකින් යළි උත්සාහ කරන්න."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "මෙම ලිපිනය සේවාදායකය පිළිතුරු දෙන ප්‍රමාණයට වඩා සෙවීම් යවා ඇත. {time} කට පසු යළි උත්සාහ කරන්න."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "සෙවුම් යන්ත්‍ර මෙම සේවාදායකය අවහිර කිරීම වැළැක්වීමට ස්වයංක්‍රීය ඉල්ලීම් සීමා කර ඇත."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS පෝෂකය: “{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "සෙවුම අනුගමනය කිරීමට මෙම ලිපිනය පෝෂක කියවනයකට එක් කරන්න."
+
+msgid "Feed address"
+msgstr "පෝෂක ලිපිනය"
+
+msgid "Open in {instance}"
+msgstr "{instance} හි අරින්න"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "යන්ත්‍ර {n}"
+msgstr[1] "යන්ත්‍ර {n}"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "සේවාදායක {n} ක් මාර්ගගතයි."
+msgstr[1] "සේවාදායක {n} ක් මාර්ගගතයි."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "ගොනු {n}"
+msgstr[1] "ගොනු {n}"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "ප්‍රතිඵල {n} ක් පමණ"
+msgstr[1] "ප්‍රතිඵල {n} ක් පමණ"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "යන්ත්‍ර {n} ක් අසාර්ථකයි"
+msgstr[1] "යන්ත්‍ර {n} ක් අසාර්ථකයි"
+
+msgid "close"
+msgstr "වසන්න"
+
+msgid "Results"
+msgstr "ප්‍රතිඵල"

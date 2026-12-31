@@ -1,0 +1,13 @@
+{% if result.content %}<p class="result__snippet">{{ result.content }}</p>{% endif %}
+{# the short values are in the meta line above #}
+{% if result.metadata %}{% set_global long = [] %}{% for entry in result.metadata %}{% if entry[1] | length > 32 %}{% set_global long = long | concat(with=[entry]) %}{% endif %}{% endfor %}
+{% if long %}
+<dl class="result__attrs">
+  {% for entry in long %}<dt>{{ entry[0] | meta_label }}</dt>
+<dd>{{ entry[1] }}</dd>{% endfor %}
+</dl>
+{% endif %}{% endif %}
+{# the player is only loaded when the user asks for it #}
+{% if result.iframe_src %}<div class="result__media"><button class="button button--small" type="button" data-embed="{{ result.iframe_src }}" data-title="{{ result.title }}">
+  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>{{ t(s="show media", en="Show media", cap=true) }}</button>
+</div>{% endif %}

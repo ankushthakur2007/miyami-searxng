@@ -1,0 +1,436 @@
+# miyami's own interface texts in sk (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: sk\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n == 1 ? 0 : n % 1 == 0 && n >= 2 && n <= 4 ? 1 : n % 1 != 0 ? 2: 3);\n"
+
+msgid "Skip to content"
+msgstr "Prejsť na obsah"
+
+msgid "Menu"
+msgstr "Ponuka"
+
+msgid "Main"
+msgstr "Hlavná navigácia"
+
+msgid "Switch theme"
+msgstr "Prepnúť motív"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "metavyhľadávač. Žiadne sledovanie, žiadny profil, žiadne reklamy."
+
+msgid "Footer"
+msgstr "Päta"
+
+msgid "Search syntax"
+msgstr "Syntax vyhľadávania"
+
+msgid "Previous image"
+msgstr "Predchádzajúci obrázok"
+
+msgid "Next image"
+msgstr "Ďalší obrázok"
+
+msgid "Visit page"
+msgstr "Navštíviť stránku"
+
+msgid "Open image"
+msgstr "Otvoriť obrázok"
+
+msgid "Remove {host}"
+msgstr "Odstrániť {host}"
+
+msgid "Loading more results…"
+msgstr "Načítavajú sa ďalšie výsledky…"
+
+msgid "Page {n}"
+msgstr "Strana {n}"
+
+msgid "Page {n} loaded"
+msgstr "Strana {n} načítaná"
+
+msgid "Retry"
+msgstr "Skúsiť znova"
+
+msgid "loading…"
+msgstr "načítava sa…"
+
+msgid "no preview"
+msgstr "bez náhľadu"
+
+msgid "The original could not be loaded"
+msgstr "Originál sa nepodarilo načítať"
+
+msgid "Error {status}"
+msgstr "Chyba {status}"
+
+msgid "Search the web."
+msgstr "Hľadajte na webe."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} vyberie vyhľadávač"
+
+msgid "{bang} a category"
+msgstr "{bang} kategóriu"
+
+msgid "{lang} a language"
+msgstr "{lang} jazyk"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} časový limit"
+
+msgid "Your feed"
+msgstr "Váš kanál"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Pridať kanál RSS alebo Atom…"
+
+msgid "RSS or Atom feed URL"
+msgstr "URL kanála RSS alebo Atom"
+
+msgid "Add"
+msgstr "Pridať"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Zatiaľ žiadne kanály. Vložte adresu kanála RSS alebo Atom."
+
+msgid "Recent searches"
+msgstr "Nedávne vyhľadávania"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Skratky vyhľadávačov ({n})"
+
+msgid "Pages"
+msgstr "Stránky"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Verejné inštancie SearXNG, ktoré sú práve online (zoznam pochádza z {link}). Otvorte niektorú a hľadajte tam, alebo tu použite {bang} a miyami sa ich opýta za vás."
+
+msgid "Instance"
+msgstr "Inštancia"
+
+msgid "{seconds} s"
+msgstr "{seconds} s"
+
+msgid "{n} %"
+msgstr "{n} %"
+
+msgid "Search there"
+msgstr "Hľadať tam"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "Katalóg searx.space teraz nie je dostupný. Skúste to znova o minútu."
+
+msgid "Categories"
+msgstr "Kategórie"
+
+msgid "Show details"
+msgstr "Zobraziť podrobnosti"
+
+msgid "More facts"
+msgstr "Ďalšie údaje"
+
+msgid "Official website"
+msgstr "Oficiálna stránka"
+
+msgid "Found by"
+msgstr "Našli"
+
+msgid "Image results"
+msgstr "Výsledky obrázkov"
+
+msgid "Format"
+msgstr "Formát"
+
+msgid "View image: {title}"
+msgstr "Zobraziť obrázok: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Žiadne obrázky pre „{query}“"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Vyhľadávače obrázkov nič nenašli. Skúste iné slová alebo hľadajte v kategórii"
+
+msgid "Video results"
+msgstr "Výsledky videí"
+
+msgid "Play {title}"
+msgstr "Prehrať {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Žiadne videá pre „{query}“"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Vyhľadávače videí nič nenašli. Skúste iné slová alebo hľadajte v kategórii"
+
+msgid "Search query"
+msgstr "Hľadaný výraz"
+
+msgid "Sections"
+msgstr "Sekcie"
+
+msgid "Plugins"
+msgstr "Pluginy"
+
+msgid "Preferences saved."
+msgstr "Nastavenia uložené."
+
+msgid "The tab a search starts in"
+msgstr "Karta, na ktorej sa vyhľadávanie začína"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Otvorí voľne prístupnú verziu článku, ak existuje"
+
+msgid "Limit the results by their age"
+msgstr "Obmedzí výsledky podľa veku"
+
+msgid "Behaviour"
+msgstr "Správanie"
+
+msgid "Leaks"
+msgstr "Úniky údajov"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Vyhľadávač môže byť v jednej kategórii vypnutý a v inej zapnutý."
+
+msgid "Bangs"
+msgstr "Bangy"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} vyberú vyhľadávače pre jedno vyhľadávanie."
+
+msgid "pages"
+msgstr "strany"
+
+msgid "{n} off"
+msgstr "vypnuté: {n}"
+
+msgid "Supports"
+msgstr "Podporuje"
+
+msgid "{engine} in {category}"
+msgstr "{engine} v kategórii {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Vždy zapnuté: zavolá ich prvé slovo dopytu."
+
+msgid "The same value, to paste below on another device"
+msgstr "Rovnaká hodnota, na vloženie nižšie na inom zariadení"
+
+msgid "Paste a copied hash, then save"
+msgstr "Vložte skopírovaný hash a uložte"
+
+msgid "Data"
+msgstr "Údaje"
+
+msgid "Show all {n} rows"
+msgstr "Zobraziť všetky riadky ({n})"
+
+msgid "Coordinates"
+msgstr "Súradnice"
+
+msgid "Package"
+msgstr "Balík"
+
+msgid "Results for “{query}”"
+msgstr "Výsledky pre „{query}“"
+
+msgid "Filters"
+msgstr "Filtre"
+
+msgid "No engine answered"
+msgstr "Žiadny vyhľadávač neodpovedal"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Nižšie uvedené vyhľadávače neodpovedali včas alebo vrátili chybu."
+
+msgid "Try again"
+msgstr "Skúsiť znova"
+
+msgid "Engine errors"
+msgstr "Chyby vyhľadávačov"
+
+msgid "No results for “{query}”"
+msgstr "Žiadne výsledky pre „{query}“"
+
+msgid "Check the spelling."
+msgstr "Skontrolujte pravopis."
+
+msgid "Search all engines for “{query}”"
+msgstr "Hľadať „{query}“ vo všetkých vyhľadávačoch"
+
+msgid "Search in"
+msgstr "Hľadať v"
+
+msgid "Engines: {n} answered"
+msgstr "Vyhľadávače: odpovedalo {n}"
+
+msgid "in {seconds} s"
+msgstr "za {seconds} s"
+
+msgid "{n} failed"
+msgstr "zlyhalo {n}"
+
+msgid "Status"
+msgstr "Stav"
+
+msgid "ok"
+msgstr "ok"
+
+msgid "Page"
+msgstr "Strana"
+
+msgid "Pagination"
+msgstr "Stránkovanie"
+
+msgid "About this search"
+msgstr "O tomto vyhľadávaní"
+
+msgid "Since the last restart of this instance."
+msgstr "Od posledného reštartu tejto inštancie."
+
+msgid "Searches"
+msgstr "Vyhľadávania"
+
+msgid "Success"
+msgstr "Úspešné"
+
+msgid "Errors"
+msgstr "Chyby"
+
+msgid "Empty"
+msgstr "Prázdne"
+
+msgid "Total time"
+msgstr "Celkový čas"
+
+msgid "Last call"
+msgstr "Posledné volanie"
+
+msgid "Last error"
+msgstr "Posledná chyba"
+
+msgid "{n} in a row"
+msgstr "{n} za sebou"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Vyhľadávače, ktoré pri posledných vyhľadávaniach zlyhali, sú pozastavené alebo niekoľkokrát za sebou nič nenašli."
+
+msgid "Empty in a row"
+msgstr "Prázdne za sebou"
+
+msgid "No errors recorded since the last restart."
+msgstr "Od posledného reštartu neboli zaznamenané žiadne chyby."
+
+msgid "{n} meanings"
+msgstr "Významy: {n}"
+
+msgid "Details"
+msgstr "Podrobnosti"
+
+msgid "Forecast"
+msgstr "Predpoveď"
+
+msgid "Time"
+msgstr "Čas"
+
+msgid "Random value generator"
+msgstr "Generátor náhodných hodnôt"
+
+msgid "Statistics functions"
+msgstr "Štatistické funkcie"
+
+msgid "books"
+msgstr "knihy"
+
+msgid "shopping"
+msgstr "nákupy"
+
+msgid "Stars"
+msgstr "Hviezdičky"
+
+msgid "Downloads"
+msgstr "Stiahnutia"
+
+msgid "Duration"
+msgstr "Dĺžka"
+
+msgid "Score"
+msgstr "Skóre"
+
+msgid "This instance does not answer this request."
+msgstr "Táto inštancia na túto požiadavku neodpovedá."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Adresa môže byť zle napísaná alebo bola stránka presunutá. Skúste namiesto toho vyhľadať to, čo ste hľadali."
+
+msgid "Something went wrong"
+msgstr "Niečo sa pokazilo"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Inštancia nemohla túto stránku vytvoriť. Skúste to znova o chvíľu."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Z tejto adresy prišlo viac vyhľadávaní, než na koľko inštancia odpovedá. Skúste to znova o {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Automatizované požiadavky sú obmedzené, aby vyhľadávače túto inštanciu nezablokovali."
+
+msgid "RSS feed: “{query}”"
+msgstr "Kanál RSS: „{query}“"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Pridajte túto adresu do čítačky kanálov a sledujte vyhľadávanie."
+
+msgid "Feed address"
+msgstr "Adresa kanála"
+
+msgid "Open in {instance}"
+msgstr "Otvoriť v {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} vyhľadávač"
+msgstr[1] "{n} vyhľadávače"
+msgstr[2] "{n} vyhľadávača"
+msgstr[3] "{n} vyhľadávačov"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} inštancia je online."
+msgstr[1] "{n} inštancie sú online."
+msgstr[2] "{n} inštancie je online."
+msgstr[3] "{n} inštancií je online."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} súbor"
+msgstr[1] "{n} súbory"
+msgstr[2] "{n} súboru"
+msgstr[3] "{n} súborov"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Približne {n} výsledok"
+msgstr[1] "Približne {n} výsledky"
+msgstr[2] "Približne {n} výsledku"
+msgstr[3] "Približne {n} výsledkov"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} vyhľadávač zlyhal"
+msgstr[1] "{n} vyhľadávače zlyhali"
+msgstr[2] "{n} vyhľadávača zlyhalo"
+msgstr[3] "{n} vyhľadávačov zlyhalo"
+
+msgid "close"
+msgstr "zavrieť"
+
+msgid "DOI Resolver"
+msgstr "Resolver DOI"
+
+msgid "Results"
+msgstr "Výsledky"

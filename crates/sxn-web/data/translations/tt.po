@@ -1,0 +1,1328 @@
+# Tatar translations for PROJECT.
+# Copyright (C) 2024 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2024.
+# Amirkhandrend-Nicest-XII
+# <Amirkhandrend-Nicest-XII@users.noreply.translate.codeberg.org>, 2024.
+# <amirkhandrend-nicest-xii@users.noreply.translate.codeberg.org>, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025.
+# Amirkhandrend-Nicest-XII <amirkhandrend-nicest-xii@noreply.codeberg.org>,
+# 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-05-26 00:44+0000\n"
+"Last-Translator: Amirkhandrend-Nicest-XII <amirkhandrend-nicest-"
+"xii@noreply.codeberg.org>\n"
+"Language: tt\n"
+"Language-Team: Tatar "
+"<https://translate.codeberg.org/projects/searxng/searxng/tt/>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "without further subgrouping"
+msgstr "төркемләшер киләсе бүлүдән башка"
+
+msgid "other"
+msgstr "башка"
+
+msgid "apps"
+msgstr "кушымталар"
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr "сүзлекләр"
+
+msgid "files"
+msgstr "файллар"
+
+msgid "general"
+msgstr "гомуми"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "сурәтләр"
+
+msgid "it"
+msgstr "МТ"
+
+msgid "lyrics"
+msgstr "җыр текстлары"
+
+msgid "map"
+msgstr "хариталар"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "моң"
+
+msgid "news"
+msgstr "яңалыклар"
+
+msgid "onions"
+msgstr ".onion"
+
+msgid "packages"
+msgstr "пакетлар"
+
+msgid "q&a"
+msgstr "сораулар вә җаваплар"
+
+msgid "radio"
+msgstr "радио"
+
+msgid "repos"
+msgstr "сакланмалар (репозиторилар)"
+
+msgid "science"
+msgstr "фән"
+
+msgid "scientific publications"
+msgstr "фәнни басмалар"
+
+msgid "social media"
+msgstr "социаль челтәрләр"
+
+msgid "software wikis"
+msgstr "програм викисы"
+
+msgid "stock images"
+msgstr ""
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr "ТВ"
+
+msgid "videos"
+msgstr "видео"
+
+msgid "weather"
+msgstr ""
+
+msgid "web"
+msgstr "веб"
+
+msgid "auto"
+msgstr "автоматик"
+
+msgid "light"
+msgstr "ак"
+
+msgid "dark"
+msgstr "караңгы"
+
+msgid "black"
+msgstr "кара"
+
+msgid "Uptime"
+msgstr "Эш вакыты"
+
+msgid "About"
+msgstr "Програм турында"
+
+msgid "Average temp."
+msgstr "Уртача темперура"
+
+msgid "Cloud cover"
+msgstr "болытлылык"
+
+msgid "Condition"
+msgstr "шартлар"
+
+msgid "Current condition"
+msgstr "Хәзерге шартлар"
+
+msgid "Evening"
+msgstr "Кич"
+
+msgid "Feels like"
+msgstr "Сизелә"
+
+msgid "Humidity"
+msgstr "Дымлылык"
+
+msgid "Max temp."
+msgstr "Чик темп."
+
+msgid "Min temp."
+msgstr "Мин. темп."
+
+msgid "Morning"
+msgstr "Иртә"
+
+msgid "Night"
+msgstr "Төн"
+
+msgid "Noon"
+msgstr "Төш"
+
+msgid "Pressure"
+msgstr "Басым"
+
+msgid "Sunrise"
+msgstr "Кояш чыгу"
+
+msgid "Sunset"
+msgstr "Кояш баю"
+
+msgid "Temperature"
+msgstr "Температура"
+
+msgid "UV index"
+msgstr "УШ индексы"
+
+msgid "Visibility"
+msgstr "Күренүчәнлек"
+
+msgid "Wind"
+msgstr "Җил"
+
+msgid "Clear sky"
+msgstr ""
+
+msgid "Partly cloudy"
+msgstr ""
+
+msgid "Cloudy"
+msgstr ""
+
+msgid "Fair"
+msgstr ""
+
+msgid "Fog"
+msgstr "Төмән"
+
+msgid "Light rain and thunder"
+msgstr ""
+
+msgid "Light rain showers and thunder"
+msgstr ""
+
+msgid "Light rain showers"
+msgstr ""
+
+msgid "Light rain"
+msgstr ""
+
+msgid "Rain and thunder"
+msgstr "Яшенле яңгыр"
+
+msgid "Rain showers and thunder"
+msgstr ""
+
+msgid "Rain showers"
+msgstr ""
+
+msgid "Rain"
+msgstr "Яңгыр"
+
+msgid "Heavy rain and thunder"
+msgstr ""
+
+msgid "Heavy rain showers and thunder"
+msgstr ""
+
+msgid "Heavy rain showers"
+msgstr ""
+
+msgid "Heavy rain"
+msgstr ""
+
+msgid "Light sleet and thunder"
+msgstr ""
+
+msgid "Light sleet showers and thunder"
+msgstr ""
+
+msgid "Light sleet showers"
+msgstr ""
+
+msgid "Light sleet"
+msgstr ""
+
+msgid "Sleet and thunder"
+msgstr ""
+
+msgid "Sleet showers and thunder"
+msgstr ""
+
+msgid "Sleet showers"
+msgstr ""
+
+msgid "Sleet"
+msgstr ""
+
+msgid "Heavy sleet and thunder"
+msgstr ""
+
+msgid "Heavy sleet showers and thunder"
+msgstr ""
+
+msgid "Heavy sleet showers"
+msgstr ""
+
+msgid "Heavy sleet"
+msgstr ""
+
+msgid "Light snow and thunder"
+msgstr ""
+
+msgid "Light snow showers and thunder"
+msgstr ""
+
+msgid "Light snow showers"
+msgstr ""
+
+msgid "Light snow"
+msgstr ""
+
+msgid "Snow and thunder"
+msgstr ""
+
+msgid "Snow showers and thunder"
+msgstr ""
+
+msgid "Snow showers"
+msgstr ""
+
+msgid "Snow"
+msgstr ""
+
+msgid "Heavy snow and thunder"
+msgstr ""
+
+msgid "Heavy snow showers and thunder"
+msgstr ""
+
+msgid "Heavy snow showers"
+msgstr ""
+
+msgid "Heavy snow"
+msgstr ""
+
+msgid "subscribers"
+msgstr "язылучы"
+
+msgid "posts"
+msgstr "язма"
+
+msgid "active users"
+msgstr "актив кулланучы"
+
+msgid "comments"
+msgstr ""
+
+msgid "user"
+msgstr "кулланучы"
+
+msgid "community"
+msgstr "берләшмә"
+
+msgid "points"
+msgstr "нокта"
+
+msgid "title"
+msgstr "исем"
+
+msgid "author"
+msgstr "автор"
+
+msgid "open"
+msgstr "ачык"
+
+msgid "closed"
+msgstr "ябык"
+
+msgid "answered"
+msgstr ""
+
+msgid "No item found"
+msgstr "Нәтиҗә табылмады"
+
+msgid "Source"
+msgstr "Чыганак"
+
+msgid "Error loading the next page"
+msgstr ""
+
+msgid "close"
+msgstr ""
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr ""
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr ""
+
+msgid "open search result"
+msgstr ""
+
+msgid "go to previous page"
+msgstr ""
+
+msgid "reload page from the server"
+msgstr ""
+
+msgid "open the result in a new tab"
+msgstr ""
+
+msgid "select previous search result"
+msgstr ""
+
+msgid "select next search result"
+msgstr ""
+
+msgid "scroll one page up"
+msgstr ""
+
+msgid "scroll half a page down"
+msgstr ""
+
+msgid "scroll one page down"
+msgstr ""
+
+msgid "scroll to the top of the page"
+msgstr ""
+
+msgid "scroll half a page up"
+msgstr ""
+
+msgid "scroll to the bottom of the page"
+msgstr ""
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Хаталы көйләүләр; сезнең көйләүләрне үзгәртегезче"
+
+msgid "Invalid settings"
+msgstr "Хаталы көйләүләр"
+
+msgid "search error"
+msgstr "эзләү хатасы"
+
+msgid "timeout"
+msgstr "вакыт бетте"
+
+msgid "parsing error"
+msgstr "тану хатасы"
+
+msgid "HTTP protocol error"
+msgstr "HTTP протоколының хатасы"
+
+msgid "network error"
+msgstr "челтәр хатасы"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "SSL хатасы: сертификатны тикшереп булмады"
+
+msgid "unexpected crash"
+msgstr "көтмәгән сафтан чыгу"
+
+msgid "HTTP error"
+msgstr "HTTP хатасы"
+
+msgid "HTTP connection error"
+msgstr "HTTP тоташу хатасы"
+
+msgid "proxy error"
+msgstr "прокси хатасы"
+
+#, fuzzy
+msgid "CAPTCHA"
+msgstr "КАПЧА"
+
+msgid "too many requests"
+msgstr "артык күп сораулар"
+
+msgid "access denied"
+msgstr "рөхсәт тыелган"
+
+msgid "server API error"
+msgstr "сервер API'ының хатасы"
+
+msgid "Suspended"
+msgstr "Туктатылды"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} минут элек"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} сәгать, {minutes} минут элек"
+
+msgid "Generate different random values"
+msgstr "Төрле очраклы кыйммәтләрне чыгара"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr ""
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr ""
+
+msgid "Show route in map .."
+msgstr ""
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (ИСКЕРГӘН)"
+
+msgid "This entry has been superseded by"
+msgstr ""
+
+msgid "Channel"
+msgstr "Канал"
+
+msgid "bitrate"
+msgstr "битрейт"
+
+msgid "votes"
+msgstr "тавыш"
+
+msgid "clicks"
+msgstr "басу саны"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+
+msgid "The image could not be downloaded."
+msgstr "Сурәтне йөкләнеп булмады."
+
+msgid "Language"
+msgstr "Тел"
+
+msgid "Book rating"
+msgstr "Китап билгесе"
+
+msgid "File quality"
+msgstr "Файл сыйфаты"
+
+msgid "Ahmia blacklist"
+msgstr ""
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr ""
+
+msgid "Calculator"
+msgstr ""
+
+msgid "Parses and solves mathematical expressions."
+msgstr ""
+
+msgid "Hash plugin"
+msgstr ""
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+
+msgid "hash digest"
+msgstr ""
+
+msgid "Hostnames plugin"
+msgstr ""
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+
+msgid "Infinite scroll"
+msgstr ""
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+
+msgid "Open Access DOI rewrite"
+msgstr ""
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+
+msgid "Self Information"
+msgstr "Үз турында мәгълүмат"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+
+msgid "Your IP is: "
+msgstr "Сезнең IP адресы: "
+
+msgid "Your user-agent is: "
+msgstr "Сезнең браузер турында мәгълүмат: "
+
+msgid "Timezones plugin"
+msgstr ""
+
+msgid "Display the current time on different time zones."
+msgstr ""
+
+msgid "Tor check plugin"
+msgstr "Tor тикшерүне кушылмасы"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr ""
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr ""
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr ""
+
+msgid "Tracker URL remover"
+msgstr "Сылтама күзәтүне бетерү"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr ""
+
+msgid "Unit converter plugin"
+msgstr ""
+
+msgid "Convert between units"
+msgstr ""
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Сәхифә табылмады"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr ""
+
+msgid "search page"
+msgstr "эзләү сылтамасы"
+
+msgid "Donate"
+msgstr "Иганә итү"
+
+msgid "Preferences"
+msgstr "Көйләүләр"
+
+msgid "Powered by"
+msgstr "Эшләүче"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "шәхсилекне хөрмәтләүче, ачык метаэзләгеч"
+
+msgid "Source code"
+msgstr "Чыганак коды"
+
+msgid "Issue tracker"
+msgstr "Мәсьәлә турында хәбәрләү"
+
+msgid "Engine stats"
+msgstr "Эзләгәч статистикасы"
+
+msgid "Public instances"
+msgstr ""
+
+msgid "Privacy policy"
+msgstr "Шәхсилек сәясәте"
+
+msgid "Contact instance maintainer"
+msgstr ""
+
+msgid "Click on the magnifier to perform search"
+msgstr ""
+
+msgid "Length"
+msgstr "Озынлык"
+
+msgid "Views"
+msgstr "Карау"
+
+msgid "Author"
+msgstr "Автор"
+
+msgid "cached"
+msgstr "кәшләнгән"
+
+msgid "No HTTPS"
+msgstr "HTTPS'сыз"
+
+msgid "View error logs and submit a bug report"
+msgstr ""
+
+msgid "!bang for this engine"
+msgstr "Бу эзләгеч өчен !bang"
+
+msgid "!bang for its categories"
+msgstr "Аның категорияләр өчен !bang"
+
+#, fuzzy
+msgid "Median"
+msgstr "Медиана"
+
+#, fuzzy
+msgid "P80"
+msgstr "P80"
+
+#, fuzzy
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Хаталар:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+
+msgid "Press save to copy these preferences to your browser."
+msgstr ""
+
+msgid "Click here to view your browser preferences instead:"
+msgstr ""
+
+msgid "General"
+msgstr "Гомуми"
+
+msgid "Default categories"
+msgstr "Беренчел категорияләр"
+
+msgid "User interface"
+msgstr "Кулланучы интерфәйсе"
+
+msgid "Privacy"
+msgstr "Шәхсилек"
+
+msgid "Engines"
+msgstr "Эзләгечләр"
+
+msgid "Currently used search engines"
+msgstr "Кулланылучы эзләгечләр"
+
+msgid "Special Queries"
+msgstr "Махсус сораулар"
+
+msgid "Cookies"
+msgstr "Cookies"
+
+msgid "Info"
+msgstr "Мәгълүмат"
+
+msgid "Back to top"
+msgstr "Өскә"
+
+msgid "Previous page"
+msgstr "Элеккеге бит"
+
+msgid "Next page"
+msgstr "Киләсе бит"
+
+msgid "Display the front page"
+msgstr ""
+
+msgid "Search for..."
+msgstr "Эзләү..."
+
+msgid "clear"
+msgstr "чистарту"
+
+msgid "search"
+msgstr "эзләү"
+
+msgid "There is currently no data available. "
+msgstr ""
+
+msgid "Engine name"
+msgstr "Эзләгеч исеме"
+
+msgid "Scores"
+msgstr ""
+
+msgid "Result count"
+msgstr "Нәтиҗә саны"
+
+msgid "Response time"
+msgstr "Җавап вакыты"
+
+msgid "Reliability"
+msgstr ""
+
+msgid "Total"
+msgstr ""
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr ""
+
+msgid "Warnings"
+msgstr ""
+
+msgid "Errors and exceptions"
+msgstr ""
+
+msgid "Exception"
+msgstr ""
+
+msgid "Message"
+msgstr "Хәбәр"
+
+msgid "Percentage"
+msgstr "Процент"
+
+msgid "Parameter"
+msgstr "Параметр"
+
+msgid "Filename"
+msgstr "Файл исеме"
+
+msgid "Function"
+msgstr "Функция"
+
+msgid "Code"
+msgstr "Код"
+
+msgid "Examples"
+msgstr "Мисал"
+
+msgid "Definitions"
+msgstr ""
+
+msgid "Synonyms"
+msgstr "Синонимнар"
+
+msgid "Feels Like"
+msgstr ""
+
+msgid "Answers"
+msgstr "Җаваплар"
+
+msgid "Download results"
+msgstr ""
+
+msgid "Try searching for:"
+msgstr "Эзләп карагыз:"
+
+msgid "Messages from the search engines"
+msgstr "Эзләгечләрдән хәбәр"
+
+msgid "seconds"
+msgstr "секунд"
+
+msgid "Search URL"
+msgstr "Эзләү сылтамасы"
+
+msgid "Copied"
+msgstr "Күчереп алынды"
+
+msgid "Copy"
+msgstr "Күчереп алу"
+
+msgid "Suggestions"
+msgstr "Тәкъдимнәр"
+
+msgid "Search language"
+msgstr "Эзләү теле"
+
+msgid "Default language"
+msgstr "Беренчел тел"
+
+msgid "Auto-detect"
+msgstr "Авто-билгеләү"
+
+msgid "SafeSearch"
+msgstr "Имин эзләү"
+
+msgid "Strict"
+msgstr "Каты"
+
+msgid "Moderate"
+msgstr "Уртача"
+
+msgid "None"
+msgstr "Сүнек"
+
+msgid "Time range"
+msgstr "Вакыт арасы"
+
+msgid "Anytime"
+msgstr "Теләсә вакыт"
+
+msgid "Last day"
+msgstr "Соңгы көн"
+
+msgid "Last week"
+msgstr "Соңгы атна"
+
+msgid "Last month"
+msgstr "Соңгы ай"
+
+msgid "Last year"
+msgstr "Соңгы ел"
+
+msgid "Information!"
+msgstr "Мәгълүмат!"
+
+msgid "currently, there are no cookies defined."
+msgstr ""
+
+msgid "Sorry!"
+msgstr "Гафу итегез!"
+
+msgid "No results were found. You can try to:"
+msgstr "Нәтиҗәләр табылмады. Сез тырышып карый аласыз:"
+
+msgid "There are no more results. You can try to:"
+msgstr "Артык нәтиҗәләр юк. Сез тырышып карый аласыз:"
+
+msgid "Refresh the page."
+msgstr ""
+
+msgid "Search for another query or select another category (above)."
+msgstr "Башка сорау кулланып эзләгез яки башка категорияне (өстә) сайлагыз."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "Көйләүләрдә сайланган эзләгечне үзгәртегез:"
+
+msgid "Switch to another instance:"
+msgstr ""
+
+msgid "Search for another query or select another category."
+msgstr "Башка сорау кулланып эзләгез яки башка категорияне сайлагыз."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr ""
+
+msgid "Allow"
+msgstr "Рөхсәт бирү"
+
+msgid "Keywords (first word in query)"
+msgstr ""
+
+msgid "Name"
+msgstr "Исем"
+
+msgid "Description"
+msgstr "Тасвирлама"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr ""
+
+msgid "This is the list of plugins."
+msgstr "Бу — кушылма исемлеге."
+
+msgid "Autocomplete"
+msgstr "Автотәмамлану"
+
+msgid "Show possible queries as you type"
+msgstr ""
+
+msgid "Center Alignment"
+msgstr ""
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr ""
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr ""
+
+msgid "Cookie name"
+msgstr "Cookie исеме"
+
+msgid "Value"
+msgstr "Кыйммәт"
+
+msgid "Search URL of the currently saved preferences"
+msgstr ""
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+
+msgid "URL to restore your preferences in another browser"
+msgstr ""
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+
+msgid "Copy preferences hash"
+msgstr ""
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr ""
+
+msgid "Preferences hash"
+msgstr ""
+
+msgid "DOI Resolver"
+msgstr ""
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+
+msgid "Enable all"
+msgstr "Барлыкны кушу"
+
+msgid "Disable all"
+msgstr "Барлыкны сүндерү"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr ""
+
+msgid "Max time"
+msgstr ""
+
+msgid "Favicon Resolver"
+msgstr ""
+
+msgid "Display favicons near search results"
+msgstr ""
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+
+msgid "Save"
+msgstr "Саклау"
+
+msgid "Reset defaults"
+msgstr "Әүвәлге"
+
+msgid "Back"
+msgstr "Артка"
+
+msgid "Hotkeys"
+msgstr ""
+
+msgid "Vim-like"
+msgstr "Vim'сыман"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+
+msgid "Image proxy"
+msgstr "Сурәт өчен прокси"
+
+msgid "Proxy image results through SearXNG"
+msgstr ""
+
+msgid "What language do you prefer for search?"
+msgstr "Эзләү өчен сез нинди телне яхшырак табасыз?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+
+msgid "HTTP Method"
+msgstr ""
+
+msgid "Change how forms are submitted"
+msgstr ""
+
+msgid "Query in the page's title"
+msgstr ""
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+
+msgid "Results in new tabs"
+msgstr ""
+
+msgid "Open result links in new browser tabs"
+msgstr ""
+
+msgid "Filter content"
+msgstr ""
+
+msgid "Search on category select"
+msgstr ""
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+
+msgid "Theme"
+msgstr "Тема"
+
+msgid "Change the layout of SearXNG"
+msgstr ""
+
+msgid "Theme style"
+msgstr "Тема стиле"
+
+msgid "Choose auto to follow your browser settings"
+msgstr ""
+
+msgid "Engine tokens"
+msgstr "Эзләгеч токеннары"
+
+msgid "Access tokens for private engines"
+msgstr "Шәхси эзләгеч өчен рөхсәт токеннары"
+
+msgid "Interface language"
+msgstr "Интерфәйс теле"
+
+msgid "Change the language of the layout"
+msgstr "Интерфәйс телен үзгәртү"
+
+msgid "URL formatting"
+msgstr ""
+
+msgid "Pretty"
+msgstr ""
+
+msgid "Full"
+msgstr ""
+
+msgid "Host"
+msgstr ""
+
+msgid "Change result URL formatting"
+msgstr ""
+
+msgid "Repository"
+msgstr "Репозиторий"
+
+msgid "show media"
+msgstr "медианы күрсәтү"
+
+msgid "hide media"
+msgstr "медианы яшерү"
+
+msgid "This site did not provide any description."
+msgstr "Бу сайт тасвирламаны бирмәде."
+
+msgid "Filesize"
+msgstr "Файл зурлыгы"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Type"
+msgstr "Төр"
+
+msgid "Download"
+msgstr "Йөкләнү"
+
+msgid "Resolution"
+msgstr "Ачыклык"
+
+msgid "Image formats"
+msgstr ""
+
+msgid "original format"
+msgstr ""
+
+msgid "View source"
+msgstr "Чыганакка үтү"
+
+msgid "address"
+msgstr "адрес"
+
+msgid "show map"
+msgstr "хаританы күрсәтү"
+
+msgid "hide map"
+msgstr "хаританы яшерү"
+
+msgid "Version"
+msgstr "Версия"
+
+msgid "Maintainer"
+msgstr ""
+
+msgid "Updated at"
+msgstr "Яңарту вакыты"
+
+msgid "Tags"
+msgstr "Тәгләр"
+
+msgid "Popularity"
+msgstr "Популярлык"
+
+msgid "License"
+msgstr "Лицензия"
+
+msgid "Project"
+msgstr "Проект"
+
+msgid "Project homepage"
+msgstr "Проект сәхифәсе"
+
+msgid "Published date"
+msgstr ""
+
+msgid "Journal"
+msgstr ""
+
+msgid "Editor"
+msgstr "Мөхәррир"
+
+msgid "Publisher"
+msgstr ""
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "magnet сылтамасы"
+
+msgid "torrent file"
+msgstr "торрент файлы"
+
+msgid "Seeder"
+msgstr ""
+
+msgid "Leecher"
+msgstr ""
+
+msgid "Number of Files"
+msgstr "Файл саны"
+
+msgid "show video"
+msgstr "видеоны күрсәтү"
+
+msgid "hide video"
+msgstr "видеоны яшерү"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

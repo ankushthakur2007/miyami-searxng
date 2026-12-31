@@ -1,0 +1,1412 @@
+# Bangla translations for PROJECT.
+# Copyright (C) 2022 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2022.
+# Markus Heiser <markus.heiser@darmarit.de>, 2022.
+# PRATYAY MUSTAFI <pratyaymustafi@gmail.com>, 2022.
+# nperten <weblet.ef0g4@simplelogin.com>, 2022.
+# MSI Shafik <shafik.te@gmail.com>, 2022.
+# return42 <markus.heiser@darmarit.de>, 2023, 2024.
+# lemonadeforlife <nahianlabiblimon44@gmail.com>, 2023.
+# MonsoonFire <re1qnb5mq@mozmail.com>, 2023.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# MonsoonRain <MonsoonRain@users.noreply.translate.codeberg.org>, 2024.
+# Utsushime <Utsushime@users.noreply.translate.codeberg.org>, 2024.
+# MusfiquerRhman <MusfiquerRhman@users.noreply.translate.codeberg.org>,
+# 2024.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# Utsushime <utsushime@users.noreply.translate.codeberg.org>, 2025.
+# lemonadeforlife <lemonadeforlife@users.noreply.translate.codeberg.org>,
+# 2025.
+# MonsoonRain <monsoonrain@users.noreply.translate.codeberg.org>, 2025.
+# MonsoonFire <monsoonfire@users.noreply.translate.codeberg.org>, 2025.
+# MusfiquerRhman <musfiquerrhman@users.noreply.translate.codeberg.org>,
+# MonsoonFire <monsoonfire@noreply.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+# MaheAlif <mahealif@noreply.codeberg.org>, 2025.
+# KOUSTAV <koustav@noreply.codeberg.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-05-19 12:07+0000\n"
+"Last-Translator: return42 <return42@noreply.codeberg.org>\n"
+"Language: bn\n"
+"Language-Team: Bengali "
+"<https://translate.codeberg.org/projects/searxng/searxng/bn/>\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "without further subgrouping"
+msgstr "কোনরকম সাবগ্রুপিং ছাড়া"
+
+msgid "other"
+msgstr "অন্যান্য"
+
+msgid "apps"
+msgstr "অ্যাপ"
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr "অভিধান"
+
+msgid "files"
+msgstr "ফাইল"
+
+msgid "general"
+msgstr "সাধারণ"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "ছবি"
+
+msgid "it"
+msgstr "তথ্য প্রযুক্তি"
+
+msgid "lyrics"
+msgstr "লিরিক্স"
+
+msgid "map"
+msgstr "মানচিত্র"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "গান"
+
+msgid "news"
+msgstr "খবর"
+
+msgid "onions"
+msgstr "অনিয়ন"
+
+msgid "packages"
+msgstr "প্যাকেজ"
+
+msgid "q&a"
+msgstr "প্রশ্নোত্তর"
+
+msgid "radio"
+msgstr "বেতার"
+
+msgid "repos"
+msgstr "ভাণ্ডার"
+
+msgid "science"
+msgstr "বিজ্ঞান"
+
+msgid "scientific publications"
+msgstr "বৈজ্ঞানিক প্রকাশনা"
+
+msgid "social media"
+msgstr "সামাজিক মাধ্যম"
+
+msgid "software wikis"
+msgstr "সফটওয়্যার উইকিস"
+
+msgid "stock images"
+msgstr ""
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr "দূরদর্শন"
+
+msgid "videos"
+msgstr "ভিডিও"
+
+msgid "weather"
+msgstr ""
+
+msgid "web"
+msgstr "ওয়েব"
+
+msgid "auto"
+msgstr "স্বয়ং"
+
+msgid "light"
+msgstr "সাদা"
+
+msgid "dark"
+msgstr "অন্ধকার"
+
+msgid "black"
+msgstr "কালো"
+
+msgid "Uptime"
+msgstr "চলনকাল"
+
+msgid "About"
+msgstr "সম্বন্ধে"
+
+msgid "Average temp."
+msgstr "গড় তাপমাত্রা"
+
+msgid "Cloud cover"
+msgstr "মেঘলা"
+
+msgid "Condition"
+msgstr "অবস্থা"
+
+msgid "Current condition"
+msgstr "বর্তমান অবস্থা"
+
+msgid "Evening"
+msgstr "সন্ধ্যা"
+
+msgid "Feels like"
+msgstr "মনে হয়"
+
+msgid "Humidity"
+msgstr "আদ্রতা"
+
+msgid "Max temp."
+msgstr "সর্বোচ্চ তাপমাত্রা"
+
+msgid "Min temp."
+msgstr "সর্বনিন্ম তাপমাত্রা"
+
+msgid "Morning"
+msgstr "সকাল"
+
+msgid "Night"
+msgstr "রাত"
+
+msgid "Noon"
+msgstr "দুপুর"
+
+msgid "Pressure"
+msgstr "চাপ"
+
+msgid "Sunrise"
+msgstr "সূর্যোদয়"
+
+msgid "Sunset"
+msgstr "সূর্যাস্ত"
+
+msgid "Temperature"
+msgstr "তাপমাত্রা"
+
+msgid "UV index"
+msgstr "ইউ ভি ইনডেক্স"
+
+msgid "Visibility"
+msgstr "দৃশ্যমানতা"
+
+msgid "Wind"
+msgstr "বায়ু"
+
+msgid "Clear sky"
+msgstr "পরিষ্কার আকাশ"
+
+msgid "Partly cloudy"
+msgstr "আংশিক মেঘলা"
+
+msgid "Cloudy"
+msgstr "মেঘলা"
+
+msgid "Fair"
+msgstr "স্পষ্ট"
+
+msgid "Fog"
+msgstr "কুয়াশা"
+
+msgid "Light rain and thunder"
+msgstr "হালকা বৃষ্টি এবং বজ্রপাত"
+
+msgid "Light rain showers and thunder"
+msgstr "হালকা বৃষ্টি এবং বজ্রঝড়"
+
+msgid "Light rain showers"
+msgstr "হালকা বৃষ্টিপাত"
+
+msgid "Light rain"
+msgstr "হালকা বৃষ্টি"
+
+msgid "Rain and thunder"
+msgstr "বৃষ্টি এবং বজ্রপাত"
+
+msgid "Rain showers and thunder"
+msgstr "বর্ষণ এবং বজ্রপাত"
+
+msgid "Rain showers"
+msgstr "বর্ষণ"
+
+msgid "Rain"
+msgstr "বৃষ্টি"
+
+msgid "Heavy rain and thunder"
+msgstr "প্রবল বৃষ্টি এবং বজ্রপাত"
+
+msgid "Heavy rain showers and thunder"
+msgstr "প্রবল বর্ষণ এবং বজ্রপাত"
+
+msgid "Heavy rain showers"
+msgstr "প্রবল বর্ষণ"
+
+msgid "Heavy rain"
+msgstr "ভারী বৃষ্টিপাত"
+
+msgid "Light sleet and thunder"
+msgstr "হালকা শিলাবৃষ্টি এবং বজ্রপাত"
+
+msgid "Light sleet showers and thunder"
+msgstr "হালকা শিলাবর্ষণ এবং বজ্রপাত"
+
+msgid "Light sleet showers"
+msgstr "হালকা শিলাবর্ষণ"
+
+msgid "Light sleet"
+msgstr "হালকা শিলাবৃষ্টি"
+
+msgid "Sleet and thunder"
+msgstr "হিমবৃষ্টি ও বজ্রপাত"
+
+msgid "Sleet showers and thunder"
+msgstr ""
+
+msgid "Sleet showers"
+msgstr ""
+
+msgid "Sleet"
+msgstr ""
+
+msgid "Heavy sleet and thunder"
+msgstr ""
+
+msgid "Heavy sleet showers and thunder"
+msgstr ""
+
+msgid "Heavy sleet showers"
+msgstr ""
+
+msgid "Heavy sleet"
+msgstr ""
+
+msgid "Light snow and thunder"
+msgstr ""
+
+msgid "Light snow showers and thunder"
+msgstr ""
+
+msgid "Light snow showers"
+msgstr ""
+
+msgid "Light snow"
+msgstr ""
+
+msgid "Snow and thunder"
+msgstr ""
+
+msgid "Snow showers and thunder"
+msgstr ""
+
+msgid "Snow showers"
+msgstr ""
+
+msgid "Snow"
+msgstr ""
+
+msgid "Heavy snow and thunder"
+msgstr ""
+
+msgid "Heavy snow showers and thunder"
+msgstr ""
+
+msgid "Heavy snow showers"
+msgstr ""
+
+msgid "Heavy snow"
+msgstr ""
+
+msgid "subscribers"
+msgstr "সাবস্ক্রাইবারস"
+
+msgid "posts"
+msgstr "পোস্টস"
+
+msgid "active users"
+msgstr "সক্রিয় ইউজারস"
+
+msgid "comments"
+msgstr "কমেন্ট"
+
+msgid "user"
+msgstr "ইউজার"
+
+msgid "community"
+msgstr "কমিউনিটি"
+
+msgid "points"
+msgstr "পয়েন্টস"
+
+msgid "title"
+msgstr "শিরোনাম"
+
+msgid "author"
+msgstr "লেখক"
+
+msgid "open"
+msgstr "খুলো"
+
+msgid "closed"
+msgstr "বন্ধ"
+
+msgid "answered"
+msgstr "উত্তরকৃত"
+
+msgid "No item found"
+msgstr "কোন আইটেম পাওয়া যায়নি"
+
+msgid "Source"
+msgstr "উৎস"
+
+msgid "Error loading the next page"
+msgstr "পরবর্তী পৃষ্ঠাটি লোড করায় ত্রুটি দেখা যাচ্ছে"
+
+msgid "close"
+msgstr ""
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr ""
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr ""
+
+msgid "open search result"
+msgstr ""
+
+msgid "go to previous page"
+msgstr ""
+
+msgid "reload page from the server"
+msgstr ""
+
+msgid "open the result in a new tab"
+msgstr ""
+
+msgid "select previous search result"
+msgstr ""
+
+msgid "select next search result"
+msgstr ""
+
+msgid "scroll one page up"
+msgstr ""
+
+msgid "scroll half a page down"
+msgstr ""
+
+msgid "scroll one page down"
+msgstr ""
+
+msgid "scroll to the top of the page"
+msgstr ""
+
+msgid "scroll half a page up"
+msgstr ""
+
+msgid "scroll to the bottom of the page"
+msgstr ""
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "অকেজো সেটিংস, অনুগ্রহ করে আপনার পছন্দগুলি সম্পাদনা করুন"
+
+msgid "Invalid settings"
+msgstr "অকেজো সেটিংস"
+
+msgid "search error"
+msgstr "সার্চ ত্রুটি"
+
+msgid "timeout"
+msgstr "সময় শেষ"
+
+msgid "parsing error"
+msgstr "পার্স ত্রুটি"
+
+msgid "HTTP protocol error"
+msgstr "HTTP প্রোটোকল ত্রুটি"
+
+msgid "network error"
+msgstr "নেটওয়ার্ক ত্রুটি"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "SSL ত্রুটি: সার্টিফিকেট বৈধতা ব্যর্থ হয়েছে৷"
+
+msgid "unexpected crash"
+msgstr "অপ্রত্যাশিত ক্র্যাশ"
+
+msgid "HTTP error"
+msgstr "HTTP ত্রুটি"
+
+msgid "HTTP connection error"
+msgstr "HTTP সংযোগ ত্রুটি"
+
+msgid "proxy error"
+msgstr "প্রক্সি ত্রুটি"
+
+msgid "CAPTCHA"
+msgstr "ক্যাপচা"
+
+msgid "too many requests"
+msgstr "অনেক বেশি অনুরোধ"
+
+msgid "access denied"
+msgstr "প্রবেশ অগ্রাহ্য করা হল"
+
+msgid "server API error"
+msgstr "সার্ভার API ত্রুটি"
+
+msgid "Suspended"
+msgstr "স্থগিত"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} মিনিট আগে"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} ঘণ্টা, {minutes} মিনিট আগে"
+
+msgid "Generate different random values"
+msgstr "বিভিন্ন এলোমেলো মান তৈরি করুন"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "{func} এই আদেশ কম্পিউট করো"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr ""
+
+msgid "Show route in map .."
+msgstr "মানচিত্রে সেরা রাস্তা দেখাও .।"
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (অচল)"
+
+msgid "This entry has been superseded by"
+msgstr "এই এনট্রিটি দ্বারা বাতিল করা হয়েছে৷"
+
+msgid "Channel"
+msgstr "চ্যানেল"
+
+msgid "bitrate"
+msgstr "বিটরেট"
+
+msgid "votes"
+msgstr "ভোট"
+
+msgid "clicks"
+msgstr "ক্লিক সংখ্যা"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} উদ্ধৃতি সাল {firstCitationVelocityYear} থেকে "
+"{lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"ছবির url টি পড়তে পারা যাচ্ছে না । এটি হতে পারে ফাইল ফরম্যাট এর পড়তে না "
+"পারার জন্যে। TinEye কেবল JPEG, PNG, GIF, BMP, TIFF আর WebP ফরম্যাট কে "
+"পড়তে পারে।"
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"এই ছবিটি খুবই সাধারণ হওয়ায় কোন মিল পাওয়া যাচ্ছে না। TinEye এর একটু "
+"চাক্ষুষ বিস্তর প্রয়োজন সফল ভাবে মিল পাওয়ার জন্যে ।"
+
+msgid "The image could not be downloaded."
+msgstr "ছবিটি ডাউনলোড করা যায়নি ।"
+
+msgid "Language"
+msgstr "ভাষা"
+
+msgid "Book rating"
+msgstr "বই পর্যালোচনা"
+
+msgid "File quality"
+msgstr "নথি মান"
+
+msgid "Ahmia blacklist"
+msgstr ""
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr ""
+
+msgid "Calculator"
+msgstr ""
+
+msgid "Parses and solves mathematical expressions."
+msgstr ""
+
+msgid "Hash plugin"
+msgstr "হ্যাশ প্লাগিন"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+
+msgid "hash digest"
+msgstr "হ্যাশ ডাইজেস্ট"
+
+msgid "Hostnames plugin"
+msgstr "হোস্টনেম প্লাগিন"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+
+msgid "Infinite scroll"
+msgstr "অসীম স্ক্রল"
+
+#, fuzzy
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"বর্তমান পৃষ্ঠার নীচে স্ক্রোল করার সময় স্বয়ংক্রিয়ভাবে পরবর্তী পৃষ্ঠা "
+"লোড করুন"
+
+msgid "Open Access DOI rewrite"
+msgstr "পুনর্লিখিত DOI উন্মুক্ত প্রবেশ"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Paywall এড়িয়ে চলতে প্রকাশন গুলির open-access সংস্করণে রিডাইরেক্ট করুন "
+"উপলব্ধ থাকলে"
+
+msgid "Self Information"
+msgstr "নিজ তথ্য"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"তোমার আইপি দেখাও যদি তোমার অনুসন্ধান \"ip\" হয় ও তোমার ইউজার এজেন্ট দেখাও"
+" যদি অনুসন্ধান \"user-agent\" হয়।"
+
+msgid "Your IP is: "
+msgstr "তোমার আইপি: "
+
+msgid "Your user-agent is: "
+msgstr "তোমার ইউজার-এজেন্ট: "
+
+msgid "Timezones plugin"
+msgstr ""
+
+msgid "Display the current time on different time zones."
+msgstr ""
+
+msgid "Tor check plugin"
+msgstr "টর চেক প্লাগইন"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"এই প্লাগইনটি চেক করে যে অনুরোধের ঠিকানাটি একটি TOR প্রস্থান নোড কিনা এবং "
+"ব্যবহারকারীকে জানিয়ে দেয় যে এটি কিনা, যেমন check.torproject.org কিন্তু "
+"SearXNG থেকে।"
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "টর এক্সিট-নোডের তালিকা নামানো সম্ভব হয়নি এখান থেকে"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "তুমি টর ব্যবহার করছো এবং সম্ভবত বাইরের আইপি ঠিকানা তোমার"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "তুমি টর ব্যবহার করছো না এবং বাইরের আইপি ঠিকানা তোমার"
+
+msgid "Tracker URL remover"
+msgstr "ট্র্যাকার URL রিমুভার"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "ফিরে আসা URL থেকে ট্র্যাকার আর্গুমেন্টগুলি সরান৷"
+
+msgid "Unit converter plugin"
+msgstr ""
+
+msgid "Convert between units"
+msgstr "এক একক থেকে অন্য এককে রুপান্তর"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "পৃষ্ঠা খুঁজে পাওয়া যায়নি"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "%(search_page)s এ যান৷"
+
+msgid "search page"
+msgstr "অনুসন্ধান পৃষ্ঠা"
+
+msgid "Donate"
+msgstr "দান করুন"
+
+msgid "Preferences"
+msgstr "পছন্দসমূহ"
+
+msgid "Powered by"
+msgstr "দ্বারা চালিত"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "একটি গোপনীয়তা-সম্মানকারী, খোলা মেটাসার্চ ইঞ্জিন"
+
+msgid "Source code"
+msgstr "সোর্স কোড"
+
+msgid "Issue tracker"
+msgstr "সমস্যা অনুসরণ"
+
+msgid "Engine stats"
+msgstr "ইঞ্জিন পরিসংখ্যান"
+
+msgid "Public instances"
+msgstr "পাবলিক ইন্সট্যান্স"
+
+msgid "Privacy policy"
+msgstr "গোপনীয়তা নীতি"
+
+msgid "Contact instance maintainer"
+msgstr "ইন্সট্যান্স রক্ষণাবেক্ষণকারীর সাথে যোগাযোগ করুন"
+
+msgid "Click on the magnifier to perform search"
+msgstr "অনুসন্ধান করতে ম্যাগনিফায়ার আইকনে ক্লিক করুন"
+
+msgid "Length"
+msgstr "দৈর্ঘ্য"
+
+msgid "Views"
+msgstr "ভিউ"
+
+msgid "Author"
+msgstr "লেখক"
+
+msgid "cached"
+msgstr "ক্যাশকৃত"
+
+msgid "No HTTPS"
+msgstr "HTTPS নেই"
+
+msgid "View error logs and submit a bug report"
+msgstr "ত্রুটির লগগুলি দেখুন এবং একটি বাগ রিপোর্ট জমা দিন"
+
+msgid "!bang for this engine"
+msgstr "!bang এই ইঞ্জিনের জন্য"
+
+msgid "!bang for its categories"
+msgstr "!bang এই বিভাগের"
+
+msgid "Median"
+msgstr "মধ্যবর্তী"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "ত্রুটি:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+
+msgid "Press save to copy these preferences to your browser."
+msgstr ""
+
+msgid "Click here to view your browser preferences instead:"
+msgstr ""
+
+msgid "General"
+msgstr "সাধারণ"
+
+msgid "Default categories"
+msgstr "ডিফল্ট বিভাগ"
+
+msgid "User interface"
+msgstr "ব‍্যবহারকারীর সম্মুখে প্রদর্শিত"
+
+msgid "Privacy"
+msgstr "গোপনীয়তা"
+
+msgid "Engines"
+msgstr "ইঞ্জিন"
+
+msgid "Currently used search engines"
+msgstr "বর্তমানে ব্যবহৃত সার্চ ইঞ্জিন"
+
+msgid "Special Queries"
+msgstr "বিশেষ প্রশ্ন"
+
+msgid "Cookies"
+msgstr "কুকি"
+
+msgid "Info"
+msgstr "তথ্য"
+
+msgid "Back to top"
+msgstr "উপরে ফিরে যান"
+
+msgid "Previous page"
+msgstr "পূর্ববর্তী পেইজ"
+
+msgid "Next page"
+msgstr "পরবর্তী পেইজ"
+
+msgid "Display the front page"
+msgstr "প্রথম পৃষ্ঠা দেখান"
+
+msgid "Search for..."
+msgstr "সার্চ করুন..।"
+
+msgid "clear"
+msgstr "পরিষ্কার"
+
+msgid "search"
+msgstr "অনুসন্ধান"
+
+msgid "There is currently no data available. "
+msgstr "বর্তমানে কোন তথ্য পাওয়া যায়নি."
+
+msgid "Engine name"
+msgstr "ইঞ্জিনের নাম"
+
+msgid "Scores"
+msgstr "স্কোর"
+
+msgid "Result count"
+msgstr "ফলাফল গণনা"
+
+msgid "Response time"
+msgstr "প্রতিক্রিয়া সময়"
+
+msgid "Reliability"
+msgstr "নির্ভরযোগ্যতা"
+
+msgid "Total"
+msgstr "মোট"
+
+msgid "HTTP"
+msgstr "এইচটিটিপি"
+
+msgid "Processing"
+msgstr "প্রক্রিয়ারত"
+
+msgid "Warnings"
+msgstr "সতর্কতা"
+
+msgid "Errors and exceptions"
+msgstr "ত্রুটি এবং ব্যতিক্রম"
+
+msgid "Exception"
+msgstr "ব্যতিক্রম"
+
+msgid "Message"
+msgstr "বার্তা"
+
+msgid "Percentage"
+msgstr "শতাংশ"
+
+msgid "Parameter"
+msgstr "প্যারামিটার"
+
+msgid "Filename"
+msgstr "ফাইলের নাম"
+
+msgid "Function"
+msgstr "ফাংশন"
+
+msgid "Code"
+msgstr "কোড"
+
+msgid "Examples"
+msgstr "উদাহরণ"
+
+msgid "Definitions"
+msgstr "সংজ্ঞা"
+
+msgid "Synonyms"
+msgstr "সমার্থক শব্দ"
+
+msgid "Feels Like"
+msgstr ""
+
+msgid "Answers"
+msgstr "উত্তর"
+
+msgid "Download results"
+msgstr "ডাউনলোডগুলোর ফলাফল"
+
+msgid "Try searching for:"
+msgstr "এটি খোঁজার চেষ্টা করুন:"
+
+msgid "Messages from the search engines"
+msgstr "সার্চ ইঞ্জিন থেকে বার্তা"
+
+msgid "seconds"
+msgstr "সেকেন্ড"
+
+msgid "Search URL"
+msgstr "সার্চ ইউআরএল"
+
+msgid "Copied"
+msgstr "অনুলিপি করা হয়েছে"
+
+msgid "Copy"
+msgstr "অনুলিপি"
+
+msgid "Suggestions"
+msgstr "প্রস্তাবিত"
+
+msgid "Search language"
+msgstr "সার্চের ভাষা"
+
+msgid "Default language"
+msgstr "পূর্বনির্ধারিত ভাষা"
+
+msgid "Auto-detect"
+msgstr "স্বয়ং সনাক্ত"
+
+msgid "SafeSearch"
+msgstr "নিরাপদ সার্চ"
+
+msgid "Strict"
+msgstr "কঠোর"
+
+msgid "Moderate"
+msgstr "মধ্যম"
+
+msgid "None"
+msgstr "নেই"
+
+msgid "Time range"
+msgstr "সময়সীমা"
+
+msgid "Anytime"
+msgstr "যেকোনো সময়"
+
+msgid "Last day"
+msgstr "শেষ দিন"
+
+msgid "Last week"
+msgstr "শেষ সপ্তাহ"
+
+msgid "Last month"
+msgstr "শেষ মাস"
+
+msgid "Last year"
+msgstr "শেষ বছর"
+
+msgid "Information!"
+msgstr "তথ্য!"
+
+msgid "currently, there are no cookies defined."
+msgstr "বর্তমানে, কোন কুকি সংজ্ঞায়িত নেই।"
+
+msgid "Sorry!"
+msgstr "দুঃখিত!"
+
+msgid "No results were found. You can try to:"
+msgstr "কোন ফলাফল পাওয়া যায়নি। তুমি চেষ্টা করতে পারো:"
+
+msgid "There are no more results. You can try to:"
+msgstr "আর কোন ফলাফল নেই। তুমি চেষ্টা করতে পারো:"
+
+msgid "Refresh the page."
+msgstr "পাতা হালনাগাদ করো।"
+
+msgid "Search for another query or select another category (above)."
+msgstr "অন্য কোনো তথ্য খুঁজো বা অন্য কোনো বিভাগ নির্বাচন করো (উপরে)।"
+
+msgid "Change the search engine used in the preferences:"
+msgstr "অনুসন্ধান ইঞ্জিন পছন্দসমূহ থেকে পাল্টাও:"
+
+msgid "Switch to another instance:"
+msgstr "অন্য ইন্সট্যান্স ব্যবহার করো:"
+
+msgid "Search for another query or select another category."
+msgstr "অন্য কোনো তথ্য খুঁজো বা অন্য কোনো বিভাগ নির্বাচন করো।"
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "আগের পাতায় ফিরত যেতে পিছনে যাওয়ার বোতামে টিপ দাও।"
+
+msgid "Allow"
+msgstr "অনুমোদন"
+
+msgid "Keywords (first word in query)"
+msgstr "বিশেষ শব্দ (কুয়েরির প্রথম শব্দ)"
+
+msgid "Name"
+msgstr "নাম"
+
+msgid "Description"
+msgstr "বর্ণনা"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "এটি SearXNG এর তাৎক্ষনিক উত্তর মডিউলগুলির তালিকা।"
+
+msgid "This is the list of plugins."
+msgstr "এটি প্লাগইনগুলির তালিকা।"
+
+msgid "Autocomplete"
+msgstr "স্বয়ংক্রিয়ভাবে পূরণ"
+
+msgid "Show possible queries as you type"
+msgstr ""
+
+msgid "Center Alignment"
+msgstr "মধ‍্যবর্তী বিন‍্যাস"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr ""
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr "এটি কুকিজের তালিকা এবং সেগুলির মান SearXNG আপনার কম্পিউটারে সংরক্ষণ করছে।"
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr ""
+
+msgid "Cookie name"
+msgstr "কুকির নাম"
+
+msgid "Value"
+msgstr "মান"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "বর্তমানে সংরক্ষিত পছন্দের সার্চ ইউআরএল"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"দ্রষ্টব্য: সার্চ ইউআরএলের কাস্টম সেটিংস নির্দিষ্ট করা হলে ক্লিক করা "
+"ফলাফলের সাইটগুলিতে ডেটা ফাঁস করে গোপনীয়তা হ্রাস করতে পারে।"
+
+msgid "URL to restore your preferences in another browser"
+msgstr "ইউআরএল থেকে আপনার পছন্দগুলি অন্য ব্রাউজারে ফিরিয়ে নিন"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+
+msgid "Copy preferences hash"
+msgstr "পছন্দসমূহের হ্যাশ অনুলিপি"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "অনুলিপিকৃত হ্যাশ এখানে দাও (ইউআরএল ছাড়া) ফিরত আনতে"
+
+msgid "Preferences hash"
+msgstr "পছন্দসমূহের হ্যাশ"
+
+msgid "DOI Resolver"
+msgstr ""
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+
+msgid "Enable all"
+msgstr "সব সক্রিয় করুন"
+
+msgid "Disable all"
+msgstr "সব নিস্ক্রিয় করুন"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "ওজন"
+
+msgid "Max time"
+msgstr "সর্বোচ্চ সময়"
+
+msgid "Favicon Resolver"
+msgstr "ফ্যাভিকন আমদানিকারক"
+
+msgid "Display favicons near search results"
+msgstr "অনুসন্ধানকৃত ফলাফলের কাছে ফ্যাভিকন দেখাও"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"এই সেটিংস আপনার কুকিজ সংরক্ষণ করা হয়, এটি আমাদের আপনার সম্পর্কে এই তথ্য "
+"সংরক্ষণ করার অনুমতি দেয় না।"
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"এই কুকিজগুলি আপনার একমাত্র সুবিধা প্রদান করে, আমরা আপনাকে ট্র্যাক করতে এই"
+" কুকিগুলি ব্যবহার করি না।"
+
+msgid "Save"
+msgstr "সংরক্ষণ"
+
+msgid "Reset defaults"
+msgstr "ডিফল্টে রিসেট করুন"
+
+msgid "Back"
+msgstr "পিছনে"
+
+msgid "Hotkeys"
+msgstr "হটকি"
+
+msgid "Vim-like"
+msgstr "ভিম-সদৃশ"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"অনুসন্ধানের ফলাফল হটকি দিয়ে পরিভ্রমণ করো (জাভাস্ক্রিপ্ট প্রয়োজন)। মূল "
+"পাতায় বা ফলাফল পাতায় \"h\" টিপ দাও সাহায্যের জন্য।"
+
+msgid "Image proxy"
+msgstr "ছবির প্রক্সি"
+
+msgid "Proxy image results through SearXNG"
+msgstr "SearXNG এর মাধ্যমে ছবির ফলাফল প্রক্সি করা হচ্ছে"
+
+msgid "What language do you prefer for search?"
+msgstr "আপনি অনুসন্ধানের জন্য কোন ভাষা পছন্দ করেন?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr "SearXNG কে আপনার প্রশ্নের ভাষা সনাক্ত করতে দিতে অটো-ডিটেক্ট বেছে নিন।"
+
+msgid "HTTP Method"
+msgstr "এইচটিটিপি ধরণ"
+
+msgid "Change how forms are submitted"
+msgstr "ফর্ম জমা দেওয়ার পদ্ধতি পরিবর্তন করুন"
+
+msgid "Query in the page's title"
+msgstr "জিজ্ঞাসা পৃষ্ঠার শিরোনামে"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"সক্রিয় করা হলে, ফলাফল পৃষ্ঠার শিরোনামে আপনার জিজ্ঞাসা থাকে। আপনার "
+"ব্রাউজার এই শিরোনাম রেকর্ড করতে পারেন"
+
+msgid "Results in new tabs"
+msgstr ""
+
+msgid "Open result links in new browser tabs"
+msgstr ""
+
+msgid "Filter content"
+msgstr "বাছাইকৃত উপাত্ত"
+
+msgid "Search on category select"
+msgstr "বিভাগ নির্বাচন খুঁজে দেখুন"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"বিভাগ নির্বাচনের সাথে সাথে অনুসন্ধান করো। অনেকগুলো বিভাগ অনুসন্ধান করতে "
+"নিষ্ক্রিয় করো"
+
+msgid "Theme"
+msgstr "থিম"
+
+msgid "Change the layout of SearXNG"
+msgstr ""
+
+msgid "Theme style"
+msgstr "থিমের ধরণ"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "আপনার ব্রাউজার সেটিংস অনুসরণ করার জন‍্য auto সিলেক্ট করুন"
+
+msgid "Engine tokens"
+msgstr "ইঞ্জিন টোকেন"
+
+msgid "Access tokens for private engines"
+msgstr "প্রাইভেট ইঞ্জিনের জন‍্য প্রবেশাধিকার টোকেন"
+
+msgid "Interface language"
+msgstr "ইন্টারফেসের ভাষা"
+
+msgid "Change the language of the layout"
+msgstr "লে আউটের ভাষা পরিবর্তন করুন"
+
+msgid "URL formatting"
+msgstr "ইউআরএল ফরম্যাটকরণ"
+
+msgid "Pretty"
+msgstr "সুন্দর"
+
+msgid "Full"
+msgstr "সম্পূর্ণ"
+
+msgid "Host"
+msgstr "হোস্ট"
+
+msgid "Change result URL formatting"
+msgstr "ইউআরএল ফরম্যাটের ফলাফল পাল্টাও"
+
+msgid "Repository"
+msgstr "ভাণ্ডার"
+
+msgid "show media"
+msgstr "মিডিয়া দেখান"
+
+msgid "hide media"
+msgstr "মিডিয়া লুকান"
+
+msgid "This site did not provide any description."
+msgstr "এই সাইট কোন বিবরণ প্রদান করেনি।"
+
+msgid "Filesize"
+msgstr "ফাইলের আকার"
+
+msgid "Date"
+msgstr "তারিখ"
+
+msgid "Type"
+msgstr "ধরন"
+
+msgid "Download"
+msgstr "ডাউনলোড"
+
+msgid "Resolution"
+msgstr "আকার"
+
+msgid "Image formats"
+msgstr ""
+
+msgid "original format"
+msgstr ""
+
+msgid "View source"
+msgstr "উৎস দেখুন"
+
+msgid "address"
+msgstr "ঠিকানা"
+
+msgid "show map"
+msgstr "মানচিত্র দেখান"
+
+msgid "hide map"
+msgstr "মানচিত্র লুকান"
+
+msgid "Version"
+msgstr "সংস্করণ"
+
+msgid "Maintainer"
+msgstr "পরিচালক"
+
+msgid "Updated at"
+msgstr "হালনাগাদের সময়কাল"
+
+msgid "Tags"
+msgstr "ট্যাগসমূহ"
+
+msgid "Popularity"
+msgstr "জনপ্রিয়তা"
+
+msgid "License"
+msgstr "লাইসেন্স"
+
+msgid "Project"
+msgstr "প্রকল্প"
+
+msgid "Project homepage"
+msgstr "প্রকল্পের মূলপাতা"
+
+msgid "Published date"
+msgstr "প্রকাশের তারিখ"
+
+msgid "Journal"
+msgstr "দৈনিক সংবাদপত্র"
+
+msgid "Editor"
+msgstr "সম্পাদক"
+
+msgid "Publisher"
+msgstr "প্রকাশক"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "পিডিএফ"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "ম্যাগনেট লিঙ্ক"
+
+msgid "torrent file"
+msgstr "টরেন্ট ফাইল"
+
+msgid "Seeder"
+msgstr "সিডার"
+
+msgid "Leecher"
+msgstr "লিচার"
+
+msgid "Number of Files"
+msgstr "ফাইলের সংখ্যা"
+
+msgid "show video"
+msgstr "ভিডিও দেখান"
+
+msgid "hide video"
+msgstr "ভিডিও লুকিয়ে ফেলুন"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

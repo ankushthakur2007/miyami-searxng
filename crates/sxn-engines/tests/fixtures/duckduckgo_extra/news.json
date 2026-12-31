@@ -1,0 +1,50 @@
+{
+ "ads": [],
+ "count_top_us_news_domains": null,
+ "next": "news.js?q=paris&l=us-en&o=json&p=1&s=30&vqd=4-5142778359149555431456453475544023465&u=bing",
+ "query": "paris",
+ "queryEncoded": "paris",
+ "query_category": null,
+ "response_type": "news",
+ "results": [
+  {
+   "date": 1797033540,
+   "excerpt": "When it comes to local derbies, things do not get much more local than PSG and <b>Paris</b> FC. This season, they are close in the league table too",
+   "fetch_image": 1,
+   "image": "https://static01.nyt.com/athletic/uploads/wp/2026/12/11173412/1212_SOCCER_PARIS-FC-x-PSG-DISTANCE-RANKINGS-5-1.png?width=600&quality=70&format=auto",
+   "image_token": "517ff3a780468c5ae5421f8d90671c3a0a85362717a2fa9380fdd88019bac928",
+   "relative_time": "7 hours ago",
+   "source": "The New York Times",
+   "syndicate": "bing",
+   "title": "PSG and Paris FC's stadiums are just 20 metres apart - inside the closest rivalry in world football",
+   "url": "https://www.nytimes.com/athletic/7854986/2026/12/12/psg-paris-fc-stadium-20-metres-closest-derby-rivalry-football-soccer/",
+   "use_relevancy": 0
+  },
+  {
+   "date": 1797041700,
+   "excerpt": "Ligue 1 is back this weekend with a number of interesting matchups, but PSG vs. <b>Paris</b> FC is probably the pick of the bunch. The <b>Paris</b> derby has only taken place a handful of times in the men&#x27;s game, and <b>Paris</b> FC actually has a better head-to-head record.",
+   "fetch_image": 1,
+   "image": "https://helios-i.mashable.com/imagery/articles/03WNoDvizIpKiT7xxNxH0kK/hero-image.fill.size_1248x702.v1796908245.jpg",
+   "image_token": "4ab4e02e728ccf7a30bb2de1dc1a5d1780967b359388c5074f25f77fc0c00047",
+   "relative_time": "5 hours ago",
+   "source": "Mashable",
+   "syndicate": "bing",
+   "title": "How to watch PSG vs. Paris FC online for free",
+   "url": "https://mashable.com/entertainment/psg-paris-fc-ligue-1-2026-live-stream-for-free",
+   "use_relevancy": 0
+  },
+  {
+   "date": 1558539720,
+   "excerpt": "Learn about the real <b>Paris</b> locations of Les Misérables as seen on MASTERPIECE on PBS, and discover the filming locations and BTS details.",
+   "image": "https://www.pbs.org/wgbh/masterpiece/media/images/les-mis-e6-paris-charles-marville-3200x1800_xbEl0OS.width-2500.webp",
+   "image_token": "d98e37e69768b4e5a27a003c1c53a081f89b0cc010fc1d27dad92f1bba7afb50",
+   "is_old": 1,
+   "relative_time": "8 years ago",
+   "source": "Public Broadcasting Service (PBS)",
+   "syndicate": "bing",
+   "title": "The Paris of Les Misérables",
+   "url": "https://www.pbs.org/wgbh/masterpiece/specialfeatures/les-miserables-paris-locations/",
+   "use_relevancy": 0
+  }
+ ]
+}

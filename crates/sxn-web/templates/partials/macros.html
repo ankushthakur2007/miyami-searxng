@@ -1,0 +1,114 @@
+{# the category tabs of the home and the results page; `query` is the
+   url-encoded query (empty on the home page) #}
+{% macro tabs(categories, selected, query="") %}
+<nav class="tabs" aria-label="{{ t(s='Categories') }}">
+  <div class="tabs__list" data-tabs>
+    {% for category in categories %}
+    <a class="tab" href="/search?{% if query %}q={{ query }}&amp;{% endif %}categories={{ category | urlencode }}"{% if category in selected %} aria-current="page"{% endif %}>{{ category | category_label }}</a>
+    {% endfor %}
+  </div>
+</nav>
+{% endmacro tabs %}
+
+{# the safe search and time range filters of the results; `base` is the
+   search URL without the two parameters #}
+{% macro filter_groups(base, safesearch, time_range) %}
+{% set safe_label = t(s="SafeSearch", en="Safe search") %}
+<div class="filter" role="group" aria-label="{{ safe_label }}">
+  <span class="filter__label" aria-hidden="true">{{ safe_label }}</span>
+  <span class="segmented" data-tabs>
+    <a href="{{ base | safe }}&amp;time_range={{ time_range }}&amp;safesearch=0"{% if safesearch == 0 %} aria-current="true"{% endif %}>{{ t(s="None", en="Off") }}</a>
+    <a href="{{ base | safe }}&amp;time_range={{ time_range }}&amp;safesearch=1"{% if safesearch == 1 %} aria-current="true"{% endif %}>{{ t(s="Moderate") }}</a>
+    <a href="{{ base | safe }}&amp;time_range={{ time_range }}&amp;safesearch=2"{% if safesearch == 2 %} aria-current="true"{% endif %}>{{ t(s="Strict") }}</a>
+  </span>
+</div>
+{% set time_label = t(s="Time range", en="Time") %}
+<div class="filter" role="group" aria-label="{{ time_label }}">
+  <span class="filter__label" aria-hidden="true">{{ time_label }}</span>
+  <span class="segmented" data-tabs>
+    <a href="{{ base | safe }}&amp;safesearch={{ safesearch }}&amp;time_range="{% if not time_range %} aria-current="true"{% endif %}>{{ t(s="Anytime", en="Any", cap=true) }}</a>
+    <a href="{{ base | safe }}&amp;safesearch={{ safesearch }}&amp;time_range=day"{% if time_range == "day" %} aria-current="true"{% endif %}>{{ t(s="Last day", en="Day") }}</a>
+    <a href="{{ base | safe }}&amp;safesearch={{ safesearch }}&amp;time_range=week"{% if time_range == "week" %} aria-current="true"{% endif %}>{{ t(s="Last week", en="Week") }}</a>
+    <a href="{{ base | safe }}&amp;safesearch={{ safesearch }}&amp;time_range=month"{% if time_range == "month" %} aria-current="true"{% endif %}>{{ t(s="Last month", en="Month") }}</a>
+    <a href="{{ base | safe }}&amp;safesearch={{ safesearch }}&amp;time_range=year"{% if time_range == "year" %} aria-current="true"{% endif %}>{{ t(s="Last year", en="Year") }}</a>
+  </span>
+</div>
+{% endmacro filter_groups %}
+
+{# the export formats of the search API (their URLs never change) #}
+{% macro downloads(base) %}
+<p class="downloads">{{ t(s="Download results") }}:
+  <a href="{{ base | safe }}&amp;format=json">JSON</a> ·
+  <a href="{{ base | safe }}&amp;format=csv">CSV</a> ·
+  <a href="{{ base | safe }}&amp;format=rss">RSS</a>
+</p>
+{% endmacro downloads %}
+
+{# the knowledge panel: a card in the aside, or (compact) one row with the
+   details behind a disclosure before the results of a phone or a tablet;
+   the "official website" property is the first link, not a fact; the
+   abstract is a Wikipedia answer about the entity #}
+{% macro infobox(box, compact, image_proxy, new_tab, abstract="") %}
+{% set title = box.content.label | default(value=box.id) %}
+{% set_global facts = [] %}{% set_global website = "" %}
+{# the panel's own summary (wikipedia), else the abstract of ddg definitions;
+   its Wikipedia link once #}
+{% set text = box.content.abstract | default(value="") %}
+{% set_global links_wikipedia = false %}
+{% for link in box.urls %}{% set link_host = link.url | host %}{% if link_host is ending_with("wikipedia.org") %}{% set_global links_wikipedia = true %}{% endif %}{% endfor %}
+{% if box.content.properties %}{% for property in box.content.properties %}
+  {% if property.name == "official website" and property.value is starting_with("http") %}{% set_global website = property.value %}
+  {% else %}{% set_global facts = facts | concat(with=property) %}{% endif %}
+{% endfor %}{% endif %}
+<section class="infobox{% if compact %} infobox--compact{% endif %}">
+  {% if box.content.image %}
+  <img class="infobox__image" src="{{ box.content.image | image_proxify(on=image_proxy) }}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer"{% if compact %} width="56" height="56"{% endif %}>
+  {% endif %}
+  <div class="infobox__body">
+    <h2 class="infobox__title">{% if box.content.url %}<a href="{{ box.content.url }}">{{ title }}</a>{% else %}{{ title }}{% endif %}</h2>
+    {% if box.content.description %}<p class="infobox__description">{{ box.content.description }}</p>{% endif %}
+    {% if facts or website or box.urls or abstract or text %}
+    {% if compact %}<details class="infobox__details"><summary>{{ t(s="Show details") }}</summary>{% endif %}
+    {% if text %}<p class="infobox__abstract">{{ text }}</p>{% elif abstract %}<p class="infobox__abstract">{{ abstract.answer }}</p>{% endif %}
+    {% if facts %}
+    <dl class="infobox__facts">
+      {% for fact in facts | slice(end=6) %}<dt>{{ fact.name }}</dt><dd>{{ fact.value }}</dd>{% endfor %}
+    </dl>
+    {% if facts | length > 6 %}
+    <details class="infobox__more">
+      <summary>{{ t(s="More facts") }}</summary>
+      <dl class="infobox__facts">
+        {% for fact in facts | slice(start=6) %}<dt>{{ fact.name }}</dt><dd>{{ fact.value }}</dd>{% endfor %}
+      </dl>
+    </details>
+    {% endif %}
+    {% endif %}
+    {% if website or box.urls or abstract %}
+    <ul class="infobox__links">
+      {% if website %}<li><a href="{{ website }}"{% if new_tab %} target="_blank" rel="noopener noreferrer"{% else %} rel="noreferrer"{% endif %}><span>{{ t(s="Official website") }}</span><span class="infobox__host">{{ website | host }}</span></a></li>{% endif %}
+      {% if abstract and not links_wikipedia %}<li><a href="{{ abstract.url }}"{% if new_tab %} target="_blank" rel="noopener noreferrer"{% else %} rel="noreferrer"{% endif %}><span>Wikipedia</span><span class="infobox__host">{{ abstract.url | host }}</span></a></li>{% endif %}
+      {% for link in box.urls %}
+      <li><a href="{{ link.url }}"{% if new_tab %} target="_blank" rel="noopener noreferrer"{% else %} rel="noreferrer"{% endif %}><span>{{ link.title | default(value=link.url) }}</span><span class="infobox__host">{{ link.url | host }}</span></a></li>
+      {% endfor %}
+    </ul>
+    {% endif %}
+    {% if compact %}</details>{% endif %}
+    {% endif %}
+  </div>
+</section>
+{% endmacro infobox %}
+
+{# the engines that found a result: up to three by name, more as
+   "bing, duckduckgo +6" with the whole list behind a disclosure #}
+{% macro engines(list) %}
+{% set count = list | length %}
+{% if count > 3 %}
+<details class="engines">
+  <summary><span class="sr-only">{{ t(s="Found by") }} </span>{{ list | slice(end=2) | join(sep=", ") }} <b>+{{ count - 2 }}</b></summary>
+  <p class="engines__list">{{ list | join(sep=", ") }}</p>
+</details>
+{% elif count %}
+<p class="engines"><span class="sr-only">{{ t(s="Found by") }} </span>{{ list | join(sep=", ") }}</p>
+
+{% endif %}
+{% endmacro engines %}

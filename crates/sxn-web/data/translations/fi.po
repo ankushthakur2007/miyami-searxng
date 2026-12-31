@@ -1,0 +1,1490 @@
+# Finnish translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# Jiri Grönroos <jiri.gronroos@iki.fi>, 2017
+# Markus Heiser <markus.heiser@darmarit.de>, 2022, 2023.
+# Mico Hautaluoma <m@mha.fi>, 2022.
+# return42 <markus.heiser@darmarit.de>, 2023, 2024.
+# artnay <jiri.gronroos@iki.fi>, 2023.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Implosion <Implosion@users.noreply.translate.codeberg.org>, 2024.
+# artnay <artnay@users.noreply.translate.codeberg.org>, 2024, 2025.
+# jonkke9 <jonkke9@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Ricky-Tigg <Ricky-Tigg@users.noreply.translate.codeberg.org>, 2024.
+# Implosion <implosion@users.noreply.translate.codeberg.org>, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# Ricky-Tigg <ricky-tigg@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+# artnay <artnay@noreply.codeberg.org>, 2025, 2026.
+# Ricky-Tigg <ricky-tigg@noreply.codeberg.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-10-29 14:05+0000\n"
+"Last-Translator: artnay <artnay@noreply.codeberg.org>\n"
+"Language: fi\n"
+"Language-Team: Finnish <https://translate.codeberg.org/projects/searxng/"
+"searxng/fi/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Weblate 2026.10.1\n"
+
+msgid "without further subgrouping"
+msgstr "Ilman lisäryhmitystä"
+
+msgid "other"
+msgstr "muut"
+
+msgid "apps"
+msgstr "sovellukset"
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr "sanakirjat"
+
+msgid "files"
+msgstr "tiedostot"
+
+msgid "general"
+msgstr "yleiset"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "kuvat"
+
+msgid "it"
+msgstr "it"
+
+msgid "lyrics"
+msgstr "lyriikat"
+
+msgid "map"
+msgstr "kartta"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "musiikki"
+
+msgid "news"
+msgstr "uutiset"
+
+msgid "onions"
+msgstr "onion-linkit"
+
+msgid "packages"
+msgstr "paketit"
+
+msgid "q&a"
+msgstr "q&a"
+
+msgid "radio"
+msgstr "radio"
+
+msgid "repos"
+msgstr "repot"
+
+msgid "science"
+msgstr "tiede"
+
+msgid "scientific publications"
+msgstr "tieteelliset julkaisut"
+
+msgid "social media"
+msgstr "sosiaalinen media"
+
+msgid "software wikis"
+msgstr "ohjelmistowikit"
+
+msgid "stock images"
+msgstr ""
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr "tv"
+
+msgid "videos"
+msgstr "videot"
+
+msgid "weather"
+msgstr "sää"
+
+msgid "web"
+msgstr "web"
+
+msgid "auto"
+msgstr "automaattinen"
+
+msgid "light"
+msgstr "vaalea"
+
+msgid "dark"
+msgstr "tumma"
+
+msgid "black"
+msgstr "musta"
+
+msgid "Uptime"
+msgstr "Käytettävyysaika"
+
+msgid "About"
+msgstr "Tietoa SearXNG:stä"
+
+msgid "Average temp."
+msgstr "Keskilämpötila."
+
+msgid "Cloud cover"
+msgstr "Pilvipeite"
+
+msgid "Condition"
+msgstr "Tilanne"
+
+msgid "Current condition"
+msgstr "Tämän hetkinen tilanne"
+
+msgid "Evening"
+msgstr "Ilta"
+
+msgid "Feels like"
+msgstr "Tuntuu kuin"
+
+msgid "Humidity"
+msgstr "Kosteus"
+
+msgid "Max temp."
+msgstr "Suurin lämpötila."
+
+msgid "Min temp."
+msgstr "Pienin lämpötila."
+
+msgid "Morning"
+msgstr "Aamu"
+
+msgid "Night"
+msgstr "Yö"
+
+msgid "Noon"
+msgstr "Päivä"
+
+msgid "Pressure"
+msgstr "Ilmanpaine"
+
+msgid "Sunrise"
+msgstr "Auringonnousu"
+
+msgid "Sunset"
+msgstr "Auringonlasku"
+
+msgid "Temperature"
+msgstr "Lämpötila"
+
+msgid "UV index"
+msgstr "UV-indeksi"
+
+msgid "Visibility"
+msgstr "Näkyvyys"
+
+msgid "Wind"
+msgstr "Tuuli"
+
+msgid "Clear sky"
+msgstr "Selkeä taivas"
+
+msgid "Partly cloudy"
+msgstr "Osittain pilvistä"
+
+msgid "Cloudy"
+msgstr "Pilvistä"
+
+msgid "Fair"
+msgstr "Selkeää"
+
+msgid "Fog"
+msgstr "Sumuista"
+
+msgid "Light rain and thunder"
+msgstr "Vähäistä sadetta ja ukkosta"
+
+msgid "Light rain showers and thunder"
+msgstr "Kevyitä sadekuuroja ja ukkosta"
+
+msgid "Light rain showers"
+msgstr "Kevyitä sadekuuroja"
+
+msgid "Light rain"
+msgstr "Vähäistä sadetta"
+
+msgid "Rain and thunder"
+msgstr "Sadetta ja ukkosta"
+
+msgid "Rain showers and thunder"
+msgstr "Sadekuuroja ja ukkosta"
+
+msgid "Rain showers"
+msgstr "Sadekuuroja"
+
+msgid "Rain"
+msgstr "Sadetta"
+
+msgid "Heavy rain and thunder"
+msgstr "Rankkasadetta ja ukkosta"
+
+msgid "Heavy rain showers and thunder"
+msgstr "Rankkasadekuurot ja ukkonen"
+
+msgid "Heavy rain showers"
+msgstr "Rankkasadekuurot"
+
+msgid "Heavy rain"
+msgstr "Rankkasade"
+
+msgid "Light sleet and thunder"
+msgstr "Kevyt räntäsade ja ukkonen"
+
+msgid "Light sleet showers and thunder"
+msgstr "Kevyt räntäsadekuurot ja ukkonen"
+
+msgid "Light sleet showers"
+msgstr "Kevyt räntäsadekuurot"
+
+msgid "Light sleet"
+msgstr "Kevyt räntäsade"
+
+msgid "Sleet and thunder"
+msgstr "Räntäsade ja ukkonen"
+
+msgid "Sleet showers and thunder"
+msgstr "Räntäsadekuurot ja ukkonen"
+
+msgid "Sleet showers"
+msgstr "Räntäsadekuurot"
+
+msgid "Sleet"
+msgstr "Räntäsade"
+
+msgid "Heavy sleet and thunder"
+msgstr "Rankka räntäsade ja ukkonen"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "Rankat räntäsadekuurot ja ukkonen"
+
+msgid "Heavy sleet showers"
+msgstr "Rankat räntäsadekuurot"
+
+msgid "Heavy sleet"
+msgstr "Rankka räntäsade"
+
+msgid "Light snow and thunder"
+msgstr "Kevyt lumisade ja ukkonen"
+
+msgid "Light snow showers and thunder"
+msgstr "Kevyet lumisadekuurot ja ukkonen"
+
+msgid "Light snow showers"
+msgstr "Kevyet lumisadekuurot"
+
+msgid "Light snow"
+msgstr "Kevyt lumisade"
+
+msgid "Snow and thunder"
+msgstr "Lumisade ja ukkonen"
+
+msgid "Snow showers and thunder"
+msgstr "Lumisadekuurot ja ukkonen"
+
+msgid "Snow showers"
+msgstr "Lumisadekuurot"
+
+msgid "Snow"
+msgstr "Lumisadetta"
+
+msgid "Heavy snow and thunder"
+msgstr "Rankka lumisade ja ukkonen"
+
+msgid "Heavy snow showers and thunder"
+msgstr "Rankat lumisadekuurot ja ukkonen"
+
+msgid "Heavy snow showers"
+msgstr "Rankat lumisadekuurot"
+
+msgid "Heavy snow"
+msgstr "Rankka lumisade"
+
+msgid "subscribers"
+msgstr "tilaajat"
+
+msgid "posts"
+msgstr "postaukset"
+
+msgid "active users"
+msgstr "aktiiviset käyttäjät"
+
+msgid "comments"
+msgstr "kommentit"
+
+msgid "user"
+msgstr "käyttäjä"
+
+msgid "community"
+msgstr "yhteisö"
+
+msgid "points"
+msgstr "pisteet"
+
+msgid "title"
+msgstr "otsikko"
+
+msgid "author"
+msgstr "tekijä"
+
+msgid "open"
+msgstr "avoin"
+
+msgid "closed"
+msgstr "suljettu"
+
+msgid "answered"
+msgstr "vastattu"
+
+msgid "No item found"
+msgstr "Tietuetta ei löytynyt"
+
+msgid "Source"
+msgstr "Lähde"
+
+msgid "Error loading the next page"
+msgstr "Virhe ladattaessa seuraavaa sivua"
+
+msgid "close"
+msgstr "sulje"
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr "Tulokset"
+
+msgid "Navigation"
+msgstr "Navigaatio"
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr "kopioi valitun tuloksen osoite leikepöydälle"
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr "siirry seuraavalle sivulle"
+
+msgid "open search result"
+msgstr "avaa hakutulos"
+
+msgid "go to previous page"
+msgstr "siirry edelliselle sivulle"
+
+msgid "reload page from the server"
+msgstr "lataa sivu uudelleen palvelimelta"
+
+msgid "open the result in a new tab"
+msgstr "avaa tulos uuteen välilehteen"
+
+msgid "select previous search result"
+msgstr "valitse edellinen hakutulos"
+
+msgid "select next search result"
+msgstr "valitse seuraava hakutulos"
+
+msgid "scroll one page up"
+msgstr "vieritä yksi sivu ylös"
+
+msgid "scroll half a page down"
+msgstr "vieritä puoli sivua alas"
+
+msgid "scroll one page down"
+msgstr "vieritä yksi sivu alas"
+
+msgid "scroll to the top of the page"
+msgstr "vieritä sivun yläosaan"
+
+msgid "scroll half a page up"
+msgstr "vieritä puoli sivua ylös"
+
+msgid "scroll to the bottom of the page"
+msgstr "vieritä sivun alaosaan"
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Virheelliset asetukset, muokkaa siis asetuksia"
+
+msgid "Invalid settings"
+msgstr "Virheelliset asetukset"
+
+msgid "search error"
+msgstr "hakuvirhe"
+
+msgid "timeout"
+msgstr "aikakatkaistu"
+
+msgid "parsing error"
+msgstr "jäsentämisvirhe"
+
+msgid "HTTP protocol error"
+msgstr "HTTP-protokollavirhe"
+
+msgid "network error"
+msgstr "verkkovirhe"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "SSL-virhe: sertifikaatin vahvistus epäonnistui"
+
+msgid "unexpected crash"
+msgstr "odottamaton kaatuminen"
+
+msgid "HTTP error"
+msgstr "HTTP-virhe"
+
+msgid "HTTP connection error"
+msgstr "HTTP-yhteysvirhe"
+
+msgid "proxy error"
+msgstr "proxy-virhe"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "liian monta pyyntöä"
+
+msgid "access denied"
+msgstr "pääsy kielletty"
+
+msgid "server API error"
+msgstr "palvelimen API-virhe"
+
+msgid "Suspended"
+msgstr "Keskeytetty"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} minuutti(a) sitten"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} tunti(a), {minutes} minuutti(a) sitten"
+
+msgid "Generate different random values"
+msgstr "Generoi satunnaislukuja"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Laske argumenteista {func}"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "Lähettäjä {author}"
+
+msgid "Show route in map .."
+msgstr "Näytä reitti kartalla .."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (VANHENTUNUT)"
+
+msgid "This entry has been superseded by"
+msgstr "Tämän kohdan on korvannut"
+
+msgid "Channel"
+msgstr "Kanava"
+
+msgid "bitrate"
+msgstr "bittinopeus"
+
+msgid "votes"
+msgstr "ääntä"
+
+msgid "clicks"
+msgstr "klikkaukset"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} sitaattia vuodesta {firstCitationVelocityYear} vuoteen "
+"{lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Kuvan url-osoitetta ei voitu lukea. Tämä saattaa johtua tiedostomuodosta,"
+" jota ei tueta. TinEye tukee vain kuvia, jotka ovat JPEG, PNG, GIF, BMP, "
+"TIFF tai WebP."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Kuva on liian yksinkertainen löytääkseen osumia. TinEye vaatii "
+"visuaalisen tarkkuuden perustason, jotta osumien tunnistaminen onnistuu."
+
+msgid "The image could not be downloaded."
+msgstr "Tätä kuvaa ei voida ladata."
+
+msgid "Language"
+msgstr "Kieli"
+
+msgid "Book rating"
+msgstr "Kirjan arvostelu"
+
+msgid "File quality"
+msgstr "Tiedoston laatu"
+
+msgid "Ahmia blacklist"
+msgstr "Ahmia-estolista"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "Suodata pois Ahmian estolistalla olevat onion-tulokset."
+
+msgid "Calculator"
+msgstr "Laskin"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "Jäsentää ja ratkoo matemaattisia lausekkeita."
+
+msgid "Hash plugin"
+msgstr "Hajautus-liitännäinen"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"Muuntaa merkkijonot eri tarkistustiivisteisiin. Käytettävissä olevat "
+"funktiot: md5, sha1, sha224, sha256, sha384, sha512."
+
+msgid "hash digest"
+msgstr "hash-digest"
+
+msgid "Hostnames plugin"
+msgstr "Isäntänimien liitännäinen"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+"Kirjoita isäntänimet uudelleen ja poista tai priorisoi tuloksia "
+"isäntänimen perusteella"
+
+msgid "Infinite scroll"
+msgstr "Loputon vieritys"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"Lataa automaattisesti seuraavan sivun, kun vieritetään nykyisen sivun "
+"loppuun"
+
+msgid "Open Access DOI rewrite"
+msgstr "Open Access DOI -uudelleenkirjoitus"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Vältä maksumuureja ohjaamalla julkaisujen avoimiin versioihin jos "
+"mahdollista"
+
+msgid "Self Information"
+msgstr "Tietojasi"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Näyttää IP-osoitteesi, jos kysely on \"ip\", ja käyttäjäagenttisi, jos "
+"kysely on \"user-agent\"."
+
+msgid "Your IP is: "
+msgstr "IP-osoitteesi: "
+
+msgid "Your user-agent is: "
+msgstr "Selaimesi tunnistetiedot: "
+
+msgid "Timezones plugin"
+msgstr "Aikavyöhykkeiden liitännäinen"
+
+msgid "Display the current time on different time zones."
+msgstr "Näytä aika eri aikavyöhykkeillä."
+
+msgid "Tor check plugin"
+msgstr "Tor-verkon tarkistusliitännäinen"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"Tämä liitännäinen tarkistaa, tuleeko pyyntö TOR-poistumissolmusta, ja "
+"ilmoittaa käyttäjälle, jos niin on; samalla tavalla kuin "
+"check.torproject.org, mutta SearXNGista."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Tor-poistumissolmujen luetteloa ei voitu ladata kohteesta"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Käytät Toria ja näyttää siltä, että sinulla on ulkoinen IP-osoite"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Et käytä Toria ja sinulla on ulkoinen IP-osoite"
+
+msgid "Tracker URL remover"
+msgstr "Seurantapalvelimen osoitteen poistaja"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Poista seurantapalvelinten argumentit palautetusta osoitteesta"
+
+msgid "Unit converter plugin"
+msgstr "Yksikkömuuntajan liitännäinen"
+
+msgid "Convert between units"
+msgstr "Muunna yksiköiden välillä"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Sivua ei löytynyt"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Siirry %(search_page)s."
+
+msgid "search page"
+msgstr "hakusivulle"
+
+msgid "Donate"
+msgstr "Lahjoita"
+
+msgid "Preferences"
+msgstr "Asetukset"
+
+msgid "Powered by"
+msgstr "Taustavoimana"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "yksityisyyttä kunnioittava, avoin metahakukone"
+
+msgid "Source code"
+msgstr "Lähdekoodi"
+
+msgid "Issue tracker"
+msgstr "Ongelmien seuranta"
+
+msgid "Engine stats"
+msgstr "Hakukoneen tilastot"
+
+msgid "Public instances"
+msgstr "Julkiset palvelimet"
+
+msgid "Privacy policy"
+msgstr "Tietosuojakäytäntö"
+
+msgid "Contact instance maintainer"
+msgstr "Ota yhteyttä palvelun ylläpitäjään"
+
+msgid "Click on the magnifier to perform search"
+msgstr "Napsauta suurennuslasia suorittaaksesi haun"
+
+msgid "Length"
+msgstr "Pituus"
+
+msgid "Views"
+msgstr "Näkymät"
+
+msgid "Author"
+msgstr "Tekijä"
+
+msgid "cached"
+msgstr "välimuistissa"
+
+msgid "No HTTPS"
+msgstr "Ei HTTPS-yhteyttä"
+
+msgid "View error logs and submit a bug report"
+msgstr "Katso virhelokit ja lähetä virheraportti"
+
+msgid "!bang for this engine"
+msgstr "!bang tälle hakukoneelle"
+
+msgid "!bang for its categories"
+msgstr "!bang sen luokille"
+
+msgid "Median"
+msgstr "Mediaani"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Virheet:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+"Tämä on esikatselu asetuksista, joita käytit tänne pääsemiseen "
+"käyttämässäsi 'Haku-URL-osoitteessa'."
+
+msgid "Press save to copy these preferences to your browser."
+msgstr "Napsauta tallenna kopidaksesi nämä asetukset selaimeesi."
+
+msgid "Click here to view your browser preferences instead:"
+msgstr "Napsauta tästä nähdäksesi sen sijaan selaimesi asetukset:"
+
+msgid "General"
+msgstr "Yleiset"
+
+msgid "Default categories"
+msgstr "Oletusluokat"
+
+msgid "User interface"
+msgstr "Käyttöliittymä"
+
+msgid "Privacy"
+msgstr "Yksityisyys"
+
+msgid "Engines"
+msgstr "Hakukoneet"
+
+msgid "Currently used search engines"
+msgstr "Nyt käytetyt hakukoneet"
+
+msgid "Special Queries"
+msgstr "Erityiset kyselyt"
+
+msgid "Cookies"
+msgstr "Evästeet"
+
+msgid "Info"
+msgstr "Tiedot"
+
+msgid "Back to top"
+msgstr "Takaisin huipulle"
+
+msgid "Previous page"
+msgstr "Edellinen sivu"
+
+msgid "Next page"
+msgstr "Seuraava sivu"
+
+msgid "Display the front page"
+msgstr "Näytä etusivu"
+
+msgid "Search for..."
+msgstr "Etsi..."
+
+msgid "clear"
+msgstr "tyhjennä"
+
+msgid "search"
+msgstr "haku"
+
+msgid "There is currently no data available. "
+msgstr "Tietoja ei ole juuri nyt saatavilla. "
+
+msgid "Engine name"
+msgstr "Hakukoneen nimi"
+
+msgid "Scores"
+msgstr "Pisteet"
+
+msgid "Result count"
+msgstr "Tulosten määrä"
+
+msgid "Response time"
+msgstr "Vastausaika"
+
+msgid "Reliability"
+msgstr "Luotettavuus"
+
+msgid "Total"
+msgstr "Yhteensä"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "Käsitellään"
+
+msgid "Warnings"
+msgstr "Varoitukset"
+
+msgid "Errors and exceptions"
+msgstr "Virheet ja poikkeukset"
+
+msgid "Exception"
+msgstr "Poikkeus"
+
+msgid "Message"
+msgstr "Viesti"
+
+msgid "Percentage"
+msgstr "Prosentti"
+
+msgid "Parameter"
+msgstr "Parametri"
+
+msgid "Filename"
+msgstr "Tiedoston nimi"
+
+msgid "Function"
+msgstr "Funktio"
+
+msgid "Code"
+msgstr "Koodi"
+
+msgid "Examples"
+msgstr "Esimerkit"
+
+msgid "Definitions"
+msgstr "Määritelmät"
+
+msgid "Synonyms"
+msgstr "Synonyymit"
+
+msgid "Feels Like"
+msgstr "Tuntuu kuin"
+
+msgid "Answers"
+msgstr "Vastaukset"
+
+msgid "Download results"
+msgstr "Lataa tulokset"
+
+msgid "Try searching for:"
+msgstr "Yritä etsiä:"
+
+msgid "Messages from the search engines"
+msgstr "Viestit hakukoneilta"
+
+msgid "seconds"
+msgstr "s"
+
+msgid "Search URL"
+msgstr "Haun osoite"
+
+msgid "Copied"
+msgstr "Kopioitu"
+
+msgid "Copy"
+msgstr "Kopioi"
+
+msgid "Suggestions"
+msgstr "Ehdotukset"
+
+msgid "Search language"
+msgstr "Haun kieli"
+
+msgid "Default language"
+msgstr "Oletuskieli"
+
+msgid "Auto-detect"
+msgstr "Havaitse automaattisesti"
+
+msgid "SafeSearch"
+msgstr "Turvahaku"
+
+msgid "Strict"
+msgstr "Tiukka"
+
+msgid "Moderate"
+msgstr "Keskitaso"
+
+msgid "None"
+msgstr "Ei mitään"
+
+msgid "Time range"
+msgstr "Aikaväli"
+
+msgid "Anytime"
+msgstr "Milloin tahansa"
+
+msgid "Last day"
+msgstr "Viimeinen päivä"
+
+msgid "Last week"
+msgstr "Viimeinen viikko"
+
+msgid "Last month"
+msgstr "Viimeinen kuukausi"
+
+msgid "Last year"
+msgstr "Viimeinen vuosi"
+
+msgid "Information!"
+msgstr "Huomio!"
+
+msgid "currently, there are no cookies defined."
+msgstr "Evästeitä ei ole määritetty tällä hetkellä."
+
+msgid "Sorry!"
+msgstr "Pahoittelut!"
+
+msgid "No results were found. You can try to:"
+msgstr "Tuloksia ei löytynyt. Voit:"
+
+msgid "There are no more results. You can try to:"
+msgstr "Ei enempää tuloksia. Voit yrittää:"
+
+msgid "Refresh the page."
+msgstr "Päivittää sivun."
+
+msgid "Search for another query or select another category (above)."
+msgstr "Etsiä eri hakuehdolla tai valita toisen luokan (yläpuolella)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "Vaihtaa käytettävää hakukonetta asetuksista:"
+
+msgid "Switch to another instance:"
+msgstr "Vaihtaa toiseen palvelimeen:"
+
+msgid "Search for another query or select another category."
+msgstr "Hae toista kyselyä tai valitse toinen luokka."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "Palaa edelliselle sivulle käyttäen edellinen sivu -painiketta."
+
+msgid "Allow"
+msgstr "Salli"
+
+msgid "Keywords (first word in query)"
+msgstr "Avainsanat (ensimmäinen sana kyselyssä)"
+
+msgid "Name"
+msgstr "Nimi"
+
+msgid "Description"
+msgstr "Kuvaus"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "Tämä on luettelo SearXNG:n pikavastausmoduuleista."
+
+msgid "This is the list of plugins."
+msgstr "Tämä on lista liitännäisistä."
+
+msgid "Autocomplete"
+msgstr "Automaattinen täydentäminen"
+
+msgid "Show possible queries as you type"
+msgstr "Näytä mahdolliset kyselyt kirjoittaessasi"
+
+msgid "Center Alignment"
+msgstr "Keskipisteen kohdistus"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Näytä hakutulokset sivun keskellä (Oscar-asettelu)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"Tämä on luettelo evästeistä ja niiden arvoista, joita SearXNG tallentaa "
+"tietokoneellesi."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "Tämän listan perusteella voit arvioida SearXNG:n läpinäkyvyyttä."
+
+msgid "Cookie name"
+msgstr "Evästeen nimi"
+
+msgid "Value"
+msgstr "Arvo"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "Nykyisten asetusten hakuosoite"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Huomio: mukautettujen asetusten hakuosoite voi heikentää yksityisyyttä "
+"vuotamalla tietoja niille sivustoille, joihin kohdistuvia tuloksia "
+"napsautetaan."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "URL-osoite asetusten palauttamiseksi toisessa selaimessa"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"Asetuksesi sisältävä URL-osoite. Tätä URL-osoitetta voi käyttää asetusten"
+" palauttamiseen eri laitteella."
+
+msgid "Copy preferences hash"
+msgstr "Kopioi asetusten tiiviste"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "Syötä kopioitu asetusten tiiviste (ilman URL-osoitetta) palautusta varten"
+
+msgid "Preferences hash"
+msgstr "Asetusten tiiviste"
+
+msgid "DOI Resolver"
+msgstr "DOI-ratkaisija"
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Tätä välilehteä ei ole olemassa käyttöliittymässä, mutta voit etsiä "
+"näillä hakumoottoreilla käyttäen !bangeja."
+
+msgid "Enable all"
+msgstr "Käytä kaikkia"
+
+msgid "Disable all"
+msgstr "Poista kaikki käytöstä"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "Paino"
+
+msgid "Max time"
+msgstr "Enimmäisaika"
+
+msgid "Favicon Resolver"
+msgstr "Favicon-ratkaisija"
+
+msgid "Display favicons near search results"
+msgstr "Näytä Faviconit hakutulosten lähellä"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Nämä asetukset on tallennettu evästeisiin. Sen avulla meidän ei tarvitse "
+"tallentaa näitä tietoja sinusta."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr "Nämä evästeet palvelevat sinua; emme käytä niitä sinun seuraamiseen."
+
+msgid "Save"
+msgstr "Tallenna"
+
+msgid "Reset defaults"
+msgstr "Palauta oletukset"
+
+msgid "Back"
+msgstr "Takaisin"
+
+msgid "Hotkeys"
+msgstr "Pikanäppäimet"
+
+msgid "Vim-like"
+msgstr "Vim-kaltainen"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Liiku hakutulosten välillä pikanäppäimillä (JavaScript vaaditaan). Paina "
+"\"h\" pääsivulla tai tulossivulla nähdäksesi ohjeen."
+
+msgid "Image proxy"
+msgstr "Kuvat välityspalvelimen kautta"
+
+msgid "Proxy image results through SearXNG"
+msgstr "Välitä kuvatulokset SearXNG-välityspalvelimen kautta"
+
+msgid "What language do you prefer for search?"
+msgstr "Millä kielellä haluat etsiä ensisijaisesti?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+"Valitse \"Havaitse automaattisesti\", jotta SearXNG havaitsee haun kielen"
+" automaattisesti."
+
+msgid "HTTP Method"
+msgstr "HTTP-menetelmä"
+
+msgid "Change how forms are submitted"
+msgstr "Vaihda tapaa, miten lomakkeet lähetetään"
+
+msgid "Query in the page's title"
+msgstr "Haun nimi sivun otsikossa"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Kun tämä on käytössä, sivun otsikko sisältää kyselysi. Selaimesi voi "
+"tallentaa tämän otsikon"
+
+msgid "Results in new tabs"
+msgstr "Tulokset uusilla välilehdillä"
+
+msgid "Open result links in new browser tabs"
+msgstr "Avaa tuloslinkit uusiin välilehtiin"
+
+msgid "Filter content"
+msgstr "Suodata hakutulosten sisältöä"
+
+msgid "Search on category select"
+msgstr "Etsi valitsemalla luokka"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Suorita haku välittömästi, jos luokka on valittu. Poista käytöstä "
+"valitaksesi useita luokkia"
+
+msgid "Theme"
+msgstr "Teema"
+
+msgid "Change the layout of SearXNG"
+msgstr "Muuta SearXNG:n asettelua"
+
+msgid "Theme style"
+msgstr "Teeman tyyli"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "Valitse auto seurataksesi selaimesi asetuksia"
+
+msgid "Engine tokens"
+msgstr "Hakukonetokenit"
+
+msgid "Access tokens for private engines"
+msgstr "Pääsytunnukset yksityisiin hakukoneisiin"
+
+msgid "Interface language"
+msgstr "Käyttöliittymän kieli"
+
+msgid "Change the language of the layout"
+msgstr "Vaihda asettelun kieltä"
+
+msgid "URL formatting"
+msgstr "URL-muotoilu"
+
+msgid "Pretty"
+msgstr "Nätti"
+
+msgid "Full"
+msgstr "Täysi"
+
+msgid "Host"
+msgstr "Isäntä"
+
+msgid "Change result URL formatting"
+msgstr "Vaihda tulosten URL-muotoilua"
+
+msgid "Repository"
+msgstr "Tietovarasto"
+
+msgid "show media"
+msgstr "näytä media"
+
+msgid "hide media"
+msgstr "piilota media"
+
+msgid "This site did not provide any description."
+msgstr "Tämä sivu ei antanut mitään kuvausta."
+
+msgid "Filesize"
+msgstr "Tiedostokoko"
+
+msgid "Date"
+msgstr "Päivämäärä"
+
+msgid "Type"
+msgstr "Tyyppi"
+
+msgid "Download"
+msgstr "Lataa"
+
+msgid "Resolution"
+msgstr "Resoluutio"
+
+msgid "Image formats"
+msgstr "Kuvamuodot"
+
+msgid "original format"
+msgstr "alkuperäinen muoto"
+
+msgid "View source"
+msgstr "Näytä lähde"
+
+msgid "address"
+msgstr "osoite"
+
+msgid "show map"
+msgstr "näytä kartta"
+
+msgid "hide map"
+msgstr "piilota kartta"
+
+msgid "Version"
+msgstr "Versio"
+
+msgid "Maintainer"
+msgstr "Ylläpitäjä"
+
+msgid "Updated at"
+msgstr "Päivitetty"
+
+msgid "Tags"
+msgstr "Tägit"
+
+msgid "Popularity"
+msgstr "Suosio"
+
+msgid "License"
+msgstr "Lisenssi"
+
+msgid "Project"
+msgstr "Projekti"
+
+msgid "Project homepage"
+msgstr "Projektin sivusto"
+
+msgid "Published date"
+msgstr "Julkaisupäivä"
+
+msgid "Journal"
+msgstr "Journaali"
+
+msgid "Editor"
+msgstr "Editori"
+
+msgid "Publisher"
+msgstr "Julkaisija"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "magnet-linkki"
+
+msgid "torrent file"
+msgstr "torrent-tiedosto"
+
+msgid "Seeder"
+msgstr "Lähettäjä"
+
+msgid "Leecher"
+msgstr "Lataaja"
+
+msgid "Number of Files"
+msgstr "Tiedostojen määrä"
+
+msgid "show video"
+msgstr "näytä video"
+
+msgid "hide video"
+msgstr "piilota video"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

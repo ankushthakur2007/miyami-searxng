@@ -1,0 +1,1486 @@
+# Galician translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# Xosé M. <correo@xmgz.eu>, 2020, 2022.
+# Xosé M. <correo@xmgz.eu>, 2018-2019, 2022.
+# ghose <correo@xmgz.eu>, 2023, 2024.
+# return42 <markus.heiser@darmarit.de>, 2023, 2024.
+# ghose <ghose@users.noreply.translate.codeberg.org>, 2024, 2025.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# ghose <ghose@noreply.codeberg.org>, 2025, 2026.
+# return42 <return42@noreply.codeberg.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-10-13 08:27+0000\n"
+"Last-Translator: ghose <ghose@noreply.codeberg.org>\n"
+"Language: gl\n"
+"Language-Team: Galician <https://translate.codeberg.org/projects/searxng/"
+"searxng/gl/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Weblate 2026.10.1\n"
+
+msgid "without further subgrouping"
+msgstr "sen posterior subagrupamento"
+
+msgid "other"
+msgstr "outro"
+
+msgid "apps"
+msgstr "apps"
+
+msgid "blogs"
+msgstr "blogs"
+
+msgid "dictionaries"
+msgstr "dicionario"
+
+msgid "files"
+msgstr "ficheiros"
+
+msgid "general"
+msgstr "xeral"
+
+msgid "icons"
+msgstr "iconas"
+
+msgid "images"
+msgstr "imaxes"
+
+msgid "it"
+msgstr "TIC"
+
+msgid "lyrics"
+msgstr "letras"
+
+msgid "map"
+msgstr "mapa"
+
+msgid "movies"
+msgstr "filmes"
+
+msgid "music"
+msgstr "música"
+
+msgid "news"
+msgstr "novas"
+
+msgid "onions"
+msgstr "cebolas"
+
+msgid "packages"
+msgstr "paquetes"
+
+msgid "q&a"
+msgstr "preguntas e respostas"
+
+msgid "radio"
+msgstr "radio"
+
+msgid "repos"
+msgstr "repos"
+
+msgid "science"
+msgstr "ciencia"
+
+msgid "scientific publications"
+msgstr "publicacións científicas"
+
+msgid "social media"
+msgstr "medios sociais"
+
+msgid "software wikis"
+msgstr "wikis de software"
+
+msgid "stock images"
+msgstr "catálogo de imaxes"
+
+msgid "translate"
+msgstr "traducir"
+
+msgid "tv"
+msgstr "tv"
+
+msgid "videos"
+msgstr "vídeos"
+
+msgid "weather"
+msgstr "meteoroloxía"
+
+msgid "web"
+msgstr "web"
+
+msgid "auto"
+msgstr "automático"
+
+msgid "light"
+msgstr "claro"
+
+msgid "dark"
+msgstr "escuro"
+
+msgid "black"
+msgstr "negro"
+
+msgid "Uptime"
+msgstr "Activo fai"
+
+msgid "About"
+msgstr "Sobre"
+
+msgid "Average temp."
+msgstr "Temp. media"
+
+msgid "Cloud cover"
+msgstr "Cuberto"
+
+msgid "Condition"
+msgstr "Situación"
+
+msgid "Current condition"
+msgstr "Estado actual"
+
+msgid "Evening"
+msgstr "Tarde"
+
+msgid "Feels like"
+msgstr "Sensación"
+
+msgid "Humidity"
+msgstr "Humidade"
+
+msgid "Max temp."
+msgstr "Temp. Máx."
+
+msgid "Min temp."
+msgstr "Temp. Mín."
+
+msgid "Morning"
+msgstr "Mañán"
+
+msgid "Night"
+msgstr "Noite"
+
+msgid "Noon"
+msgstr "Mediodía"
+
+msgid "Pressure"
+msgstr "Presión"
+
+msgid "Sunrise"
+msgstr "Abrente"
+
+msgid "Sunset"
+msgstr "Solpor"
+
+msgid "Temperature"
+msgstr "Temperatura"
+
+msgid "UV index"
+msgstr "Índice UV"
+
+msgid "Visibility"
+msgstr "Visibilidade"
+
+msgid "Wind"
+msgstr "Vento"
+
+msgid "Clear sky"
+msgstr "Ceo despexado"
+
+msgid "Partly cloudy"
+msgstr "Parcialmente cuberto"
+
+msgid "Cloudy"
+msgstr "Nubrado"
+
+msgid "Fair"
+msgstr "Agradable"
+
+msgid "Fog"
+msgstr "Néboa"
+
+msgid "Light rain and thunder"
+msgstr "Chuvieras e tronadas"
+
+msgid "Light rain showers and thunder"
+msgstr "Chuvieras febles e tronada"
+
+msgid "Light rain showers"
+msgstr "Chuvieiras lixeiras"
+
+msgid "Light rain"
+msgstr "Chuvia lixeira"
+
+msgid "Rain and thunder"
+msgstr "Chuvia e tronada"
+
+msgid "Rain showers and thunder"
+msgstr "Chuvieiras e tronada"
+
+msgid "Rain showers"
+msgstr "Chuvieiras"
+
+msgid "Rain"
+msgstr "Chuvia"
+
+msgid "Heavy rain and thunder"
+msgstr "Chuvia forte e tronada"
+
+msgid "Heavy rain showers and thunder"
+msgstr "Trebóns en tronada"
+
+msgid "Heavy rain showers"
+msgstr "Treboada"
+
+msgid "Heavy rain"
+msgstr "Chuvia forte"
+
+msgid "Light sleet and thunder"
+msgstr "Pedrazo miúdo e tronada"
+
+msgid "Light sleet showers and thunder"
+msgstr "Chuvieiras con pedrazo miúdo e tronada"
+
+msgid "Light sleet showers"
+msgstr "Chuvieiras con pedrazo miúdo"
+
+msgid "Light sleet"
+msgstr "Pedrazo miúdo"
+
+msgid "Sleet and thunder"
+msgstr "Pedrazo e tronada"
+
+msgid "Sleet showers and thunder"
+msgstr "Chuvieiras con pedrazo e tronada"
+
+msgid "Sleet showers"
+msgstr "Chuvieiras con pedrazo"
+
+msgid "Sleet"
+msgstr "Pedrazo"
+
+msgid "Heavy sleet and thunder"
+msgstr "Pedrazo forte e tronada"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "Trebóns con pedrazo e tronada"
+
+msgid "Heavy sleet showers"
+msgstr "Trebóns con pedrazo"
+
+msgid "Heavy sleet"
+msgstr "Pedrazo forte"
+
+msgid "Light snow and thunder"
+msgstr "Nevarada lixeira e tronada"
+
+msgid "Light snow showers and thunder"
+msgstr "Nevaradas lixeiras e tronada"
+
+msgid "Light snow showers"
+msgstr "Nevaradas lixeiras"
+
+msgid "Light snow"
+msgstr "Nevarada lixeira"
+
+msgid "Snow and thunder"
+msgstr "Nevarada e tronada"
+
+msgid "Snow showers and thunder"
+msgstr "Nevaradas e tronada"
+
+msgid "Snow showers"
+msgstr "Nevaradas"
+
+msgid "Snow"
+msgstr "Neve"
+
+msgid "Heavy snow and thunder"
+msgstr "Nevarada forte e trono"
+
+msgid "Heavy snow showers and thunder"
+msgstr "Nevaradas fortes e tronada"
+
+msgid "Heavy snow showers"
+msgstr "Nevaradas fortes"
+
+msgid "Heavy snow"
+msgstr "Neve mesta"
+
+msgid "subscribers"
+msgstr "subscritoras"
+
+msgid "posts"
+msgstr "publicacións"
+
+msgid "active users"
+msgstr "usuarias activas"
+
+msgid "comments"
+msgstr "comentarios"
+
+msgid "user"
+msgstr "usuaria"
+
+msgid "community"
+msgstr "comunidade"
+
+msgid "points"
+msgstr "puntos"
+
+msgid "title"
+msgstr "título"
+
+msgid "author"
+msgstr "autoría"
+
+msgid "open"
+msgstr "Abrir"
+
+msgid "closed"
+msgstr "fechado"
+
+msgid "answered"
+msgstr "respondido"
+
+msgid "No item found"
+msgstr "Non se atoparon elementos"
+
+msgid "Source"
+msgstr "Fonte"
+
+msgid "Error loading the next page"
+msgstr "Erro ao cargar a páxina seguinte"
+
+msgid "close"
+msgstr "fechar"
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr "Como utilizar SearXNG usando teclas con funcións"
+
+msgid "Control"
+msgstr "Control"
+
+msgid "Results"
+msgstr "Resultados"
+
+msgid "Navigation"
+msgstr "Navegación"
+
+msgid "Other"
+msgstr "Outros"
+
+msgid "remove focus from the focused input"
+msgstr "retirar o foco do campo que o ten actualmente"
+
+msgid "copy url of the selected result to the clipboard"
+msgstr "copiar ao portapapeis o url do resultado seleccionado"
+
+msgid "toggle help window"
+msgstr "activar a xanela de axuda"
+
+msgid "focus on the search input"
+msgstr "foco na caixa de texto para buscar"
+
+msgid "go to next page"
+msgstr "ir á páxina seguinte"
+
+msgid "open search result"
+msgstr "abrir o resultado da búsqueda"
+
+msgid "go to previous page"
+msgstr "ir á páxina anterior"
+
+msgid "reload page from the server"
+msgstr "volver a cargar a páxina desde o servidor"
+
+msgid "open the result in a new tab"
+msgstr "abrir o resultado nunha nova pestana"
+
+msgid "select previous search result"
+msgstr "seleccionar o resultado anterior da búsqueda"
+
+msgid "select next search result"
+msgstr "seleccionar o resultado seguinte da búsqueda"
+
+msgid "scroll one page up"
+msgstr "desprazarse unha páxina arriba"
+
+msgid "scroll half a page down"
+msgstr "desprazarse media páxina abaixo"
+
+msgid "scroll one page down"
+msgstr "desprazarse unha páxina abaixo"
+
+msgid "scroll to the top of the page"
+msgstr "desprazarse ata a parte superior da páxina"
+
+msgid "scroll half a page up"
+msgstr "desprazarse media páxina arriba"
+
+msgid "scroll to the bottom of the page"
+msgstr "desprazarse á parte inferior da páxina"
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Axustes non válidos, por favor edita a configuración"
+
+msgid "Invalid settings"
+msgstr "Axustes non válidos"
+
+msgid "search error"
+msgstr "fallo na busca"
+
+msgid "timeout"
+msgstr "tempo máximo"
+
+msgid "parsing error"
+msgstr "erro sintáctico"
+
+msgid "HTTP protocol error"
+msgstr "erro de protocolo HTTP"
+
+msgid "network error"
+msgstr "erro de conexión"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "Erro SSL: fallou a validación do certificado"
+
+msgid "unexpected crash"
+msgstr "erro non agardado"
+
+msgid "HTTP error"
+msgstr "Erro HTTP"
+
+msgid "HTTP connection error"
+msgstr "Erro da conexión HTTP"
+
+msgid "proxy error"
+msgstr "erro do proxy"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "demasiadas solicitudes"
+
+msgid "access denied"
+msgstr "acceso denegado"
+
+msgid "server API error"
+msgstr "erro na API do servidor"
+
+msgid "Suspended"
+msgstr "Suspendido"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "fai {minutes} minuto(s)"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "fai {hours} hora(s), {minutes} minuto(s)"
+
+msgid "Generate different random values"
+msgstr "Xerar diferentes valores aleatorios"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Cálculo {func} dos argumentos"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "Publicado por {author}"
+
+msgid "Show route in map .."
+msgstr "Mostrar ruta no mapa..."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (OBSOLETO)"
+
+msgid "This entry has been superseded by"
+msgstr "Esta entrada foi proporcionada por"
+
+msgid "Channel"
+msgstr "Canle"
+
+msgid "bitrate"
+msgstr "taxa de bits"
+
+msgid "votes"
+msgstr "votos"
+
+msgid "clicks"
+msgstr "clicks"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} citas desde o ano {firstCitationVelocityYear} ao "
+"{lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Non se puido ler o url da imaxe. Podería ser debido a un formato do "
+"ficheiro non soportado. TinEye só soporta imaxes tipo JPEG, PNG, GIF, "
+"BMP, TIFF ou WebP."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"A imaxe é demasiado simple para atopar coincidencias. TinEyes require un "
+"nivel de detalle básico para poder atopar coincidencias."
+
+msgid "The image could not be downloaded."
+msgstr "Non se puido descargar a imaxe."
+
+msgid "Language"
+msgstr "Idioma"
+
+msgid "Book rating"
+msgstr "Valoración do libro"
+
+msgid "File quality"
+msgstr "Calidade do ficheiro"
+
+msgid "Ahmia blacklist"
+msgstr "Lista negra de Ahmia"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "Filtrar os resultados de onion que aparecen na lista negra de Ahmia"
+
+msgid "Calculator"
+msgstr "Calculadora"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "Procesa e soluciona expresións matemáticas."
+
+msgid "Hash plugin"
+msgstr "Complemento de suma"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"Crea a suma de comprobación dunha cadea de texto . Funcións dispoñibles: "
+"md5, sha1, sha224, sha256, sha384, sha512."
+
+msgid "hash digest"
+msgstr "función hash"
+
+msgid "Hostnames plugin"
+msgstr "Complemento de nomes de servidor"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+"Reescribir nomes de servidor e quitar ou priorizar resultados en función "
+"do nome de servidor"
+
+msgid "Infinite scroll"
+msgstr "Desprazamento infinito"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"Carga automaticamente a páxina seguinte cando chegas ao final da páxina "
+"actual"
+
+msgid "Open Access DOI rewrite"
+msgstr "Reescritura Open Access DOI"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Evitar valados de pago redirixindo a versións abertas das publicacións "
+"cando estean dispoñibles"
+
+msgid "Self Information"
+msgstr "Información propia"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Mostra o teu IP se a consulta é «ip» e o User Agent se a consulta é "
+"«user-agent»."
+
+msgid "Your IP is: "
+msgstr "O teu IP: "
+
+msgid "Your user-agent is: "
+msgstr "O teu user-agent: "
+
+msgid "Timezones plugin"
+msgstr "Complemento de zonas horarias"
+
+msgid "Display the current time on different time zones."
+msgstr "Mostra a hora actual en diferentes zonas horarias."
+
+msgid "Tor check plugin"
+msgstr "Complemento para comprobar Tor"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"Este complemento comproba se o enderezo da solicitude é un nodo-saída de "
+"Tor, e informate de se o é; como check.torproject.org, pero desde "
+"SearXNG."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Non se descargou a lista de nodos de saída de Tor desde"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Estás a usar Tor e semella que tes o enderezo IP de saída"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Non estás a usar Tor e tes o enderezo IP de saída"
+
+msgid "Tracker URL remover"
+msgstr "Eliminador de rastrexadores na URL"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Elimina os elementos de rastrexo da URL devolta"
+
+msgid "Unit converter plugin"
+msgstr "Complemento conversor de unidades"
+
+msgid "Convert between units"
+msgstr "Converter unidades"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Páxina non atopada"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Ir a %(search_page)s."
+
+msgid "search page"
+msgstr "páxina de busca"
+
+msgid "Donate"
+msgstr "Doar"
+
+msgid "Preferences"
+msgstr "Axustes"
+
+msgid "Powered by"
+msgstr "Proporcionado por"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "metabuscador aberto que respecta a privacidade"
+
+msgid "Source code"
+msgstr "Código fonte"
+
+msgid "Issue tracker"
+msgstr "Seguimento de incidencias"
+
+msgid "Engine stats"
+msgstr "Estatísticas do buscador"
+
+msgid "Public instances"
+msgstr "Instancias públicas"
+
+msgid "Privacy policy"
+msgstr "Política de privacidade"
+
+msgid "Contact instance maintainer"
+msgstr "Contactar coa administración"
+
+msgid "Click on the magnifier to perform search"
+msgstr "Preme na lupa para realizar a busca"
+
+msgid "Length"
+msgstr "Duración"
+
+msgid "Views"
+msgstr "Visualizacións"
+
+msgid "Author"
+msgstr "Autoría"
+
+msgid "cached"
+msgstr "en memoria"
+
+msgid "No HTTPS"
+msgstr "Sen HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "Ver rexistros do erro e enviar informe do problema"
+
+msgid "!bang for this engine"
+msgstr "!bang para este buscador"
+
+msgid "!bang for its categories"
+msgstr "!bang para as súas catergorías"
+
+msgid "Median"
+msgstr "Median"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Erros:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+"Esta é unha vista previa dos axustes utilizados por «URL de busca» que "
+"antes tiñas aquí."
+
+msgid "Press save to copy these preferences to your browser."
+msgstr "Preme en gardar unha copia destas preferencias no teu navegador."
+
+msgid "Click here to view your browser preferences instead:"
+msgstr "Preme aquí se queres ver as preferencias do teu navegador:"
+
+msgid "General"
+msgstr "Xeral"
+
+msgid "Default categories"
+msgstr "Categorías por defecto"
+
+msgid "User interface"
+msgstr "Interface"
+
+msgid "Privacy"
+msgstr "Privacidade"
+
+msgid "Engines"
+msgstr "Motores"
+
+msgid "Currently used search engines"
+msgstr "Motores de busca utilizados actualmente"
+
+msgid "Special Queries"
+msgstr "Consultas especiais"
+
+msgid "Cookies"
+msgstr "Rastros"
+
+msgid "Info"
+msgstr "Info"
+
+msgid "Back to top"
+msgstr "Ir arriba"
+
+msgid "Previous page"
+msgstr "Páxina anterior"
+
+msgid "Next page"
+msgstr "Páxina seguinte"
+
+msgid "Display the front page"
+msgstr "Mostrar páxina de inicio"
+
+msgid "Search for..."
+msgstr "Buscar por..."
+
+msgid "clear"
+msgstr "limpar"
+
+msgid "search"
+msgstr "buscar"
+
+msgid "There is currently no data available. "
+msgstr "Non hai datos dispoñibles. "
+
+msgid "Engine name"
+msgstr "Nome do motor"
+
+msgid "Scores"
+msgstr "Puntuacións"
+
+msgid "Result count"
+msgstr "Número de resultados"
+
+msgid "Response time"
+msgstr "Tempo de resposta"
+
+msgid "Reliability"
+msgstr "Fiabilidade"
+
+msgid "Total"
+msgstr "Total"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "Procesando"
+
+msgid "Warnings"
+msgstr "Avisos"
+
+msgid "Errors and exceptions"
+msgstr "Erros e excepcións"
+
+msgid "Exception"
+msgstr "Excepción"
+
+msgid "Message"
+msgstr "Mensaxe"
+
+msgid "Percentage"
+msgstr "Porcentaxe"
+
+msgid "Parameter"
+msgstr "Parámetro"
+
+msgid "Filename"
+msgstr "Nome de ficheiro"
+
+msgid "Function"
+msgstr "Función"
+
+msgid "Code"
+msgstr "Código"
+
+msgid "Examples"
+msgstr "Exemplos"
+
+msgid "Definitions"
+msgstr "Definicións"
+
+msgid "Synonyms"
+msgstr "Sinónimos"
+
+msgid "Feels Like"
+msgstr "Síntese como"
+
+msgid "Answers"
+msgstr "Respostas"
+
+msgid "Download results"
+msgstr "Descargar resultados"
+
+msgid "Try searching for:"
+msgstr "Intenta buscar:"
+
+msgid "Messages from the search engines"
+msgstr "Mensaxes desde os motores de busca"
+
+msgid "seconds"
+msgstr "segundos"
+
+msgid "Search URL"
+msgstr "URL da busca"
+
+msgid "Copied"
+msgstr "Copiado"
+
+msgid "Copy"
+msgstr "Copiar"
+
+msgid "Suggestions"
+msgstr "Suxestións"
+
+msgid "Search language"
+msgstr "Idioma de busca"
+
+msgid "Default language"
+msgstr "Idioma por defecto"
+
+msgid "Auto-detect"
+msgstr "Autodetectar"
+
+msgid "SafeSearch"
+msgstr "Busca segura"
+
+msgid "Strict"
+msgstr "Estrita"
+
+msgid "Moderate"
+msgstr "Moderada"
+
+msgid "None"
+msgstr "Ningunha"
+
+msgid "Time range"
+msgstr "Marco temporal"
+
+msgid "Anytime"
+msgstr "Calquera momento"
+
+msgid "Last day"
+msgstr "Último día"
+
+msgid "Last week"
+msgstr "Última semana"
+
+msgid "Last month"
+msgstr "Último mes"
+
+msgid "Last year"
+msgstr "Último ano"
+
+msgid "Information!"
+msgstr "Información!"
+
+msgid "currently, there are no cookies defined."
+msgstr "actualmente non hai rastros establecidos."
+
+msgid "Sorry!"
+msgstr "Lamentámolo!"
+
+msgid "No results were found. You can try to:"
+msgstr "Non hai resultados. Podes probar:"
+
+msgid "There are no more results. You can try to:"
+msgstr "Non hai máis resultados. Intenta:"
+
+msgid "Refresh the page."
+msgstr "Actualizar a páxina."
+
+msgid "Search for another query or select another category (above)."
+msgstr "Facer outra consulta ou escoller outra categoría (das de arriba)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "Cambiar o motor de busca establecido nos axustes:"
+
+msgid "Switch to another instance:"
+msgstr "Cambiar a outra instancia:"
+
+msgid "Search for another query or select another category."
+msgstr "Facer unha nova consulta ou seleccionar outra categoría."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "Volver á páxina anterior usando o botón de páxina anterior."
+
+msgid "Allow"
+msgstr "Permitir"
+
+msgid "Keywords (first word in query)"
+msgstr "Palabras clave (primeira palabra na consulta)"
+
+msgid "Name"
+msgstr "Nome"
+
+msgid "Description"
+msgstr "Descrición"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "Esta é a lista de módulos de respostas instantáneas de SearXNG."
+
+msgid "This is the list of plugins."
+msgstr "Esta é a lista de complementos."
+
+msgid "Autocomplete"
+msgstr "Autocompletar"
+
+msgid "Show possible queries as you type"
+msgstr "Mostra posibles consultas ao ir escribindo"
+
+msgid "Center Alignment"
+msgstr "Situar no centro"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Mostar resultados no centro da páxina (disposición Oscar)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"Esta é a lista de rastros que SearXNG garda na túa computadora xunto cos "
+"seus valores."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "Con esta lista podes comprobar a transparencia de SearXNG."
+
+msgid "Cookie name"
+msgstr "Nome do rastro"
+
+msgid "Value"
+msgstr "Valor"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "URL de Busca dos axustes gardados actualmente"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Nota: establecer axustes personalizados no URL de busca pode reducir a "
+"túa privacidade ao filtrar datos aos sitios web dos resultados."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "URL para restablecer as túas preferencias noutro navegador"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"Un URL que contén as túas preferencias. Este URL pode usarse para "
+"restablecer os axustes noutro dispositivo."
+
+msgid "Copy preferences hash"
+msgstr "Copiar suma de comprobación dos axustes"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr ""
+"Escribe a suma de comprobación copiada das preferencias (sen URL) para "
+"restablecer"
+
+msgid "Preferences hash"
+msgstr "Suma de comprobación das preferencias"
+
+msgid "DOI Resolver"
+msgstr "Resolución DOI"
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Esta pestana non existe na interface, pero podes buscar nestes servizos "
+"utilizando !bangs."
+
+msgid "Enable all"
+msgstr "Activar todo"
+
+msgid "Disable all"
+msgstr "Desactivar todo"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "Peso"
+
+msgid "Max time"
+msgstr "Tempo máx"
+
+msgid "Favicon Resolver"
+msgstr "Orixe da icona da web"
+
+msgid "Display favicons near search results"
+msgstr "Mostrar icona da web preto do resultado da busca"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Os axustes gárdanse en rastros. Isto posibilita que non gardemos ningún "
+"dato sobre ti."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Os rastros serven únicamente á túa conveniencia; non os usamos para "
+"rastrexarte."
+
+msgid "Save"
+msgstr "Gardar"
+
+msgid "Reset defaults"
+msgstr "Restablecer"
+
+msgid "Back"
+msgstr "Volver"
+
+msgid "Hotkeys"
+msgstr "Atallos"
+
+msgid "Vim-like"
+msgstr "Estilo-Vim"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Navega entre os resultdos cos atallos (require JavaScript). Preme tecla "
+"\"h\" na páxina de resultados para obter axuda."
+
+msgid "Image proxy"
+msgstr "Proxy de imaxes"
+
+msgid "Proxy image results through SearXNG"
+msgstr "Resultados para imaxes a través do mandatario de SearXNG"
+
+msgid "What language do you prefer for search?"
+msgstr "Que idioma prefires para buscar?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+"Elixe Autodetectar para deixar que SearXNG detecte o idioma da túa "
+"consulta."
+
+msgid "HTTP Method"
+msgstr "Método HTTP"
+
+msgid "Change how forms are submitted"
+msgstr "Cambiar o xeito en que se envían formularios"
+
+msgid "Query in the page's title"
+msgstr "Consulta no título da páxina"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Se está activado, o título da páxina de resultados contén a túa consulta."
+" O navegador pode rexistrar este título"
+
+msgid "Results in new tabs"
+msgstr "Resultados en nova pestana"
+
+msgid "Open result links in new browser tabs"
+msgstr "Abrir a ligazón do resultado nunha nova pestana"
+
+msgid "Filter content"
+msgstr "Filtro de contido"
+
+msgid "Search on category select"
+msgstr "Busca en categoría seleccionada"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Facer a busca ao momento se hai unha categoría seleccionada. Desactivar "
+"para elixir múltiples categorías"
+
+msgid "Theme"
+msgstr "Decorado"
+
+msgid "Change the layout of SearXNG"
+msgstr "Cambiar a disposición de SearXNG"
+
+msgid "Theme style"
+msgstr "Estilo do decorado"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "Elixe auto para que siga os axustes do navegador"
+
+msgid "Engine tokens"
+msgstr "Tokens do buscador"
+
+msgid "Access tokens for private engines"
+msgstr "Tokens de acceso para buscadores privados"
+
+msgid "Interface language"
+msgstr "Idioma da interface"
+
+msgid "Change the language of the layout"
+msgstr "Cambiar o idioma da interface"
+
+msgid "URL formatting"
+msgstr "Dar formato ao URL"
+
+msgid "Pretty"
+msgstr "Embelecer"
+
+msgid "Full"
+msgstr "Completo"
+
+msgid "Host"
+msgstr "Servidor"
+
+msgid "Change result URL formatting"
+msgstr "Cambiar o formato do URL do resultado"
+
+msgid "Repository"
+msgstr "Repositorio"
+
+msgid "show media"
+msgstr "mostrar medios"
+
+msgid "hide media"
+msgstr "agochar medios"
+
+msgid "This site did not provide any description."
+msgstr "A web non proporcionou unha descrición."
+
+msgid "Filesize"
+msgstr "Tamaño do ficheiro"
+
+msgid "Date"
+msgstr "Data"
+
+msgid "Type"
+msgstr "Tipo"
+
+msgid "Download"
+msgstr "Descargar"
+
+msgid "Resolution"
+msgstr "Resolución"
+
+msgid "Image formats"
+msgstr "Formatos de imaxe"
+
+msgid "original format"
+msgstr "formato orixinal"
+
+msgid "View source"
+msgstr "Ver fonte"
+
+msgid "address"
+msgstr "enderezo"
+
+msgid "show map"
+msgstr "mostrar mapa"
+
+msgid "hide map"
+msgstr "agochar mapa"
+
+msgid "Version"
+msgstr "Versión"
+
+msgid "Maintainer"
+msgstr "Mantemento"
+
+msgid "Updated at"
+msgstr "Actualizado o"
+
+msgid "Tags"
+msgstr "Etiquetas"
+
+msgid "Popularity"
+msgstr "Popularidade"
+
+msgid "License"
+msgstr "Licenza"
+
+msgid "Project"
+msgstr "Proxecto"
+
+msgid "Project homepage"
+msgstr "Páxina web do proxecto"
+
+msgid "Published date"
+msgstr "Data de publicación"
+
+msgid "Journal"
+msgstr "Xornal"
+
+msgid "Editor"
+msgstr "Edición"
+
+msgid "Publisher"
+msgstr "Editorial"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "ligazón magnet"
+
+msgid "torrent file"
+msgstr "ficheiro torrent"
+
+msgid "Seeder"
+msgstr "Sementadora"
+
+msgid "Leecher"
+msgstr "Cliente"
+
+msgid "Number of Files"
+msgstr "Número de ficheiros"
+
+msgid "show video"
+msgstr "mostrar vídeo"
+
+msgid "hide video"
+msgstr "agochar vídeo"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

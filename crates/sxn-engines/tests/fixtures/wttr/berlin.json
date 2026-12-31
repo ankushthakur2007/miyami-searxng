@@ -1,0 +1,1366 @@
+{
+  "current_condition": [
+    {
+      "FeelsLikeC": "-4",
+      "FeelsLikeF": "25",
+      "cloudcover": "65",
+      "humidity": "94",
+      "observation_time": "12:30 AM",
+      "precipInches": "0.0",
+      "precipMM": "0.0",
+      "pressure": "1039",
+      "pressureInches": "31",
+      "temp_C": "-1",
+      "temp_F": "30",
+      "uvIndex": "0",
+      "visibility": "10",
+      "visibilityMiles": "6",
+      "weatherCode": "119",
+      "weatherDesc": [
+        {
+          "value": "Cloudy "
+        }
+      ],
+      "weatherIconUrl": [
+        {
+          "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0004_black_low_cloud.png"
+        }
+      ],
+      "winddir16Point": "S",
+      "winddirDegree": "173",
+      "windspeedKmph": "4",
+      "windspeedMiles": "2"
+    }
+  ],
+  "nearest_area": [
+    {
+      "areaName": [
+        {
+          "value": "Berlin"
+        }
+      ],
+      "country": [
+        {
+          "value": "Germany"
+        }
+      ],
+      "latitude": "52.517",
+      "longitude": "13.400",
+      "population": "3426354",
+      "region": [
+        {
+          "value": "Berlin"
+        }
+      ],
+      "weatherUrl": [
+        {
+          "value": "https://www.worldweatheronline.com/v2/weather.aspx?q=52.517,13.4"
+        }
+      ]
+    }
+  ],
+  "request": [
+    {
+      "query": "Lat 52.52 and Lon 13.41",
+      "type": "LatLon"
+    }
+  ],
+  "weather": [
+    {
+      "astronomy": [
+        {
+          "moon_illumination": "9",
+          "moon_phase": "Waning Crescent",
+          "moonrise": "05:36 AM",
+          "moonset": "01:50 PM",
+          "sunrise": "08:01 AM",
+          "sunset": "03:54 PM"
+        }
+      ],
+      "avgtempC": "-0",
+      "avgtempF": "31",
+      "date": "2026-12-06",
+      "hourly": [
+        {
+          "DewPointC": "-2",
+          "DewPointF": "29",
+          "FeelsLikeC": "-2",
+          "FeelsLikeF": "29",
+          "HeatIndexC": "-1",
+          "HeatIndexF": "30",
+          "WindChillC": "-2",
+          "WindChillF": "29",
+          "WindGustKmph": "7",
+          "WindGustMiles": "5",
+          "chanceoffog": "0",
+          "chanceoffrost": "68",
+          "chanceofhightemp": "0",
+          "chanceofovercast": "54",
+          "chanceofrain": "24",
+          "chanceofremdry": "67",
+          "chanceofsnow": "32",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "0",
+          "cloudcover": "63",
+          "diffRad": "0.0",
+          "humidity": "94",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1039",
+          "pressureInches": "31",
+          "shortRad": "0.0",
+          "tempC": "-1",
+          "tempF": "30",
+          "time": "0",
+          "uvIndex": "0",
+          "visibility": "10",
+          "visibilityMiles": "6",
+          "weatherCode": "119",
+          "weatherDesc": [
+            {
+              "value": "Cloudy "
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0004_black_low_cloud.png"
+            }
+          ],
+          "winddir16Point": "SSE",
+          "winddirDegree": "167",
+          "windspeedKmph": "3",
+          "windspeedMiles": "2"
+        },
+        {
+          "DewPointC": "-2",
+          "DewPointF": "28",
+          "FeelsLikeC": "-1",
+          "FeelsLikeF": "30",
+          "HeatIndexC": "-1",
+          "HeatIndexF": "30",
+          "WindChillC": "-1",
+          "WindChillF": "30",
+          "WindGustKmph": "7",
+          "WindGustMiles": "4",
+          "chanceoffog": "0",
+          "chanceoffrost": "72",
+          "chanceofhightemp": "0",
+          "chanceofovercast": "78",
+          "chanceofrain": "26",
+          "chanceofremdry": "65",
+          "chanceofsnow": "35",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "0",
+          "cloudcover": "74",
+          "diffRad": "0.0",
+          "humidity": "94",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1039",
+          "pressureInches": "31",
+          "shortRad": "0.0",
+          "tempC": "-1",
+          "tempF": "30",
+          "time": "300",
+          "uvIndex": "0",
+          "visibility": "10",
+          "visibilityMiles": "6",
+          "weatherCode": "119",
+          "weatherDesc": [
+            {
+              "value": "Cloudy "
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0004_black_low_cloud.png"
+            }
+          ],
+          "winddir16Point": "SW",
+          "winddirDegree": "221",
+          "windspeedKmph": "3",
+          "windspeedMiles": "2"
+        },
+        {
+          "DewPointC": "-2",
+          "DewPointF": "28",
+          "FeelsLikeC": "-3",
+          "FeelsLikeF": "27",
+          "HeatIndexC": "-1",
+          "HeatIndexF": "30",
+          "WindChillC": "-3",
+          "WindChillF": "27",
+          "WindGustKmph": "9",
+          "WindGustMiles": "6",
+          "chanceoffog": "0",
+          "chanceoffrost": "76",
+          "chanceofhightemp": "0",
+          "chanceofovercast": "95",
+          "chanceofrain": "31",
+          "chanceofremdry": "55",
+          "chanceofsnow": "40",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "1",
+          "cloudcover": "93",
+          "diffRad": "0.0",
+          "humidity": "93",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1039",
+          "pressureInches": "31",
+          "shortRad": "0.0",
+          "tempC": "-1",
+          "tempF": "30",
+          "time": "600",
+          "uvIndex": "0",
+          "visibility": "10",
+          "visibilityMiles": "6",
+          "weatherCode": "122",
+          "weatherDesc": [
+            {
+              "value": "Overcast "
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0004_black_low_cloud.png"
+            }
+          ],
+          "winddir16Point": "WNW",
+          "winddirDegree": "296",
+          "windspeedKmph": "5",
+          "windspeedMiles": "3"
+        },
+        {
+          "DewPointC": "-2",
+          "DewPointF": "28",
+          "FeelsLikeC": "-3",
+          "FeelsLikeF": "27",
+          "HeatIndexC": "-1",
+          "HeatIndexF": "30",
+          "WindChillC": "-3",
+          "WindChillF": "27",
+          "WindGustKmph": "11",
+          "WindGustMiles": "7",
+          "chanceoffog": "0",
+          "chanceoffrost": "72",
+          "chanceofhightemp": "0",
+          "chanceofovercast": "98",
+          "chanceofrain": "31",
+          "chanceofremdry": "55",
+          "chanceofsnow": "40",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "1",
+          "cloudcover": "100",
+          "diffRad": "20.6",
+          "humidity": "91",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1039",
+          "pressureInches": "31",
+          "shortRad": "20.6",
+          "tempC": "-1",
+          "tempF": "30",
+          "time": "900",
+          "uvIndex": "0",
+          "visibility": "10",
+          "visibilityMiles": "6",
+          "weatherCode": "122",
+          "weatherDesc": [
+            {
+              "value": "Overcast "
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0004_black_low_cloud.png"
+            }
+          ],
+          "winddir16Point": "W",
+          "winddirDegree": "277",
+          "windspeedKmph": "5",
+          "windspeedMiles": "3"
+        },
+        {
+          "DewPointC": "-2",
+          "DewPointF": "28",
+          "FeelsLikeC": "-2",
+          "FeelsLikeF": "28",
+          "HeatIndexC": "0",
+          "HeatIndexF": "32",
+          "WindChillC": "-2",
+          "WindChillF": "28",
+          "WindGustKmph": "14",
+          "WindGustMiles": "9",
+          "chanceoffog": "0",
+          "chanceoffrost": "49",
+          "chanceofhightemp": "1",
+          "chanceofovercast": "98",
+          "chanceofrain": "26",
+          "chanceofremdry": "66",
+          "chanceofsnow": "25",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "1",
+          "cloudcover": "100",
+          "diffRad": "113.3",
+          "humidity": "84",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1039",
+          "pressureInches": "31",
+          "shortRad": "125.3",
+          "tempC": "0",
+          "tempF": "32",
+          "time": "1200",
+          "uvIndex": "0",
+          "visibility": "10",
+          "visibilityMiles": "6",
+          "weatherCode": "122",
+          "weatherDesc": [
+            {
+              "value": "Overcast "
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0004_black_low_cloud.png"
+            }
+          ],
+          "winddir16Point": "WNW",
+          "winddirDegree": "283",
+          "windspeedKmph": "6",
+          "windspeedMiles": "4"
+        },
+        {
+          "DewPointC": "-2",
+          "DewPointF": "28",
+          "FeelsLikeC": "-2",
+          "FeelsLikeF": "29",
+          "HeatIndexC": "0",
+          "HeatIndexF": "32",
+          "WindChillC": "-2",
+          "WindChillF": "29",
+          "WindGustKmph": "13",
+          "WindGustMiles": "8",
+          "chanceoffog": "0",
+          "chanceoffrost": "46",
+          "chanceofhightemp": "1",
+          "chanceofovercast": "95",
+          "chanceofrain": "24",
+          "chanceofremdry": "68",
+          "chanceofsnow": "24",
+          "chanceofsunshine": "1",
+          "chanceofthunder": "0",
+          "chanceofwindy": "1",
+          "cloudcover": "93",
+          "diffRad": "61.0",
+          "humidity": "83",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1039",
+          "pressureInches": "31",
+          "shortRad": "67.0",
+          "tempC": "0",
+          "tempF": "32",
+          "time": "1500",
+          "uvIndex": "0",
+          "visibility": "10",
+          "visibilityMiles": "6",
+          "weatherCode": "122",
+          "weatherDesc": [
+            {
+              "value": "Overcast "
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0004_black_low_cloud.png"
+            }
+          ],
+          "winddir16Point": "W",
+          "winddirDegree": "269",
+          "windspeedKmph": "6",
+          "windspeedMiles": "4"
+        },
+        {
+          "DewPointC": "-2",
+          "DewPointF": "28",
+          "FeelsLikeC": "-2",
+          "FeelsLikeF": "28",
+          "HeatIndexC": "-0",
+          "HeatIndexF": "32",
+          "WindChillC": "-2",
+          "WindChillF": "28",
+          "WindGustKmph": "11",
+          "WindGustMiles": "7",
+          "chanceoffog": "0",
+          "chanceoffrost": "51",
+          "chanceofhightemp": "1",
+          "chanceofovercast": "97",
+          "chanceofrain": "27",
+          "chanceofremdry": "58",
+          "chanceofsnow": "35",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "1",
+          "cloudcover": "97",
+          "diffRad": "0.0",
+          "humidity": "85",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1039",
+          "pressureInches": "31",
+          "shortRad": "0.0",
+          "tempC": "-0",
+          "tempF": "32",
+          "time": "1800",
+          "uvIndex": "0",
+          "visibility": "10",
+          "visibilityMiles": "6",
+          "weatherCode": "311",
+          "weatherDesc": [
+            {
+              "value": "Light freezing rain"
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0037_cloudy_with_sleet_night.png"
+            }
+          ],
+          "winddir16Point": "W",
+          "winddirDegree": "270",
+          "windspeedKmph": "6",
+          "windspeedMiles": "4"
+        },
+        {
+          "DewPointC": "-2",
+          "DewPointF": "29",
+          "FeelsLikeC": "-1",
+          "FeelsLikeF": "30",
+          "HeatIndexC": "1",
+          "HeatIndexF": "33",
+          "WindChillC": "-1",
+          "WindChillF": "30",
+          "WindGustKmph": "10",
+          "WindGustMiles": "6",
+          "chanceoffog": "0",
+          "chanceoffrost": "35",
+          "chanceofhightemp": "1",
+          "chanceofovercast": "98",
+          "chanceofrain": "28",
+          "chanceofremdry": "57",
+          "chanceofsnow": "29",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "1",
+          "cloudcover": "99",
+          "diffRad": "0.0",
+          "humidity": "85",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1040",
+          "pressureInches": "31",
+          "shortRad": "0.0",
+          "tempC": "1",
+          "tempF": "33",
+          "time": "2100",
+          "uvIndex": "0",
+          "visibility": "10",
+          "visibilityMiles": "6",
+          "weatherCode": "311",
+          "weatherDesc": [
+            {
+              "value": "Light freezing rain"
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0037_cloudy_with_sleet_night.png"
+            }
+          ],
+          "winddir16Point": "W",
+          "winddirDegree": "267",
+          "windspeedKmph": "6",
+          "windspeedMiles": "4"
+        }
+      ],
+      "maxtempC": "1",
+      "maxtempF": "33",
+      "mintempC": "-1",
+      "mintempF": "30",
+      "sunHour": "0.0",
+      "totalSnow_cm": "0.0",
+      "uvIndex": "0"
+    },
+    {
+      "astronomy": [
+        {
+          "moon_illumination": "4",
+          "moon_phase": "Waning Crescent",
+          "moonrise": "06:52 AM",
+          "moonset": "02:14 PM",
+          "sunrise": "08:02 AM",
+          "sunset": "03:53 PM"
+        }
+      ],
+      "avgtempC": "1",
+      "avgtempF": "33",
+      "date": "2026-12-07",
+      "hourly": [
+        {
+          "DewPointC": "-1",
+          "DewPointF": "31",
+          "FeelsLikeC": "-1",
+          "FeelsLikeF": "29",
+          "HeatIndexC": "1",
+          "HeatIndexF": "33",
+          "WindChillC": "-1",
+          "WindChillF": "29",
+          "WindGustKmph": "10",
+          "WindGustMiles": "6",
+          "chanceoffog": "0",
+          "chanceoffrost": "37",
+          "chanceofhightemp": "1",
+          "chanceofovercast": "60",
+          "chanceofrain": "23",
+          "chanceofremdry": "68",
+          "chanceofsnow": "23",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "1",
+          "cloudcover": "66",
+          "diffRad": "0.0",
+          "humidity": "91",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1040",
+          "pressureInches": "31",
+          "shortRad": "0.0",
+          "tempC": "1",
+          "tempF": "33",
+          "time": "0",
+          "uvIndex": "0",
+          "visibility": "10",
+          "visibilityMiles": "6",
+          "weatherCode": "119",
+          "weatherDesc": [
+            {
+              "value": "Cloudy "
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0004_black_low_cloud.png"
+            }
+          ],
+          "winddir16Point": "W",
+          "winddirDegree": "266",
+          "windspeedKmph": "6",
+          "windspeedMiles": "4"
+        },
+        {
+          "DewPointC": "-0",
+          "DewPointF": "31",
+          "FeelsLikeC": "-2",
+          "FeelsLikeF": "29",
+          "HeatIndexC": "0",
+          "HeatIndexF": "32",
+          "WindChillC": "-2",
+          "WindChillF": "29",
+          "WindGustKmph": "9",
+          "WindGustMiles": "6",
+          "chanceoffog": "57",
+          "chanceoffrost": "46",
+          "chanceofhightemp": "1",
+          "chanceofovercast": "47",
+          "chanceofrain": "29",
+          "chanceofremdry": "63",
+          "chanceofsnow": "22",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "1",
+          "cloudcover": "60",
+          "diffRad": "0.0",
+          "humidity": "95",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1040",
+          "pressureInches": "31",
+          "shortRad": "0.0",
+          "tempC": "0",
+          "tempF": "32",
+          "time": "300",
+          "uvIndex": "0",
+          "visibility": "2",
+          "visibilityMiles": "1",
+          "weatherCode": "143",
+          "weatherDesc": [
+            {
+              "value": "Mist"
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0006_mist.png"
+            }
+          ],
+          "winddir16Point": "W",
+          "winddirDegree": "274",
+          "windspeedKmph": "5",
+          "windspeedMiles": "3"
+        },
+        {
+          "DewPointC": "-1",
+          "DewPointF": "31",
+          "FeelsLikeC": "-2",
+          "FeelsLikeF": "29",
+          "HeatIndexC": "-0",
+          "HeatIndexF": "32",
+          "WindChillC": "-2",
+          "WindChillF": "29",
+          "WindGustKmph": "10",
+          "WindGustMiles": "6",
+          "chanceoffog": "57",
+          "chanceoffrost": "52",
+          "chanceofhightemp": "1",
+          "chanceofovercast": "47",
+          "chanceofrain": "29",
+          "chanceofremdry": "63",
+          "chanceofsnow": "30",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "1",
+          "cloudcover": "60",
+          "diffRad": "0.0",
+          "humidity": "96",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1040",
+          "pressureInches": "31",
+          "shortRad": "0.0",
+          "tempC": "-0",
+          "tempF": "32",
+          "time": "600",
+          "uvIndex": "0",
+          "visibility": "2",
+          "visibilityMiles": "1",
+          "weatherCode": "143",
+          "weatherDesc": [
+            {
+              "value": "Mist"
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0006_mist.png"
+            }
+          ],
+          "winddir16Point": "W",
+          "winddirDegree": "268",
+          "windspeedKmph": "5",
+          "windspeedMiles": "3"
+        },
+        {
+          "DewPointC": "-1",
+          "DewPointF": "31",
+          "FeelsLikeC": "-3",
+          "FeelsLikeF": "27",
+          "HeatIndexC": "-0",
+          "HeatIndexF": "32",
+          "WindChillC": "-3",
+          "WindChillF": "27",
+          "WindGustKmph": "17",
+          "WindGustMiles": "11",
+          "chanceoffog": "57",
+          "chanceoffrost": "52",
+          "chanceofhightemp": "0",
+          "chanceofovercast": "98",
+          "chanceofrain": "39",
+          "chanceofremdry": "49",
+          "chanceofsnow": "39",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "1",
+          "cloudcover": "99",
+          "diffRad": "20.6",
+          "humidity": "96",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1039",
+          "pressureInches": "31",
+          "shortRad": "20.6",
+          "tempC": "-0",
+          "tempF": "32",
+          "time": "900",
+          "uvIndex": "0",
+          "visibility": "2",
+          "visibilityMiles": "1",
+          "weatherCode": "143",
+          "weatherDesc": [
+            {
+              "value": "Mist"
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0006_mist.png"
+            }
+          ],
+          "winddir16Point": "WSW",
+          "winddirDegree": "250",
+          "windspeedKmph": "8",
+          "windspeedMiles": "5"
+        },
+        {
+          "DewPointC": "-1",
+          "DewPointF": "31",
+          "FeelsLikeC": "-3",
+          "FeelsLikeF": "27",
+          "HeatIndexC": "1",
+          "HeatIndexF": "33",
+          "WindChillC": "-3",
+          "WindChillF": "27",
+          "WindGustKmph": "23",
+          "WindGustMiles": "14",
+          "chanceoffog": "0",
+          "chanceoffrost": "33",
+          "chanceofhightemp": "0",
+          "chanceofovercast": "98",
+          "chanceofrain": "31",
+          "chanceofremdry": "55",
+          "chanceofsnow": "31",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "1",
+          "cloudcover": "100",
+          "diffRad": "120.0",
+          "humidity": "91",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1039",
+          "pressureInches": "31",
+          "shortRad": "168.2",
+          "tempC": "1",
+          "tempF": "33",
+          "time": "1200",
+          "uvIndex": "0",
+          "visibility": "10",
+          "visibilityMiles": "6",
+          "weatherCode": "122",
+          "weatherDesc": [
+            {
+              "value": "Overcast "
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0004_black_low_cloud.png"
+            }
+          ],
+          "winddir16Point": "WSW",
+          "winddirDegree": "250",
+          "windspeedKmph": "11",
+          "windspeedMiles": "7"
+        },
+        {
+          "DewPointC": "0",
+          "DewPointF": "32",
+          "FeelsLikeC": "-2",
+          "FeelsLikeF": "28",
+          "HeatIndexC": "1",
+          "HeatIndexF": "34",
+          "WindChillC": "-2",
+          "WindChillF": "28",
+          "WindGustKmph": "24",
+          "WindGustMiles": "15",
+          "chanceoffog": "0",
+          "chanceoffrost": "28",
+          "chanceofhightemp": "0",
+          "chanceofovercast": "98",
+          "chanceofrain": "32",
+          "chanceofremdry": "54",
+          "chanceofsnow": "33",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "1",
+          "cloudcover": "100",
+          "diffRad": "39.1",
+          "humidity": "93",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1037",
+          "pressureInches": "31",
+          "shortRad": "39.9",
+          "tempC": "1",
+          "tempF": "34",
+          "time": "1500",
+          "uvIndex": "0",
+          "visibility": "10",
+          "visibilityMiles": "6",
+          "weatherCode": "122",
+          "weatherDesc": [
+            {
+              "value": "Overcast "
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0004_black_low_cloud.png"
+            }
+          ],
+          "winddir16Point": "WSW",
+          "winddirDegree": "248",
+          "windspeedKmph": "11",
+          "windspeedMiles": "7"
+        },
+        {
+          "DewPointC": "0",
+          "DewPointF": "33",
+          "FeelsLikeC": "-2",
+          "FeelsLikeF": "28",
+          "HeatIndexC": "1",
+          "HeatIndexF": "34",
+          "WindChillC": "-2",
+          "WindChillF": "28",
+          "WindGustKmph": "26",
+          "WindGustMiles": "16",
+          "chanceoffog": "57",
+          "chanceoffrost": "24",
+          "chanceofhightemp": "1",
+          "chanceofovercast": "98",
+          "chanceofrain": "38",
+          "chanceofremdry": "49",
+          "chanceofsnow": "35",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "1",
+          "cloudcover": "100",
+          "diffRad": "0.0",
+          "humidity": "94",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1036",
+          "pressureInches": "31",
+          "shortRad": "0.0",
+          "tempC": "1",
+          "tempF": "34",
+          "time": "1800",
+          "uvIndex": "0",
+          "visibility": "2",
+          "visibilityMiles": "1",
+          "weatherCode": "143",
+          "weatherDesc": [
+            {
+              "value": "Mist"
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0006_mist.png"
+            }
+          ],
+          "winddir16Point": "WSW",
+          "winddirDegree": "250",
+          "windspeedKmph": "11",
+          "windspeedMiles": "7"
+        },
+        {
+          "DewPointC": "1",
+          "DewPointF": "34",
+          "FeelsLikeC": "-2",
+          "FeelsLikeF": "28",
+          "HeatIndexC": "1",
+          "HeatIndexF": "35",
+          "WindChillC": "-2",
+          "WindChillF": "28",
+          "WindGustKmph": "27",
+          "WindGustMiles": "17",
+          "chanceoffog": "99",
+          "chanceoffrost": "21",
+          "chanceofhightemp": "1",
+          "chanceofovercast": "98",
+          "chanceofrain": "42",
+          "chanceofremdry": "46",
+          "chanceofsnow": "36",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "1",
+          "cloudcover": "100",
+          "diffRad": "0.0",
+          "humidity": "97",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1034",
+          "pressureInches": "31",
+          "shortRad": "0.0",
+          "tempC": "1",
+          "tempF": "35",
+          "time": "2100",
+          "uvIndex": "0",
+          "visibility": "0",
+          "visibilityMiles": "0",
+          "weatherCode": "248",
+          "weatherDesc": [
+            {
+              "value": "Fog"
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0007_fog.png"
+            }
+          ],
+          "winddir16Point": "WSW",
+          "winddirDegree": "251",
+          "windspeedKmph": "12",
+          "windspeedMiles": "7"
+        }
+      ],
+      "maxtempC": "2",
+      "maxtempF": "36",
+      "mintempC": "-0",
+      "mintempF": "32",
+      "sunHour": "0.0",
+      "totalSnow_cm": "0.0",
+      "uvIndex": "0"
+    },
+    {
+      "astronomy": [
+        {
+          "moon_illumination": "1",
+          "moon_phase": "New Moon",
+          "moonrise": "08:03 AM",
+          "moonset": "02:47 PM",
+          "sunrise": "08:04 AM",
+          "sunset": "03:53 PM"
+        }
+      ],
+      "avgtempC": "4",
+      "avgtempF": "39",
+      "date": "2026-12-08",
+      "hourly": [
+        {
+          "DewPointC": "2",
+          "DewPointF": "35",
+          "FeelsLikeC": "-2",
+          "FeelsLikeF": "29",
+          "HeatIndexC": "2",
+          "HeatIndexF": "36",
+          "WindChillC": "-2",
+          "WindChillF": "29",
+          "WindGustKmph": "37",
+          "WindGustMiles": "23",
+          "chanceoffog": "0",
+          "chanceoffrost": "11",
+          "chanceofhightemp": "1",
+          "chanceofovercast": "98",
+          "chanceofrain": "42",
+          "chanceofremdry": "46",
+          "chanceofsnow": "21",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "2",
+          "cloudcover": "100",
+          "diffRad": "0.0",
+          "humidity": "95",
+          "precipInches": "0.0",
+          "precipMM": "0.1",
+          "pressure": "1032",
+          "pressureInches": "30",
+          "shortRad": "0.0",
+          "tempC": "2",
+          "tempF": "36",
+          "time": "0",
+          "uvIndex": "0",
+          "visibility": "10",
+          "visibilityMiles": "6",
+          "weatherCode": "176",
+          "weatherDesc": [
+            {
+              "value": "Patchy rain nearby"
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0025_light_rain_showers_night.png"
+            }
+          ],
+          "winddir16Point": "WSW",
+          "winddirDegree": "251",
+          "windspeedKmph": "15",
+          "windspeedMiles": "10"
+        },
+        {
+          "DewPointC": "2",
+          "DewPointF": "35",
+          "FeelsLikeC": "-2",
+          "FeelsLikeF": "28",
+          "HeatIndexC": "3",
+          "HeatIndexF": "37",
+          "WindChillC": "-2",
+          "WindChillF": "28",
+          "WindGustKmph": "46",
+          "WindGustMiles": "28",
+          "chanceoffog": "57",
+          "chanceoffrost": "9",
+          "chanceofhightemp": "1",
+          "chanceofovercast": "98",
+          "chanceofrain": "70",
+          "chanceofremdry": "13",
+          "chanceofsnow": "22",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "2",
+          "cloudcover": "100",
+          "diffRad": "0.0",
+          "humidity": "94",
+          "precipInches": "0.0",
+          "precipMM": "0.5",
+          "pressure": "1028",
+          "pressureInches": "30",
+          "shortRad": "0.0",
+          "tempC": "3",
+          "tempF": "37",
+          "time": "300",
+          "uvIndex": "0",
+          "visibility": "2",
+          "visibilityMiles": "1",
+          "weatherCode": "266",
+          "weatherDesc": [
+            {
+              "value": "Light drizzle"
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0033_cloudy_with_light_rain_night.png"
+            }
+          ],
+          "winddir16Point": "WSW",
+          "winddirDegree": "255",
+          "windspeedKmph": "20",
+          "windspeedMiles": "13"
+        },
+        {
+          "DewPointC": "3",
+          "DewPointF": "37",
+          "FeelsLikeC": "-1",
+          "FeelsLikeF": "30",
+          "HeatIndexC": "3",
+          "HeatIndexF": "38",
+          "WindChillC": "-1",
+          "WindChillF": "30",
+          "WindGustKmph": "45",
+          "WindGustMiles": "28",
+          "chanceoffog": "57",
+          "chanceoffrost": "5",
+          "chanceofhightemp": "1",
+          "chanceofovercast": "98",
+          "chanceofrain": "57",
+          "chanceofremdry": "34",
+          "chanceofsnow": "25",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "2",
+          "cloudcover": "100",
+          "diffRad": "0.0",
+          "humidity": "96",
+          "precipInches": "0.0",
+          "precipMM": "0.2",
+          "pressure": "1026",
+          "pressureInches": "30",
+          "shortRad": "0.0",
+          "tempC": "3",
+          "tempF": "38",
+          "time": "600",
+          "uvIndex": "0",
+          "visibility": "2",
+          "visibilityMiles": "1",
+          "weatherCode": "266",
+          "weatherDesc": [
+            {
+              "value": "Light drizzle"
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0033_cloudy_with_light_rain_night.png"
+            }
+          ],
+          "winddir16Point": "W",
+          "winddirDegree": "267",
+          "windspeedKmph": "21",
+          "windspeedMiles": "13"
+        },
+        {
+          "DewPointC": "4",
+          "DewPointF": "39",
+          "FeelsLikeC": "0",
+          "FeelsLikeF": "33",
+          "HeatIndexC": "4",
+          "HeatIndexF": "40",
+          "WindChillC": "0",
+          "WindChillF": "33",
+          "WindGustKmph": "40",
+          "WindGustMiles": "25",
+          "chanceoffog": "0",
+          "chanceoffrost": "2",
+          "chanceofhightemp": "1",
+          "chanceofovercast": "98",
+          "chanceofrain": "42",
+          "chanceofremdry": "46",
+          "chanceofsnow": "0",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "2",
+          "cloudcover": "100",
+          "diffRad": "2.1",
+          "humidity": "96",
+          "precipInches": "0.0",
+          "precipMM": "0.1",
+          "pressure": "1025",
+          "pressureInches": "30",
+          "shortRad": "2.1",
+          "tempC": "4",
+          "tempF": "40",
+          "time": "900",
+          "uvIndex": "0",
+          "visibility": "10",
+          "visibilityMiles": "6",
+          "weatherCode": "176",
+          "weatherDesc": [
+            {
+              "value": "Patchy rain nearby"
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0009_light_rain_showers.png"
+            }
+          ],
+          "winddir16Point": "WNW",
+          "winddirDegree": "283",
+          "windspeedKmph": "19",
+          "windspeedMiles": "12"
+        },
+        {
+          "DewPointC": "4",
+          "DewPointF": "39",
+          "FeelsLikeC": "2",
+          "FeelsLikeF": "36",
+          "HeatIndexC": "5",
+          "HeatIndexF": "42",
+          "WindChillC": "2",
+          "WindChillF": "36",
+          "WindGustKmph": "32",
+          "WindGustMiles": "20",
+          "chanceoffog": "0",
+          "chanceoffrost": "1",
+          "chanceofhightemp": "1",
+          "chanceofovercast": "97",
+          "chanceofrain": "31",
+          "chanceofremdry": "55",
+          "chanceofsnow": "0",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "2",
+          "cloudcover": "98",
+          "diffRad": "46.7",
+          "humidity": "89",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1025",
+          "pressureInches": "30",
+          "shortRad": "47.2",
+          "tempC": "5",
+          "tempF": "42",
+          "time": "1200",
+          "uvIndex": "0",
+          "visibility": "10",
+          "visibilityMiles": "6",
+          "weatherCode": "176",
+          "weatherDesc": [
+            {
+              "value": "Patchy rain nearby"
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0009_light_rain_showers.png"
+            }
+          ],
+          "winddir16Point": "WNW",
+          "winddirDegree": "304",
+          "windspeedKmph": "15",
+          "windspeedMiles": "10"
+        },
+        {
+          "DewPointC": "3",
+          "DewPointF": "38",
+          "FeelsLikeC": "2",
+          "FeelsLikeF": "36",
+          "HeatIndexC": "5",
+          "HeatIndexF": "41",
+          "WindChillC": "2",
+          "WindChillF": "36",
+          "WindGustKmph": "23",
+          "WindGustMiles": "14",
+          "chanceoffog": "0",
+          "chanceoffrost": "1",
+          "chanceofhightemp": "1",
+          "chanceofovercast": "92",
+          "chanceofrain": "27",
+          "chanceofremdry": "58",
+          "chanceofsnow": "0",
+          "chanceofsunshine": "2",
+          "chanceofthunder": "0",
+          "chanceofwindy": "1",
+          "cloudcover": "88",
+          "diffRad": "49.6",
+          "humidity": "90",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1026",
+          "pressureInches": "30",
+          "shortRad": "51.4",
+          "tempC": "5",
+          "tempF": "41",
+          "time": "1500",
+          "uvIndex": "0",
+          "visibility": "10",
+          "visibilityMiles": "6",
+          "weatherCode": "122",
+          "weatherDesc": [
+            {
+              "value": "Overcast "
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0004_black_low_cloud.png"
+            }
+          ],
+          "winddir16Point": "WNW",
+          "winddirDegree": "302",
+          "windspeedKmph": "11",
+          "windspeedMiles": "7"
+        },
+        {
+          "DewPointC": "3",
+          "DewPointF": "37",
+          "FeelsLikeC": "2",
+          "FeelsLikeF": "35",
+          "HeatIndexC": "3",
+          "HeatIndexF": "38",
+          "WindChillC": "2",
+          "WindChillF": "35",
+          "WindGustKmph": "16",
+          "WindGustMiles": "10",
+          "chanceoffog": "57",
+          "chanceoffrost": "5",
+          "chanceofhightemp": "1",
+          "chanceofovercast": "92",
+          "chanceofrain": "35",
+          "chanceofremdry": "51",
+          "chanceofsnow": "23",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "1",
+          "cloudcover": "88",
+          "diffRad": "0.0",
+          "humidity": "96",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1025",
+          "pressureInches": "30",
+          "shortRad": "0.0",
+          "tempC": "3",
+          "tempF": "38",
+          "time": "1800",
+          "uvIndex": "0",
+          "visibility": "2",
+          "visibilityMiles": "1",
+          "weatherCode": "143",
+          "weatherDesc": [
+            {
+              "value": "Mist"
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0006_mist.png"
+            }
+          ],
+          "winddir16Point": "WNW",
+          "winddirDegree": "291",
+          "windspeedKmph": "6",
+          "windspeedMiles": "4"
+        },
+        {
+          "DewPointC": "2",
+          "DewPointF": "36",
+          "FeelsLikeC": "2",
+          "FeelsLikeF": "36",
+          "HeatIndexC": "3",
+          "HeatIndexF": "37",
+          "WindChillC": "2",
+          "WindChillF": "36",
+          "WindGustKmph": "10",
+          "WindGustMiles": "6",
+          "chanceoffog": "99",
+          "chanceoffrost": "8",
+          "chanceofhightemp": "1",
+          "chanceofovercast": "98",
+          "chanceofrain": "43",
+          "chanceofremdry": "45",
+          "chanceofsnow": "23",
+          "chanceofsunshine": "0",
+          "chanceofthunder": "0",
+          "chanceofwindy": "0",
+          "cloudcover": "100",
+          "diffRad": "0.0",
+          "humidity": "98",
+          "precipInches": "0.0",
+          "precipMM": "0.0",
+          "pressure": "1025",
+          "pressureInches": "30",
+          "shortRad": "0.0",
+          "tempC": "3",
+          "tempF": "37",
+          "time": "2100",
+          "uvIndex": "0",
+          "visibility": "0",
+          "visibilityMiles": "0",
+          "weatherCode": "248",
+          "weatherDesc": [
+            {
+              "value": "Fog"
+            }
+          ],
+          "weatherIconUrl": [
+            {
+              "value": "https://cdn.worldweatheronline.com/images/wsymbols01_png_64/wsymbol_0007_fog.png"
+            }
+          ],
+          "winddir16Point": "W",
+          "winddirDegree": "262",
+          "windspeedKmph": "3",
+          "windspeedMiles": "2"
+        }
+      ],
+      "maxtempC": "6",
+      "maxtempF": "42",
+      "mintempC": "2",
+      "mintempF": "36",
+      "sunHour": "0.0",
+      "totalSnow_cm": "0.0",
+      "uvIndex": "0"
+    }
+  ]
+}

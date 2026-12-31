@@ -1,0 +1,20 @@
+{% if result.content %}<p class="result__snippet">{{ result.content }}</p>{% endif %}
+<dl class="result__attrs">
+  <dt>{{ t(s="Package") }}</dt>
+  <dd><code>{{ result.package_name }}</code>{% if result.version %} <span class="tag">{{ result.version }}</span>{% endif %}</dd>
+  {% if result.maintainer %}<dt>{{ t(s="Maintainer") }}</dt><dd>{{ result.maintainer }}</dd>{% endif %}
+  {% if result.publishedDate %}<dt>{{ t(s="Updated at", en="Updated") }}</dt><dd><time datetime="{{ result.publishedDate }}">{{ result.publishedDate | humandate }}</time></dd>{% endif %}
+  {% if result.popularity %}<dt>{{ t(s="Popularity") }}</dt><dd>{{ result.popularity }}</dd>{% endif %}
+  {% if result.license_name %}
+  <dt>{{ t(s="License") }}</dt>
+  <dd>{% if result.license_url %}<a href="{{ result.license_url }}" rel="noreferrer">{{ result.license_name }}</a>{% else %}{{ result.license_name }}{% endif %}</dd>
+  {% endif %}
+  {% if result.tags %}<dt>{{ t(s="Tags") }}</dt><dd>{{ result.tags | slice(end=5) | join(sep=", ") }}</dd>{% endif %}
+</dl>
+{% if result.homepage or result.source_code_url %}
+<p class="result__links">
+  {% if result.homepage %}<a href="{{ result.homepage }}" rel="noreferrer">{{ t(s="Project homepage", en="Homepage") }}</a>{% endif %}
+  {% if result.source_code_url %}<a href="{{ result.source_code_url }}" rel="noreferrer">{{ t(s="Source code") }}</a>
+{% endif %}
+</p>
+{% endif %}

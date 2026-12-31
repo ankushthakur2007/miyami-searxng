@@ -1,0 +1,8 @@
+{"preference": null, "pagination": {"total": 2, "limit": 20, "offset": 0, "total_pages": 1, "current_page": 1},
+ "data": [
+  {"_score": 120.5, "id": 16568, "title": "Water Lilies", "artist_display": "Claude Monet\nFrench, 1840-1926",
+   "medium_display": "Oil on canvas", "image_id": "3c27b499-af56-f0d5-93b5-a7f2f1ad5813", "date_display": "1906",
+   "dimensions": "89.9 × 94.1 cm (35 3/8 × 37 1/16 in.)", "artist_titles": ["Claude Monet"]},
+  {"_score": 90.1, "id": 1, "title": "Without an image", "artist_display": "", "medium_display": "",
+   "image_id": null, "date_display": "", "dimensions": "", "artist_titles": []}
+ ]}

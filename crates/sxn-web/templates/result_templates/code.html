@@ -1,0 +1,21 @@
+{% if result.content %}<p class="result__snippet">{{ result.content }}</p>{% endif %}
+{% if result.repository or result.filename %}
+<dl class="result__attrs">
+  {% if result.repository %}<dt>{{ t(s="Repository") }}</dt><dd><a href="{{ result.repository }}" rel="noreferrer">{{ result.repository }}</a></dd>{% endif %}
+  {% if result.filename %}<dt>{{ t(s="Filename", en="File") }}</dt>
+<dd class="mono">{{ result.filename }}</dd>{% endif %}
+</dl>
+{% endif %}
+{% if result.codelines %}
+<div class="codelines" dir="ltr"{% if result.code_language %} data-language="{{ result.code_language }}"{% endif %}>
+  <table>
+    {% set_global previous = -1 %}
+    {% for line in result.codelines %}
+    <tr class="{% if previous >= 0 and line[0] != previous + 1 %}codelines__gap {% endif %}{% if line[0] in result.hl_lines %}codelines__hl{% endif %}">
+      <td class="codelines__no">{{ line[0] }}</td><td><pre>{{ line[1] }}</pre></td>
+    </tr>
+    {% set_global previous = line[0] %}
+    {% endfor %}
+  </table>
+</div>
+{% endif %}

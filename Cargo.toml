@@ -1,0 +1,65 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/sxn-core",
+    "crates/sxn-engines",
+    "crates/sxn-web",
+    "crates/sxn-server",
+]
+
+[workspace.package]
+version = "1.0.0-rc.1"
+edition = "2021"
+rust-version = "1.88"
+license = "AGPL-3.0-or-later"
+repository = "https://github.com/ankushthakur2007/miyami-searxng"
+
+[workspace.dependencies]
+sxn-core = { path = "crates/sxn-core" }
+sxn-engines = { path = "crates/sxn-engines" }
+sxn-web = { path = "crates/sxn-web" }
+
+anyhow = "1"
+async-trait = "0.1"
+axum = { version = "0.8", features = ["macros"] }
+base64 = "0.22"
+jiff = { version = "0.2.46", features = ["tzdb-bundle-always"] }
+clap = { version = "4", features = ["derive", "env"] }
+dashmap = "6"
+flate2 = "1"
+once_cell = "1"
+percent-encoding = "2"
+quick-xml = "0.41"
+rand = "0.8"
+redis = { version = "0.32", default-features = false, features = ["tokio-comp", "script"] }
+regex = "1"
+reqwest = { version = "0.12", default-features = false, features = [
+    "rustls-tls",
+    "gzip",
+    "brotli",
+    "deflate",
+    "cookies",
+    "charset",
+    "http2",
+    "json",
+    "socks",
+] }
+scraper = "0.23"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1.0.157"
+serde_yaml = "0.9"
+sha2 = "0.10"
+tera = { version = "1", default-features = false }
+thiserror = "2"
+tokio = { version = "1", features = ["full"] }
+tower = "0.5"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+url = "2.5.9"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = true

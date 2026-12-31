@@ -1,0 +1,418 @@
+# miyami's own interface texts in bo (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: bo\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Skip to content"
+msgstr "ནང་དོན་ལ་མཆོང་།"
+
+msgid "Menu"
+msgstr "དཀར་ཆག"
+
+msgid "Main"
+msgstr "ཕྱོགས་སྟོན་གཙོ་བོ།"
+
+msgid "Switch theme"
+msgstr "བརྗོད་གཞི་བརྗེ།"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "བསྡུ་སྒྲིག་འཚོལ་བཤེར་ཡོ་བྱད་ཅིག རྗེས་འདེད་མེད། སྒེར་གྱི་ཡིག་ཆ་མེད། ཁྱབ་བསྒྲགས་མེད།"
+
+msgid "Footer"
+msgstr "ཞབས་ཡིག"
+
+msgid "Search syntax"
+msgstr "འཚོལ་བཤེར་གྱི་བརྡ་སྤྲོད།"
+
+msgid "Previous image"
+msgstr "པར་རིས་སྔོན་མ།"
+
+msgid "Next image"
+msgstr "པར་རིས་རྗེས་མ།"
+
+msgid "Visit page"
+msgstr "ཤོག་ངོས་ལ་ལྟ་བ།"
+
+msgid "Open image"
+msgstr "པར་རིས་ཁ་ཕྱེ།"
+
+msgid "Remove {host}"
+msgstr "{host} སུབས།"
+
+msgid "Loading more results…"
+msgstr "འབྲས་བུ་མང་བ་ཞུགས་བཞིན་པ…"
+
+msgid "Page {n}"
+msgstr "ཤོག་ངོས་ {n}"
+
+msgid "Page {n} loaded"
+msgstr "ཤོག་ངོས་ {n} ཞུགས་ཟིན།"
+
+msgid "Retry"
+msgstr "བསྐྱར་དུ།"
+
+msgid "loading…"
+msgstr "ཞུགས་བཞིན་པ…"
+
+msgid "no preview"
+msgstr "སྔོན་ལྟ་མེད།"
+
+msgid "The original could not be loaded"
+msgstr "མ་ཕྱི་ཞུགས་མ་ཐུབ།"
+
+msgid "Error {status}"
+msgstr "ནོར་འཁྲུལ་ {status}"
+
+msgid "Search the web."
+msgstr "དྲ་རྒྱར་འཚོལ།"
+
+msgid "{bang} picks an engine"
+msgstr "{bang} སྒུལ་བྱེད་འདེམས།"
+
+msgid "{bang} a category"
+msgstr "{bang} རིགས་དབྱེ།"
+
+msgid "{lang} a language"
+msgstr "{lang} སྐད་ཡིག"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} དུས་ཚོད་ཚད།"
+
+msgid "Your feed"
+msgstr "ཁྱེད་ཀྱི་གསར་འཕྲིན།"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "RSS ཡང་ན་ Atom གསར་འཕྲིན་སྣོན…"
+
+msgid "RSS or Atom feed URL"
+msgstr "RSS ཡང་ན་ Atom གསར་འཕྲིན་གྱི་ URL"
+
+msgid "Add"
+msgstr "སྣོན།"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "ད་དུང་གསར་འཕྲིན་མེད། RSS ཡང་ན་ Atom གསར་འཕྲིན་གྱི་ཁ་བྱང་སྦྱོར་རོགས།"
+
+msgid "Recent searches"
+msgstr "ཉེ་ཆར་གྱི་འཚོལ་བཤེར།"
+
+msgid "Engine shortcuts ({n})"
+msgstr "སྒུལ་བྱེད་ཀྱི་མྱུར་ལམ། ({n})"
+
+msgid "Pages"
+msgstr "ཤོག་ངོས།"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "ད་ལྟ་དྲ་ཐོག་ཏུ་ཡོད་པའི་སྤྱི་སྤྱོད་ SearXNG ཞབས་ཞུ་བ། (ཐོ་གཞུང་ {link} ནས་ཡིན།) དེར་འཚོལ་བར་གཅིག་ཁ་ཕྱེ། ཡང་ན་འདིར་ {bang} བེད་སྤྱོད་བྱས་ན་ miyami ཡིས་ཁྱེད་ཀྱི་ཚབ་ཏུ་འདྲི་ངེས།"
+
+msgid "Instance"
+msgstr "ཞབས་ཞུ་བ།"
+
+msgid "{seconds} s"
+msgstr "སྐར་ཆ་ {seconds}"
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "དེར་འཚོལ།"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "searx.space ཡི་དཀར་ཆག་ད་ལྟ་འབྲེལ་མི་ཐུབ། སྐར་མ་གཅིག་གི་རྗེས་སུ་ཡང་བསྐྱར་ཚོད་ལྟ་བྱོས།"
+
+msgid "Categories"
+msgstr "རིགས་དབྱེ།"
+
+msgid "Show details"
+msgstr "ཞིབ་ཕྲ་སྟོན།"
+
+msgid "More facts"
+msgstr "གནས་ཚུལ་མང་བ།"
+
+msgid "Official website"
+msgstr "གཞུང་འབྲེལ་དྲ་ཚིགས།"
+
+msgid "Found by"
+msgstr "རྙེད་མཁན།"
+
+msgid "Image results"
+msgstr "པར་རིས་ཀྱི་འབྲས་བུ།"
+
+msgid "Format"
+msgstr "རྣམ་གཞག"
+
+msgid "View image: {title}"
+msgstr "པར་རིས་ལ་ལྟ། {title}"
+
+msgid "No images for “{query}”"
+msgstr "“{query}” ལ་པར་རིས་མེད།"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "པར་རིས་སྒུལ་བྱེད་ཀྱིས་ཅི་ཡང་མ་རྙེད། ཚིག་གཞན་ཚོད་ལྟ་བྱོས། ཡང་ན་འདིར་འཚོལ།"
+
+msgid "Video results"
+msgstr "བརྙན་འཕྲིན་གྱི་འབྲས་བུ།"
+
+msgid "Play {title}"
+msgstr "{title} གཏོང་།"
+
+msgid "No videos for “{query}”"
+msgstr "“{query}” ལ་བརྙན་འཕྲིན་མེད།"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "བརྙན་འཕྲིན་སྒུལ་བྱེད་ཀྱིས་ཅི་ཡང་མ་རྙེད། ཚིག་གཞན་ཚོད་ལྟ་བྱོས། ཡང་ན་འདིར་འཚོལ།"
+
+msgid "Search query"
+msgstr "འཚོལ་ཚིག"
+
+msgid "Sections"
+msgstr "ཚན་པ།"
+
+msgid "Plugins"
+msgstr "ལྷུ་ལག"
+
+msgid "Preferences saved."
+msgstr "སྒྲིག་བཀོད་ཉར་ཚགས་བྱས།"
+
+msgid "The tab a search starts in"
+msgstr "འཚོལ་བཤེར་འགོ་འཛུགས་སའི་ཤོག་བྱང་།"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "རྩོམ་ཡིག་གི་སྒོ་འབྱེད་པར་གཞི་ཡོད་ན་ཁ་ཕྱེ།"
+
+msgid "Limit the results by their age"
+msgstr "འབྲས་བུ་དུས་ཚོད་ལྟར་ཚད་བཀག"
+
+msgid "Behaviour"
+msgstr "བྱ་སྤྱོད།"
+
+msgid "Leaks"
+msgstr "གཞི་གྲངས་ཤོར་བ།"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "སྒུལ་བྱེད་ཅིག་རིགས་དབྱེ་གཅིག་ཏུ་བརྒྱབ་ནས་གཞན་དུ་ཁ་ཕྱེ་ཆོག"
+
+msgid "Bangs"
+msgstr "Bang"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} ཡིས་འཚོལ་བཤེར་གཅིག་ལ་སྒུལ་བྱེད་འདེམས།"
+
+msgid "pages"
+msgstr "ཤོག་ངོས།"
+
+msgid "{n} off"
+msgstr "{n} བརྒྱབ་ཡོད།"
+
+msgid "Supports"
+msgstr "རྒྱབ་སྐྱོར།"
+
+msgid "{engine} in {category}"
+msgstr "{category} ནང་གི་ {engine}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "རྟག་ཏུ་ཁ་ཕྱེ་ཡོད། འཚོལ་ཚིག་དང་པོས་འབོད།"
+
+msgid "The same value, to paste below on another device"
+msgstr "གྲངས་ཐང་འདྲ་བ། སྒྲིག་ཆས་གཞན་ཞིག་ཏུ་འོག་ཏུ་སྦྱོར་བར།"
+
+msgid "Paste a copied hash, then save"
+msgstr "འདྲ་བཤུས་བྱས་པའི་ hash སྦྱོར་ནས་ཉར་ཚགས་བྱོས།"
+
+msgid "Data"
+msgstr "གཞི་གྲངས།"
+
+msgid "Show all {n} rows"
+msgstr "ཕྲེང་ {n} ཚང་མ་སྟོན།"
+
+msgid "Coordinates"
+msgstr "གནས་སའི་གྲངས།"
+
+msgid "Package"
+msgstr "ཐུམ་སྒྲིལ།"
+
+msgid "Results for “{query}”"
+msgstr "“{query}” ཡི་འབྲས་བུ།"
+
+msgid "Filters"
+msgstr "འཚག་མ།"
+
+msgid "No engine answered"
+msgstr "སྒུལ་བྱེད་གང་གིས་ཀྱང་ལན་མ་བཏབ།"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "འོག་གི་སྒུལ་བྱེད་ཀྱིས་དུས་ཐོག་ཏུ་ལན་མ་བཏབ་པའམ་ནོར་འཁྲུལ་བྱུང་།"
+
+msgid "Try again"
+msgstr "ཡང་བསྐྱར་ཚོད་ལྟ།"
+
+msgid "Engine errors"
+msgstr "སྒུལ་བྱེད་ཀྱི་ནོར་འཁྲུལ།"
+
+msgid "No results for “{query}”"
+msgstr "“{query}” ལ་འབྲས་བུ་མེད།"
+
+msgid "Check the spelling."
+msgstr "དག་ཆར་ཞིབ་བཤེར་བྱོས།"
+
+msgid "Search all engines for “{query}”"
+msgstr "སྒུལ་བྱེད་ཚང་མར་ “{query}” འཚོལ།"
+
+msgid "Search in"
+msgstr "འདིར་འཚོལ།"
+
+msgid "Engines: {n} answered"
+msgstr "སྒུལ་བྱེད། {n} གིས་ལན་བཏབ།"
+
+msgid "in {seconds} s"
+msgstr "སྐར་ཆ་ {seconds} ནང་།"
+
+msgid "{n} failed"
+msgstr "{n} ཕམ།"
+
+msgid "Status"
+msgstr "གནས་སྟངས།"
+
+msgid "ok"
+msgstr "ལེགས།"
+
+msgid "Page"
+msgstr "ཤོག་ངོས།"
+
+msgid "Pagination"
+msgstr "ཤོག་གྲངས།"
+
+msgid "About this search"
+msgstr "འཚོལ་བཤེར་འདིའི་སྐོར།"
+
+msgid "Since the last restart of this instance."
+msgstr "ཞབས་ཞུ་བ་འདི་ཐེངས་རྗེས་མར་བསྐྱར་སློང་བྱས་པ་ནས།"
+
+msgid "Searches"
+msgstr "འཚོལ་བཤེར།"
+
+msgid "Success"
+msgstr "ལེགས་གྲུབ།"
+
+msgid "Errors"
+msgstr "ནོར་འཁྲུལ།"
+
+msgid "Empty"
+msgstr "སྟོང་པ།"
+
+msgid "Total time"
+msgstr "བསྡོམས་དུས་ཚོད།"
+
+msgid "Last call"
+msgstr "མཐའ་མའི་འབོད་པ།"
+
+msgid "Last error"
+msgstr "མཐའ་མའི་ནོར་འཁྲུལ།"
+
+msgid "{n} in a row"
+msgstr "མུ་མཐུད་ {n}"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "ཉེ་ཆར་གྱི་འཚོལ་བཤེར་ནང་ཕམ་པའམ་མཚམས་བཞག་པའམ་ཐེངས་མང་མུ་མཐུད་ཅི་ཡང་མ་རྙེད་པའི་སྒུལ་བྱེད།"
+
+msgid "Empty in a row"
+msgstr "མུ་མཐུད་སྟོང་པ།"
+
+msgid "No errors recorded since the last restart."
+msgstr "ཐེངས་རྗེས་མའི་བསྐྱར་སློང་ནས་ནོར་འཁྲུལ་མེད།"
+
+msgid "{n} meanings"
+msgstr "དོན་ {n}"
+
+msgid "Details"
+msgstr "ཞིབ་ཕྲ།"
+
+msgid "Forecast"
+msgstr "སྔོན་དཔག"
+
+msgid "Time"
+msgstr "དུས་ཚོད།"
+
+msgid "Random value generator"
+msgstr "གང་བྱུང་གྲངས་ཐང་བཟོ་ཆས།"
+
+msgid "Statistics functions"
+msgstr "སྡོམ་རྩིས་ལས་འགན།"
+
+msgid "books"
+msgstr "དེབ།"
+
+msgid "shopping"
+msgstr "ཉོ་ཆ།"
+
+msgid "Stars"
+msgstr "སྐར་མ།"
+
+msgid "Downloads"
+msgstr "ཕབ་ལེན།"
+
+msgid "Duration"
+msgstr "རིང་ཚད།"
+
+msgid "Score"
+msgstr "སྐར་གྲངས།"
+
+msgid "This instance does not answer this request."
+msgstr "ཞབས་ཞུ་བ་འདིས་རེ་ཞུ་འདིར་ལན་མི་འདེབས།"
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "ཁ་བྱང་ནོར་བའམ་ཤོག་ངོས་སྤོས་ཡོད་སྲིད། དེའི་ཚབ་ཏུ་ཁྱེད་ཀྱིས་འཚོལ་བཞིན་པ་དེ་འཚོལ་རོགས།"
+
+msgid "Something went wrong"
+msgstr "ནོར་འཁྲུལ་ཞིག་བྱུང་།"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "ཞབས་ཞུ་བས་ཤོག་ངོས་འདི་བཟོ་མ་ཐུབ། ཅུང་ཙམ་རྗེས་སུ་ཡང་བསྐྱར་ཚོད་ལྟ་བྱོས།"
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "ཁ་བྱང་འདིས་ཞབས་ཞུ་བའི་ཚད་ལས་བརྒལ་བའི་འཚོལ་བཤེར་བཏང་ཡོད། {time} རྗེས་སུ་ཡང་བསྐྱར་ཚོད་ལྟ་བྱོས།"
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "འཚོལ་བཤེར་སྒུལ་བྱེད་ཀྱིས་ཞབས་ཞུ་བ་འདི་མི་འགོག་པའི་ཆེད་དུ་རང་འགུལ་རེ་ཞུ་ཚད་བཀག་ཡོད།"
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS གསར་འཕྲིན། “{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "འཚོལ་བཤེར་འདི་རྗེས་འདེད་བྱེད་པར་ཁ་བྱང་འདི་གསར་འཕྲིན་ཀློག་ཆས་ལ་སྣོན།"
+
+msgid "Feed address"
+msgstr "གསར་འཕྲིན་གྱི་ཁ་བྱང་།"
+
+msgid "Open in {instance}"
+msgstr "{instance} ནང་ཁ་ཕྱེ།"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "སྒུལ་བྱེད་ {n}"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "ཞབས་ཞུ་བ་ {n} དྲ་ཐོག་ཏུ་ཡོད།"
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "ཡིག་ཆ་ {n}"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "འབྲས་བུ་ {n} ཙམ།"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "སྒུལ་བྱེད་ {n} ཕམ།"
+
+msgid "close"
+msgstr "ཁ་རྒྱག"
+
+msgid "Results"
+msgstr "འབྲས་བུ།"

@@ -1,0 +1,91 @@
+{% extends "info/search-syntax.html" %}
+{# the text of upstream's infopage/fa_IR/search-syntax.md where it has one;
+   the sections it lacks are machine translated, corrections are welcome #}
+{% block info %}
+<div class="page-head">
+  <h1>{{ t(s="Search syntax") }}</h1>
+  <p lang="fa" dir="rtl">با نحو جست‌وجو می‌توانید دسته‌ها، موتورها، زبان‌ها و موارد دیگر را تغییر دهید. برای فهرست موتورها، بنگ‌های آن‌ها و زبان‌ها <a href="/preferences">تنظیمات</a> را ببینید.</p>
+</div>
+
+<div lang="fa" dir="rtl">
+<section class="doc">
+  <h2><code>!</code> انتخاب موتور و دسته</h2>
+  <p>برای تعیین دسته یا موتور از پیشوند <code>!</code> استفاده کنید:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%21wp+paris"><code>!wp paris</code></a> — جست‌وجو در ویکی‌پدیا (کوته‌نوشت)</li>
+    <li><a href="/search?q=%21wikipedia+paris"><code>!wikipedia paris</code></a> — جست‌وجو در ویکی‌پدیا (نام)</li>
+    <li><a href="/search?q=%21map+paris"><code>!map paris</code></a> — جست‌وجو در دستهٔ نقشه</li>
+    <li><a href="/search?q=%21images+Wau+Holland"><code>!images Wau Holland</code></a> — جست‌وجوی تصویر</li>
+  </ul>
+  <p>می‌توان آن‌ها را با هم به کار برد: <code>!map !ddg !wp paris</code> در دستهٔ نقشه و در DuckDuckGo و ویکی‌پدیا جست‌وجو می‌کند.</p>
+</section>
+
+<section class="doc">
+  <h2><code>:</code> انتخاب زبان</h2>
+  <p>برای انتخاب پالایهٔ زبان از پیشوند <code>:</code> استفاده کنید:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%3Afa+%21wp+Wau+Holland"><code>:fa !wp Wau Holland</code></a> — جست‌وجو در ویکی‌پدیای فارسی</li>
+  </ul>
+</section>
+
+<section class="doc">
+  <h2><code>&lt;</code> مهلت زمانی</h2>
+  <p>بیشترین زمان انتظار برای موتورها: <code>&lt;3</code> یعنی سه ثانیه و <code>&lt;850</code> یعنی ۸۵۰ میلی‌ثانیه.</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%3C2+rust+tutorial"><code>&lt;2 rust tutorial</code></a></li>
+  </ul>
+</section>
+
+<section class="doc">
+  <h2><code>!!&lt;bang&gt;</code> بنگ‌های خارجی</h2>
+  <p>بنگ‌های <a href="https://duckduckgo.com/bang" rel="noreferrer">DuckDuckGo</a> شما را مستقیماً به صفحهٔ جست‌وجوی وب‌گاهی دیگر می‌برند:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%21%21wfa+Wau+Holland"><code>!!wfa Wau Holland</code></a> — ویکی‌پدیای فارسی</li>
+  </ul>
+  <p class="doc__note">جست‌وجوی شما مستقیماً در موتور جست‌وجوی خارجی انجام می‌شود: این نمونه نمی‌تواند در آنجا از حریم خصوصی شما محافظت کند.</p>
+</section>
+
+<section class="doc">
+  <h2><code>!!</code> نخستین نتیجه</h2>
+  <p>اگر <code>!!</code> را با فاصله در عبارت جست‌وجو بنویسید، مستقیماً به نخستین نتیجه هدایت می‌شوید:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%21%21+Wau+Holland"><code>!! Wau Holland</code></a></li>
+  </ul>
+  <p class="doc__note">کسی نتیجه‌ای را که به آن هدایت می‌شوید بررسی نکرده است؛ با مسئولیت خودتان از آن استفاده کنید.</p>
+</section>
+
+<section class="doc">
+  <h2>عملگرها</h2>
+  <p>همهٔ موتورها آن‌ها را دریافت می‌کنند: موتورهایی که آن‌ها را می‌شناسند با آن‌ها جست‌وجو می‌کنند و نتایج همهٔ موتورها با آن‌ها پالایش می‌شود.</p>
+  <div class="table-scroll" role="region" aria-label="عملگرها" tabindex="0">
+  <table class="table">
+    <tbody>
+      <tr><td><code>site:example.com</code></td><td>تنها نتایج همان وب‌گاه</td></tr>
+      <tr><td><code>filetype:pdf</code></td><td>تنها پرونده‌های همان نوع</td></tr>
+      <tr><td><code>intitle:rust</code></td><td>عنوان دارای آن واژه است</td></tr>
+      <tr><td><code>inurl:docs</code></td><td>نشانی دارای آن واژه است</td></tr>
+      <tr><td><code>before:2024-01-01</code></td><td>منتشرشده پیش از آن تاریخ</td></tr>
+      <tr><td><code>after:2024-01-01</code></td><td>منتشرشده پس از آن تاریخ</td></tr>
+      <tr><td><code>-word</code></td><td>نتیجه آن واژه را ندارد</td></tr>
+      <tr><td><code>"exact phrase"</code></td><td>نتیجه دقیقاً همان عبارت را دارد</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul class="doc__examples">
+    <li><a href="/search?q=rust+site%3Adoc.rust-lang.org+-nightly"><code>rust site:doc.rust-lang.org -nightly</code></a></li>
+  </ul>
+</section>
+
+<section class="doc">
+  <h2>پرسش‌های ویژه</h2>
+  <p>برخی پرسش‌ها را خود نمونه پاسخ می‌دهد:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=random+uuid"><code>random uuid</code></a> — ایجاد یک UUID تصادفی</li>
+    <li><a href="/search?q=avg+123+548+2.04+24.2"><code>avg 123 548 2.04 24.2</code></a> — محاسبهٔ میانگین</li>
+    <li><a href="/search?q=md5+lorem+ipsum"><code>md5 lorem ipsum</code></a> — تبدیل رشته به هش</li>
+    <li><a href="/search?q=10+km+in+miles"><code>10 km in miles</code></a> — تبدیل یکاها</li>
+  </ul>
+  <p>افزونه‌های آن‌ها را می‌توان در <a href="/preferences#plugins">تنظیمات</a> روشن و خاموش کرد.</p>
+</section>
+</div>
+{% endblock info %}

@@ -1,0 +1,446 @@
+# miyami's own interface texts in ar (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: ar\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=6; plural=n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5;\n"
+
+msgid "Skip to content"
+msgstr "الانتقال إلى المحتوى"
+
+msgid "Menu"
+msgstr "القائمة"
+
+msgid "Main"
+msgstr "التنقل الرئيسي"
+
+msgid "Switch theme"
+msgstr "تبديل المظهر"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "محرك بحث تجميعي. بلا تتبع، بلا ملف شخصي، بلا إعلانات."
+
+msgid "Footer"
+msgstr "تذييل الصفحة"
+
+msgid "Search syntax"
+msgstr "صيغة البحث"
+
+msgid "Previous image"
+msgstr "الصورة السابقة"
+
+msgid "Next image"
+msgstr "الصورة التالية"
+
+msgid "Visit page"
+msgstr "زيارة الصفحة"
+
+msgid "Open image"
+msgstr "فتح الصورة"
+
+msgid "Remove {host}"
+msgstr "إزالة {host}"
+
+msgid "Loading more results…"
+msgstr "جارٍ تحميل المزيد من النتائج…"
+
+msgid "Page {n}"
+msgstr "الصفحة {n}"
+
+msgid "Page {n} loaded"
+msgstr "تم تحميل الصفحة {n}"
+
+msgid "Retry"
+msgstr "إعادة المحاولة"
+
+msgid "loading…"
+msgstr "جارٍ التحميل…"
+
+msgid "no preview"
+msgstr "لا توجد معاينة"
+
+msgid "The original could not be loaded"
+msgstr "تعذّر تحميل الصورة الأصلية"
+
+msgid "Error {status}"
+msgstr "خطأ {status}"
+
+msgid "Search the web."
+msgstr "ابحث في الويب."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} لاختيار محرك"
+
+msgid "{bang} a category"
+msgstr "{bang} لفئة"
+
+msgid "{lang} a language"
+msgstr "{lang} للغة"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} لمهلة زمنية"
+
+msgid "Your feed"
+msgstr "خلاصتك"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "أضف خلاصة RSS أو Atom…"
+
+msgid "RSS or Atom feed URL"
+msgstr "عنوان خلاصة RSS أو Atom"
+
+msgid "Add"
+msgstr "إضافة"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "لا توجد خلاصات بعد. ألصق عنوان خلاصة RSS أو Atom."
+
+msgid "Recent searches"
+msgstr "عمليات البحث الأخيرة"
+
+msgid "Engine shortcuts ({n})"
+msgstr "اختصارات المحركات ({n})"
+
+msgid "Pages"
+msgstr "الصفحات"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "خوادم SearXNG العمومية المتصلة الآن (القائمة من {link}). افتح أحدها للبحث فيه، أو استخدم {bang} هنا ليسألها miyami نيابةً عنك."
+
+msgid "Instance"
+msgstr "الخادم"
+
+msgid "{seconds} s"
+msgstr "{seconds} ث"
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "ابحث هناك"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "لا يمكن الوصول إلى دليل searx.space الآن. حاول مرة أخرى بعد دقيقة."
+
+msgid "Categories"
+msgstr "الفئات"
+
+msgid "Show details"
+msgstr "عرض التفاصيل"
+
+msgid "More facts"
+msgstr "مزيد من المعلومات"
+
+msgid "Official website"
+msgstr "الموقع الرسمي"
+
+msgid "Found by"
+msgstr "عثر عليها"
+
+msgid "Image results"
+msgstr "نتائج الصور"
+
+msgid "Format"
+msgstr "التنسيق"
+
+msgid "View image: {title}"
+msgstr "عرض الصورة: {title}"
+
+msgid "No images for “{query}”"
+msgstr "لا توجد صور عن «{query}»"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "لم تعثر محركات الصور على شيء. جرّب كلمات أخرى، أو ابحث في"
+
+msgid "Video results"
+msgstr "نتائج الفيديو"
+
+msgid "Play {title}"
+msgstr "تشغيل {title}"
+
+msgid "No videos for “{query}”"
+msgstr "لا توجد مقاطع فيديو عن «{query}»"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "لم تعثر محركات الفيديو على شيء. جرّب كلمات أخرى، أو ابحث في"
+
+msgid "Search query"
+msgstr "عبارة البحث"
+
+msgid "Sections"
+msgstr "الأقسام"
+
+msgid "Plugins"
+msgstr "الإضافات"
+
+msgid "Preferences saved."
+msgstr "تم حفظ التفضيلات."
+
+msgid "The tab a search starts in"
+msgstr "علامة التبويب التي يبدأ فيها البحث"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "يفتح نسخة الوصول المفتوح من الورقة العلمية إن وُجدت"
+
+msgid "Limit the results by their age"
+msgstr "حصر النتائج حسب قِدمها"
+
+msgid "Behaviour"
+msgstr "السلوك"
+
+msgid "Leaks"
+msgstr "تسرّب البيانات"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "يمكن إيقاف محرك في فئة وإبقاؤه مفعّلًا في فئة أخرى."
+
+msgid "Bangs"
+msgstr "رموز البانغ"
+
+msgid "{bangs} pick engines for one search."
+msgstr "تختار {bangs} المحركات لعملية بحث واحدة."
+
+msgid "pages"
+msgstr "الصفحات"
+
+msgid "{n} off"
+msgstr "{n} متوقفة"
+
+msgid "Supports"
+msgstr "يدعم"
+
+msgid "{engine} in {category}"
+msgstr "{engine} في {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "مفعّلة دائمًا: تستدعيها الكلمة الأولى من عبارة البحث."
+
+msgid "The same value, to paste below on another device"
+msgstr "القيمة نفسها، للصقها في الأسفل على جهاز آخر"
+
+msgid "Paste a copied hash, then save"
+msgstr "ألصق رمز التجزئة المنسوخ ثم احفظ"
+
+msgid "Data"
+msgstr "البيانات"
+
+msgid "Show all {n} rows"
+msgstr "عرض كل الصفوف ({n})"
+
+msgid "Coordinates"
+msgstr "الإحداثيات"
+
+msgid "Package"
+msgstr "الحزمة"
+
+msgid "Results for “{query}”"
+msgstr "نتائج البحث عن «{query}»"
+
+msgid "Filters"
+msgstr "المرشحات"
+
+msgid "No engine answered"
+msgstr "لم يُجب أي محرك"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "لم تُجب المحركات أدناه في الوقت المحدد أو أرجعت خطأ."
+
+msgid "Try again"
+msgstr "حاول مرة أخرى"
+
+msgid "Engine errors"
+msgstr "أخطاء المحركات"
+
+msgid "No results for “{query}”"
+msgstr "لا توجد نتائج عن «{query}»"
+
+msgid "Check the spelling."
+msgstr "تحقق من الإملاء."
+
+msgid "Search all engines for “{query}”"
+msgstr "ابحث عن «{query}» في كل المحركات"
+
+msgid "Search in"
+msgstr "ابحث في"
+
+msgid "Engines: {n} answered"
+msgstr "المحركات: أجاب {n}"
+
+msgid "in {seconds} s"
+msgstr "خلال {seconds} ث"
+
+msgid "{n} failed"
+msgstr "فشل {n}"
+
+msgid "Status"
+msgstr "الحالة"
+
+msgid "ok"
+msgstr "سليم"
+
+msgid "Page"
+msgstr "الصفحة"
+
+msgid "Pagination"
+msgstr "التنقل بين الصفحات"
+
+msgid "About this search"
+msgstr "حول هذا البحث"
+
+msgid "Since the last restart of this instance."
+msgstr "منذ آخر إعادة تشغيل لهذا الخادم."
+
+msgid "Searches"
+msgstr "عمليات البحث"
+
+msgid "Success"
+msgstr "ناجحة"
+
+msgid "Errors"
+msgstr "الأخطاء"
+
+msgid "Empty"
+msgstr "فارغة"
+
+msgid "Total time"
+msgstr "الوقت الإجمالي"
+
+msgid "Last call"
+msgstr "آخر استدعاء"
+
+msgid "Last error"
+msgstr "آخر خطأ"
+
+msgid "{n} in a row"
+msgstr "{n} على التوالي"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "المحركات التي فشلت أو عُلّقت أو لم تعثر على شيء عدة مرات متتالية خلال عمليات البحث الأخيرة."
+
+msgid "Empty in a row"
+msgstr "فارغة على التوالي"
+
+msgid "No errors recorded since the last restart."
+msgstr "لم تُسجَّل أي أخطاء منذ آخر إعادة تشغيل."
+
+msgid "{n} meanings"
+msgstr "المعاني: {n}"
+
+msgid "Details"
+msgstr "التفاصيل"
+
+msgid "Forecast"
+msgstr "التوقعات"
+
+msgid "Time"
+msgstr "الوقت"
+
+msgid "Random value generator"
+msgstr "مولّد القيم العشوائية"
+
+msgid "Statistics functions"
+msgstr "الدوال الإحصائية"
+
+msgid "books"
+msgstr "كتب"
+
+msgid "shopping"
+msgstr "تسوق"
+
+msgid "Stars"
+msgstr "النجوم"
+
+msgid "Downloads"
+msgstr "التنزيلات"
+
+msgid "Duration"
+msgstr "المدة"
+
+msgid "Score"
+msgstr "التقييم"
+
+msgid "This instance does not answer this request."
+msgstr "لا يستجيب هذا الخادم لهذا الطلب."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "ربما كُتب العنوان بشكل خاطئ، أو نُقلت الصفحة. ابحث بدلًا من ذلك عمّا كنت تريد العثور عليه."
+
+msgid "Something went wrong"
+msgstr "حدث خطأ ما"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "تعذّر على الخادم إنشاء هذه الصفحة. حاول مرة أخرى بعد لحظات."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "أرسل هذا العنوان عمليات بحث أكثر مما يقبله الخادم. حاول مرة أخرى بعد {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "الطلبات الآلية محدودة حتى لا تحظر محركات البحث هذا الخادم."
+
+msgid "RSS feed: “{query}”"
+msgstr "خلاصة RSS: «{query}»"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "أضف هذا العنوان إلى قارئ خلاصات لمتابعة البحث."
+
+msgid "Feed address"
+msgstr "عنوان الخلاصة"
+
+msgid "Open in {instance}"
+msgstr "الفتح في {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} محرك"
+msgstr[1] "{n} محرك"
+msgstr[2] "{n} محركان"
+msgstr[3] "{n} محركات"
+msgstr[4] "{n} محركًا"
+msgstr[5] "{n} محرك"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} خادم متصل."
+msgstr[1] "{n} خادم متصل."
+msgstr[2] "{n} خادمان متصلان."
+msgstr[3] "{n} خوادم متصلة."
+msgstr[4] "{n} خادمًا متصلًا."
+msgstr[5] "{n} خادم متصل."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} ملف"
+msgstr[1] "{n} ملف"
+msgstr[2] "{n} ملفان"
+msgstr[3] "{n} ملفات"
+msgstr[4] "{n} ملفًا"
+msgstr[5] "{n} ملف"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "نحو {n} نتيجة"
+msgstr[1] "نحو {n} نتيجة"
+msgstr[2] "نحو {n} نتيجتين"
+msgstr[3] "نحو {n} نتائج"
+msgstr[4] "نحو {n} نتيجة"
+msgstr[5] "نحو {n} نتيجة"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "فشل {n} محرك"
+msgstr[1] "فشل {n} محرك"
+msgstr[2] "فشل {n} محركان"
+msgstr[3] "فشلت {n} محركات"
+msgstr[4] "فشل {n} محركًا"
+msgstr[5] "فشل {n} محرك"
+
+msgid "close"
+msgstr "إغلاق"
+
+msgid "DOI Resolver"
+msgstr "محلّل DOI"
+
+msgid "Results"
+msgstr "النتائج"

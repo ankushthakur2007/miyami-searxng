@@ -1,0 +1,8 @@
+{"status": "success", "data": {"query": {"locale": "en_us", "query": "paris", "offset": 0},
+ "result": {"total": 3, "items": {"mainline": [
+  {"type": "ads", "items": [{"title": "Cheap flights to Paris", "url": "https://ads.example.com/paris", "desc": "An ad"}]},
+  {"type": "web", "items": [
+   {"title": "Paris - Wikipedia", "url": "https://en.wikipedia.org/wiki/Paris", "desc": "Paris is the capital and largest city of France."},
+   {"title": "Paris Tourist Office", "url": "https://parisjetaime.com/eng/", "desc": "The official website of the Paris tourist office."}]},
+  {"type": "videos", "items": [{"title": "Paris in 4K", "url": "https://www.youtube.com/watch?v=abc", "desc": ""}]}
+ ]}}}}

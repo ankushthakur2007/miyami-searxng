@@ -1,0 +1,4 @@
+{"kind": "Listing", "data": {"after": null, "dist": 2, "children": [
+ {"kind": "t3", "data": {"subreddit": "rust", "title": "Why the borrow checker rejects this", "permalink": "/r/rust/comments/abc123/why_the_borrow_checker_rejects_this/", "url": "https://www.reddit.com/r/rust/comments/abc123/why_the_borrow_checker_rejects_this/", "selftext": "I have a mutable reference and a shared one.", "score": 42, "num_comments": 17, "created_utc": 1796900000.0}},
+ {"kind": "t3", "data": {"subreddit": "programming", "title": "Rust 2026 edition", "permalink": "/r/programming/comments/def456/rust_2026_edition/", "url": "https://blog.rust-lang.org/", "selftext": "", "score": 1200, "num_comments": 300, "created_utc": 1796800000.0}}
+]}}

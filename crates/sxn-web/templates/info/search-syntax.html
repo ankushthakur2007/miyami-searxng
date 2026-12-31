@@ -1,0 +1,100 @@
+{% extends "base.html" %}
+{% block title %}{{ t(s="Search syntax") }} — {{ instance_name }}{% endblock title %}
+
+{% block content %}
+{% if pages | length > 1 %}
+<nav class="tabs" aria-label="{{ t(s='Pages') }}">
+  <div class="tabs__list" data-tabs>
+    {% for page in pages %}
+    <a class="tab" href="/info/{{ page_locale }}/{{ page[0] }}"{% if page[0] == active_page %} aria-current="page"{% endif %}>{{ page[1] }}</a>
+    {% endfor %}
+  </div>
+</nav>
+{% endif %}
+
+{# the text: this one is English, `search-syntax.<locale>.html` replaces the
+   block (see `info_page`); keep the sections of the pages the same #}
+{% block info %}
+<div class="page-head">
+  <h1>{{ t(s="Search syntax") }}</h1>
+  <p lang="en" dir="ltr">The query picks the categories, the engines, the language and more. The
+    <a href="/preferences">preferences</a> list the engines, their bangs and the languages.</p>
+</div>
+
+<div lang="en" dir="ltr">
+<section class="doc">
+  <h2><code>!</code> Engines and categories</h2>
+  <p>A <code>!</code> in front of an engine, its shortcut or a category searches only there:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%21wp+paris"><code>!wp paris</code></a> — Wikipedia (the shortcut)</li>
+    <li><a href="/search?q=%21wikipedia+paris"><code>!wikipedia paris</code></a> — Wikipedia (the name)</li>
+    <li><a href="/search?q=%21map+paris"><code>!map paris</code></a> — the map category</li>
+    <li><a href="/search?q=%21images+Wau+Holland"><code>!images Wau Holland</code></a> — the image search</li>
+  </ul>
+  <p>They add up: <code>!map !ddg !wp paris</code> searches the map category, DuckDuckGo and Wikipedia.</p>
+</section>
+
+<section class="doc">
+  <h2><code>:</code> Language</h2>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%3Afr+%21wp+Wau+Holland"><code>:fr !wp Wau Holland</code></a> — Wikipedia in French</li>
+  </ul>
+</section>
+
+<section class="doc">
+  <h2><code>&lt;</code> Timeout</h2>
+  <p>The longest wait for the engines: <code>&lt;3</code> is three seconds, <code>&lt;850</code> 850 milliseconds.</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%3C2+rust+tutorial"><code>&lt;2 rust tutorial</code></a></li>
+  </ul>
+</section>
+
+<section class="doc">
+  <h2><code>!!&lt;bang&gt;</code> External bangs</h2>
+  <p>The bangs of <a href="https://duckduckgo.com/bang" rel="noreferrer">DuckDuckGo</a> jump straight to the search page of another site:</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%21%21wfr+Wau+Holland"><code>!!wfr Wau Holland</code></a> — the French Wikipedia</li>
+  </ul>
+  <p class="doc__note">The search then happens on the other site: this instance cannot protect your privacy there.</p>
+</section>
+
+<section class="doc">
+  <h2><code>!!</code> First result</h2>
+  <p>A lone <code>!!</code> in the query opens the first result at once, like "I'm feeling lucky":</p>
+  <ul class="doc__examples">
+    <li><a href="/search?q=%21%21+Wau+Holland"><code>!! Wau Holland</code></a></li>
+  </ul>
+  <p class="doc__note">Nobody checked the result you are sent to; use it at your own risk.</p>
+</section>
+
+<section class="doc">
+  <h2>Operators</h2>
+  <p>Every engine gets them: the engines that know them search with them, the results of all engines are filtered by them.</p>
+  <div class="table-scroll" role="region" aria-label="Operators" tabindex="0">
+  <table class="table">
+    <tbody>
+      <tr><td><code>site:example.com</code></td><td>Only results of that site</td></tr>
+      <tr><td><code>filetype:pdf</code></td><td>Only files of that type</td></tr>
+      <tr><td><code>intitle:rust</code></td><td>The title contains the word</td></tr>
+      <tr><td><code>inurl:docs</code></td><td>The URL contains the word</td></tr>
+      <tr><td><code>before:2024-01-01</code></td><td>Published before the date</td></tr>
+      <tr><td><code>after:2024-01-01</code></td><td>Published after the date</td></tr>
+      <tr><td><code>-word</code></td><td>The result does not contain the word</td></tr>
+      <tr><td><code>"exact phrase"</code></td><td>The result contains the phrase</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <ul class="doc__examples">
+    <li><a href="/search?q=rust+site%3Adoc.rust-lang.org+-nightly"><code>rust site:doc.rust-lang.org -nightly</code></a></li>
+  </ul>
+</section>
+
+<section class="doc">
+  <h2>Special queries</h2>
+  <p>Some queries are answered by the instance itself, for example <a href="/search?q=md5+lorem+ipsum"><code>md5 lorem ipsum</code></a>
+    or <a href="/search?q=10+km+in+miles"><code>10 km in miles</code></a>; the plugins in the
+    <a href="/preferences#plugins">preferences</a> switch them on and off.</p>
+</section>
+</div>
+{% endblock info %}
+{% endblock content %}

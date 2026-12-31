@@ -1,0 +1,3 @@
+# The CI and release jobs check the locked workspace against RustSec.
+[advisories]
+ignore = []

@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}{{ t(s=error_msgid, en=error_title, cap=true) }} — {{ instance_name }}{% endblock title %}
+
+{% block content %}
+<div class="error-page">
+  <p class="error-page__code">{{ t(s="Error {status}", status=status) }}</p>
+  <h1>{{ t(s=error_msgid, en=error_title, cap=true) }}</h1>
+  <p class="error-page__text">{{ t(s=error_text) }}</p>
+  {% include "partials/searchbar.html" %}
+  <p class="error-page__home"><a href="/">{{ t(s="Go to %(search_page)s.", en="Go to the start page", search_page=t(s="search page")) }}</a></p>
+</div>
+{% endblock content %}

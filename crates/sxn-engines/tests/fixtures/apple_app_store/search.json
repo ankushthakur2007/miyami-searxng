@@ -1,0 +1,35 @@
+{
+ "resultCount": 3,
+ "results": [
+  {
+   "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/61/d9/ab61d98c-5904-0168-fb03-4da349051353/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+   "formattedPrice": "Free",
+   "trackViewUrl": "https://apps.apple.com/us/app/firefox-fast-private-browser/id989804926?uo=4",
+   "trackName": "Firefox Fast & Private Browser",
+   "sellerName": "Mozilla Corporation",
+   "currentVersionReleaseDate": "2026-11-30T02:08:21Z",
+   "version": "161.1",
+   "description": "The internet. As it should be.\n\nFirefox is a private web browser designed to protect your data, block trackers and make browsing fast, secure and simple. Whether you’re looking for an incognito browser, a private search experience, or a reliable browser for everyday use, Firefox puts you first.\n\nWhy people choose Firefox:\n\nMore privacy, less tracking – Firefox automatically blocks social media tra"
+  },
+  {
+   "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/db/93/68db9301-1361-2f0e-8514-050819826ffe/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/100x100bb.jpg",
+   "formattedPrice": "Free",
+   "trackViewUrl": "https://apps.apple.com/us/app/firefox-focus-privacy-browser/id1055677337?uo=4",
+   "trackName": "Firefox Focus: Privacy browser",
+   "sellerName": "Mozilla Corporation",
+   "currentVersionReleaseDate": "2026-08-30T04:09:28Z",
+   "version": "155.0",
+   "description": "Use Firefox Focus for everything you want to keep separate from your main browser — for all those get in get out and forget about it moments. No tabs, no fuss, no muss. Block ads and online trackers too. One tap, and your browsing history is completely destroyed. \n \nBlocking distracting ads also means faster page loads which means Focus gets you where you want to go a lot faster. Firefox Focus is "
+  },
+  {
+   "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/17/8c/99178cf6-e4fc-b5b2-e11f-a1d8b023c06c/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-sRGB-0-85-220.png/100x100bb.jpg",
+   "formattedPrice": "Free",
+   "trackViewUrl": "https://apps.apple.com/us/app/duckduckgo-optional-duck-ai/id663592361?uo=4",
+   "trackName": "DuckDuckGo, optional Duck.ai",
+   "sellerName": "Duck Duck Go, Inc.",
+   "currentVersionReleaseDate": "2026-12-05T14:29:56Z",
+   "version": "7.248.1",
+   "description": "At DuckDuckGo, we believe the best way to protect your personal information from hackers, scammers, and privacy-invasive companies is to stop it from being collected at all. That's why millions of people choose DuckDuckGo over Chrome and other browsers to search and browse online. Our built-in search engine is like Google but never tracks your searches. Our browser blocks YouTube ads, invasive web"
+  }
+ ]
+}

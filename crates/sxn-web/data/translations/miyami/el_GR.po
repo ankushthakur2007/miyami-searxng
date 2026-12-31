@@ -1,0 +1,426 @@
+# miyami's own interface texts in el_GR (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: el_GR\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Skip to content"
+msgstr "Μετάβαση στο περιεχόμενο"
+
+msgid "Menu"
+msgstr "Μενού"
+
+msgid "Main"
+msgstr "Κύρια πλοήγηση"
+
+msgid "Switch theme"
+msgstr "Αλλαγή θέματος"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "μια μηχανή μετααναζήτησης. Χωρίς παρακολούθηση, χωρίς προφίλ, χωρίς διαφημίσεις."
+
+msgid "Footer"
+msgstr "Υποσέλιδο"
+
+msgid "Search syntax"
+msgstr "Σύνταξη αναζήτησης"
+
+msgid "Previous image"
+msgstr "Προηγούμενη εικόνα"
+
+msgid "Next image"
+msgstr "Επόμενη εικόνα"
+
+msgid "Visit page"
+msgstr "Επίσκεψη στη σελίδα"
+
+msgid "Open image"
+msgstr "Άνοιγμα εικόνας"
+
+msgid "Remove {host}"
+msgstr "Κατάργηση {host}"
+
+msgid "Loading more results…"
+msgstr "Φόρτωση περισσότερων αποτελεσμάτων…"
+
+msgid "Page {n}"
+msgstr "Σελίδα {n}"
+
+msgid "Page {n} loaded"
+msgstr "Η σελίδα {n} φορτώθηκε"
+
+msgid "Retry"
+msgstr "Επανάληψη"
+
+msgid "loading…"
+msgstr "φόρτωση…"
+
+msgid "no preview"
+msgstr "χωρίς προεπισκόπηση"
+
+msgid "The original could not be loaded"
+msgstr "Δεν ήταν δυνατή η φόρτωση του πρωτοτύπου"
+
+msgid "Error {status}"
+msgstr "Σφάλμα {status}"
+
+msgid "Search the web."
+msgstr "Αναζητήστε στον ιστό."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} επιλέγει μηχανή"
+
+msgid "{bang} a category"
+msgstr "{bang} κατηγορία"
+
+msgid "{lang} a language"
+msgstr "{lang} γλώσσα"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} χρονικό όριο"
+
+msgid "Your feed"
+msgstr "Η ροή σας"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Προσθήκη ροής RSS ή Atom…"
+
+msgid "RSS or Atom feed URL"
+msgstr "URL ροής RSS ή Atom"
+
+msgid "Add"
+msgstr "Προσθήκη"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Δεν υπάρχουν ροές ακόμη. Επικολλήστε τη διεύθυνση μιας ροής RSS ή Atom."
+
+msgid "Recent searches"
+msgstr "Πρόσφατες αναζητήσεις"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Συντομεύσεις μηχανών ({n})"
+
+msgid "Pages"
+msgstr "Σελίδες"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Οι δημόσιες εκφάνσεις του SearXNG που είναι τώρα διαθέσιμες (η λίστα προέρχεται από το {link}). Ανοίξτε μία για να αναζητήσετε εκεί ή χρησιμοποιήστε εδώ το {bang} για να τις ρωτήσει το miyami για εσάς."
+
+msgid "Instance"
+msgstr "Έκφανση"
+
+msgid "{seconds} s"
+msgstr "{seconds} δ."
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "Αναζήτηση εκεί"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "Ο κατάλογος του searx.space δεν είναι προσβάσιμος αυτή τη στιγμή. Δοκιμάστε ξανά σε ένα λεπτό."
+
+msgid "Categories"
+msgstr "Κατηγορίες"
+
+msgid "Show details"
+msgstr "Εμφάνιση λεπτομερειών"
+
+msgid "More facts"
+msgstr "Περισσότερα στοιχεία"
+
+msgid "Official website"
+msgstr "Επίσημος ιστότοπος"
+
+msgid "Found by"
+msgstr "Βρέθηκε από"
+
+msgid "Image results"
+msgstr "Αποτελέσματα εικόνων"
+
+msgid "Format"
+msgstr "Μορφή"
+
+msgid "View image: {title}"
+msgstr "Προβολή εικόνας: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Δεν υπάρχουν εικόνες για «{query}»"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Οι μηχανές εικόνων δεν βρήκαν τίποτα. Δοκιμάστε άλλες λέξεις ή αναζητήστε στην κατηγορία"
+
+msgid "Video results"
+msgstr "Αποτελέσματα βίντεο"
+
+msgid "Play {title}"
+msgstr "Αναπαραγωγή {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Δεν υπάρχουν βίντεο για «{query}»"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Οι μηχανές βίντεο δεν βρήκαν τίποτα. Δοκιμάστε άλλες λέξεις ή αναζητήστε στην κατηγορία"
+
+msgid "Search query"
+msgstr "Ερώτημα αναζήτησης"
+
+msgid "Sections"
+msgstr "Ενότητες"
+
+msgid "Plugins"
+msgstr "Πρόσθετα"
+
+msgid "Preferences saved."
+msgstr "Οι προτιμήσεις αποθηκεύτηκαν."
+
+msgid "The tab a search starts in"
+msgstr "Η καρτέλα στην οποία ξεκινά η αναζήτηση"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Ανοίγει την έκδοση ανοικτής πρόσβασης μιας εργασίας, όταν υπάρχει"
+
+msgid "Limit the results by their age"
+msgstr "Περιορισμός των αποτελεσμάτων κατά ηλικία"
+
+msgid "Behaviour"
+msgstr "Συμπεριφορά"
+
+msgid "Leaks"
+msgstr "Διαρροές δεδομένων"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Μια μηχανή μπορεί να είναι απενεργοποιημένη σε μια κατηγορία και ενεργή σε άλλη."
+
+msgid "Bangs"
+msgstr "Bangs"
+
+msgid "{bangs} pick engines for one search."
+msgstr "Τα {bangs} επιλέγουν μηχανές για μία μόνο αναζήτηση."
+
+msgid "pages"
+msgstr "σελίδες"
+
+msgid "{n} off"
+msgstr "ανενεργές: {n}"
+
+msgid "Supports"
+msgstr "Υποστηρίζει"
+
+msgid "{engine} in {category}"
+msgstr "{engine} στην κατηγορία {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Πάντα ενεργές: τις καλεί η πρώτη λέξη του ερωτήματος."
+
+msgid "The same value, to paste below on another device"
+msgstr "Η ίδια τιμή, για επικόλληση παρακάτω σε άλλη συσκευή"
+
+msgid "Paste a copied hash, then save"
+msgstr "Επικολλήστε ένα αντιγραμμένο hash και αποθηκεύστε"
+
+msgid "Data"
+msgstr "Δεδομένα"
+
+msgid "Show all {n} rows"
+msgstr "Εμφάνιση και των {n} γραμμών"
+
+msgid "Coordinates"
+msgstr "Συντεταγμένες"
+
+msgid "Package"
+msgstr "Πακέτο"
+
+msgid "Results for “{query}”"
+msgstr "Αποτελέσματα για «{query}»"
+
+msgid "Filters"
+msgstr "Φίλτρα"
+
+msgid "No engine answered"
+msgstr "Καμία μηχανή δεν απάντησε"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Οι παρακάτω μηχανές δεν απάντησαν εγκαίρως ή επέστρεψαν σφάλμα."
+
+msgid "Try again"
+msgstr "Δοκιμάστε ξανά"
+
+msgid "Engine errors"
+msgstr "Σφάλματα μηχανών"
+
+msgid "No results for “{query}”"
+msgstr "Δεν υπάρχουν αποτελέσματα για «{query}»"
+
+msgid "Check the spelling."
+msgstr "Ελέγξτε την ορθογραφία."
+
+msgid "Search all engines for “{query}”"
+msgstr "Αναζήτηση «{query}» σε όλες τις μηχανές"
+
+msgid "Search in"
+msgstr "Αναζήτηση σε"
+
+msgid "Engines: {n} answered"
+msgstr "Μηχανές: απάντησαν {n}"
+
+msgid "in {seconds} s"
+msgstr "σε {seconds} δ."
+
+msgid "{n} failed"
+msgstr "απέτυχαν {n}"
+
+msgid "Status"
+msgstr "Κατάσταση"
+
+msgid "ok"
+msgstr "εντάξει"
+
+msgid "Page"
+msgstr "Σελίδα"
+
+msgid "Pagination"
+msgstr "Σελιδοποίηση"
+
+msgid "About this search"
+msgstr "Σχετικά με αυτή την αναζήτηση"
+
+msgid "Since the last restart of this instance."
+msgstr "Από την τελευταία επανεκκίνηση αυτής της έκφανσης."
+
+msgid "Searches"
+msgstr "Αναζητήσεις"
+
+msgid "Success"
+msgstr "Επιτυχίες"
+
+msgid "Errors"
+msgstr "Σφάλματα"
+
+msgid "Empty"
+msgstr "Κενές"
+
+msgid "Total time"
+msgstr "Συνολικός χρόνος"
+
+msgid "Last call"
+msgstr "Τελευταία κλήση"
+
+msgid "Last error"
+msgstr "Τελευταίο σφάλμα"
+
+msgid "{n} in a row"
+msgstr "{n} στη σειρά"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Μηχανές που απέτυχαν, είναι σε αναστολή ή δεν βρήκαν τίποτα αρκετές φορές στη σειρά κατά τις τελευταίες αναζητήσεις."
+
+msgid "Empty in a row"
+msgstr "Κενές στη σειρά"
+
+msgid "No errors recorded since the last restart."
+msgstr "Δεν έχουν καταγραφεί σφάλματα από την τελευταία επανεκκίνηση."
+
+msgid "{n} meanings"
+msgstr "{n} σημασίες"
+
+msgid "Details"
+msgstr "Λεπτομέρειες"
+
+msgid "Forecast"
+msgstr "Πρόγνωση"
+
+msgid "Time"
+msgstr "Ώρα"
+
+msgid "Random value generator"
+msgstr "Γεννήτρια τυχαίων τιμών"
+
+msgid "Statistics functions"
+msgstr "Στατιστικές συναρτήσεις"
+
+msgid "books"
+msgstr "βιβλία"
+
+msgid "shopping"
+msgstr "αγορές"
+
+msgid "Stars"
+msgstr "Αστέρια"
+
+msgid "Downloads"
+msgstr "Λήψεις"
+
+msgid "Duration"
+msgstr "Διάρκεια"
+
+msgid "Score"
+msgstr "Βαθμολογία"
+
+msgid "This instance does not answer this request."
+msgstr "Αυτή η έκφανση δεν απαντά σε αυτό το αίτημα."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Η διεύθυνση ίσως είναι λάθος γραμμένη ή η σελίδα έχει μετακινηθεί. Αναζητήστε αντ' αυτού αυτό που θέλατε να βρείτε."
+
+msgid "Something went wrong"
+msgstr "Κάτι πήγε στραβά"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Η έκφανση δεν μπόρεσε να δημιουργήσει αυτή τη σελίδα. Δοκιμάστε ξανά σε λίγο."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Αυτή η διεύθυνση έστειλε περισσότερες αναζητήσεις από όσες δέχεται η έκφανση. Δοκιμάστε ξανά σε {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Τα αυτοματοποιημένα αιτήματα περιορίζονται, ώστε οι μηχανές αναζήτησης να μην αποκλείσουν αυτή την έκφανση."
+
+msgid "RSS feed: “{query}”"
+msgstr "Ροή RSS: «{query}»"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Προσθέστε αυτή τη διεύθυνση σε έναν αναγνώστη ροών για να παρακολουθείτε την αναζήτηση."
+
+msgid "Feed address"
+msgstr "Διεύθυνση ροής"
+
+msgid "Open in {instance}"
+msgstr "Άνοιγμα στο {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} μηχανή"
+msgstr[1] "{n} μηχανές"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} έκφανση είναι διαθέσιμη."
+msgstr[1] "{n} εκφάνσεις είναι διαθέσιμες."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} αρχείο"
+msgstr[1] "{n} αρχεία"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Περίπου {n} αποτέλεσμα"
+msgstr[1] "Περίπου {n} αποτελέσματα"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} μηχανή απέτυχε"
+msgstr[1] "{n} μηχανές απέτυχαν"
+
+msgid "close"
+msgstr "κλείσιμο"
+
+msgid "DOI Resolver"
+msgstr "Επιλυτής DOI"
+
+msgid "Results"
+msgstr "Αποτελέσματα"

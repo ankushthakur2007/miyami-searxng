@@ -1,0 +1,212 @@
+{
+"tokio": {
+  "3": {"http://tokio.rs": "the project's official site (navigational)"},
+  "2": ["https://github.com/tokio-rs/tokio", "http://docs.rs/tokio", "https://tokio.rs/tokio/tutorial", "https://crates.io/crates/tokio", "https://en.wikipedia.org/wiki/Tokio_%28software%29"],
+  "0": ["https://www.reddit.com/r/BingQuizAnswers/hot/", "https://www.reddit.com/r/BingHomepageQuiz/about/", "https://www.reddit.com/r/BingHomepageQuiz/top/", "https://www.reddit.com/r/MicrosoftRewards/comments/r8i6lc/bing_homepage_quiz_task_not_triggering/", "https://archive.org/details/fav-tokio_eyelash", "https://archive.org/details/fns-2015-ambitious-japan", "https://archive.org/details/gov.uscourts.nysd.637563", "https://artemis.sh/illumos-commands.html", "http://www.gerwinski.de/", "https://sk.wikipedia.org/wiki/Tokio", "https://cs.wikipedia.org/wiki/Tokio", "https://www.radynacestu.cz/magazin/tokio/", "https://www.wikidata.org/wiki/Q1490"]
+},
+"rust tokio": {
+  "3": {"http://tokio.rs": "the official site of the Rust runtime"},
+  "2": ["https://tokio.rs/tokio/tutorial", "https://github.com/tokio-rs/tokio", "https://docs.rs/tokio/latest/tokio/", "https://docs.rs/tokio", "https://crates.io/crates/tokio", "https://en.wikipedia.org/wiki/Tokio_(software)"],
+  "0": ["https://support.microsoft.com/fr-fr/windows/experience/fileexplorer/file-explorer-in-windows", "https://support.microsoft.com/en-us/office/view-sharepoint-files-in-file-explorer-66b574bb-08b4-46b6-a6a0-435fd98194cc", "https://www.elevenforum.com/t/w11-black-screen-on-desktop-explorer-issue.43327/", "https://www.elevenforum.com/t/file-explorer-unwanted-spacing-in-list-view.17513/", "https://archive.org/details/rtl-news-2022-08-26", "https://archive.org/details/nieuwsuur-2022-11-12", "https://archive.org/details/nieuwsuur-2021-08-16", "https://archive.org/details/github.com-tun2proxy-socks5-impl_-_2025-06-14_06-06-25", "https://nickbp.com/", "https://en.wikipedia.org/wiki/Tokio"]
+},
+"python docs": {
+  "3": {"http://docs.python.org/": "the official Python documentation"},
+  "2": ["https://www.python.org/doc/", "https://docs.python.org/3/tutorial/index.html", "https://docs.python.org/3/library/index.html", "https://www.python.org/"],
+  "0": ["https://en.wikipedia.org/wiki/IDLE", "https://en.wikipedia.org/wiki/AWS_Lambda", "https://en.wikipedia.org/wiki/The_Python_Hunt", "http://python.org/sf/735694", "https://zuellni.com/", "https://archive.org/details/miraheze-wiki-figgitydocswiki-20260304", "https://www.joeshaw.org/python-daemon-threads-considered-harmful/", "https://archive.org/details/rtvma-Zoning_Board_of_Appeals_Meeting_03_23_22", "http://mail.python.org/pipermail/docs/2013-January/012566.html", "https://getpelican.com/blog/", "https://pypi.org/project/python-docx/", "https://www.youtube.com/watch?v=G2bKXkR8VFk", "https://archive.org/details/purl_registry_docs_dc"]
+},
+"github": {
+  "3": {"https://github.com/": "the site itself (navigational)"},
+  "2": ["https://github.com/login", "https://en.wikipedia.org/wiki/GitHub", "https://docs.github.com/en", "https://github.blog/"],
+  "0": ["https://en.wikipedia.org/wiki/Markdown", "https://nogithub.codeberg.page/", "https://archive.org/details/github.com-Asabeneh-30-Days-Of-React_-_2021-02-05_02-14-47", "https://www.wikidata.org/wiki/Q364", "https://www.w3.org/Amaya/User/cvs.html", "https://cs.wikipedia.org/wiki/GitHub", "https://archive.org/details/archiveteam_github_dictionary_1597113616", "https://archive.org/details/archiveteam_github_dictionary_1596945070", "http://libarchive.org/", "http://githubengineering.com/page/4", "https://www.upgates.cz/a/github", "https://zeke800.github.io/AM/about.html", "https://raw.githubusercontent.com/DGRcodex/dgrcodex/main/go.svg"]
+},
+"reddit rust": {
+  "3": {"https://www.reddit.com/r/rust/": "the Rust subreddit"},
+  "2": ["https://www.reddit.com/r/rust/hot/", "https://www.reddit.com/r/playrust/", "https://www.reddit.com/r/playrust/top/"],
+  "0": ["https://news.ycombinator.com/item?id=29311759", "https://www.youtube.com/?gl=IN", "http://t0.vc/g/", "https://medium.seznam.cz/clanek/burzovnisvet-cz-reddit-zazil-260-rustu-je-jeste-cas-na-nakup-193905", "https://support.google.com/accounts/answer/6103523?hl=en&co=GENIE.Platform%3DDesktop", "http://burtleburtle.net/bob/stories/currency.html", "https://en.wikipedia.org/wiki/Enshittification", "https://www.ranktracker.com/cs/blog/how-seo-and-marketing-can-supercharge-your-reddit-growth/", "https://support.google.com/youtube/community?hl=en", "https://www.evanmiller.org/", "https://en.wikipedia.org/wiki/Lesley_Arfin", "https://www.battlemetrics.com/servers/rust/3344761", "https://cs.wikipedia.org/wiki/Reddit", "https://www.zhihu.com/question/1903231775980913051", "http://www.righto.com/2013/11/how-hacker-news-ranking-really-works.html", "https://en.wikipedia.org/wiki/Tokio_%28software%29", "https://burzovnisvet.cz/2025/06/reddit-ozil-diky-umele-inteligenci-a-miri-k-udrzitelnemu-rustu/", "https://www.zhihu.com/topic/19550532/hot", "http://tilde.town/~netscape_navigator/", "https://en.wikipedia.org/wiki/Lemmy_%28social_network%29"]
+},
+"docker hub nginx": {
+  "3": {"https://hub.docker.com/_/nginx": "the official nginx image on Docker Hub"},
+  "2": ["https://github.com/nginx/docker-nginx", "https://hub.docker.com/_/nginx/tags", "https://hub.docker.com/_/nginx?tab=tags", "https://docs.nginx.com/nginx/admin-guide/installing-nginx/installing-nginx-docker/", "https://hub.docker.com/r/nginx/nginx-unprivileged", "https://github.com/nginxinc/docker-nginx"],
+  "0": ["https://apple-tree.life/~michael/blog/2020/", "https://cri.dev/posts/", "https://en.wikipedia.org/wiki/Keycloak", "https://www.docker.com/products/docker-sandboxes/", "https://nblug.org/articles/", "https://github.com/docker/hub-mcp/blob/main/", "https://orizuru.neocities.org/blog/host-i2p-site/", "https://en.wikipedia.org/wiki/QUIC", "https://docs.docker.com/docker-hub/mcp-server/", "https://docs.docker.com/desktop/setup/install/windows-install/"]
+},
+"youtube": {
+  "3": {"https://www.youtube.com/": "the site itself (navigational)"},
+  "2": ["https://en.wikipedia.org/wiki/YouTube", "https://www.youtube.com/?gl=IN", "https://play.google.com/store/apps/details?id=com.google.android.youtube&hl=en_US", "http://blog.youtube/"],
+  "0": ["https://es.stackoverflow.com/questions/179376/c%c3%b3mo-redirigir-a-otra-p%c3%a1gina-web", "https://es.stackoverflow.com/questions/77657/c%c3%b3mo-resolver-la-advertencia-passing-argument-from-incompatible-pointer-type", "http://www.lolwut.info/comp/youtube/fun-with-akatsuki.html", "http://lolwut.info/comp/youtube/ytp/ytp-general.html", "http://www.lolwut.info/comp/youtube/streams.html", "https://archive.org/details/youtube-PRlQLwcDOyU", "https://archive.org/details/from-darkness-to-light-of-islam-sh.-mohammad-speakers-corner-hyde-park-dawah-wise-720p-h-264-youtube", "https://www.wikidata.org/wiki/Q866", "https://support.google.com/messages/answer/16929688?hl=en", "https://github.com/RijulGulati/yt-audio", "https://play.google.com/store/apps/details?id=com.google.android.youtube&hl=cs"]
+},
+"mdn array map": {
+  "3": {"https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map": "MDN's Array.prototype.map() reference"},
+  "2": ["https://developer.mozilla.org/en/JavaScript/Reference/Global_Objects/Array/map", "https://www.w3schools.com/jsref/jsref_map.asp", "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map"],
+  "0": ["https://en.wikipedia.org/wiki/Hash_table", "https://en.wikipedia.org/wiki/Dispatch_table", "http://jakearchibald.com/2021/encoding-data-for-post-requests/", "http://docs.hhvm.com/apis/Functions/array_map/", "https://bhmt.dev/blog/scraping/", "http://knowthecode.io/docx/php/array_map", "https://portal.edifyschool.in/", "https://en.wikipedia.org/wiki/At_sign", "https://www.google.com/travel/hotels/entity/CgsI6sa71MDN8IyhARAB", "https://apidock.com/ruby/Array/map", "https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Array/map", "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Array/map"]
+},
+"crates.io serde": {
+  "3": {"https://crates.io/crates/serde": "serde's page on crates.io"},
+  "2": ["https://docs.rs/serde/latest/serde/", "https://docs.rs/serde", "https://crates.io/crates/serde_json", "https://docs.rs/crate/serde/latest", "https://crates.io/crates/serde_derive"],
+  "0": ["https://en.wikipedia.org/wiki/Outline_of_the_Rust_programming_language", "https://dir.indiamart.com/impcat/plastic-crates.html", "https://en.wikipedia.org/wiki/List_of_Rust_software_and_tools", "https://archive.org/details/github.com-valence-rs-valence_-_2022-09-08_23-32-42", "https://archive.org/details/github.com-valence-rs-valence_-_2022-09-07_22-55-34", "https://archive.org/details/github.com-valence-rs-valence_-_2022-09-06_14-36-53", "https://archive.org/details/github.com-valence-rs-valence_-_2022-09-08_11-40-42", "https://www.amazon.in/crates-storage/s?k=crates+storage", "https://wcampbell.dev/", "https://crates.co/", "https://github.com/carbon-evolution/llm-firewall", "https://android.googlesource.com/platform/external/rust/crates/serde_cbor/"]
+},
+"npm react": {
+  "3": {"https://www.npmjs.com/package/react": "react's page on npm"},
+  "2": ["https://www.npmjs.com/package/react?activeTab=versions", "https://react.dev/learn/installation", "https://www.npmjs.com/"],
+  "0": ["https://en.wikipedia.org/wiki/Npm_left-pad_incident", "https://en.wikipedia.org/wiki/Carbon_Design_System", "https://malura.de/", "https://archive.org/details/github.com-felipefialho-frontend-challenges_-_2019-07-11_13-34-58", "https://iainbean.com/blog/", "https://archive.org/details/hjz0xd87acmroasimhwiruzjxja11tzovwuhyhlb", "https://actualwebsite.org/", "https://en.wikipedia.org/wiki/Next.js", "https://www.npmjs.com/package/npm"]
+},
+"rust programming language": {
+  "3": {"https://rust-lang.org": "the official site of the language"},
+  "2": ["https://en.wikipedia.org/wiki/Rust_(programming_language)", "http://doc.rust-lang.org/book/", "https://rust-lang.org/tools/install/", "https://www.rust-lang.org/en-US", "https://doc.rust-lang.org/stable/book/"],
+  "0": ["https://en.wikipedia.org/wiki/List_of_programming_languages_by_type", "https://github.com/dlang", "https://github.com/red", "http://github.com/vlang", "https://archive.org/details/2mx3ugvyeguin3ufqp1f8ou2ykb82mybxxhh3lza", "https://www.wikidata.org/wiki/Q575650", "https://josephg.com/blog/"]
+},
+"mozilla firefox download": {
+  "3": {"https://www.firefox.com/en-US/download/windows/": "Mozilla's own download page", "https://www.firefox.com/": "Mozilla's own Firefox site (download button)", "https://www.mozilla.org/en-US/firefox/": "Mozilla's Firefox page"},
+  "2": ["https://www.firefox.com/en-US/", "https://www.firefox.com/en-US/download/all/", "https://www.firefox.com/en-US/browsers/desktop/", "https://www.mozilla.org/firefox/download/thanks/", "https://www.mozilla.org/en-US/firefox/windows/", "https://www.firefox.com/en-US/more/windows-64-bit/"],
+  "0": ["https://en.wikipedia.org/wiki/Firefox_Focus", "http://www.mozilla.org/sopa/", "http://limi.net/safari", "http://legacy.oldversion.com/", "https://archive.org/details/internet-download-manager-idm-v-6-42-build-1-fix-lifetime-activation-cracks-hash_202412", "http://support.mozilla.org/es/questions/920718", "http://soggi.org/misc/tools.htm", "https://www.firefox.com/cs/", "https://en.wikipedia.org/wiki/Add-on_(Mozilla)"]
+},
+"ubuntu download": {
+  "3": {"https://ubuntu.com/download": "Canonical's download page", "https://ubuntu.com/download/desktop": "Canonical's desktop download page"},
+  "2": ["https://ubuntu.com/download/server", "https://releases.ubuntu.com/24.04/", "https://releases.ubuntu.com/jammy/", "https://cdimage.ubuntu.com/ubuntu/releases/noble/release/", "https://ubuntu.com/"],
+  "0": ["https://en.wikipedia.org/wiki/Ubuntu_Kylin", "http://www.calno.com/evilvte/", "https://archive.org/details/github.com-RasaHQ-rasa_-_2020-06-26_17-33-56", "https://robotfindskitten.org/download/Debian/", "https://en.wikipedia.org/wiki/List_of_Linux_distributions", "https://www.ubuntu.cz/", "https://archive.org/details/github.com-coolsnowwolf-lede_-_2020-04-12_04-04-26", "https://xmonad.org/download.html"]
+},
+"postgresql": {
+  "3": {"http://www.postgresql.org": "the project's official site"},
+  "2": ["http://www.postgresql.org/download", "http://www.postgresql.org/docs", "https://en.wikipedia.org/wiki/PostgreSQL", "http://www.postgresql.org/about/"],
+  "0": ["https://en.wikipedia.org/wiki/SQL", "https://en.wikipedia.org/wiki/JSON", "https://en.wikipedia.org/wiki/Regular_expression", "https://linuxgazette.net/issue67/nielsen.html"]
+},
+"kagi search": {
+  "3": {"http://kagi.com": "the search engine's own site"},
+  "2": ["http://kagi.com/pricing", "https://en.wikipedia.org/wiki/Kagi", "https://help.kagi.com/", "https://kagi.com/welcome", "https://kagi.com/html", "https://kagi.com/html/landing"],
+  "0": ["https://en.wikipedia.org/wiki/Robots.txt", "https://www.pagalguy.com/colleges/middlesex-university-dubai/placements", "https://www.pagalguy.com/articles/upsc-epfo-what-does-a-provident-fund-assistant-commissioners-job-involve-1576", "https://devon.lol/blog/the-old-web/", "https://www.wikidata.org/wiki/Q123819301", "https://archive.org/details/seventysevenkeys00umes", "http://teclis.com/"]
+},
+"debian": {
+  "3": {"https://www.debian.org": "the project's official site"},
+  "2": ["https://en.wikipedia.org/wiki/Debian", "https://www.debian.org/distrib/", "http://www.debian.org/download"],
+  "0": ["https://en.wikipedia.org/wiki/The_Open_Source_Definition", "http://www.debian.org/zh/", "https://safetyfirst.gplapps.com/", "http://disguised.work/debian/debian-private-leaked/", "http://www.debian.cz/", "https://www.wikidata.org/wiki/Q7715973", "https://archive.org/details/tp-04-sistemas-operativos-orellana-ramos", "https://wiki.debian.org/zh_CN/Backports", "https://play.google.com/store/apps/details?id=com.google.android.apps.safetyhub&hl=en-US", "https://www.debian.org/CD/torrent-cd/index.es.html", "https://archive.org/details/nvgpu_NVIDIA-GRID-Azure_Stack_HCI-535.183.01-538.67.zip", "https://www.top10.com/personal-safety-apps?msockid=3916d311fef86b7e2527cb36ff386a1e", "https://cs.wikipedia.org/wiki/Debian"]
+},
+"how to install docker on ubuntu": {
+  "3": {"https://docs.docker.com/engine/install/ubuntu/": "Docker's official install guide for Ubuntu"},
+  "2": ["https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04", "https://linuxize.com/post/how-to-install-docker-on-ubuntu/", "https://contabo.com/blog/how-to-install-docker-on-ubuntu-step-by-step-guide/", "http://docs.docker.com/engine/install", "https://allthings.how/how-to-install-docker-on-ubuntu-2/", "https://docs.docker.com/desktop/setup/install/linux/ubuntu/"],
+  "0": ["https://ubuntu.com/ceph/install", "https://en.wikipedia.org/wiki/Seafile", "https://www.billdietrich.me/Linux.html", "https://chatgpt.com/", "https://archive.org/details/github.com-rui314-mold_-_2022-07-24_12-22-32", "https://www.openwall.com/news", "https://openai.com/index/chatgpt/", "https://archive.org/details/github.com-actions-virtual-environments_-_2022-01-13_16-26-04", "https://blog.ari.lt/b/set-up-selfhosted-email/", "https://en.wikipedia.org/wiki/List_of_Linux_distributions", "http://ubuntuforums.org/faq.php?faq=vb_faq", "https://chatgpt.com/download/", "https://archive.org/details/github.com-lwthiker-curl-impersonate_-_2022-02-20_13-08-37"]
+},
+"what is quantum computing": {
+  "3": {"https://www.ibm.com/think/topics/quantum-computing": "IBM's explainer, the usual first answer", "https://www.ibm.com/topics/quantum-computing": "the same IBM explainer (old address)"},
+  "2": ["https://en.wikipedia.org/wiki/Quantum_computing", "https://aws.amazon.com/what-is/quantum-computing/", "https://www.mckinsey.com/featured-insights/mckinsey-explainers/what-is-quantum-computing", "https://www.nist.gov/quantum-information-science/quantum-computing-explained", "https://learn.microsoft.com/en-us/azure/quantum/overview-understanding-quantum-computing", "https://www.ibm.com/quantum-computing/what-is-quantum-computing/", "https://azure.microsoft.com/en-us/overview/what-is-quantum-computing/"],
+  "0": ["https://archive.org/details/Newsline_1848", "http://www.computinghistory.org.uk/events/", "https://archive.org/details/youtube-LglZNsmol58", "https://www.explainingcomputers.com/dse.html", "https://archive.org/details/3xf18ng8z4c6ootcq3xozjalsfvlpsfwwycpodxw"]
+},
+"rust vs go": {
+  "3": {"https://blog.jetbrains.com/rust/2025/06/12/rust-vs-go/": "a current head-to-head comparison", "https://bitfieldconsulting.com/posts/rust-vs-go": "a well-known head-to-head comparison"},
+  "2": ["https://www.geeksforgeeks.org/blogs/golang-vs-rust-top-differences/", "https://benchmarksgame-team.pages.debian.net/benchmarksgame/fastest/rust-go.html", "https://kerkour.com/rust-vs-go-concurrency", "https://yalantis.com/blog/rust-vs-go-comparison/", "https://jaredforsyth.com/posts/rust-vs-go/", "https://betterstack.com/community/guides/scaling-go/rust-vs-go/", "https://simpleprogrammer.com/rust-vs-go/", "https://spf13.com/p/rust-vs-go-better-together/", "https://bitfieldconsulting.com/golang/rust-vs-go", "https://medium.com/@samurai.stateless.coder/go-vs-rust-in-2026-i-shipped-the-same-service-in-both-so-you-dont-have-to-4d859e28b761"],
+  "0": ["https://en.wikipedia.org/wiki/Tyler_Rust", "https://en.wikipedia.org/wiki/Substructural_type_system", "https://en.wikipedia.org/wiki/2024_United_States_presidential_election_in_Michigan", "http://lambdalemon.gay/posts/grist-lens", "https://archive.org/details/youtube-D-6vTdH0KVU", "https://rust-osdev.com/contact/", "https://archive.org/details/youtube-6cA0yy3KCwA", "http://moros.cc/"]
+},
+"how does https work": {
+  "3": {"https://www.cloudflare.com/learning/ssl/what-is-https/": "Cloudflare's explainer", "http://robertheaton.com/2014/03/27/how-does-https-actually-work/": "the classic step-by-step explanation"},
+  "2": ["https://www.thesslstore.com/blog/how-does-https-work/", "https://en.wikipedia.org/wiki/HTTPS", "https://www.youtube.com/watch?v=T4Df5_cojAs", "https://proton.me/learn/encryption/glossary/https", "https://blog.mozilla.org/en/firefox/https-protect/#content", "https://dev.to/zacharylee/how-does-https-work-18pp", "https://webbrowsertools.com/blog/how-does-https-actually-work.html", "https://securityboulevard.com/2020/11/how-does-https-work/", "https://medium.com/@mohithmarisetti_58912/https-made-easy-df1b88dc2a0e"],
+  "0": ["https://en.wikipedia.org/wiki/HTTP_compression", "https://educate-yourself.org/", "https://archive.org/details/e189c5jknnya4lxj2fdhfoma6zbjo4sf0vjrzst6", "https://aadharcardforum.com/aadhaar-card-center/district/Shahdara_34731_Delhi_8907", "https://www-users.cse.umn.edu/~odlyzko/doc/decline.txt", "https://archive.org/details/youtube-9oHF4PcRnIY", "https://vertbyqb.codeberg.page/Blog/i2p.html", "https://archive.org/details/osf-registrations-7y6jx-v1"]
+},
+"difference between tcp and udp": {
+  "3": {"https://www.geeksforgeeks.org/computer-networks/differences-between-tcp-and-udp/": "the usual comparison table"},
+  "2": ["https://www.avg.com/en/signal/tcp-vs-udp", "https://www.avast.com/c-tcp-vs-udp-difference", "https://www.geeksforgeeks.org/differences-between-tcp-and-udp/", "https://ipcisco.com/lesson/tcp-versus-udp/", "https://www.spiceworks.com/networking/tcp-vs-udp/", "https://www.diffen.com/difference/TCP_vs_UDP", "https://www.ninjaone.com/blog/tcp-vs-udp/", "https://stackoverflow.com/questions/5970383/difference-between-tcp-and-udp", "https://nordvpn.com/blog/tcp-or-udp-which-is-better/", "https://www.guru99.com/differences-between-tcp-and-udp.html", "https://www.scaler.com/topics/computer-network/tcp-vs-udp/", "https://www.tutorialspoint.com/difference-between-tcp-and-udp", "https://www.tutorialspoint.com/data_communication_computer_network/tcp_vs_udp.htm"],
+  "0": ["https://en.wikipedia.org/wiki/Network_socket", "https://en.wikipedia.org/wiki/Modbus", "https://qntm.org/call", "https://www.merriam-webster.com/dictionary/difference", "http://lisans.cozum.info.tr/networking/bilgisayar_aglari/TCP-IP%20and%20IPX%20routing%20tutorial,%20with%20examples.htm", "https://dictionary.cambridge.org/dictionary/english/difference", "https://www.rfc-editor.org/rfc/rfc3986.txt"]
+},
+"best way to learn rust": {
+  "3": {"https://www.rust-lang.org/learn": "the official learning page (the Book, Rustlings, by Example)"},
+  "2": ["https://blog.jetbrains.com/rust/2024/09/20/how-to-learn-rust/", "https://www.reddit.com/r/rust/comments/ngq5rs/what_do_you_think_is_the_best_way_to_learn_rust/", "https://users.rust-lang.org/t/learn-rust-ways/132807"],
+  "0": ["https://en.wikipedia.org/wiki/The_Locked_Room_(True_Detective)", "https://en.wikipedia.org/wiki/Death_of_the_Author_(novel)", "https://en.wikipedia.org/wiki/Operator_overloading", "https://support.google.com/chrome/answer/15315800?hl=en", "https://en.wikipedia.org/wiki/Rust_%28video_game%29", "http://luchenlabs.com/words/programming/", "https://tradeit.gg/blog/best-rust-hazmat-suit-skins/", "https://support.google.com/chrome_webstore/?hl=en-GB", "https://en.wikipedia.org/wiki/Rust_and_Bone", "https://nlnet.nl/project/index.html", "https://www.youtube.com/watch?v=ul7g11LaZBQ", "https://cliffle.com/", "https://support.google.com/chrome_webstore/answer/1047776?hl=de", "https://en.wikipedia.org/wiki/True_Detective_season_1", "http://www.earlychristianwritings.com/text/concerning-oratory.html", "https://www.knihydobrovsky.cz/kniha/raising-boys-39197755"]
+},
+"albert einstein": {
+  "3": {"https://en.wikipedia.org/wiki/Albert_Einstein": "the encyclopedia article (entity query)", "https://www.britannica.com/biography/Albert-Einstein": "the encyclopedia biography (entity query)"},
+  "2": ["https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/", "http://www.space.com/15524-albert-einstein.html", "https://www.alberteinstein.com/", "https://www.history.com/articles/albert-einstein"],
+  "0": ["https://en.wikipedia.org/wiki/Albert_Brooks", "https://www.norvig.com/performance-review.html", "https://cs.wikipedia.org/wiki/Albert_Einstein", "https://archive.org/details/KSCO_1080_AM_20170621_050000", "https://www.fmboschetto.it/enigmi/quesito_Einstein.htm", "https://archive.org/details/youtube-Bp_dcgmgp3c", "https://maraoz.com/einstein-gpt3/", "http://www.albert-einstein-center.cz/", "https://www.csfd.cz/tvurce/52943-albert-einstein/prehled/"]
+},
+"paris": {
+  "3": {"https://en.wikipedia.org/wiki/Paris": "the encyclopedia article (entity query)", "http://www.paris.fr": "the city's official site"},
+  "2": ["https://www.britannica.com/place/Paris", "https://parisjetaime.com/eng/", "https://www.tripadvisor.com/Tourism-g187147-Paris_Ile_de_France-Vacations.html", "https://www.france.fr/en/destination/paris/"],
+  "0": ["http://www.jeffgeerling.com/tags/parish", "https://archive.org/details/FRANCE24_20250706_073000", "https://archive.org/details/FRANCE24_20250916_203000", "https://www.parys.cz/", "https://www.wikidata.org/wiki/Q90", "https://francouzske-parfemy.cz/"]
+},
+"openai": {
+  "3": {"https://openai.com/": "the company's own site"},
+  "2": ["https://en.wikipedia.org/wiki/OpenAI", "https://chatgpt.com/", "https://platform.openai.com/"],
+  "0": ["https://openaire.eu", "https://www.openaire.eu/rdm-glossary#backup", "https://asistent.seznam.cz?utm_content=hint-promo&utm_medium=hint&utm_source=search.seznam.cz&utm_client=asistent-web#utm_content=pomahame&utm_term=openai&utm_medium=hint&utm_source=search.seznam.cz", "https://archive.org/details/p-2-l-legacy-registry_202505", "https://openai.com/cs-CZ/", "https://archive.org/details/gpt2-medium"]
+},
+"marie curie": {
+  "3": {"https://en.m.wikipedia.org/wiki/Marie_Curie": "the encyclopedia article (entity query)", "https://www.britannica.com/biography/Marie-Curie": "the encyclopedia biography (entity query)"},
+  "2": ["https://www.nobelprize.org/prizes/physics/1903/marie-curie/biographical/", "https://www.nobelprize.org/stories/women-who-changed-science/marie-curie/", "https://www.mariecurie.org.uk/about-us/our-history/marie-curie-the-scientist", "https://www.biography.com/scientists/marie-curie", "https://history.aip.org/exhibits/curie/brief/"],
+  "0": ["https://www.youtube.com/@mariesomarie", "https://archive.org/details/CSPAN2_20180505_072600_Melissa_Schilling_Quirky", "https://cs.wikipedia.org/wiki/Marie_Curie-Sk%C5%82odowsk%C3%A1", "https://www.wikidata.org/wiki/Q7186", "https://archive.org/details/CSPAN3_20250527_060000_Cara_Giaimo_Atlas_Obscura_--_Wild_Life", "https://www.csfd.cz/film/454931-marie-curie/videa/", "https://en.m.wikipedia.org/wiki/Marie_(given_name)", "http://snyk.io/advisor/python/curie"]
+},
+"mount everest": {
+  "3": {"https://en.wikipedia.org/wiki/Mount_Everest": "the encyclopedia article (entity query)", "https://www.britannica.com/place/Mount-Everest": "the encyclopedia entry (entity query)"},
+  "2": ["https://education.nationalgeographic.org/resource/mount-everest/", "https://www.livescience.com/23359-mount-everest.html", "https://www.worldatlas.com/mountains/mount-everest.html", "https://www.nationalgeographic.org/encyclopedia/mount-everest/"],
+  "0": ["https://spot.colorado.edu/~huemer/papers/mind.htm", "https://cs.wikipedia.org/wiki/Mount_Everest", "https://archive.org/details/0epv9xraeyrf1iclsputgominqgujymzeu7t2e7c", "https://www.wikidata.org/wiki/Q513", "https://bat-smg.wikipedia.org/wiki/Everests", "http://www.dailyscript.com/scripts/Titanic.txt", "https://archive.org/details/youtube-2OhQ-XXTbW0", "https://www.hellenicaworld.com/World.html"]
+},
+"tesla": {
+  "3": {"https://www.tesla.com/": "the company's own site (Tesla, Inc. is the main meaning)"},
+  "2": ["https://en.wikipedia.org/wiki/Tesla,_Inc.", "https://en.wikipedia.org/wiki/Nikola_Tesla", "https://www.tesla.com/model3"],
+  "0": ["https://eshop.tesla-electronics.eu/", "http://qntm.org/tesla", "https://teslaplay.com/auto.php", "https://archive.org/details/oemd85cpfz9zqgvo4e9ktov6avrkgvnegjn9fhql", "https://www.wikidata.org/wiki/Q478214"]
+},
+"rust vec sort descending": {
+  "3": {"https://stackoverflow.com/questions/60916194/how-to-sort-a-vector-in-descending-order-in-rust": "the exact question, answered"},
+  "2": ["https://doc.rust-lang.org/std/vec/struct.Vec.html", "https://users.rust-lang.org/t/is-there-a-way-to-sort-a-slice-in-specifically-ascending-or-descending-order/128998", "https://kerkour.com/rust-how-to-sort-a-vector", "https://rust-lang-nursery.github.io/rust-cookbook/algorithms/sorting.html", "https://www.quora.com/How-do-I-sort-a-vector-in-descending-order-in-Rust", "https://www.educative.io/answers/how-to-sort-a-vector-in-rust", "https://stackoverflow.com/questions/26836488/how-to-sort-a-vector-in-rust", "https://rustp.org/data-structures/sorting-vector/"],
+  "0": ["https://www.cisceboardeducation.org/", "https://en.wikipedia.org/wiki/Indo-European_vocabulary", "https://digilocker.cisceresults.org/index.php", "https://stackoverflow.com/questions/30026893/using-map-with-vectors/30026986", "https://www.ciseresults.org/", "https://packages.guix.gnu.org/packages/rust-vec-map/0.8.2/", "https://www.skillup.host/1/learn/rust/06-%e6%8e%a7%e5%88%b6%e6%b5%81.md", "https://cisce.org/wp-content/uploads/2026/07/Circular-Declaration-of-ISC-Year-2026-Improvement-Examination-Results.pdf", "https://www.nordfishing77.at/en/bags-boxes/", "https://cisceboard.org/"]
+},
+"python list comprehension": {
+  "3": {"https://docs.python.org/3/tutorial/datastructures.html": "the official tutorial section", "https://realpython.com/list-comprehension-python/": "the classic tutorial", "https://www.w3schools.com/python/python_lists_comprehension.asp": "the most used reference page"},
+  "2": ["https://www.programiz.com/python-programming/list-comprehension", "https://www.geeksforgeeks.org/python/python-list-comprehension/", "https://www.tutorialspoint.com/python/python_list_comprehension.htm", "https://www.pythonforbeginners.com/basics/list-comprehensions-in-python", "https://python.land/deep-dives/list-comprehension", "https://treyhunner.com/2015/12/python-list-comprehensions-now-in-color/", "https://en.wikipedia.org/wiki/List_comprehension"],
+  "0": ["https://en.wikipedia.org/wiki/Zen_of_Python", "http://python.org/sf/1548388", "https://hyperpolyglot.org/scripting", "https://archive.org/details/First_Unitarian_Universalist_Society_of_San_Francisco-20121028SMSSermon", "https://kdevelop.org/", "https://archive.org/details/NPDP19410211", "https://seirdy.one/meta/site-design/", "https://w3schools.dev/python/python_lists_comprehension.asp"]
+},
+"javascript fetch api": {
+  "3": {"https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch": "MDN's guide", "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API": "MDN's reference"},
+  "2": ["https://www.w3schools.com/js/js_api_fetch.asp", "http://javascript.info/fetch-api", "https://www.digitalocean.com/community/tutorials/how-to-use-the-javascript-fetch-api-to-get-data", "https://www.geeksforgeeks.org/javascript/javascript-fetch-method/", "https://www.javascripttutorial.net/web-apis/javascript-fetch-api/", "https://www.javascripttutorial.net/javascript-fetch-api/", "https://www.w3schools.com/jsref/api_fetch.asp", "https://hospodarets.com/fetch_in_action"],
+  "0": ["https://en.wikipedia.org/wiki/Fetch", "https://en.wikipedia.org/wiki/Comparison_of_JavaScript-based_web_frameworks", "https://en.wikipedia.org/wiki/JavaScript_library", "http://wingolog.org/archives/2012/06/27/inside-javascriptcores-low-level-interpreter", "https://archive.org/details/github.com-microsoft-Web-Dev-For-Beginners_-_2022-06-12_14-56-55", "https://www.w3.org/2001/tag/doc/publishingAndLinkingOnTheWeb-2011-10-27.html"]
+},
+"git undo last commit": {
+  "3": {"https://stackoverflow.com/questions/927358/how-do-i-undo-the-most-recent-local-commits-in-git": "the canonical question, answered", "https://git-scm.com/book/en/v2/Git-Basics-Undoing-Things": "the official Git book chapter"},
+  "2": ["https://www.git-tower.com/learn/git/faq/undo-last-commit", "https://www.datacamp.com/blog/git-undo-last-commit", "https://docs.gitlab.com/topics/git/undo/", "https://devapt.com/git-undo-last-commit", "https://devconnected.com/how-to-undo-last-git-commit/", "https://www.geeksforgeeks.org/git/how-to-undo-last-commit-in-git/", "https://dev.to/isabelcmdcosta/how-to-undo-the-last-commit--31mg", "http://www.client9.com/git-undo-last-commit/"],
+  "0": ["https://apple-tree.life/~michael/blog/archive/activity-to-2007-10.html", "https://apple-tree.life/~michael/blog/2011/", "https://en.wikipedia.org/wiki/Version_control", "https://archive.org/details/github.com-SysAdminDoc-HushPinterest_-_2026-11-19_04-28-04", "https://github.com/eboese/wappalyzer", "https://git-scm.com/install/windows", "https://en.wikipedia.org/wiki/Comparison_of_version-control_software", "https://archive.org/details/github.com-karanpratapsingh-system-design_-_2022-08-21_11-37-58", "https://github.com/"]
+},
+"css center div": {
+  "3": {"https://developer.mozilla.org/en-US/docs/Web/CSS/How_to/Layout_cookbook/Center_an_element": "MDN's recipe", "https://www.joshwcomeau.com/css/center-a-div/": "the well-known guide", "https://css-tricks.com/centering-css-complete-guide/": "the well-known complete guide"},
+  "2": ["https://blog.hubspot.com/website/center-div-css", "https://www.w3schools.com/css/css_align.asp", "https://www.geeksforgeeks.org/css/how-to-align-a-div-element-to-the-middle-of-a-page-using-css/", "https://www.freecodecamp.org/news/how-to-center-a-div-with-css/", "https://css-generators.com/center/"],
+  "0": ["https://en.wikipedia.org/wiki/HTML_element", "https://en.wikipedia.org/wiki/Mouseover", "https://www.w3.org/WAI/GL/wai-gl-techniques-19980918", "https://cs.wikipedia.org/wiki/Modul:Videohern%C3%AD_recenze/styles.css", "https://archive.org/details/2app_20220706", "http://xahlee.info/js/css_gradient_radial.html", "https://archive.org/details/746d702f0d0a2f746d702f7379737465"]
+},
+"sql left join": {
+  "3": {"https://www.w3schools.com/sql/sql_join_left.asp": "the reference most users want", "https://www.geeksforgeeks.org/sql/sql-left-join/": "the other usual reference"},
+  "2": ["https://en.wikipedia.org/wiki/Join_%28SQL%29", "https://www.sqltutorial.org/sql-left-join/", "https://www.tutorialspoint.com/sql/sql-left-joins.htm", "https://www.sqlservertutorial.net/sql-server-basics/sql-server-left-join/", "https://www.geeksforgeeks.org/sql/sql-join-set-1-inner-left-right-and-full-joins/", "https://mimo.org/glossary/sql/left-join", "https://www.w3schools.com/sql/sql_join.asp"],
+  "0": ["https://bims.treasury.kerala.gov.in/", "http://www.conlang.info/wordfreq.html", "https://www.jeffgeerling.com/taxonomy/term/1127/feed", "https://bims.treasury.kerala.gov.in/index.php/login", "https://lwn.net/Articles/751874/", "https://bims.gov.in/", "https://imlauer.github.io/", "https://en.wikipedia.org/wiki/PostgreSQL"]
+},
+"rust 1.85 release": {
+  "3": {"https://blog.rust-lang.org/2025/02/20/Rust-1.85.0/": "the official release announcement"},
+  "2": ["https://releases.rs/docs/1.85.0/", "https://phoronix.com/news/Rust-1.85-Released", "https://rustacean-station.org/episode/rust-1.85-1.86-1.87/", "https://blog.rust-lang.org/2025/03/18/Rust-1.85.1/", "https://versionlog.com/rust/1.85/", "https://github.com/rust-lang/rust/blob/master/RELEASES.md", "https://doc.rust-lang.org/stable/releases.html"],
+  "0": ["https://code.visualstudio.com/updates/v1_85", "https://www.youtube.com/?gl=IN", "https://archive.org/details/UMC_EMANUEL_UNION_CITY-Reg1Thu_20261001", "https://support.google.com/youtube/answer/7682560?hl=pt-BR", "https://en.wikipedia.org/wiki/Way_Down_in_the_Rust_Bucket", "https://en.wikipedia.org/wiki/Rust", "https://archive.org/details/github.com-hffgzktbcc-blip-ounce-core_-_2026-11-01_13-13-48", "https://support.google.com/youtube/answer/10788593?hl=zh-Hans&co=GENIE.Platform%3DDesktop", "https://en.wikipedia.org/wiki/Live_Rust", "https://www.joom.com/cs/products/6adec8f55b4eab014dab5681"]
+},
+"linux kernel 6.12": {
+  "3": {"https://kernelnewbies.org/Linux_6.12": "the release's changelog summary"},
+  "2": ["https://www.omgubuntu.co.uk/2024/11/linux-kernel-6-12-has-landed-and-its-a-big-one", "https://tuxcare.com/blog/linux-kernel-6-12/", "https://en.wikipedia.org/wiki/Linux_kernel_version_history", "https://www.kernel.org/"],
+  "0": ["https://en.wikipedia.org/wiki/Linux_kernel_interfaces", "https://en.wikipedia.org/wiki/Red_Hat_Enterprise_Linux", "https://en.wikipedia.org/wiki/Perf_(Linux)", "https://github.com/lkl", "https://www.linux.org/pages/download/", "https://www.linux-mint-czech.cz/2013/12/jak-nainstalovat-kernel-3-12-6-v-linux-mintu/", "https://archive.org/details/youtube-lB1puo2FwwU", "https://www.linux.org/", "https://www.kernel.org/doc/html/v4.18/media/v4l-drivers/gspca-cardlist.html", "https://www.linux-mint-czech.cz/2014/02/jak-nainstalovat-kernel-3-12-12-v-linux-mintu/", "https://archive.org/details/VirtualBox-7.1.6-167084", "https://www.geeksforgeeks.org/linux-unix/linux-tutorial/"]
+},
+"spacex starship launch": {
+  "3": {"http://www.spacex.com/launches": "SpaceX's launch page", "https://www.spacex.com/launches/starship": "SpaceX's Starship launch page"},
+  "2": ["https://en.wikipedia.org/wiki/List_of_Starship_launches", "https://en.wikipedia.org/wiki/SpaceX_Starship", "https://www.spacex.com/vehicles/starship", "https://nextspaceflight.com/starship/", "https://en.wikipedia.org/wiki/Starship_flight_15", "https://www.youtube.com/watch?v=6egy0KSsK2s", "https://www.spacex.com/launches/starship-flight-14", "https://en.wikipedia.org/wiki/Starship_flight_14"],
+  "0": ["http://www.spacex.com/eeo-aa/", "http://www.scienceaq.com/SiteMap/", "https://archive.org/details/youtube-APJ5tfHDTu8", "http://heiwaco.com/moontravel.htm", "https://cs.wikipedia.org/wiki/Starship_(SpaceX)"]
+},
+"why is my sourdough not rising": {
+  "3": {"https://www.theclevercarrot.com/2018/01/why-wont-sourdough-rise/": "a troubleshooting guide for exactly this", "https://www.epicurious.com/expert-advice/troubleshooting-sourdough-article": "a troubleshooting guide for this"},
+  "2": ["https://celesteyum.com/why-your-sourdough-bread-isnt-rising-and-how-to-fix-it/", "https://www.reddit.com/r/Sourdough/comments/18flu9w/my_sourdough_dough_isnt_rising_even_though_my/", "http://cooking.stackexchange.com/a/41458", "https://www.theclevercarrot.com/2018/03/troubleshooting-your-sourdough-starter/", "https://www.bk17bakery.com/why-is-my-dough-not-rising/", "https://www.kingarthurbaking.com/blog/2018/03/09/sourdough-starter-troubleshooting-2", "https://yummysourdough.com/why-is-my-sourdough-starter-not-rising/"],
+  "0": ["https://dictionary.cambridge.org/dictionary/english/why", "https://en.wikipedia.org/wiki/Tate_McRae", "https://foodtimeline.org/", "https://archive.org/details/VOA_Africa_20190427_190000", "https://www.merriam-webster.com/dictionary/why", "https://risingstars.utexas.edu/speakers", "https://en.wikipedia.org/wiki/Bridgit_Mendler", "https://web.mit.edu/kevles/www/nomilk.html", "https://archive.org/details/River_Road_Unitarian_Universalist-September_12_2021_Yes_No_Maybe_The_Answer_is_U", "https://www.vocabulary.com/dictionary/why", "https://en.wikipedia.org/wiki/Public_image_of_Taylor_Swift"]
+},
+"how many calories in a banana": {
+  "3": {"https://www.healthline.com/nutrition/bananas-calories-carbs": "the direct answer page"},
+  "2": ["https://www.chiquita.com/blog/how-many-calories-are-in-a-banana/", "https://nutritionsource.hsph.harvard.edu/food-features/bananas/", "https://newsnetwork.mayoclinic.org/discussion/go-bananas-forbananas/", "https://www.pennmedicine.org/updates/blogs/metabolic-and-bariatric-surgery-blog/2019/april/are-bananas-good-for-weight-loss"],
+  "0": ["https://en.wikipedia.org/wiki/Ask.com", "https://qntm.org/utf", "http://qntm.org/jsoncount", "https://qntm.org/jsonutf", "http://textfiles.com/food/", "https://wanderlog.com/", "https://archive.org/details/VOA_Global_English_20190123_170000", "https://benbest.com/lifeext/aging.html", "https://www.tripadvisor.in/AIAssistant", "https://archive.org/details/Unitarian_Universalist_Church_-20190317_service_corrected", "https://nomilk.com/ricemilk.htm", "https://en.wikipedia.org/wiki/Banana_chips"]
+},
+"attention is all you need paper": {
+  "3": {"http://arxiv.org/abs/1706.03762": "the paper on arXiv", "https://arxiv.org/pdf/1706.03762": "the paper's PDF on arXiv", "https://arxiv.org/pdf/1706.03762.pdf": "the paper's PDF on arXiv", "https://papers.nips.cc/paper/7181-attention-is-all-you-need": "the paper at NeurIPS"},
+  "2": ["https://en.wikipedia.org/wiki/Attention_Is_All_You_Need", "https://dl.acm.org/doi/10.5555/3295222.3295349", "https://huggingface.co/papers/1706.03762", "https://papers.neurips.cc/paper/7181-attention-is-all-you-need.pdf", "https://research.google/pubs/attention-is-all-you-need/", "https://proceedings.neurips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf", "https://www.alphaxiv.org/abs/1706.03762", "https://papers.nips.cc/paper/2017/file/3f5ee243547dee91fbd053c1c4a845aa-Paper.pdf"],
+  "0": ["http://centerplace.org/history/ts/v3n16.htm", "https://archive.org/details/VOA_Africa_20170801_160000", "https://www.swrb.com/newslett/actualnls/BibCG_GP.htm"]
+},
+"cheap flights tokyo december": {
+  "3": {"https://www.kayak.com/flight-routes/United-States-US0/Tokyo-TYO.December.M12.ksp": "December fares to Tokyo", "https://www.skyscanner.com/flights-to/tyoa/cheap-flights-to-tokyo.html": "a fare search for Tokyo"},
+  "2": ["https://www.cheapflights.com/flights-to-tokyo/", "https://www.expedia.com/Cheap-Flights-To-Tokyo.d179900.Travel-Guide-Flights", "https://www.momondo.com/flights/tokyo", "https://www.kayak.com/flight-routes/United-States-US0/Tokyo-TYO", "https://www.travelocity.com/Cheap-Flights-To-Tokyo.d179900.Travel-Guide-Flights", "https://www.flightsfinder.com/flights-tokyo", "https://Netflights.com/flights/tokyo", "https://www.opodo.com/flights/tokyo/TYO/", "https://www.skyscanner.net/flights-to/tyoa/cheap-flights-to-tokyo.html"],
+  "0": ["https://the-wanderling.com/atomic_bomb.html", "https://archive.org/details/VOA_Global_English_20181206_230000", "http://www.combatreform.org/seapirates.htm", "https://archive.org/details/VOA_Africa_20181223_210000"]
+},
+"nginx reverse proxy websocket config": {
+  "3": {"http://nginx.org/en/docs/http/websocket.html": "nginx's own WebSocket proxying documentation", "https://stackoverflow.com/questions/12102110/nginx-to-reverse-proxy-websockets-and-enable-ssl-wss": "the canonical question, answered"},
+  "2": ["https://oneuptime.com/blog/post/2026-01-24-websocket-nginx-reverse-proxy/view", "https://websocket.org/guides/infrastructure/nginx/", "https://www.tutorialspoint.com/article/how-to-configure-nginx-as-reverse-proxy-for-websocket", "https://facsiaginsa.com/nginx/configure-nginx-as-websocket-reverse-proxy", "https://www.nginx.com/blog/websocket-nginx/", "https://www.youtube.com/watch?v=zutCD7HMgwA", "https://docs.nginx.com/nginx/admin-guide/web-server/reverse-proxy/"],
+  "0": ["https://en.wikipedia.org/wiki/Apache_HTTP_Server", "https://en.m.wikipedia.org/wiki/Argentina", "https://apple-tree.life/~michael/blog/2020/", "https://www.britannica.com/place/Argentina", "https://es.m.wikipedia.org/wiki/Argentina", "https://www.thefactbook.org/argentina"]
+}
+}

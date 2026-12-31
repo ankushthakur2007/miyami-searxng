@@ -1,0 +1,252 @@
+# CLDR 49 territoryInfo (cldr-json supplemental/territoryInfo.json), only the languages
+# with an official status: <territory> <language>:<population %>:<o official | d de_facto_official | r official_regional>
+AD ca:51:o
+AE ar:78:o
+AF fa:50:o ps:43:o tk:1.7:r uz_Arab:4.7:r
+AG en:86:o
+AI en:95:o
+AL sq:100:o
+AM hy:99:o
+AO pt:67:o
+AR es:100:o
+AS en:97:d sm:99:o
+AT de:97:o hr:1.2:r hu:0.26:r sl:0.37:r
+AU en:96:d
+AW nl:97:o pap:61:o
+AX sv:99:o
+AZ az:89:o az_Cyrl:9.9:o
+BA bs:99:o bs_Cyrl:99:o hr:12:o sr:10:o sr_Latn:10:o
+BB en:100:o
+BD bn:98:o
+BE de:22:o fr:38:o nl:55:o
+BF fr:25:o
+BG bg:100:o
+BH ar:87:o
+BI en:0.046:o fr:59:o rn:63:o
+BJ fr:34:o
+BL fr:85:o
+BM en:92:o
+BN ms:93:o ms_Arab:5:o
+BO ay:20:o es:61:o qu:32:o
+BQ nl:8:o
+BR pt:91:o vec:0.24:r
+BS en:100:o
+BT dz:47:o
+BW en:81:o tn:62:o
+BY be:26:o ru:71:o
+BZ en:77:o
+CA chp:0.032:r crk:0.033:r den:0.006:r dgr:0.0055:r en:87:o fr:29:o gwi:0.0008:r iu:0.11:r iu_Latn:0.11:r
+CC en:17:d
+CD fr:51:o kg:1.5:r ln:3.1:r lua:9.6:r sw:50:r
+CF fr:29:o sg:49:o
+CG fr:61:o
+CH de:76:o fr:39:o gsw:66:d it:15:o rm:0.5:r
+CI fr:34:o
+CK en:100:o
+CL es:98:o
+CM en:38:o fr:68:o
+CN bo:0.2:r ko:0.15:r mn_Mong:0.26:r ug:0.55:r za:0.31:r zh:90:o
+CO es:93:o
+CQ en:98:o
+CR es:95:o
+CU es:100:o
+CV pt:76:o
+CW nl:8:o pap:81:d
+CX en:83:o
+CY el:95:o tr:23:o
+CZ cs:98:o
+DE de:91:o frr:0.012:r
+DG en:99:d
+DJ ar:7.3:o fr:50:o
+DK da:93:o de:47:r kl:0.12:r
+DM en:94:o
+DO es:78:o
+DZ ar:74:o fr:33:o
+EA es:98:o
+EC es:96:o qu:17:o
+EE et:71:o
+EG ar:94:o
+EH ar:100:o
+ER ar:4.9:o en:59:o ti:60:d
+ES ast:1.3:r ca:17:r es:99:o eu:2:r gl:7:r oc:0.01:r
+ET am:33:o
+FI fi:94:o sms:0.011:r sv:44:o
+FJ en:94:o fj:39:o hif:41:o
+FK en:77:o
+FM en:57:o
+FO fo:95:o
+FR fr:97:o
+GA fr:63:o
+GB cy:1.3:r en:98:o ga:0.15:r gd:0.11:r
+GD en:96:o
+GE ab:2.2:r ka:86:o os:2.2:r
+GF fr:62:o
+GG en:100:o
+GH ak:39:r ee:11:r en:21:o gaa:2.8:r
+GI en:80:o
+GL kl:84:o
+GM en:40:o
+GN fr:27:o
+GP fr:84:o
+GQ es:87:o fr:29:o pt:0.0001:o
+GR el:99:o
+GS en:100:o
+GT caa:0.13:r cak:8.8:r es:88:o ixl:0.89:r quc:8.6:r quv:0.054:r usp:0.045:r xin:0.027:r
+GU ch:22:o en:91:d
+GW pt:100:o
+GY en:100:o
+HK en:51:o zh_Hant:95:o
+HN es:91:o
+HR hr:99:o it:1.6:r vec:0.7:r
+HT fr:42:o ht:81:o
+HU hu:100:o
+IC es:98:o
+ID id:64:o
+IE en:98:o ga:22:o
+IL ar:20:o he:100:o
+IM en:100:o gv:1.8:o
+IN as:1.3:r bn:8.1:r en:19:o gu:4.5:r hi:41:o kha:0.08:r kn:3.7:r kok:0.32:r ks:0.41:r mai:1.2:r ml:3.2:r mr:7:r ne:0.56:r or:3.2:r pa:2.8:r sa:0.0012:r sat:0.55:r sd:0.26:r sd_Deva:0.14:r ta:5.9:r te:7.2:r ur:5:r
+IO en:100:o
+IQ ar:68:o az_Arab:1.8:r ckb:12:r
+IR fa:75:o
+IS is:100:o
+IT fr:20:r it:95:o vec:1.3:r
+JE en:95:o
+JM en:98:o
+JO ar:100:o
+JP ja:95:o
+KE en:19:o sw:66:o
+KG ky:48:o ru:36:o
+KH km:89:o
+KI en:100:o gil:60:o
+KM ar:66:o fr:26:o wni:34:o zdj:37:o
+KN en:98:o
+KP ko:88:o
+KR ko:100:o
+KW ar:100:o
+KY en:98:o
+KZ kk:64:o ru:72:o
+LA lo:69:o
+LB ar:86:o
+LC en:90:o
+LI de:100:o gsw:85:d
+LK si:68:o ta:15:o
+LR en:83:o
+LS en:27:o st:98:o
+LT lt:86:o
+LU de:63:o fr:92:o lb:67:o
+LV lv:61:o
+LY ar:74:o
+MA ar:62:o fr:36:d tzm:9.8:o
+MC fr:97:o
+MD ro:63:o
+ME sr_Latn:100:o
+MF fr:84:o
+MG en:18:o fr:27:o mg:90:o
+MH en:93:o mh:73:o
+MK mk:67:o sq:25:r
+ML fr:17:o
+MM my:64:o
+MN mn:93:o
+MO pt:2.3:o yue:86:d zh_Hant:98:o
+MP en:97:d
+MQ fr:81:o
+MR ar:85:o
+MS en:64:o
+MT en:88:o mt:100:o
+MU en:72:o fr:73:o
+MV dv:98:o
+MW en:63:o ny:63:o
+MX es:83:d
+MY ms:75:o
+MZ pt:27:o
+NA en:7:o
+NC fr:99:o
+NE fr:13:o
+NF en:96:o
+NG en:53:o yo:13:o
+NI es:78:o
+NL fy:4.3:r nl:100:o
+NO nb:100:o nn:25:o no:100:o se:0.29:r
+NP ne:44:o
+NR en:95:o na:70:o
+NU en:56:o niu:56:o
+NZ en:98:d mi:2.8:o
+OM ar:81:o
+PA es:69:o
+PE es:73:o qu:15:o
+PF fr:98:o ty:31:o
+PG en:50:o ho:2.1:o tpi:71:o
+PH ceb:24:r en:64:o fil:60:o hil:8.4:r ilo:9.6:r mdh:1.2:r pag:1.4:r tsg:1.1:r war:2.9:r
+PK en:50:o ur:95:o
+PL csb:0.13:r de:19:r lt:0.021:r pl:96:o
+PM fr:100:o
+PN en:92:o
+PR en:49:d es:87:o
+PS ar:100:o
+PT pt:96:o
+PW en:8.6:o pau:74:o
+PY es:67:o gn:69:o
+QA ar:89:o
+RE fr:89:o
+RO ro:90:o
+RS hr:0.93:r hu:4.8:r ro:2.1:r sk:0.85:r sr:99:o sr_Latn:99:o uk:0:r
+RU ady:0.081:r av:0.48:r az_Cyrl:0.22:r ba:0.8:r bua:0.23:r ce:1.1:r inh:0.25:r kbd:0.34:r koi:0.031:r krc:0.2:r kum:0.3:r kv:0.081:r lbe:0.065:r lez:0.21:r mdf:0.21:r myv:0.31:r ru:99:o sah:0.28:r tt:2.4:r tyv:0.19:r udm:0.19:r
+RW en:15:o fr:5.8:o rw:77:o
+SA ar:100:o
+SB en:100:o
+SC en:38:o fr:53:o
+SD ar:61:o en:61:o
+SE fi:2.2:r sv:95:o
+SG en:80:o ms:19:o ta:4.9:o zh:62:o
+SH en:68:o
+SI sl:87:o vec:1.4:r
+SJ nb:51:o
+SK sk:90:o
+SL en:35:o
+SM it:89:o
+SN bjt:0.61:r bsc:0.097:r dyo:2.6:r ff:21:r fr:26:o knf:0.21:r mey_Latn:0.038:r mfv:0.77:r sav:1.5:r snf:0.24:r srr:11:r tnr:0.018:r wo:70:d
+SO ar:34:o so:78:o
+SR nl:90:o
+SS en:27:o
+ST pt:85:o
+SV es:89:o
+SX en:68:o nl:3.4:o
+SY ar:80:o
+SZ en:80:o ss:58:o
+TC en:98:o
+TD ar:17:o fr:13:o
+TG fr:41:o
+TH th:80:o
+TJ tg:100:o
+TK en:38:o tkl:69:o
+TL pt:59:o tet:59:o
+TM tk:70:o
+TN ar:90:o fr:53:o
+TO en:28:o to:95:o
+TR tr:93:o
+TT en:88:o
+TV en:9.1:o tvl:85:o
+TW hak_Hant:11:o nan_Hant:57:o zh_Hant:95:o
+TZ en:69:o sw:90:o
+UA ru:46:d uk:65:o
+UG en:3.9:o sw:75:o
+UM en:100:d
+US en:96:d es:9.6:r haw:0.0089:r
+UY es:88:o
+UZ uz:85:o uz_Cyrl:15:o
+VA it:82:d
+VC en:96:o
+VE es:82:o
+VG en:98:o
+VI en:75:d
+VN vi:86:o
+VU bi:90:o en:83:o fr:31:o
+WF fr:83:o
+WS en:2.1:o sm:100:o
+XK sq:92:o sr:5:o sr_Latn:5:o
+YE ar:74:o
+YT fr:63:o
+ZA af:13:r en:31:o nr:1.6:r nso:9.4:r ss:2.7:r st:7.9:r tn:8.2:r ts:4.4:r ve:2.3:r xh:18:r zu:24:r
+ZM en:16:o
+ZW en:42:o nd:12:o sn:81:o

@@ -1,0 +1,1365 @@
+# Sinhala translations for PROJECT.
+# Copyright (C) 2022 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2022.
+# Sadith Nadungoda <sadithnadungoda@gmail.com>, 2022.
+# Chathura madusanka <mcchathuer216@gmail.com>, 2022.
+# return42 <markus.heiser@darmarit.de>, 2023.
+# nish_j <nish_j@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2025.
+# hirushaadi <hirushaadi@users.noreply.translate.codeberg.org>, 2025.
+# aukdrck <aukdrck@noreply.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025.
+# janindu-t <janindu-t@noreply.codeberg.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2025-09-02 04:50+0000\n"
+"Last-Translator: return42 <return42@noreply.codeberg.org>\n"
+"Language: si\n"
+"Language-Team: Sinhala "
+"<https://translate.codeberg.org/projects/searxng/searxng/si/>\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+
+msgid "without further subgrouping"
+msgstr "තවදුරටත් උප සමූහයකින් තොරව"
+
+msgid "other"
+msgstr "අනෙක්"
+
+msgid "apps"
+msgstr "යෙදුම්"
+
+msgid "blogs"
+msgstr ""
+
+msgid "dictionaries"
+msgstr "ශබ්දකෝෂ"
+
+msgid "files"
+msgstr "ගොනු"
+
+msgid "general"
+msgstr "සාමාන්‍ය"
+
+msgid "icons"
+msgstr ""
+
+msgid "images"
+msgstr "රූප"
+
+msgid "it"
+msgstr "එය"
+
+msgid "lyrics"
+msgstr "ගී පද"
+
+msgid "map"
+msgstr "සිතියම"
+
+msgid "movies"
+msgstr ""
+
+msgid "music"
+msgstr "සංගීත"
+
+msgid "news"
+msgstr "පුවත්"
+
+msgid "onions"
+msgstr "ලූණූ"
+
+msgid "packages"
+msgstr "පැකේජ"
+
+msgid "q&a"
+msgstr "ප්‍රශ්න සහ පිළිතුරු"
+
+msgid "radio"
+msgstr "රේඩියෝව"
+
+msgid "repos"
+msgstr "ගබඩා"
+
+msgid "science"
+msgstr "විද්‍යාව"
+
+msgid "scientific publications"
+msgstr "විද්‍යාත්මක ප්‍රකාශන"
+
+msgid "social media"
+msgstr "සමාජ මාධ්‍ය"
+
+msgid "software wikis"
+msgstr "මෘදුකාංග විකි"
+
+msgid "stock images"
+msgstr ""
+
+msgid "translate"
+msgstr ""
+
+msgid "tv"
+msgstr "රූපවාහිනිය"
+
+msgid "videos"
+msgstr "වීඩියෝ"
+
+msgid "weather"
+msgstr ""
+
+msgid "web"
+msgstr "වෙබ්"
+
+msgid "auto"
+msgstr "ස්වයංක්‍රීය"
+
+msgid "light"
+msgstr "එළිය"
+
+msgid "dark"
+msgstr "අඳුරු"
+
+msgid "black"
+msgstr "කළු"
+
+msgid "Uptime"
+msgstr "ක්‍රියාත්මක කාලය"
+
+msgid "About"
+msgstr "ගැන"
+
+msgid "Average temp."
+msgstr "සාමාන්‍ය උශ්නත්වය."
+
+msgid "Cloud cover"
+msgstr "මෙඝ ආවරණය"
+
+msgid "Condition"
+msgstr "තර්කය"
+
+msgid "Current condition"
+msgstr "වත්මන් තත්වය"
+
+msgid "Evening"
+msgstr "හවස"
+
+msgid "Feels like"
+msgstr "වගේ දැනෙනවා"
+
+msgid "Humidity"
+msgstr "ආර්ද්‍රතාවය"
+
+msgid "Max temp."
+msgstr "උපරිම උශ්ණත්වය."
+
+msgid "Min temp."
+msgstr "අවම උශ්ණත්වය."
+
+msgid "Morning"
+msgstr "උදෑසන"
+
+msgid "Night"
+msgstr "රාත්‍රිය"
+
+msgid "Noon"
+msgstr "දවල්"
+
+msgid "Pressure"
+msgstr "පීඩනය"
+
+msgid "Sunrise"
+msgstr "ඉර නැගීම"
+
+msgid "Sunset"
+msgstr "ඉර බැසීම"
+
+msgid "Temperature"
+msgstr "උශ්ණත්වය"
+
+msgid "UV index"
+msgstr "UV දර්ශකය"
+
+msgid "Visibility"
+msgstr "පැහැදිලිභාවය"
+
+msgid "Wind"
+msgstr "සුලග"
+
+msgid "Clear sky"
+msgstr "පැහැදිලි ආකාශය"
+
+msgid "Partly cloudy"
+msgstr "වලාකුළු බර"
+
+msgid "Cloudy"
+msgstr "වලාකුළු සහිත"
+
+msgid "Fair"
+msgstr "හොඳ කාලගුණය"
+
+msgid "Fog"
+msgstr "මීදුම"
+
+msgid "Light rain and thunder"
+msgstr "අකුණු සහිත අඛණ්ඩ මඳ වැසි"
+
+msgid "Light rain showers and thunder"
+msgstr "අකුණු සහිත මඳ වැසි"
+
+msgid "Light rain showers"
+msgstr "මඳ වැසි"
+
+msgid "Light rain"
+msgstr "අඛණ්ඩ මඳ වැසි"
+
+msgid "Rain and thunder"
+msgstr "අඛණ්ඩ අකුණු සහිත වර්ෂාපතනය"
+
+msgid "Rain showers and thunder"
+msgstr "අකුණු සහිත වර්ෂාපතනය"
+
+msgid "Rain showers"
+msgstr "වර්ෂාපතනය"
+
+msgid "Rain"
+msgstr "අඛණ්ඩ වර්ෂාපතනය"
+
+msgid "Heavy rain and thunder"
+msgstr "අකුණු සහිත දීර්ඝ තද වැසි"
+
+msgid "Heavy rain showers and thunder"
+msgstr "අකුණු සහිත තද වැසි"
+
+msgid "Heavy rain showers"
+msgstr "ධාරාණිපාත වර්ෂා"
+
+msgid "Heavy rain"
+msgstr "අඛණ්ඩ ධාරාණිපාත වර්ෂා"
+
+msgid "Light sleet and thunder"
+msgstr "අකුණු සහිත අඛණ්ඩ මඳ ශීත වැසි"
+
+msgid "Light sleet showers and thunder"
+msgstr "අකුණු සහිත මඳ ශීත වැසි"
+
+msgid "Light sleet showers"
+msgstr "මඳ ශීත වැසි"
+
+msgid "Light sleet"
+msgstr "අඛණ්ඩ මඳ ශීත වැසි"
+
+msgid "Sleet and thunder"
+msgstr "අකුණු සහිත අඛණ්ඩ ශීත වැසි"
+
+msgid "Sleet showers and thunder"
+msgstr "අකුණු සහිත ශීත වැසි"
+
+msgid "Sleet showers"
+msgstr "ශීත වැසි"
+
+msgid "Sleet"
+msgstr "අඛණ්ඩ ශීත වැසි"
+
+msgid "Heavy sleet and thunder"
+msgstr "අකුණු සහිත අඛණ්ඩ තද ශීත වැසි"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "තද ශීත වැසි සහ අකුණු"
+
+msgid "Heavy sleet showers"
+msgstr "තද ශීත වැසි"
+
+msgid "Heavy sleet"
+msgstr "අඛණ්ඩ තද ශීත වැසි"
+
+msgid "Light snow and thunder"
+msgstr "අකුණු සහිත අඛණ්ඩ මඳ හිම"
+
+msgid "Light snow showers and thunder"
+msgstr "අකුණු සහිත මඳ හිම"
+
+msgid "Light snow showers"
+msgstr "මඳ හිම"
+
+msgid "Light snow"
+msgstr "අඛණ්ඩ මඳ හිම"
+
+msgid "Snow and thunder"
+msgstr "අකුණු සහිත අඛණ්ඩ හිම"
+
+msgid "Snow showers and thunder"
+msgstr "අකුණු සහිත හිම"
+
+msgid "Snow showers"
+msgstr "හිම"
+
+msgid "Snow"
+msgstr "අඛණ්ඩ හිම"
+
+msgid "Heavy snow and thunder"
+msgstr "අකුණු සහිත අඛණ්ඩ තද හිම"
+
+msgid "Heavy snow showers and thunder"
+msgstr "අකුණු සහිත තද හිම"
+
+msgid "Heavy snow showers"
+msgstr "තද හිම"
+
+msgid "Heavy snow"
+msgstr "අඛණ්ඩ තද හිම"
+
+msgid "subscribers"
+msgstr "ග්‍රාහකයින්"
+
+msgid "posts"
+msgstr "සටහන්"
+
+msgid "active users"
+msgstr "ක්‍රියාකාරී පිරිස"
+
+msgid "comments"
+msgstr "අදහස්"
+
+msgid "user"
+msgstr "පරිශීලක"
+
+msgid "community"
+msgstr "ප්‍රජාව or පිරිස"
+
+msgid "points"
+msgstr "ළකුණු"
+
+msgid "title"
+msgstr "මාතෘකාව"
+
+msgid "author"
+msgstr "කර්තෘ"
+
+msgid "open"
+msgstr "විවෘත කරන්න"
+
+msgid "closed"
+msgstr "වසා ඇත"
+
+msgid "answered"
+msgstr "පිළිතුරු දී ඇත"
+
+msgid "No item found"
+msgstr "අයිතමයක් හමු නොවීය"
+
+msgid "Source"
+msgstr "මූලාශ්‍රය"
+
+msgid "Error loading the next page"
+msgstr "ඊළඟ පිටුව පූරණය කිරීමේ දෝෂයකි"
+
+msgid "close"
+msgstr ""
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr ""
+
+msgid "Control"
+msgstr ""
+
+msgid "Results"
+msgstr ""
+
+msgid "Navigation"
+msgstr ""
+
+msgid "Other"
+msgstr ""
+
+msgid "remove focus from the focused input"
+msgstr ""
+
+msgid "copy url of the selected result to the clipboard"
+msgstr ""
+
+msgid "toggle help window"
+msgstr ""
+
+msgid "focus on the search input"
+msgstr ""
+
+msgid "go to next page"
+msgstr ""
+
+msgid "open search result"
+msgstr ""
+
+msgid "go to previous page"
+msgstr ""
+
+msgid "reload page from the server"
+msgstr ""
+
+msgid "open the result in a new tab"
+msgstr ""
+
+msgid "select previous search result"
+msgstr ""
+
+msgid "select next search result"
+msgstr ""
+
+msgid "scroll one page up"
+msgstr ""
+
+msgid "scroll half a page down"
+msgstr ""
+
+msgid "scroll one page down"
+msgstr ""
+
+msgid "scroll to the top of the page"
+msgstr ""
+
+msgid "scroll half a page up"
+msgstr ""
+
+msgid "scroll to the bottom of the page"
+msgstr ""
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "වලංගු නොවන සැකසුම්, කරුණාකර ඔබගේ මනාප සංස්කරණය කරන්න"
+
+msgid "Invalid settings"
+msgstr "වලංගු නොවන සැකසුම්"
+
+msgid "search error"
+msgstr "සෙවුම් දෝෂයකි"
+
+msgid "timeout"
+msgstr "වෙලාව අවසන්"
+
+msgid "parsing error"
+msgstr "විග්‍රහ කිරීමේ දෝෂයකි"
+
+msgid "HTTP protocol error"
+msgstr "HTTP ප්‍රොටෝකෝල දෝෂයකි"
+
+msgid "network error"
+msgstr "ජාල දෝෂයකි"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "SSL දෝෂය: සහතික වලංගු කිරීම අසාර්ථක විය"
+
+msgid "unexpected crash"
+msgstr "අනපේක්ෂිත බිද වැටීමකි"
+
+msgid "HTTP error"
+msgstr "HTTP දෝශයකි"
+
+msgid "HTTP connection error"
+msgstr "HTTP සම්බන්ධතා දෝෂයකි"
+
+msgid "proxy error"
+msgstr "proxy දෝෂයකි"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "බොහෝ ඉල්ලීම්"
+
+msgid "access denied"
+msgstr "ප්‍රවේශය ප්‍රතික්ෂේප විය"
+
+msgid "server API error"
+msgstr "සේවාදායකයේ API දෝෂයකි"
+
+msgid "Suspended"
+msgstr "අත්හිටුවා ඇත"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "මිනිත්තු(ව) {minutes}කට පෙර"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "පැය {hours}, මිනිත්තු(ව) {minutes}කට පෙර"
+
+msgid "Generate different random values"
+msgstr "වෙනස් අහඹු අගයන් උත්පාදනය කරන්න"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "තර්ක අගයන් සහිත {func} ගණනය කරන්න"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr ""
+
+msgid "Show route in map .."
+msgstr "සිතියම තුළ මාර්ගය පෙන්වන්න"
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (පරණ)"
+
+msgid "This entry has been superseded by"
+msgstr ""
+
+msgid "Channel"
+msgstr "නාලිකාව"
+
+msgid "bitrate"
+msgstr "බිටු ශීඝ්‍රතාව"
+
+msgid "votes"
+msgstr "ඡන්ද"
+
+msgid "clicks"
+msgstr "ක්ලික් කිරීම්"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{firstCitationVelocityYear} සිට {lastCitationVelocityYear} වසර දක්වා "
+"උපුටාගැනීම් {numCitations} කර ඇත"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+
+msgid "The image could not be downloaded."
+msgstr "මෙම රූපය බාගත කල නොහැකි විය."
+
+msgid "Language"
+msgstr "භාෂාව"
+
+msgid "Book rating"
+msgstr ""
+
+msgid "File quality"
+msgstr ""
+
+msgid "Ahmia blacklist"
+msgstr ""
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr ""
+
+msgid "Calculator"
+msgstr ""
+
+msgid "Parses and solves mathematical expressions."
+msgstr ""
+
+msgid "Hash plugin"
+msgstr ""
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+
+msgid "hash digest"
+msgstr ""
+
+msgid "Hostnames plugin"
+msgstr ""
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+
+msgid "Infinite scroll"
+msgstr ""
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+
+msgid "Open Access DOI rewrite"
+msgstr ""
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+
+msgid "Self Information"
+msgstr "තම තොරතුරු"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+
+msgid "Your IP is: "
+msgstr ""
+
+msgid "Your user-agent is: "
+msgstr ""
+
+msgid "Timezones plugin"
+msgstr ""
+
+msgid "Display the current time on different time zones."
+msgstr ""
+
+msgid "Tor check plugin"
+msgstr ""
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr ""
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr ""
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr ""
+
+msgid "Tracker URL remover"
+msgstr ""
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr ""
+
+msgid "Unit converter plugin"
+msgstr ""
+
+msgid "Convert between units"
+msgstr ""
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "පිටුව සමු නොවීය"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "%(search_page)s ට යන්න."
+
+msgid "search page"
+msgstr "සෙවුම් පිටුව"
+
+msgid "Donate"
+msgstr "ආධාර කරන්න"
+
+msgid "Preferences"
+msgstr ""
+
+msgid "Powered by"
+msgstr "බලගැන්වීම"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr ""
+
+msgid "Source code"
+msgstr "මූල කේතය"
+
+msgid "Issue tracker"
+msgstr ""
+
+msgid "Engine stats"
+msgstr "යන්ත්‍ර තත්ත්වය"
+
+msgid "Public instances"
+msgstr ""
+
+msgid "Privacy policy"
+msgstr ""
+
+msgid "Contact instance maintainer"
+msgstr ""
+
+msgid "Click on the magnifier to perform search"
+msgstr ""
+
+msgid "Length"
+msgstr "දිග"
+
+msgid "Views"
+msgstr ""
+
+msgid "Author"
+msgstr "කතුවරයා"
+
+msgid "cached"
+msgstr ""
+
+msgid "No HTTPS"
+msgstr "HTTPS නොවේ"
+
+msgid "View error logs and submit a bug report"
+msgstr ""
+
+msgid "!bang for this engine"
+msgstr ""
+
+msgid "!bang for its categories"
+msgstr ""
+
+msgid "Median"
+msgstr "මධ්‍යනය"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "වැරදි :"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+
+msgid "Press save to copy these preferences to your browser."
+msgstr ""
+
+msgid "Click here to view your browser preferences instead:"
+msgstr ""
+
+msgid "General"
+msgstr "සාමාන්‍යය"
+
+msgid "Default categories"
+msgstr ""
+
+msgid "User interface"
+msgstr "පරිශීලක අතුරුමුහුණත"
+
+msgid "Privacy"
+msgstr ""
+
+msgid "Engines"
+msgstr ""
+
+msgid "Currently used search engines"
+msgstr ""
+
+msgid "Special Queries"
+msgstr ""
+
+msgid "Cookies"
+msgstr ""
+
+msgid "Info"
+msgstr ""
+
+msgid "Back to top"
+msgstr ""
+
+msgid "Previous page"
+msgstr ""
+
+msgid "Next page"
+msgstr ""
+
+msgid "Display the front page"
+msgstr ""
+
+msgid "Search for..."
+msgstr ""
+
+msgid "clear"
+msgstr ""
+
+msgid "search"
+msgstr ""
+
+msgid "There is currently no data available. "
+msgstr ""
+
+msgid "Engine name"
+msgstr ""
+
+msgid "Scores"
+msgstr ""
+
+msgid "Result count"
+msgstr ""
+
+msgid "Response time"
+msgstr ""
+
+msgid "Reliability"
+msgstr ""
+
+msgid "Total"
+msgstr ""
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr ""
+
+msgid "Warnings"
+msgstr ""
+
+msgid "Errors and exceptions"
+msgstr ""
+
+msgid "Exception"
+msgstr ""
+
+msgid "Message"
+msgstr ""
+
+msgid "Percentage"
+msgstr ""
+
+msgid "Parameter"
+msgstr ""
+
+msgid "Filename"
+msgstr ""
+
+msgid "Function"
+msgstr ""
+
+msgid "Code"
+msgstr ""
+
+msgid "Examples"
+msgstr ""
+
+msgid "Definitions"
+msgstr ""
+
+msgid "Synonyms"
+msgstr "සමාන පද"
+
+msgid "Feels Like"
+msgstr ""
+
+msgid "Answers"
+msgstr ""
+
+msgid "Download results"
+msgstr ""
+
+msgid "Try searching for:"
+msgstr ""
+
+msgid "Messages from the search engines"
+msgstr ""
+
+msgid "seconds"
+msgstr ""
+
+msgid "Search URL"
+msgstr ""
+
+msgid "Copied"
+msgstr ""
+
+msgid "Copy"
+msgstr ""
+
+msgid "Suggestions"
+msgstr ""
+
+msgid "Search language"
+msgstr "සෙවුම් භාෂාව"
+
+msgid "Default language"
+msgstr "මූලික භාෂාව"
+
+msgid "Auto-detect"
+msgstr ""
+
+msgid "SafeSearch"
+msgstr "ආරක්ෂිත සෙවුම්"
+
+msgid "Strict"
+msgstr "තද"
+
+msgid "Moderate"
+msgstr "මධ්‍යස්ථ"
+
+msgid "None"
+msgstr "කිසිවක් නැත"
+
+msgid "Time range"
+msgstr ""
+
+msgid "Anytime"
+msgstr ""
+
+msgid "Last day"
+msgstr ""
+
+msgid "Last week"
+msgstr ""
+
+msgid "Last month"
+msgstr ""
+
+msgid "Last year"
+msgstr ""
+
+msgid "Information!"
+msgstr ""
+
+msgid "currently, there are no cookies defined."
+msgstr ""
+
+msgid "Sorry!"
+msgstr ""
+
+msgid "No results were found. You can try to:"
+msgstr ""
+
+msgid "There are no more results. You can try to:"
+msgstr ""
+
+msgid "Refresh the page."
+msgstr ""
+
+msgid "Search for another query or select another category (above)."
+msgstr ""
+
+msgid "Change the search engine used in the preferences:"
+msgstr ""
+
+msgid "Switch to another instance:"
+msgstr ""
+
+msgid "Search for another query or select another category."
+msgstr ""
+
+msgid "Go back to the previous page using the previous page button."
+msgstr ""
+
+msgid "Allow"
+msgstr ""
+
+msgid "Keywords (first word in query)"
+msgstr ""
+
+msgid "Name"
+msgstr ""
+
+msgid "Description"
+msgstr ""
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr ""
+
+msgid "This is the list of plugins."
+msgstr ""
+
+msgid "Autocomplete"
+msgstr "ස්වයං සම්පූර්ණ කිරීම"
+
+msgid "Show possible queries as you type"
+msgstr ""
+
+msgid "Center Alignment"
+msgstr ""
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr ""
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr ""
+
+msgid "Cookie name"
+msgstr ""
+
+msgid "Value"
+msgstr ""
+
+msgid "Search URL of the currently saved preferences"
+msgstr ""
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+
+msgid "URL to restore your preferences in another browser"
+msgstr ""
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+
+msgid "Copy preferences hash"
+msgstr ""
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr ""
+
+msgid "Preferences hash"
+msgstr ""
+
+msgid "DOI Resolver"
+msgstr ""
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+
+msgid "Enable all"
+msgstr ""
+
+msgid "Disable all"
+msgstr ""
+
+msgid "!bang"
+msgstr ""
+
+msgid "Weight"
+msgstr ""
+
+msgid "Max time"
+msgstr ""
+
+msgid "Favicon Resolver"
+msgstr ""
+
+msgid "Display favicons near search results"
+msgstr ""
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgid "Reset defaults"
+msgstr ""
+
+msgid "Back"
+msgstr ""
+
+msgid "Hotkeys"
+msgstr ""
+
+msgid "Vim-like"
+msgstr ""
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+
+msgid "Image proxy"
+msgstr ""
+
+msgid "Proxy image results through SearXNG"
+msgstr ""
+
+msgid "What language do you prefer for search?"
+msgstr "සෙවුම් සඳහා ඔබ කැමති භාෂාව කුමක්ද?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+
+msgid "HTTP Method"
+msgstr "HTTP ආකාරය"
+
+msgid "Change how forms are submitted"
+msgstr ""
+
+msgid "Query in the page's title"
+msgstr ""
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+
+msgid "Results in new tabs"
+msgstr ""
+
+msgid "Open result links in new browser tabs"
+msgstr ""
+
+msgid "Filter content"
+msgstr "අන්තර්ගතය පෙරීම"
+
+msgid "Search on category select"
+msgstr ""
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+
+msgid "Theme"
+msgstr "තේමාව"
+
+msgid "Change the layout of SearXNG"
+msgstr ""
+
+msgid "Theme style"
+msgstr ""
+
+msgid "Choose auto to follow your browser settings"
+msgstr ""
+
+msgid "Engine tokens"
+msgstr ""
+
+msgid "Access tokens for private engines"
+msgstr ""
+
+msgid "Interface language"
+msgstr "අතුරුමුහුණත් භාෂාව"
+
+msgid "Change the language of the layout"
+msgstr "පිරිසැලසුම් භාෂාව වෙනස් කරන්න"
+
+msgid "URL formatting"
+msgstr ""
+
+msgid "Pretty"
+msgstr ""
+
+msgid "Full"
+msgstr ""
+
+msgid "Host"
+msgstr ""
+
+msgid "Change result URL formatting"
+msgstr ""
+
+msgid "Repository"
+msgstr "කෝෂ්ඨය"
+
+msgid "show media"
+msgstr ""
+
+msgid "hide media"
+msgstr ""
+
+msgid "This site did not provide any description."
+msgstr ""
+
+msgid "Filesize"
+msgstr ""
+
+msgid "Date"
+msgstr ""
+
+msgid "Type"
+msgstr ""
+
+msgid "Download"
+msgstr ""
+
+msgid "Resolution"
+msgstr ""
+
+msgid "Image formats"
+msgstr ""
+
+msgid "original format"
+msgstr ""
+
+msgid "View source"
+msgstr ""
+
+msgid "address"
+msgstr ""
+
+msgid "show map"
+msgstr ""
+
+msgid "hide map"
+msgstr ""
+
+msgid "Version"
+msgstr ""
+
+msgid "Maintainer"
+msgstr ""
+
+msgid "Updated at"
+msgstr ""
+
+msgid "Tags"
+msgstr ""
+
+msgid "Popularity"
+msgstr ""
+
+msgid "License"
+msgstr ""
+
+msgid "Project"
+msgstr ""
+
+msgid "Project homepage"
+msgstr ""
+
+msgid "Published date"
+msgstr ""
+
+msgid "Journal"
+msgstr ""
+
+msgid "Editor"
+msgstr ""
+
+msgid "Publisher"
+msgstr ""
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr ""
+
+msgid "torrent file"
+msgstr ""
+
+msgid "Seeder"
+msgstr ""
+
+msgid "Leecher"
+msgstr ""
+
+msgid "Number of Files"
+msgstr ""
+
+msgid "show video"
+msgstr ""
+
+msgid "hide video"
+msgstr ""
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

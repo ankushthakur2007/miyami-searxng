@@ -1,0 +1,1493 @@
+# Ukrainian translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# pvhn4 <pvhn4@protonmail.com>, 2017
+# zubr139, 2016-2017
+# Andrij Mizyk <andmizyk@gmail.com>, 2022.
+# Markus Heiser <markus.heiser@darmarit.de>, 2022, 2023.
+# BalkanMadman <zurabid2016@gmail.com>, 2023.
+# return42 <markus.heiser@darmarit.de>, 2023.
+# maxch <maxletters@tutanota.com>, 2023.
+# SomeTr <SomeTr@users.noreply.translate.codeberg.org>, 2023, 2024.
+# SomeTr <sometr@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# maxch <maxch@users.noreply.translate.codeberg.org>, 2025.
+# BalkanMadman <balkanmadman@users.noreply.translate.codeberg.org>, 2025.
+# curtwheeler <curtwheeler@users.noreply.translate.codeberg.org>, 2025.
+# SomeTr <sometr@noreply.codeberg.org>, 2025, 2026.
+# sprinklerillicitly <sprinklerillicitly@noreply.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-10-10 22:27+0000\n"
+"Last-Translator: SomeTr <sometr@noreply.codeberg.org>\n"
+"Language: uk\n"
+"Language-Team: Ukrainian <https://translate.codeberg.org/projects/searxng/"
+"searxng/uk/>\n"
+"Plural-Forms: nplurals=4; plural=(n % 1 == 0 && n % 10 == 1 && n % 100 != 11 "
+"? 0 : n % 1 == 0 && n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > "
+"14) ? 1 : n % 1 == 0 && (n % 10 ==0 || (n % 10 >=5 && n % 10 <=9) || (n % "
+"100 >=11 && n % 100 <=14 )) ? 2: 3);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Weblate 2026.10.1\n"
+
+msgid "without further subgrouping"
+msgstr "без подальшого підгрупування"
+
+msgid "other"
+msgstr "інше"
+
+msgid "apps"
+msgstr "програми"
+
+msgid "blogs"
+msgstr "блоги"
+
+msgid "dictionaries"
+msgstr "словники"
+
+msgid "files"
+msgstr "файли"
+
+msgid "general"
+msgstr "загальні"
+
+msgid "icons"
+msgstr "значки"
+
+msgid "images"
+msgstr "зображення"
+
+msgid "it"
+msgstr "IT"
+
+msgid "lyrics"
+msgstr "тексти пісень"
+
+msgid "map"
+msgstr "карти"
+
+msgid "movies"
+msgstr "фільми"
+
+msgid "music"
+msgstr "музика"
+
+msgid "news"
+msgstr "новини"
+
+msgid "onions"
+msgstr "onions"
+
+msgid "packages"
+msgstr "пакети"
+
+msgid "q&a"
+msgstr "запитання і відповіді"
+
+msgid "radio"
+msgstr "радіо"
+
+msgid "repos"
+msgstr "репозиторії"
+
+msgid "science"
+msgstr "наука"
+
+msgid "scientific publications"
+msgstr "наукові публікації"
+
+msgid "social media"
+msgstr "соцмережі"
+
+msgid "software wikis"
+msgstr "вікі програм"
+
+msgid "stock images"
+msgstr "стокові зображення"
+
+msgid "translate"
+msgstr "переклад"
+
+msgid "tv"
+msgstr "ТБ"
+
+msgid "videos"
+msgstr "відео"
+
+msgid "weather"
+msgstr "погода"
+
+msgid "web"
+msgstr "веб"
+
+msgid "auto"
+msgstr "автоматично"
+
+msgid "light"
+msgstr "світла"
+
+msgid "dark"
+msgstr "темна"
+
+msgid "black"
+msgstr "чорна"
+
+msgid "Uptime"
+msgstr "Час роботи"
+
+msgid "About"
+msgstr "Про"
+
+msgid "Average temp."
+msgstr "Середня темп."
+
+msgid "Cloud cover"
+msgstr "Хмарність"
+
+msgid "Condition"
+msgstr "Умови"
+
+msgid "Current condition"
+msgstr "Поточні умови"
+
+msgid "Evening"
+msgstr "Вечір"
+
+msgid "Feels like"
+msgstr "Відчувається як"
+
+msgid "Humidity"
+msgstr "Вологість"
+
+msgid "Max temp."
+msgstr "Макс. температура"
+
+msgid "Min temp."
+msgstr "Мін. температура"
+
+msgid "Morning"
+msgstr "Ранок"
+
+msgid "Night"
+msgstr "Ніч"
+
+msgid "Noon"
+msgstr "День"
+
+msgid "Pressure"
+msgstr "Тиск"
+
+msgid "Sunrise"
+msgstr "Схід"
+
+msgid "Sunset"
+msgstr "Захід"
+
+msgid "Temperature"
+msgstr "Температура"
+
+msgid "UV index"
+msgstr "Індекс УФ"
+
+msgid "Visibility"
+msgstr "Видимість"
+
+msgid "Wind"
+msgstr "Вітер"
+
+msgid "Clear sky"
+msgstr "Ясне небо"
+
+msgid "Partly cloudy"
+msgstr "Мінлива хмарність"
+
+msgid "Cloudy"
+msgstr "Хмарно"
+
+msgid "Fair"
+msgstr "Ясно"
+
+msgid "Fog"
+msgstr "Туман"
+
+msgid "Light rain and thunder"
+msgstr "Невеликий дощ із грозою"
+
+msgid "Light rain showers and thunder"
+msgstr "Короткочасні зливи з грозою"
+
+msgid "Light rain showers"
+msgstr "Короткочасні зливи"
+
+msgid "Light rain"
+msgstr "Невеликий дощ"
+
+msgid "Rain and thunder"
+msgstr "Дощ із грозою"
+
+msgid "Rain showers and thunder"
+msgstr "Зливи з грозою"
+
+msgid "Rain showers"
+msgstr "Зливи"
+
+msgid "Rain"
+msgstr "Дощ"
+
+msgid "Heavy rain and thunder"
+msgstr "Сильний дощ із грозою"
+
+msgid "Heavy rain showers and thunder"
+msgstr "Сильні зливи з грозою"
+
+msgid "Heavy rain showers"
+msgstr "Сильні зливи"
+
+msgid "Heavy rain"
+msgstr "Сильний дощ"
+
+msgid "Light sleet and thunder"
+msgstr "Невеликий мокрий сніг із грозою"
+
+msgid "Light sleet showers and thunder"
+msgstr "Короткочасні зливи з мокрим снігом і грозою"
+
+msgid "Light sleet showers"
+msgstr "Короткочасні зливи з мокрим снігом"
+
+msgid "Light sleet"
+msgstr "Невеликий мокрий сніг"
+
+msgid "Sleet and thunder"
+msgstr "Mокрий сніг із грозою"
+
+msgid "Sleet showers and thunder"
+msgstr "Зливи з мокрим снігом і грозою"
+
+msgid "Sleet showers"
+msgstr "Зливи з мокрим снігом"
+
+msgid "Sleet"
+msgstr "Mокрий сніг"
+
+msgid "Heavy sleet and thunder"
+msgstr "Сильний мокрий сніг із грозою"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "Сильні зливи з мокрим снігом і грозою"
+
+msgid "Heavy sleet showers"
+msgstr "Сильні зливи з мокрим снігом"
+
+msgid "Heavy sleet"
+msgstr "Сильний мокрий сніг"
+
+msgid "Light snow and thunder"
+msgstr "Невеликий сніг із грозою"
+
+msgid "Light snow showers and thunder"
+msgstr "Невеликий снігопад із грозою"
+
+msgid "Light snow showers"
+msgstr "Невеликий снігопад"
+
+msgid "Light snow"
+msgstr "Невеликий сніг"
+
+msgid "Snow and thunder"
+msgstr "Сніг із грозою"
+
+msgid "Snow showers and thunder"
+msgstr "Снігопад із грозою"
+
+msgid "Snow showers"
+msgstr "Снігопад"
+
+msgid "Snow"
+msgstr "Сніг"
+
+msgid "Heavy snow and thunder"
+msgstr "Сильний сніг із грозою"
+
+msgid "Heavy snow showers and thunder"
+msgstr "Сильний снігопад із грозою"
+
+msgid "Heavy snow showers"
+msgstr "Сильний снігопад"
+
+msgid "Heavy snow"
+msgstr "Сильний сніг"
+
+msgid "subscribers"
+msgstr "підписників"
+
+msgid "posts"
+msgstr "дописів"
+
+msgid "active users"
+msgstr "активних користувачів"
+
+msgid "comments"
+msgstr "коментарів"
+
+msgid "user"
+msgstr "користувач"
+
+msgid "community"
+msgstr "спільнота"
+
+msgid "points"
+msgstr "балів"
+
+msgid "title"
+msgstr "назва"
+
+msgid "author"
+msgstr "автор"
+
+msgid "open"
+msgstr "відкрито"
+
+msgid "closed"
+msgstr "закрито"
+
+msgid "answered"
+msgstr "є відповідь"
+
+msgid "No item found"
+msgstr "Нічого не знайдено"
+
+msgid "Source"
+msgstr "Джерело"
+
+msgid "Error loading the next page"
+msgstr "Не вдалося завантажити наступну сторінку"
+
+msgid "close"
+msgstr "закрити"
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr "Як користуватися SearXNG за допомогою гарячих клавіш"
+
+msgid "Control"
+msgstr "Керування"
+
+msgid "Results"
+msgstr "Результат"
+
+msgid "Navigation"
+msgstr "Навігація"
+
+msgid "Other"
+msgstr "Інше"
+
+msgid "remove focus from the focused input"
+msgstr "зняти фокус із поля введення"
+
+msgid "copy url of the selected result to the clipboard"
+msgstr "копіювати URL-адресу вибраного результату в буфер обміну"
+
+msgid "toggle help window"
+msgstr "відкрити/закрити вікно довідки"
+
+msgid "focus on the search input"
+msgstr "перевести фокус на поле пошуку"
+
+msgid "go to next page"
+msgstr "перейти на наступну сторінку"
+
+msgid "open search result"
+msgstr "відкрити результат пошуку"
+
+msgid "go to previous page"
+msgstr "перейти на попередню сторінку"
+
+msgid "reload page from the server"
+msgstr "перезавантажити сторінку із сервера"
+
+msgid "open the result in a new tab"
+msgstr "відкрити результат у новій вкладці"
+
+msgid "select previous search result"
+msgstr "вибрати попередній результат пошуку"
+
+msgid "select next search result"
+msgstr "вибрати наступний результат пошуку"
+
+msgid "scroll one page up"
+msgstr "прокрутити на одну сторінку вгору"
+
+msgid "scroll half a page down"
+msgstr "прокрутити на пів сторінки вниз"
+
+msgid "scroll one page down"
+msgstr "прокрутити на одну сторінку вниз"
+
+msgid "scroll to the top of the page"
+msgstr "прокрутити до початку сторінки"
+
+msgid "scroll half a page up"
+msgstr "прокрутити на пів сторінки вгору"
+
+msgid "scroll to the bottom of the page"
+msgstr "прокрутити до кінця сторінки"
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Неправильні налаштування, будь ласка, зробіть зміни в налаштуваннях"
+
+msgid "Invalid settings"
+msgstr "Неправильні налаштування"
+
+msgid "search error"
+msgstr "помилка пошуку"
+
+msgid "timeout"
+msgstr "тайм-аут"
+
+msgid "parsing error"
+msgstr "помилка парсингу"
+
+msgid "HTTP protocol error"
+msgstr "помилка протоколу HTTP"
+
+msgid "network error"
+msgstr "помилка мережі"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "Помилка SSL: не вдалося перевірити сертифікат"
+
+msgid "unexpected crash"
+msgstr "непередбачена помилка"
+
+msgid "HTTP error"
+msgstr "помилка HTTP"
+
+msgid "HTTP connection error"
+msgstr "помилка з’єднання HTTP"
+
+msgid "proxy error"
+msgstr "помилка проксі"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "забагато запитів"
+
+msgid "access denied"
+msgstr "доступ заборонено"
+
+msgid "server API error"
+msgstr "помилка API сервера"
+
+msgid "Suspended"
+msgstr "Призупинено"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} хвилин тому"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} годин, {minutes} хвилин тому"
+
+msgid "Generate different random values"
+msgstr "Створити різні випадкові значення"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "Обчислити {func} від аргументів"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "Опубліковано {author}"
+
+msgid "Show route in map .."
+msgstr "Показати маршрут на карті ..."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (ЗАСТАРІЛО)"
+
+msgid "This entry has been superseded by"
+msgstr "Цей запис було замінено на"
+
+msgid "Channel"
+msgstr "Канал"
+
+msgid "bitrate"
+msgstr "бітрейт"
+
+msgid "votes"
+msgstr "голоси"
+
+msgid "clicks"
+msgstr "кліки"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} цитувань з {firstCitationVelocityYear} по "
+"{lastCitationVelocityYear} рік"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Не вдалося зчитати зображення за вказаним URL. Можливо, тому що формат "
+"цього зображення не підтримується. TinEye підтримує зображення у форматах"
+" JPEG, PNG, GIF, BMP, TIFF та WebP."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"Зображення занадто просте, щоб знайти збіги. TinEye вимагає базового "
+"рівня візуальної деталізації для успішного визначення збігів."
+
+msgid "The image could not be downloaded."
+msgstr "Зображення неможливо завантажити."
+
+msgid "Language"
+msgstr "Мова"
+
+msgid "Book rating"
+msgstr "Рейтинг книги"
+
+msgid "File quality"
+msgstr "Якість файлу"
+
+msgid "Ahmia blacklist"
+msgstr "Чорний список Ahmia"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "Відфільтрувати onion-адреси, внесені до чорного списку Ahmia."
+
+msgid "Calculator"
+msgstr "Калькулятор"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "Аналізує і розв’язує математичні вирази."
+
+msgid "Hash plugin"
+msgstr "Плагін Hash"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"Конвертує рядки у різні хеш-дайджести. Доступні функції: md5, sha1, "
+"sha224, sha256, sha384, sha512."
+
+msgid "hash digest"
+msgstr "геш-послідовність"
+
+msgid "Hostnames plugin"
+msgstr "Плагін Hostnames"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+"Перепишіть імена хостів і видаляйте результати або визначайте їх "
+"пріоритетність на основі імені хоста"
+
+msgid "Infinite scroll"
+msgstr "Нескінченна прокрутка"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"Автоматично завантажує наступну сторінку при прокручуванні до кінця "
+"поточної"
+
+msgid "Open Access DOI rewrite"
+msgstr "Переадресація на Open Access DOI"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Уникайте платіжних каналів шляхом переадресації на версії публікацій з "
+"відкритим доступом, коли це можливо"
+
+msgid "Self Information"
+msgstr "Інформація про себе"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Показує вашу IP-адресу, якщо запит «ip», і ваш User-Agent, якщо запит "
+"«user-agent»."
+
+msgid "Your IP is: "
+msgstr "Ваша IP-адреса: "
+
+msgid "Your user-agent is: "
+msgstr "Ваш User-Agent: "
+
+msgid "Timezones plugin"
+msgstr "Плагін часового поясу"
+
+msgid "Display the current time on different time zones."
+msgstr "Показує поточний час у різних часових поясах."
+
+msgid "Tor check plugin"
+msgstr "Плагін перевірки Tor"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"Цей плагін перевіряє, чи належить адреса запиту вихідному вузлу Tor і, "
+"якщо так, інформує користувача; як check.torproject.org, але від SearXNG."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Не вдалося завантажити список вихідних вузлів Tor із"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Ви використовуєте Tor, і виглядає так, що у вас зовнішня IP-адреса"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Ви не використовуєте Tor, і у вас зовнішня IP-адреса"
+
+msgid "Tracker URL remover"
+msgstr "Видалення URL-адреси трекера"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "Вилучіть аргументи трекера з поверненої URL-адреси"
+
+msgid "Unit converter plugin"
+msgstr "Плагін-конвертер одиниць вимірювання"
+
+msgid "Convert between units"
+msgstr "Конвертувати одиниці"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Сторінку не знайдено"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Перейти до %(search_page)s."
+
+msgid "search page"
+msgstr "сторінки пошуку"
+
+msgid "Donate"
+msgstr "Пожертви"
+
+msgid "Preferences"
+msgstr "Опції"
+
+msgid "Powered by"
+msgstr "Використовується"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "відкрита пошукова система, що поважає конфіденційність"
+
+msgid "Source code"
+msgstr "Вихідний код"
+
+msgid "Issue tracker"
+msgstr "Трекер помилок"
+
+msgid "Engine stats"
+msgstr "Статистика пошукової системи"
+
+msgid "Public instances"
+msgstr "Публічні екземпляри"
+
+msgid "Privacy policy"
+msgstr "Політика приватності"
+
+msgid "Contact instance maintainer"
+msgstr "Зв’язатися з власником екземпляра"
+
+msgid "Click on the magnifier to perform search"
+msgstr "Натисніть лупу, щоб виконати пошук"
+
+msgid "Length"
+msgstr "Довжина"
+
+msgid "Views"
+msgstr "Перегляди"
+
+msgid "Author"
+msgstr "Автор"
+
+msgid "cached"
+msgstr "кеш"
+
+msgid "No HTTPS"
+msgstr "Без HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "Перегляньте журнали помилок і надішліть звіт про недолік"
+
+msgid "!bang for this engine"
+msgstr "!bang для цієї пошукової системи"
+
+msgid "!bang for its categories"
+msgstr "!bang для її категорій"
+
+msgid "Median"
+msgstr "Медіана"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Помилки:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+"Це попередній перегляд налаштувань, які використовуються в «Посиланні на "
+"пошук», за яким ви потрапили сюди."
+
+msgid "Press save to copy these preferences to your browser."
+msgstr "Натисніть «Зберегти», щоб скопіювати ці налаштування у свій браузер."
+
+msgid "Click here to view your browser preferences instead:"
+msgstr "Щоб переглянути налаштування браузера, натисніть тут:"
+
+msgid "General"
+msgstr "Загальні"
+
+msgid "Default categories"
+msgstr "Типові категорії"
+
+msgid "User interface"
+msgstr "Інтерфейс користувача"
+
+msgid "Privacy"
+msgstr "Конфіденційність"
+
+msgid "Engines"
+msgstr "Пошукові системи"
+
+msgid "Currently used search engines"
+msgstr "Пошукові системи, які використовуються"
+
+msgid "Special Queries"
+msgstr "Особливі запити"
+
+msgid "Cookies"
+msgstr "Cookie-файли"
+
+msgid "Info"
+msgstr "Інфо"
+
+msgid "Back to top"
+msgstr "Доверху"
+
+msgid "Previous page"
+msgstr "Попередня сторінка"
+
+msgid "Next page"
+msgstr "Наступна сторінка"
+
+msgid "Display the front page"
+msgstr "Показати головну сторінку"
+
+msgid "Search for..."
+msgstr "Шукати..."
+
+msgid "clear"
+msgstr "очистити"
+
+msgid "search"
+msgstr "шукати"
+
+msgid "There is currently no data available. "
+msgstr "В даний час немає доступних даних. "
+
+msgid "Engine name"
+msgstr "Назва пошукової системи"
+
+msgid "Scores"
+msgstr "Влучань"
+
+msgid "Result count"
+msgstr "Кількість результатів"
+
+msgid "Response time"
+msgstr "Час відгуку"
+
+msgid "Reliability"
+msgstr "Надійність"
+
+msgid "Total"
+msgstr "Всього"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "Обробляється"
+
+msgid "Warnings"
+msgstr "Попередження"
+
+msgid "Errors and exceptions"
+msgstr "Помилки і винятки"
+
+msgid "Exception"
+msgstr "Виняток"
+
+msgid "Message"
+msgstr "Повідомлення"
+
+msgid "Percentage"
+msgstr "Відсоток"
+
+msgid "Parameter"
+msgstr "Параметр"
+
+msgid "Filename"
+msgstr "Назва файлу"
+
+msgid "Function"
+msgstr "Функція"
+
+msgid "Code"
+msgstr "Код"
+
+msgid "Examples"
+msgstr "Приклади"
+
+msgid "Definitions"
+msgstr "Визначення"
+
+msgid "Synonyms"
+msgstr "Синоніми"
+
+msgid "Feels Like"
+msgstr "Відчувається як"
+
+msgid "Answers"
+msgstr "Відповіді"
+
+msgid "Download results"
+msgstr "Завантажити результати"
+
+msgid "Try searching for:"
+msgstr "Спробуйте шукати:"
+
+msgid "Messages from the search engines"
+msgstr "Повідомлення від пошукових систем"
+
+msgid "seconds"
+msgstr "секунд"
+
+msgid "Search URL"
+msgstr "Посилання на пошук"
+
+msgid "Copied"
+msgstr "Скопійовано"
+
+msgid "Copy"
+msgstr "Копіювати"
+
+msgid "Suggestions"
+msgstr "Пропозиції"
+
+msgid "Search language"
+msgstr "Мова пошуку"
+
+msgid "Default language"
+msgstr "Стандартна мова"
+
+msgid "Auto-detect"
+msgstr "Автовизначення"
+
+msgid "SafeSearch"
+msgstr "Безпечний пошук"
+
+msgid "Strict"
+msgstr "Строгий"
+
+msgid "Moderate"
+msgstr "Помірний"
+
+msgid "None"
+msgstr "Вимкнений"
+
+msgid "Time range"
+msgstr "Часовий діапазон"
+
+msgid "Anytime"
+msgstr "За весь час"
+
+msgid "Last day"
+msgstr "За останній день"
+
+msgid "Last week"
+msgstr "За останній тиждень"
+
+msgid "Last month"
+msgstr "За останній місяць"
+
+msgid "Last year"
+msgstr "За останній рік"
+
+msgid "Information!"
+msgstr "Інформація!"
+
+msgid "currently, there are no cookies defined."
+msgstr "в даний час cookie-файли не встановлені."
+
+msgid "Sorry!"
+msgstr "Вибачте!"
+
+msgid "No results were found. You can try to:"
+msgstr "Результатів не знайдено. Ви можете спробувати:"
+
+msgid "There are no more results. You can try to:"
+msgstr "Результатів більше немає. Ви можете спробувати:"
+
+msgid "Refresh the page."
+msgstr "Оновити сторінку."
+
+msgid "Search for another query or select another category (above)."
+msgstr "Шукати за іншим запитом або вибрати іншу категорію (вгорі)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "Змінити пошукову систему, вказану в налаштуваннях:"
+
+msgid "Switch to another instance:"
+msgstr "Перемкнути екземпляр SearXNG:"
+
+msgid "Search for another query or select another category."
+msgstr "Шукати за іншим запитом або вибрати іншу категорію."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "Повернутися до попередньої сторінки, натиснувши «Попередня сторінка»."
+
+msgid "Allow"
+msgstr "Дозволити"
+
+msgid "Keywords (first word in query)"
+msgstr "Ключові слова (перше слово в запиті)"
+
+msgid "Name"
+msgstr "Назва"
+
+msgid "Description"
+msgstr "Опис"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "Модулі SearXNG з миттєвою відповіддю."
+
+msgid "This is the list of plugins."
+msgstr "Це список плагінів."
+
+msgid "Autocomplete"
+msgstr "Автозаповнення"
+
+msgid "Show possible queries as you type"
+msgstr "Показувати можливі запити під час введення"
+
+msgid "Center Alignment"
+msgstr "Центрування"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Показувати результати в центрі сторінки (макет «Oscar»)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr ""
+"Список файлів cookie та їх значень, які SearXNG зберігає на вашому "
+"комп’ютері."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "За допомогою цього списку ви можете оцінити прозорість SearXNG."
+
+msgid "Cookie name"
+msgstr "Ім’я cookie"
+
+msgid "Value"
+msgstr "Значення"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "URL-адреса зі збереженими налаштуваннями"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Увага: використання URL з параметрами може призвести до витоку даних на "
+"сайти, відкриті з результатів пошуку."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "URL для відновлення Ваших налаштувань в іншому оглядачі"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"URL-адреса, що містить Ваші налаштування. Цю URL-адресу можна використати"
+" для відновлення налаштувань на іншому пристрої."
+
+msgid "Copy preferences hash"
+msgstr "Копіювати хеш налаштувань"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "Вставте скопійований хеш налаштувань (без URL-адреси), щоб відновити"
+
+msgid "Preferences hash"
+msgstr "Хеш налаштувань"
+
+msgid "DOI Resolver"
+msgstr "Обробник DOI"
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Такої вкладки немає в інтерфейсі користувача, але ви можете шукати в цих "
+"системах за допомогою !bangs."
+
+msgid "Enable all"
+msgstr "Увімкнути все"
+
+msgid "Disable all"
+msgstr "Вимкнути все"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "Вага"
+
+msgid "Max time"
+msgstr "Максимальний час"
+
+msgid "Favicon Resolver"
+msgstr "Обробник значків"
+
+msgid "Display favicons near search results"
+msgstr "Показувати значки біля результатів пошуку"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Ці налаштування зберігаються у файлах cookie. Таким чином ми маємо змогу "
+"не зберігати дані про вас."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Файли cookie необхідні виключно для вашої зручності; ми не використовуємо"
+" їх, щоб відстежити вас."
+
+msgid "Save"
+msgstr "Зберегти"
+
+msgid "Reset defaults"
+msgstr "Відновити стандартні налаштування"
+
+msgid "Back"
+msgstr "Назад"
+
+msgid "Hotkeys"
+msgstr "Гарячі клавіші"
+
+msgid "Vim-like"
+msgstr "Вигляд як Vim"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Переміщуйтеся в результатах пошуку за допомогою гарячих клавіш (потрібен "
+"JavaScript). Натисніть клавішу «h» на головній сторінці або сторінці "
+"результатів, щоб прочитати довідку."
+
+msgid "Image proxy"
+msgstr "Проксі для зображень"
+
+msgid "Proxy image results through SearXNG"
+msgstr "Результати пошуку зображень через проксі SearXNG"
+
+msgid "What language do you prefer for search?"
+msgstr "Якій мові ви віддаєте перевагу для пошуку?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr "Виберіть автовизначення, щоб SearXNG сам визначав мову вашого запиту."
+
+msgid "HTTP Method"
+msgstr "Метод HTTP"
+
+msgid "Change how forms are submitted"
+msgstr "Змінити спосіб надсилання форм"
+
+msgid "Query in the page's title"
+msgstr "Пошуковий запит у заголовку сторінки"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Якщо ввімкнено, заголовок сторінки результатів містить ваш пошуковий "
+"запит. Ваш браузер може зберігати цю назву"
+
+msgid "Results in new tabs"
+msgstr "Результати в нових вкладках"
+
+msgid "Open result links in new browser tabs"
+msgstr "Відкривати посилання на результати в нових вкладках браузера"
+
+msgid "Filter content"
+msgstr "Фільтр контенту"
+
+msgid "Search on category select"
+msgstr "Пошук при виборі категорії"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Шукати негайно, якщо вибрано категорію. Вимкніть, якщо хочете вибрати "
+"кілька категорій"
+
+msgid "Theme"
+msgstr "Тема"
+
+msgid "Change the layout of SearXNG"
+msgstr "Змінити макет SearXNG"
+
+msgid "Theme style"
+msgstr "Стиль теми"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "Виберіть «автоматично» для використання налаштувань вашого браузера"
+
+msgid "Engine tokens"
+msgstr "Токени пошукової системи"
+
+msgid "Access tokens for private engines"
+msgstr "Токени доступу для приватних пошукових систем"
+
+msgid "Interface language"
+msgstr "Мова інтерфейсу"
+
+msgid "Change the language of the layout"
+msgstr "Змінити мову сайту"
+
+msgid "URL formatting"
+msgstr "Формат URL-адрес"
+
+msgid "Pretty"
+msgstr "Компактний"
+
+msgid "Full"
+msgstr "Повний"
+
+msgid "Host"
+msgstr "Хост"
+
+msgid "Change result URL formatting"
+msgstr "Змінити форматування URL-адрес результатів"
+
+msgid "Repository"
+msgstr "Репозиторій"
+
+msgid "show media"
+msgstr "показати медіа"
+
+msgid "hide media"
+msgstr "приховати медіа"
+
+msgid "This site did not provide any description."
+msgstr "Цей сайт не надає опису."
+
+msgid "Filesize"
+msgstr "Розмір файлу"
+
+msgid "Date"
+msgstr "Дата"
+
+msgid "Type"
+msgstr "Тип"
+
+msgid "Download"
+msgstr "Завантажити"
+
+msgid "Resolution"
+msgstr "Роздільна здатність"
+
+msgid "Image formats"
+msgstr "Формати зображень"
+
+msgid "original format"
+msgstr "формат оригіналу"
+
+msgid "View source"
+msgstr "Переглянути джерело"
+
+msgid "address"
+msgstr "адреса"
+
+msgid "show map"
+msgstr "показати карту"
+
+msgid "hide map"
+msgstr "приховати карту"
+
+msgid "Version"
+msgstr "Версія"
+
+msgid "Maintainer"
+msgstr "Підтримка"
+
+msgid "Updated at"
+msgstr "Оновлено о"
+
+msgid "Tags"
+msgstr "Теги"
+
+msgid "Popularity"
+msgstr "Популярність"
+
+msgid "License"
+msgstr "Ліцензія"
+
+msgid "Project"
+msgstr "Проєкт"
+
+msgid "Project homepage"
+msgstr "Сторінка проєкту"
+
+msgid "Published date"
+msgstr "Дата публікації"
+
+msgid "Journal"
+msgstr "Журнал"
+
+msgid "Editor"
+msgstr "Редактор"
+
+msgid "Publisher"
+msgstr "Видавець"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "магнет-посилання"
+
+msgid "torrent file"
+msgstr "торрент-файл"
+
+msgid "Seeder"
+msgstr "Сідер"
+
+msgid "Leecher"
+msgstr "Лічер"
+
+msgid "Number of Files"
+msgstr "Кількість файлів"
+
+msgid "show video"
+msgstr "показати відео"
+
+msgid "hide video"
+msgstr "приховати відео"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

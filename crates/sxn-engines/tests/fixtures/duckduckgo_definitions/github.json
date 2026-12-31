@@ -1,0 +1,29 @@
+{
+  "Heading": "GitHub",
+  "AbstractSource": "Wikipedia",
+  "AbstractText": "GitHub is a proprietary developer platform that allows developers to create, store, manage, and share their code. It uses Git to provide distributed version control, and GitHub itself provides access control, bug tracking, software feature requests, task management, continuous integration, graphical interface, and wikis for every project. GitHub, headquartered in San Francisco, is operated by GitHub, Inc., a subsidiary of Microsoft since 2018. GitHub is commonly used to host open source software development projects. As of January 2023, it reported having over 100 million developers and more than 420 million repositories, including at least 28 million public repositories. It is the world's largest source code host as of June 2023. Over five billion developer contributions were made to more than 500 million open source projects in 2024.",
+  "AbstractURL": "https://en.wikipedia.org/wiki/GitHub",
+  "Answer": "",
+  "AnswerType": "",
+  "Definition": "",
+  "DefinitionURL": "",
+  "RelatedTopics": [
+    {
+      "FirstURL": "https://duckduckgo.com/c/GitHub",
+      "Result": "<a href=\"https://duckduckgo.com/c/GitHub\">GitHub Category</a>",
+      "Text": "GitHub Category"
+    },
+    {
+      "FirstURL": "https://duckduckgo.com/Collaborative_innovation_network",
+      "Result": "<a href=\"https://duckduckgo.com/Collaborative_innovation_network\">Collaborative innovation network</a> - A collaborative innovation network is a collaborative innovation practice that uses internet platforms to promote communication and innovation within self-organizing virtual teams.",
+      "Text": "Collaborative innovation network - A collaborative innovation network is a collaborative innovation practice that uses internet platforms to promote communication and innovation within self-organizing virtual teams."
+    }
+  ],
+  "Results": [
+    {
+      "FirstURL": "https://github.com/",
+      "Result": "<a href=\"https://github.com/\">Official site</a><a href=\"https://github.com/\"></a>",
+      "Text": "Official site"
+    }
+  ]
+}

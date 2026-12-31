@@ -1,0 +1,57 @@
+[
+ {
+  "url": "http://www.paris.fr",
+  "title": [
+   {
+    "value": "Paris",
+    "is_bold": true
+   },
+   {
+    "value": ".fr, site officiel de la Ville de ",
+    "is_bold": false
+   },
+   {
+    "value": "Paris",
+    "is_bold": true
+   }
+  ],
+  "extract": [],
+  "source": "mwmbl"
+ },
+ {
+  "url": "https://en.wikipedia.org/wiki/Paris",
+  "title": [
+   {
+    "value": "Paris",
+    "is_bold": true
+   }
+  ],
+  "extract": [
+   {
+    "value": "Paris",
+    "is_bold": true
+   },
+   {
+    "value": " is the capital and largest city of France, with an estimated city population of 2.04 million in an area of 105.4 km2 (40.7 sq mi), and a metropolitan",
+    "is_bold": false
+   }
+  ],
+  "source": "wikipedia"
+ },
+ {
+  "url": "https://parislemon.com/tagged/a",
+  "title": [
+   {
+    "value": "a",
+    "is_bold": false
+   }
+  ],
+  "extract": [
+   {
+    "value": "Posts on parislemon tagged as a",
+    "is_bold": false
+   }
+  ],
+  "source": "mwmbl"
+ }
+]

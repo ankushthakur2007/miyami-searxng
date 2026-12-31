@@ -1,0 +1,421 @@
+# miyami's own interface texts in th (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: th\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Skip to content"
+msgstr "ข้ามไปยังเนื้อหา"
+
+msgid "Menu"
+msgstr "เมนู"
+
+msgid "Main"
+msgstr "การนำทางหลัก"
+
+msgid "Switch theme"
+msgstr "เปลี่ยนธีม"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "เมตาเสิร์ชเอนจิน ไม่ติดตาม ไม่เก็บโปรไฟล์ ไม่มีโฆษณา"
+
+msgid "Footer"
+msgstr "ส่วนท้าย"
+
+msgid "Search syntax"
+msgstr "ไวยากรณ์การค้นหา"
+
+msgid "Previous image"
+msgstr "รูปก่อนหน้า"
+
+msgid "Next image"
+msgstr "รูปถัดไป"
+
+msgid "Visit page"
+msgstr "ไปที่หน้านี้"
+
+msgid "Open image"
+msgstr "เปิดรูปภาพ"
+
+msgid "Remove {host}"
+msgstr "ลบ {host}"
+
+msgid "Loading more results…"
+msgstr "กำลังโหลดผลลัพธ์เพิ่มเติม…"
+
+msgid "Page {n}"
+msgstr "หน้า {n}"
+
+msgid "Page {n} loaded"
+msgstr "โหลดหน้า {n} แล้ว"
+
+msgid "Retry"
+msgstr "ลองใหม่"
+
+msgid "loading…"
+msgstr "กำลังโหลด…"
+
+msgid "no preview"
+msgstr "ไม่มีตัวอย่าง"
+
+msgid "The original could not be loaded"
+msgstr "โหลดรูปต้นฉบับไม่ได้"
+
+msgid "Error {status}"
+msgstr "ข้อผิดพลาด {status}"
+
+msgid "Search the web."
+msgstr "ค้นหาบนเว็บ"
+
+msgid "{bang} picks an engine"
+msgstr "{bang} เลือกเครื่องมือ"
+
+msgid "{bang} a category"
+msgstr "{bang} หมวดหมู่"
+
+msgid "{lang} a language"
+msgstr "{lang} ภาษา"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} เวลาสูงสุด"
+
+msgid "Your feed"
+msgstr "ฟีดของคุณ"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "เพิ่มฟีด RSS หรือ Atom…"
+
+msgid "RSS or Atom feed URL"
+msgstr "URL ของฟีด RSS หรือ Atom"
+
+msgid "Add"
+msgstr "เพิ่ม"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "ยังไม่มีฟีด วางที่อยู่ของฟีด RSS หรือ Atom"
+
+msgid "Recent searches"
+msgstr "การค้นหาล่าสุด"
+
+msgid "Engine shortcuts ({n})"
+msgstr "คำสั่งลัดของเครื่องมือ ({n})"
+
+msgid "Pages"
+msgstr "หน้า"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "อินสแตนซ์ SearXNG สาธารณะที่ออนไลน์อยู่ขณะนี้ (รายการมาจาก {link}) เปิดอินสแตนซ์เพื่อค้นหาที่นั่น หรือใช้ {bang} ที่นี่เพื่อให้ miyami ถามแทนคุณ"
+
+msgid "Instance"
+msgstr "อินสแตนซ์"
+
+msgid "{seconds} s"
+msgstr "{seconds} วิ"
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "ค้นหาที่นั่น"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "ขณะนี้เข้าถึงรายการของ searx.space ไม่ได้ โปรดลองอีกครั้งในหนึ่งนาที"
+
+msgid "Categories"
+msgstr "หมวดหมู่"
+
+msgid "Show details"
+msgstr "แสดงรายละเอียด"
+
+msgid "More facts"
+msgstr "ข้อมูลเพิ่มเติม"
+
+msgid "Official website"
+msgstr "เว็บไซต์ทางการ"
+
+msgid "Found by"
+msgstr "พบโดย"
+
+msgid "Image results"
+msgstr "ผลลัพธ์รูปภาพ"
+
+msgid "Format"
+msgstr "รูปแบบ"
+
+msgid "View image: {title}"
+msgstr "ดูรูปภาพ: {title}"
+
+msgid "No images for “{query}”"
+msgstr "ไม่พบรูปภาพสำหรับ “{query}”"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "เครื่องมือค้นหารูปภาพไม่พบอะไรเลย ลองใช้คำอื่น หรือค้นหาใน"
+
+msgid "Video results"
+msgstr "ผลลัพธ์วิดีโอ"
+
+msgid "Play {title}"
+msgstr "เล่น {title}"
+
+msgid "No videos for “{query}”"
+msgstr "ไม่พบวิดีโอสำหรับ “{query}”"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "เครื่องมือค้นหาวิดีโอไม่พบอะไรเลย ลองใช้คำอื่น หรือค้นหาใน"
+
+msgid "Search query"
+msgstr "คำค้นหา"
+
+msgid "Sections"
+msgstr "ส่วนต่าง ๆ"
+
+msgid "Plugins"
+msgstr "ปลั๊กอิน"
+
+msgid "Preferences saved."
+msgstr "บันทึกการตั้งค่าแล้ว"
+
+msgid "The tab a search starts in"
+msgstr "แท็บที่การค้นหาเริ่มต้น"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "เปิดบทความฉบับเข้าถึงแบบเปิดเมื่อมี"
+
+msgid "Limit the results by their age"
+msgstr "จำกัดผลลัพธ์ตามอายุ"
+
+msgid "Behaviour"
+msgstr "การทำงาน"
+
+msgid "Leaks"
+msgstr "การรั่วไหลของข้อมูล"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "ปิดเครื่องมือในหมวดหมู่หนึ่งและเปิดไว้ในอีกหมวดหมู่ได้"
+
+msgid "Bangs"
+msgstr "Bang"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} ใช้เลือกเครื่องมือสำหรับการค้นหาครั้งเดียว"
+
+msgid "pages"
+msgstr "แบ่งหน้า"
+
+msgid "{n} off"
+msgstr "ปิดอยู่ {n}"
+
+msgid "Supports"
+msgstr "รองรับ"
+
+msgid "{engine} in {category}"
+msgstr "{engine} ใน {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "เปิดตลอด: คำแรกของคำค้นหาจะเรียกใช้งาน"
+
+msgid "The same value, to paste below on another device"
+msgstr "ค่าเดียวกัน สำหรับวางด้านล่างบนอุปกรณ์อื่น"
+
+msgid "Paste a copied hash, then save"
+msgstr "วางแฮชที่คัดลอกไว้ แล้วบันทึก"
+
+msgid "Data"
+msgstr "ข้อมูล"
+
+msgid "Show all {n} rows"
+msgstr "แสดงทั้งหมด {n} แถว"
+
+msgid "Coordinates"
+msgstr "พิกัด"
+
+msgid "Package"
+msgstr "แพ็กเกจ"
+
+msgid "Results for “{query}”"
+msgstr "ผลลัพธ์สำหรับ “{query}”"
+
+msgid "Filters"
+msgstr "ตัวกรอง"
+
+msgid "No engine answered"
+msgstr "ไม่มีเครื่องมือใดตอบกลับ"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "เครื่องมือด้านล่างตอบกลับไม่ทันเวลาหรือส่งข้อผิดพลาดกลับมา"
+
+msgid "Try again"
+msgstr "ลองอีกครั้ง"
+
+msgid "Engine errors"
+msgstr "ข้อผิดพลาดของเครื่องมือ"
+
+msgid "No results for “{query}”"
+msgstr "ไม่พบผลลัพธ์สำหรับ “{query}”"
+
+msgid "Check the spelling."
+msgstr "ตรวจสอบการสะกดคำ"
+
+msgid "Search all engines for “{query}”"
+msgstr "ค้นหา “{query}” ด้วยทุกเครื่องมือ"
+
+msgid "Search in"
+msgstr "ค้นหาใน"
+
+msgid "Engines: {n} answered"
+msgstr "เครื่องมือ: ตอบกลับ {n}"
+
+msgid "in {seconds} s"
+msgstr "ใน {seconds} วิ"
+
+msgid "{n} failed"
+msgstr "ล้มเหลว {n}"
+
+msgid "Status"
+msgstr "สถานะ"
+
+msgid "ok"
+msgstr "ปกติ"
+
+msgid "Page"
+msgstr "หน้า"
+
+msgid "Pagination"
+msgstr "การแบ่งหน้า"
+
+msgid "About this search"
+msgstr "เกี่ยวกับการค้นหานี้"
+
+msgid "Since the last restart of this instance."
+msgstr "นับตั้งแต่อินสแตนซ์นี้เริ่มระบบใหม่ครั้งล่าสุด"
+
+msgid "Searches"
+msgstr "การค้นหา"
+
+msgid "Success"
+msgstr "สำเร็จ"
+
+msgid "Errors"
+msgstr "ข้อผิดพลาด"
+
+msgid "Empty"
+msgstr "ว่าง"
+
+msgid "Total time"
+msgstr "เวลารวม"
+
+msgid "Last call"
+msgstr "การเรียกครั้งล่าสุด"
+
+msgid "Last error"
+msgstr "ข้อผิดพลาดล่าสุด"
+
+msgid "{n} in a row"
+msgstr "{n} ครั้งติดต่อกัน"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "เครื่องมือที่ล้มเหลว ถูกระงับ หรือไม่พบอะไรเลยหลายครั้งติดต่อกันในการค้นหาล่าสุด"
+
+msgid "Empty in a row"
+msgstr "ว่างติดต่อกัน"
+
+msgid "No errors recorded since the last restart."
+msgstr "ไม่มีข้อผิดพลาดนับตั้งแต่เริ่มระบบใหม่ครั้งล่าสุด"
+
+msgid "{n} meanings"
+msgstr "{n} ความหมาย"
+
+msgid "Details"
+msgstr "รายละเอียด"
+
+msgid "Forecast"
+msgstr "พยากรณ์"
+
+msgid "Time"
+msgstr "เวลา"
+
+msgid "Random value generator"
+msgstr "ตัวสร้างค่าสุ่ม"
+
+msgid "Statistics functions"
+msgstr "ฟังก์ชันสถิติ"
+
+msgid "books"
+msgstr "หนังสือ"
+
+msgid "shopping"
+msgstr "ช็อปปิ้ง"
+
+msgid "Stars"
+msgstr "ดาว"
+
+msgid "Downloads"
+msgstr "ดาวน์โหลด"
+
+msgid "Duration"
+msgstr "ระยะเวลา"
+
+msgid "Score"
+msgstr "คะแนน"
+
+msgid "This instance does not answer this request."
+msgstr "อินสแตนซ์นี้ไม่ตอบคำขอนี้"
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "อาจพิมพ์ที่อยู่ผิด หรือหน้าถูกย้ายแล้ว ลองค้นหาสิ่งที่คุณต้องการแทน"
+
+msgid "Something went wrong"
+msgstr "เกิดข้อผิดพลาดบางอย่าง"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "อินสแตนซ์สร้างหน้านี้ไม่ได้ โปรดลองอีกครั้งในอีกสักครู่"
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "ที่อยู่นี้ส่งการค้นหามากกว่าที่อินสแตนซ์รองรับ โปรดลองอีกครั้งใน {time}"
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "คำขออัตโนมัติถูกจำกัดเพื่อไม่ให้เครื่องมือค้นหาบล็อกอินสแตนซ์นี้"
+
+msgid "RSS feed: “{query}”"
+msgstr "ฟีด RSS: “{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "เพิ่มที่อยู่นี้ในโปรแกรมอ่านฟีดเพื่อติดตามการค้นหา"
+
+msgid "Feed address"
+msgstr "ที่อยู่ฟีด"
+
+msgid "Open in {instance}"
+msgstr "เปิดใน {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} เครื่องมือ"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} อินสแตนซ์ออนไลน์อยู่"
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} ไฟล์"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "ประมาณ {n} ผลลัพธ์"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} เครื่องมือล้มเหลว"
+
+msgid "close"
+msgstr "ปิด"
+
+msgid "DOI Resolver"
+msgstr "ตัวแปลง DOI"
+
+msgid "Results"
+msgstr "ผลลัพธ์"

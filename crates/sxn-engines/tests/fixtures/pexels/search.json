@@ -1,0 +1,92 @@
+{
+ "data": [
+  {
+   "id": "36687007",
+   "type": "photo",
+   "attributes": {
+    "id": 36687007,
+    "slug": "woman-admiring-snow-capped-mountain-view",
+    "description": "A woman in a coat looks at a majestic snow-capped mountain under cloudy skies.",
+    "width": 3456,
+    "height": 5184,
+    "title": "Woman admiring snow-capped mountain view",
+    "user": {
+     "id": 281453274,
+     "first_name": "Image",
+     "last_name": "Hunter",
+     "username": null
+    },
+    "image": {
+     "small": "https://images.pexels.com/photos/36687007/pexels-photo-36687007.jpeg?auto=compress&cs=tinysrgb&h=130",
+     "medium": "https://images.pexels.com/photos/36687007/pexels-photo-36687007.jpeg?auto=compress&cs=tinysrgb&w=750",
+     "large": "https://images.pexels.com/photos/36687007/pexels-photo-36687007.jpeg?auto=compress&cs=tinysrgb&w=1440",
+     "download": "https://www.pexels.com/photo/36687007/download/",
+     "download_link": "https://images.pexels.com/photos/36687007/pexels-photo-36687007.jpeg?cs=srgb&dl=pexels-image-hunter-281453274-36687007.jpg&fm=jpg"
+    }
+   }
+  },
+  {
+   "id": "26926327",
+   "type": "photo",
+   "attributes": {
+    "id": 26926327,
+    "slug": "majestic-machapuchare-mountain",
+    "description": "Beautiful view of Machapuchare mountain in Nepal's Himalayas blanketed by clouds.",
+    "width": 4982,
+    "height": 4000,
+    "title": "Majestic Machapuchare Mountain ",
+    "user": {
+     "id": 598584859,
+     "first_name": "Razone",
+     "last_name": "Gn",
+     "username": null
+    },
+    "image": {
+     "small": "https://images.pexels.com/photos/26926327/pexels-photo-26926327.jpeg?auto=compress&cs=tinysrgb&h=130",
+     "medium": "https://images.pexels.com/photos/26926327/pexels-photo-26926327.jpeg?auto=compress&cs=tinysrgb&w=750",
+     "large": "https://images.pexels.com/photos/26926327/pexels-photo-26926327.jpeg?auto=compress&cs=tinysrgb&w=1440",
+     "download": "https://www.pexels.com/photo/26926327/download/",
+     "download_link": "https://images.pexels.com/photos/26926327/pexels-photo-26926327.jpeg?cs=srgb&dl=pexels-razone-gn-598584859-26926327.jpg&fm=jpg"
+    }
+   }
+  },
+  {
+   "id": "1677344",
+   "type": "photo",
+   "attributes": {
+    "id": 1677344,
+    "slug": "grey-and-green-mountain",
+    "description": "Breathtaking view of a snow-capped mountain peak under a cloudy sky, showcasing natural beauty.",
+    "width": 5134,
+    "height": 3423,
+    "title": "Grey and Green Mountain",
+    "user": {
+     "id": 806590,
+     "first_name": "Brian ",
+     "last_name": "de Karma",
+     "username": null
+    },
+    "image": {
+     "small": "https://images.pexels.com/photos/1677344/pexels-photo-1677344.jpeg?auto=compress&cs=tinysrgb&h=130",
+     "medium": "https://images.pexels.com/photos/1677344/pexels-photo-1677344.jpeg?auto=compress&cs=tinysrgb&w=750",
+     "large": "https://images.pexels.com/photos/1677344/pexels-photo-1677344.jpeg?auto=compress&cs=tinysrgb&w=1440",
+     "download": "https://www.pexels.com/photo/1677344/download/",
+     "download_link": "https://images.pexels.com/photos/1677344/pexels-photo-1677344.jpeg?cs=srgb&dl=pexels-brian-de-karma-806590-1677344.jpg&fm=jpg"
+    }
+   }
+  }
+ ],
+ "meta": {
+  "raw_query": "mountain",
+  "total_results": {
+   "photos": 262606,
+   "videos": 58465,
+   "users": 1015
+  }
+ },
+ "pagination": {
+  "current_page": 1,
+  "total_pages": 400,
+  "total_results": 10000
+ }
+}

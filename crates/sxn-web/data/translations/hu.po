@@ -1,0 +1,1499 @@
+# Hungarian translations for .
+# Copyright (C) 2020 ORGANIZATION
+# This file is distributed under the same license as the  project.
+#
+# Translators:
+# Adam Tauber <asciimoo@gmail.com>, 2014-2017,2020
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2014
+# Noémi Ványi <sitbackandwait@gmail.com>, 2016
+# Noémi Ványi <sitbackandwait@gmail.com>, 2016-2017
+# Kuka Manó <dumpster@perjel.hu>, 2022.
+# Markus Heiser <markus.heiser@darmarit.de>, 2022, 2023.
+# Lakatos Tamás <tomimost@gmail.com>, 2022.
+# return42 <markus.heiser@darmarit.de>, 2023.
+# kratos <makesocialfoss32@keemail.me>, 2024, 2025, 2026.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# meskobalazs <meskobalazs@users.noreply.translate.codeberg.org>, 2024,
+# 2025.
+# Kran21 <Kran21@users.noreply.translate.codeberg.org>, 2024.
+# kratos <kratos@users.noreply.translate.codeberg.org>, 2024, 2025.
+# elek <elek@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# Kran21 <kran21@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025.
+msgid ""
+msgstr ""
+"Project-Id-Version: searx\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-10-13 08:27+0000\n"
+"Last-Translator: kratos <makesocialfoss32@keemail.me>\n"
+"Language: hu\n"
+"Language-Team: Hungarian <https://translate.codeberg.org/projects/searxng/"
+"searxng/hu/>\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Weblate 2026.10.1\n"
+
+msgid "without further subgrouping"
+msgstr "további alcsoportosítás nélkül"
+
+msgid "other"
+msgstr "egyéb"
+
+msgid "apps"
+msgstr "alkalmazások"
+
+msgid "blogs"
+msgstr "blogok"
+
+msgid "dictionaries"
+msgstr "szótárak"
+
+msgid "files"
+msgstr "fájlok"
+
+msgid "general"
+msgstr "általános"
+
+msgid "icons"
+msgstr "ikonok"
+
+msgid "images"
+msgstr "képek"
+
+msgid "it"
+msgstr "IT"
+
+msgid "lyrics"
+msgstr "dalszöveg"
+
+msgid "map"
+msgstr "térkép"
+
+msgid "movies"
+msgstr "filmek"
+
+msgid "music"
+msgstr "zene"
+
+msgid "news"
+msgstr "hírek"
+
+msgid "onions"
+msgstr "onion hivatkozások"
+
+msgid "packages"
+msgstr "csomagok"
+
+msgid "q&a"
+msgstr "kérdések és válaszok"
+
+msgid "radio"
+msgstr "rádió"
+
+msgid "repos"
+msgstr "tárolók"
+
+msgid "science"
+msgstr "tudomány"
+
+msgid "scientific publications"
+msgstr "tudományos publikációk"
+
+msgid "social media"
+msgstr "közösségi média"
+
+msgid "software wikis"
+msgstr "szoftveres wikik"
+
+msgid "stock images"
+msgstr "illusztrációs képek"
+
+msgid "translate"
+msgstr "fordítás"
+
+msgid "tv"
+msgstr "TV"
+
+msgid "videos"
+msgstr "videók"
+
+msgid "weather"
+msgstr "időjárás"
+
+msgid "web"
+msgstr "web"
+
+msgid "auto"
+msgstr "automatikus"
+
+msgid "light"
+msgstr "világos"
+
+msgid "dark"
+msgstr "sötét"
+
+msgid "black"
+msgstr "fekete"
+
+msgid "Uptime"
+msgstr "Üzemidő"
+
+msgid "About"
+msgstr "Névjegy"
+
+msgid "Average temp."
+msgstr "Átlagos hőm."
+
+msgid "Cloud cover"
+msgstr "Felhő borította"
+
+msgid "Condition"
+msgstr "Állapot"
+
+msgid "Current condition"
+msgstr "Jelenlegi állapot"
+
+msgid "Evening"
+msgstr "Este"
+
+msgid "Feels like"
+msgstr "érzetre"
+
+msgid "Humidity"
+msgstr "Páratartalom"
+
+msgid "Max temp."
+msgstr "Maximum hőm."
+
+msgid "Min temp."
+msgstr "Minimum hőm."
+
+msgid "Morning"
+msgstr "Reggel"
+
+msgid "Night"
+msgstr "Éjszaka"
+
+msgid "Noon"
+msgstr "Dél"
+
+msgid "Pressure"
+msgstr "Nyomás"
+
+msgid "Sunrise"
+msgstr "Napfelkelte"
+
+msgid "Sunset"
+msgstr "Naplemente"
+
+msgid "Temperature"
+msgstr "Hőmérséklet"
+
+msgid "UV index"
+msgstr "UV terhelés"
+
+msgid "Visibility"
+msgstr "Láthatóság"
+
+msgid "Wind"
+msgstr "Szél"
+
+msgid "Clear sky"
+msgstr "Derült égbolt"
+
+msgid "Partly cloudy"
+msgstr "Részben felhős"
+
+msgid "Cloudy"
+msgstr "Felhős"
+
+msgid "Fair"
+msgstr "Kellemes"
+
+msgid "Fog"
+msgstr "Köd"
+
+msgid "Light rain and thunder"
+msgstr "Gyenge eső és mennydörgés"
+
+msgid "Light rain showers and thunder"
+msgstr "Gyenge záporok és mennydörgés"
+
+msgid "Light rain showers"
+msgstr "Gyenge záporok"
+
+msgid "Light rain"
+msgstr "Gyenge eső"
+
+msgid "Rain and thunder"
+msgstr "Eső és mennydörgés"
+
+msgid "Rain showers and thunder"
+msgstr "Esőzáporok és mennydörgés"
+
+msgid "Rain showers"
+msgstr "Esőzáporok"
+
+msgid "Rain"
+msgstr "Eső"
+
+msgid "Heavy rain and thunder"
+msgstr "Zivatar heves esővel"
+
+msgid "Heavy rain showers and thunder"
+msgstr "Heves záporok és zivatarok"
+
+msgid "Heavy rain showers"
+msgstr "Heves záporeső"
+
+msgid "Heavy rain"
+msgstr "Heves eső"
+
+msgid "Light sleet and thunder"
+msgstr "Gyenge ónos eső és mennydörgés"
+
+msgid "Light sleet showers and thunder"
+msgstr "Gyenge ónos záporok és mennydörgés"
+
+msgid "Light sleet showers"
+msgstr "Gyenge ónos záporok"
+
+msgid "Light sleet"
+msgstr "Gyenge ónos eső"
+
+msgid "Sleet and thunder"
+msgstr "Ónos eső és mennydörgés"
+
+msgid "Sleet showers and thunder"
+msgstr "Ónos záporok és mennydörgés"
+
+msgid "Sleet showers"
+msgstr "Ónos záporok"
+
+msgid "Sleet"
+msgstr "Ónos eső"
+
+msgid "Heavy sleet and thunder"
+msgstr "Erős hóesés és vihar"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "Heves ónos záporok és mennydörgés"
+
+msgid "Heavy sleet showers"
+msgstr "Heves ónos záporok"
+
+msgid "Heavy sleet"
+msgstr "Heves ónos eső"
+
+msgid "Light snow and thunder"
+msgstr "Gyenge havazás és mennydörgés"
+
+msgid "Light snow showers and thunder"
+msgstr "Gyenge hózáporok és mennydörgés"
+
+msgid "Light snow showers"
+msgstr "Gyenge hózáporok"
+
+msgid "Light snow"
+msgstr "Gyenge havazás"
+
+msgid "Snow and thunder"
+msgstr "Hó és mennydörgés"
+
+msgid "Snow showers and thunder"
+msgstr "Hózáporok és mennydörgés"
+
+msgid "Snow showers"
+msgstr "Hózáporok"
+
+msgid "Snow"
+msgstr "Havazás"
+
+msgid "Heavy snow and thunder"
+msgstr "Heves havazás és mennydörgés"
+
+msgid "Heavy snow showers and thunder"
+msgstr "Heves hózáporok és mennydörgés"
+
+msgid "Heavy snow showers"
+msgstr "Heves hózáporok"
+
+msgid "Heavy snow"
+msgstr "Heves havazás"
+
+msgid "subscribers"
+msgstr "Feliratkozók"
+
+msgid "posts"
+msgstr "bejegyzések"
+
+msgid "active users"
+msgstr "aktív felhasználók"
+
+msgid "comments"
+msgstr "kommentek"
+
+msgid "user"
+msgstr "felhasználó"
+
+msgid "community"
+msgstr "közösség"
+
+msgid "points"
+msgstr "pontok"
+
+msgid "title"
+msgstr "cím"
+
+msgid "author"
+msgstr "szerző"
+
+msgid "open"
+msgstr "Megnyitás"
+
+msgid "closed"
+msgstr "Lezárt"
+
+msgid "answered"
+msgstr "megválaszolt"
+
+msgid "No item found"
+msgstr "Nincs találat"
+
+msgid "Source"
+msgstr "Forrás"
+
+msgid "Error loading the next page"
+msgstr "Hiba a következő oldal betöltése során"
+
+msgid "close"
+msgstr "bezárás"
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr "Hogyan navigáljon a SearXNG-ben gyorsbillentyűkkel"
+
+msgid "Control"
+msgstr "Vezérlés"
+
+msgid "Results"
+msgstr "Eredmények"
+
+msgid "Navigation"
+msgstr "Navigáció"
+
+msgid "Other"
+msgstr "Egyéb"
+
+msgid "remove focus from the focused input"
+msgstr "a fókusz megszüntetése az aktív beviteli mezőn"
+
+msgid "copy url of the selected result to the clipboard"
+msgstr "a kijelölt találat webcímének másolása a vágólapra"
+
+msgid "toggle help window"
+msgstr "súgóablak megjelenítése vagy elrejtése"
+
+msgid "focus on the search input"
+msgstr "fókusz áthelyezése a keresőmezőre"
+
+msgid "go to next page"
+msgstr "ugrás a következő oldalra"
+
+msgid "open search result"
+msgstr "keresési találat megnyitása"
+
+msgid "go to previous page"
+msgstr "vissza az előző oldalra"
+
+msgid "reload page from the server"
+msgstr "oldal újratöltése a kiszolgálóról"
+
+msgid "open the result in a new tab"
+msgstr "találat megnyitása új lapon"
+
+msgid "select previous search result"
+msgstr "előző keresési találat kijelölése"
+
+msgid "select next search result"
+msgstr "következő keresési találat kijelölése"
+
+msgid "scroll one page up"
+msgstr "görgetés egy oldallal felfelé"
+
+msgid "scroll half a page down"
+msgstr "görgetés fél oldallal lefelé"
+
+msgid "scroll one page down"
+msgstr "görgetés egy oldallal lefelé"
+
+msgid "scroll to the top of the page"
+msgstr "ugrás az oldal tetejére"
+
+msgid "scroll half a page up"
+msgstr "görgetés fél oldallal felfelé"
+
+msgid "scroll to the bottom of the page"
+msgstr "Ugrás az oldal aljára"
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "Érvénytelen beállítások, módosítsa őket"
+
+msgid "Invalid settings"
+msgstr "Érvénytelen beállítások"
+
+msgid "search error"
+msgstr "keresési hiba"
+
+msgid "timeout"
+msgstr "időtúllépés"
+
+msgid "parsing error"
+msgstr "feldolgozási hiba"
+
+msgid "HTTP protocol error"
+msgstr "HTTP protokollhiba"
+
+msgid "network error"
+msgstr "hálózati hiba"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "SSL hiba: a tanúsítvány ellenőrzése nem sikerült"
+
+msgid "unexpected crash"
+msgstr "váratlan összeomlás"
+
+msgid "HTTP error"
+msgstr "HTTP hiba"
+
+msgid "HTTP connection error"
+msgstr "HTTP csatlakozási hiba"
+
+msgid "proxy error"
+msgstr "proxy hiba"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "túl sok kérés"
+
+msgid "access denied"
+msgstr "hozzáférés megtagadva"
+
+msgid "server API error"
+msgstr "kiszolgáló API hiba"
+
+msgid "Suspended"
+msgstr "Felfüggesztve"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes} perce"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours} óra, {minutes} perce"
+
+msgid "Generate different random values"
+msgstr "Különböző véletlen értékek előállítása"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "A(z) {func} értékének kiszámítása az argumentumokból"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "Közzétette: {author}"
+
+msgid "Show route in map .."
+msgstr "Útvonal megjelenítése a térképen .."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (elavult)"
+
+msgid "This entry has been superseded by"
+msgstr "Ezt a bejegyzést leváltotta:"
+
+msgid "Channel"
+msgstr "Csatorna"
+
+msgid "bitrate"
+msgstr "bitráta:"
+
+msgid "votes"
+msgstr "szavazatok:"
+
+msgid "clicks"
+msgstr "kattintások"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{numCitations} idézet ebben az évben: {firstCitationVelocityYear} és "
+"{lastCitationVelocityYear}"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"Ennek a képnek az webcíme nem olvasható. Ennek az oka a nem támogatott "
+"fájlformátum lehet. A TinEye által támogatott formátumok: JPEG, PNG, GIF,"
+" BMP, TIFF vagy WebP."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"A kép túl egyszerű a kereséshez. A TinEye-nak szüksége van egy alapvető "
+"vizuális részletességre a sikeres kereséshez."
+
+msgid "The image could not be downloaded."
+msgstr "A kép nem tölthető le."
+
+msgid "Language"
+msgstr "Nyelv"
+
+msgid "Book rating"
+msgstr "Könyv értékelése"
+
+msgid "File quality"
+msgstr "Fájlminőség"
+
+msgid "Ahmia blacklist"
+msgstr "Ahmia tiltólista"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "Szűrje ki az Ahmia titlólistáján szereplő onion hivatkozásokat."
+
+msgid "Calculator"
+msgstr "Számoló"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "Matematikai kifejezéseket elemez és megoldja azokat."
+
+msgid "Hash plugin"
+msgstr "Hash bővítmény"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr ""
+"A karakterláncokat különböző hash kivonatokra alakítja. Elérhető "
+"funkciók: md5, sha1, sha224, sha256, sha384, sha512."
+
+msgid "hash digest"
+msgstr "hash érték"
+
+msgid "Hostnames plugin"
+msgstr "Kiszolgálónév modul"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr ""
+"A kiszolgálónevek átírása és az eredmények eltávolítása vagy rangsorolása"
+" a kiszolgálónév alapján"
+
+msgid "Infinite scroll"
+msgstr "Végtelen görgetés"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr ""
+"Az aktuális oldal aljára görgetéskor automatikusan betölti a következő "
+"oldalt"
+
+msgid "Open Access DOI rewrite"
+msgstr "Szabad DOI használata"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr ""
+"Ha lehetséges, elkerüli a fizetőkapukat azáltal, hogy a kiadvány szabadon"
+" elérhető változatára irányítja át"
+
+msgid "Self Information"
+msgstr "Személyes információk"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr ""
+"Megjeleníti az IP címet, ha a lekérdezés „ip”, valamint a felhasználói "
+"ügynököt, ha a lekérdezés „user-agent”."
+
+msgid "Your IP is: "
+msgstr "Az IP címed: "
+
+msgid "Your user-agent is: "
+msgstr "A felhasználói ügynököd: "
+
+msgid "Timezones plugin"
+msgstr "Időzónák bővítmény"
+
+msgid "Display the current time on different time zones."
+msgstr "Az aktuális idő megjelenítése különböző időzónákban."
+
+msgid "Tor check plugin"
+msgstr "Tor ellenőrző kiegészítő"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"Ez a beépülő modul ellenőrzi, hogy a kérés címe Tor kilépési csomópont-e,"
+" és értesíti a felhasználót, ha igen; mint a check.torproject.org, de a "
+"SearXNG-től."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Nem sikerült letölteni a Tor kilépési csomópontok listáját innen"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Ön a Tor-t használja, és úgy tűnik, hogy külső IP-címmel rendelkezik"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Ön nem használja a Tor-t és külső IP-címmel rendelkezik"
+
+msgid "Tracker URL remover"
+msgstr "Követők eltávolítása a webcímekből"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr ""
+"Eltávolítja a felhasználók követéshez használt argumentumokat a találatok"
+" webcíméből"
+
+msgid "Unit converter plugin"
+msgstr "Egységváltó bővítmény"
+
+msgid "Convert between units"
+msgstr "Váltson mértékegységek között"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "Az oldal nem található"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "Ugrás a %(search_page)s."
+
+msgid "search page"
+msgstr "keresőoldalra"
+
+msgid "Donate"
+msgstr "Adakozás"
+
+msgid "Preferences"
+msgstr "Beállítások"
+
+msgid "Powered by"
+msgstr "Az oldalt kiszolgálja:"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "egy adatvédelmet tiszteletben tartó, nyílt forráskódú metakereső"
+
+msgid "Source code"
+msgstr "Forráskód"
+
+msgid "Issue tracker"
+msgstr "Hibajegykövető"
+
+msgid "Engine stats"
+msgstr "Keresőstatisztikák"
+
+msgid "Public instances"
+msgstr "Publikus példányok"
+
+msgid "Privacy policy"
+msgstr "Adatvédelmi irányelvek"
+
+msgid "Contact instance maintainer"
+msgstr "Kapcsolatfelvétel a példány karbantartójával"
+
+msgid "Click on the magnifier to perform search"
+msgstr "A kereséshez kattintson a nagyítóra"
+
+msgid "Length"
+msgstr "Hossz"
+
+msgid "Views"
+msgstr "Nézetek"
+
+msgid "Author"
+msgstr "Szerző"
+
+msgid "cached"
+msgstr "tárolt"
+
+msgid "No HTTPS"
+msgstr "Nincs HTTPS"
+
+msgid "View error logs and submit a bug report"
+msgstr "Nézze meg a hibanaplókat, és küldjön hibajelentést"
+
+msgid "!bang for this engine"
+msgstr "!bang ehhez a keresőmotorhoz"
+
+msgid "!bang for its categories"
+msgstr "!bang a kategóriáihoz"
+
+msgid "Median"
+msgstr "Medián"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "Hibák:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr ""
+"Ez az Ön által idejutáshoz használt „Keresési webcíme” beállításainak "
+"előnézete."
+
+msgid "Press save to copy these preferences to your browser."
+msgstr ""
+"Nyomjon a mentés gombra, hogy ezeket a beállításokat átmásolja a "
+"böngészőjébe."
+
+msgid "Click here to view your browser preferences instead:"
+msgstr "Kattintson ide, hogy megtekintse a böngésző beállításait:"
+
+msgid "General"
+msgstr "Általános"
+
+msgid "Default categories"
+msgstr "Alapértelmezett kategóriák"
+
+msgid "User interface"
+msgstr "Felhasználói felület"
+
+msgid "Privacy"
+msgstr "Adatvédelem"
+
+msgid "Engines"
+msgstr "Keresőmotorok"
+
+msgid "Currently used search engines"
+msgstr "Jelenleg használt keresőmotorok"
+
+msgid "Special Queries"
+msgstr "Speciális lekérdezések"
+
+msgid "Cookies"
+msgstr "Sütik"
+
+msgid "Info"
+msgstr "Információ"
+
+msgid "Back to top"
+msgstr "Vissza a lap tetejére"
+
+msgid "Previous page"
+msgstr "Előző oldal"
+
+msgid "Next page"
+msgstr "Következő oldal"
+
+msgid "Display the front page"
+msgstr "Kezdőlap megjelenítése"
+
+msgid "Search for..."
+msgstr "Keresés…"
+
+msgid "clear"
+msgstr "törlés"
+
+msgid "search"
+msgstr "keresés"
+
+msgid "There is currently no data available. "
+msgstr "Jelenleg nincs megjeleníthető adat. "
+
+msgid "Engine name"
+msgstr "Keresőmotor neve"
+
+msgid "Scores"
+msgstr "Pontszámok"
+
+msgid "Result count"
+msgstr "Találatok száma"
+
+msgid "Response time"
+msgstr "Válaszidő"
+
+msgid "Reliability"
+msgstr "Megbízhatóság"
+
+msgid "Total"
+msgstr "Összesen"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "Feldolgozás"
+
+msgid "Warnings"
+msgstr "Figyelmeztetések"
+
+msgid "Errors and exceptions"
+msgstr "Hibák és kivételek"
+
+msgid "Exception"
+msgstr "Kivétel"
+
+msgid "Message"
+msgstr "Üzenet"
+
+msgid "Percentage"
+msgstr "Százalék"
+
+msgid "Parameter"
+msgstr "Paraméter"
+
+msgid "Filename"
+msgstr "Fájlnév"
+
+msgid "Function"
+msgstr "Funkció"
+
+msgid "Code"
+msgstr "Kód"
+
+msgid "Examples"
+msgstr "Példák"
+
+msgid "Definitions"
+msgstr "Meghatározások"
+
+msgid "Synonyms"
+msgstr "Szinonimák"
+
+msgid "Feels Like"
+msgstr "Olyan érzés, mintha"
+
+msgid "Answers"
+msgstr "Válaszok"
+
+msgid "Download results"
+msgstr "Találatok letöltése"
+
+msgid "Try searching for:"
+msgstr "Keresés erre:"
+
+msgid "Messages from the search engines"
+msgstr "A keresőmotorok üzenetei"
+
+msgid "seconds"
+msgstr "s"
+
+msgid "Search URL"
+msgstr "Keresés webcíme"
+
+msgid "Copied"
+msgstr "Másolva"
+
+msgid "Copy"
+msgstr "Másolás"
+
+msgid "Suggestions"
+msgstr "Javaslatok"
+
+msgid "Search language"
+msgstr "Keresés nyelve"
+
+msgid "Default language"
+msgstr "Alapértelmezett nyelv"
+
+msgid "Auto-detect"
+msgstr "Automatikus felismerés"
+
+msgid "SafeSearch"
+msgstr "Felnőtt tartalom szűrése"
+
+msgid "Strict"
+msgstr "Erős"
+
+msgid "Moderate"
+msgstr "Enyhe"
+
+msgid "None"
+msgstr "Nincs"
+
+msgid "Time range"
+msgstr "Időintervallum"
+
+msgid "Anytime"
+msgstr "Bármikor"
+
+msgid "Last day"
+msgstr "Legutóbbi nap"
+
+msgid "Last week"
+msgstr "Legutóbbi hét"
+
+msgid "Last month"
+msgstr "Legutóbbi hónap"
+
+msgid "Last year"
+msgstr "Előző év"
+
+msgid "Information!"
+msgstr "Figyelem!"
+
+msgid "currently, there are no cookies defined."
+msgstr "jelenleg nincs megadva süti."
+
+msgid "Sorry!"
+msgstr "Elnézést!"
+
+msgid "No results were found. You can try to:"
+msgstr "Nincs találat. Megpróbálhatja:"
+
+msgid "There are no more results. You can try to:"
+msgstr "Nincs több eredmény. Megpróbálhatja:"
+
+msgid "Refresh the page."
+msgstr "Az oldal frissítése."
+
+msgid "Search for another query or select another category (above)."
+msgstr "Keressen másra, vagy válasszon másik kategóriát (fent)."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "Módosítsa a beállításokban használt keresőmotort:"
+
+msgid "Switch to another instance:"
+msgstr "Váltás egy másik példányra:"
+
+msgid "Search for another query or select another category."
+msgstr "Keressen egy másik lekérdezést, vagy válasszon másik kategóriát."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "Az előző oldal gomb használatával ugorjon vissza az előző oldalra."
+
+msgid "Allow"
+msgstr "Engedélyezés"
+
+msgid "Keywords (first word in query)"
+msgstr "Kulcsszavak (a lekérdezés első szava)"
+
+msgid "Name"
+msgstr "Név"
+
+msgid "Description"
+msgstr "Leírás"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "Ez a SearXNG „azonnal válaszoló\" moduljainak listája."
+
+msgid "This is the list of plugins."
+msgstr "Ez a beépülő modulok listája."
+
+msgid "Autocomplete"
+msgstr "Automatikus kiegészítés"
+
+msgid "Show possible queries as you type"
+msgstr "Lehetséges lekérdezések megjelenítése gépelés közben"
+
+msgid "Center Alignment"
+msgstr "Középre rendezés"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "Az eredmények megjelenítése az oldal közepén (Oscar elrendezés)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr "Ez a SearXNG által tárolt sütik és azok értékeinek listája."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "Ennek a listának a segítségével értékelheti a SearXNG átláthatóságát."
+
+msgid "Cookie name"
+msgstr "Süti neve"
+
+msgid "Value"
+msgstr "Érték"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "A jelenleg mentett beállítások keresési webcíme"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr ""
+"Megjegyzés: a webcímben megadott egyéni beállítások csökkenthetik az "
+"adatvédelmét, mert adatokat szivárogtatnak a találatok felé, melyekre "
+"rákattint."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "Webcím, mely segítségével átviheti a beállításait egy másik böngészőbe"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr ""
+"A beállításokat tartalmazó webcím. Ez a webcím használható a beállítások "
+"visszaállítására egy másik eszközön."
+
+msgid "Copy preferences hash"
+msgstr "Beállítások kivonatának másolása"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr ""
+"A helyreállításhoz illessze be a kimásolt beállítások kivonatát (webcím "
+"nélkül)"
+
+msgid "Preferences hash"
+msgstr "Beállítások kivonatai"
+
+msgid "DOI Resolver"
+msgstr "DOI-feloldó"
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr ""
+"Ez a fül nem létezik a felhasználói felületen, de ezekkel a "
+"keresőmotorokkal kereshet a !bang parancsok segítségével."
+
+msgid "Enable all"
+msgstr "Minden engedélyezése"
+
+msgid "Disable all"
+msgstr "Minden tiltása"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "Súly"
+
+msgid "Max time"
+msgstr "Maximális idő"
+
+msgid "Favicon Resolver"
+msgstr "Weblapikon-feloldó"
+
+msgid "Display favicons near search results"
+msgstr "Weblapikonok megjelenítése a keresési eredmények mellett"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr ""
+"Ezeket a beállításokat a sütik tárolják. Ez lehetővé teszi számunkra, "
+"hogy ne tároljuk ezeket az adatokat Önről."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr ""
+"Ezek a sütik kizárólag az Ön kényelmét szolgálják; nem arra használjuk "
+"őket, hogy nyomon kövessük Önt."
+
+msgid "Save"
+msgstr "Mentés"
+
+msgid "Reset defaults"
+msgstr "Alaphelyzetbe állítás"
+
+msgid "Back"
+msgstr "Vissza"
+
+msgid "Hotkeys"
+msgstr "Gyorsbillentyűk"
+
+msgid "Vim-like"
+msgstr "Vim-szerű"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"Gyorsbillentyűkkel navigálhat a keresési eredmények között (JavaScript "
+"szükséges). Segítségét nyomja meg a „h” gombot a fő vagy a találati "
+"oldalon."
+
+msgid "Image proxy"
+msgstr "Kép proxy"
+
+msgid "Proxy image results through SearXNG"
+msgstr "Kép találatok proxyn keresztüli megjelenítése a SearXNG segítségével"
+
+msgid "What language do you prefer for search?"
+msgstr "Milyen nyelven keres?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr ""
+"Válassza az „Automatikus” lehetőséget, hogy a SearXNG ismerje fel a "
+"keresési nyelvet."
+
+msgid "HTTP Method"
+msgstr "HTTP metódus"
+
+msgid "Change how forms are submitted"
+msgstr "Az űrlapok beküldési módjának módosítása"
+
+msgid "Query in the page's title"
+msgstr "Lekérdezés az oldal címében"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr ""
+"Ha be van kapcsolva, akkor a találati oldal fejléce tartalmazza a "
+"keresést. A böngésző így elmentheti a címét."
+
+msgid "Results in new tabs"
+msgstr "Eredmények új fülön"
+
+msgid "Open result links in new browser tabs"
+msgstr "Eredményhivatkozások megnyitása a böngésző új lapjain"
+
+msgid "Filter content"
+msgstr "Tartalomszűrés"
+
+msgid "Search on category select"
+msgstr "Keresés kategóriaválasztással"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr ""
+"Azonnali keresés végrehajtása, ha egy kategória ki van jelölve. Több "
+"kategória kiválasztásának letiltása"
+
+msgid "Theme"
+msgstr "Téma"
+
+msgid "Change the layout of SearXNG"
+msgstr "A SearXNG elrendezésének módosítása"
+
+msgid "Theme style"
+msgstr "Téma stílusa"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "A böngésző beállításainak követéséhez válassza az „automatikus” beállítást"
+
+msgid "Engine tokens"
+msgstr "Keresőmotor-tokenek"
+
+msgid "Access tokens for private engines"
+msgstr "Hozzáférési tokenek a privát keresőmotorokhoz"
+
+msgid "Interface language"
+msgstr "Felület nyelve"
+
+msgid "Change the language of the layout"
+msgstr "A felület nyelvének megváltoztatása"
+
+msgid "URL formatting"
+msgstr "Webcímformázás"
+
+msgid "Pretty"
+msgstr "Szép"
+
+msgid "Full"
+msgstr "Teljes"
+
+msgid "Host"
+msgstr "Kiszolgáló"
+
+msgid "Change result URL formatting"
+msgstr "Az eredmény webcím formázásának módosítása"
+
+msgid "Repository"
+msgstr "Tároló"
+
+msgid "show media"
+msgstr "média megjelenítése"
+
+msgid "hide media"
+msgstr "média elrejtése"
+
+msgid "This site did not provide any description."
+msgstr "Ennek a weblapnak nincsen leírása."
+
+msgid "Filesize"
+msgstr "Fájlméret"
+
+msgid "Date"
+msgstr "Dátum"
+
+msgid "Type"
+msgstr "Típus"
+
+msgid "Download"
+msgstr "Letöltés"
+
+msgid "Resolution"
+msgstr "Felbontás"
+
+msgid "Image formats"
+msgstr "Képformátumok"
+
+msgid "original format"
+msgstr "eredeti formátum"
+
+msgid "View source"
+msgstr "Forrás megtekintése"
+
+msgid "address"
+msgstr "cím"
+
+msgid "show map"
+msgstr "térkép megjelenítése"
+
+msgid "hide map"
+msgstr "térkép elrejtése"
+
+msgid "Version"
+msgstr "Verzió"
+
+msgid "Maintainer"
+msgstr "Karbantartó"
+
+msgid "Updated at"
+msgstr "Frissítve:"
+
+msgid "Tags"
+msgstr "Címkék"
+
+msgid "Popularity"
+msgstr "Népszerűség"
+
+msgid "License"
+msgstr "Licenc"
+
+msgid "Project"
+msgstr "Projekt"
+
+msgid "Project homepage"
+msgstr "Projekt honlapja"
+
+msgid "Published date"
+msgstr "Közzététel dátuma"
+
+msgid "Journal"
+msgstr "Folyóirat"
+
+msgid "Editor"
+msgstr "Szerkesztő"
+
+msgid "Publisher"
+msgstr "Kiadó"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "mágneslink"
+
+msgid "torrent file"
+msgstr "torrent fájl"
+
+msgid "Seeder"
+msgstr "Feltöltő"
+
+msgid "Leecher"
+msgstr "Letöltő"
+
+msgid "Number of Files"
+msgstr "Fájlok száma"
+
+msgid "show video"
+msgstr "videó megjelenítése"
+
+msgid "hide video"
+msgstr "videó elrejtése"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

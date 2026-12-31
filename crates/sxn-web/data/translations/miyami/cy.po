@@ -1,0 +1,427 @@
+# miyami's own interface texts in cy (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: cy\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=4; plural=(n==1) ? 0 : (n==2) ? 1 : (n != 8 && n != 11) ? 2 : 3;\n"
+
+msgid "Skip to content"
+msgstr "Neidio i'r cynnwys"
+
+msgid "Menu"
+msgstr "Dewislen"
+
+msgid "Main"
+msgstr "Prif lywio"
+
+msgid "Switch theme"
+msgstr "Newid thema"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "metabeiriant chwilio. Dim tracio, dim proffil, dim hysbysebion."
+
+msgid "Footer"
+msgstr "Troedyn"
+
+msgid "Search syntax"
+msgstr "Cystrawen chwilio"
+
+msgid "Previous image"
+msgstr "Delwedd flaenorol"
+
+msgid "Next image"
+msgstr "Delwedd nesaf"
+
+msgid "Visit page"
+msgstr "Ymweld â'r dudalen"
+
+msgid "Open image"
+msgstr "Agor y ddelwedd"
+
+msgid "Remove {host}"
+msgstr "Tynnu {host}"
+
+msgid "Loading more results…"
+msgstr "Yn llwytho rhagor o ganlyniadau…"
+
+msgid "Page {n}"
+msgstr "Tudalen {n}"
+
+msgid "Page {n} loaded"
+msgstr "Tudalen {n} wedi'i llwytho"
+
+msgid "Retry"
+msgstr "Ailgeisio"
+
+msgid "loading…"
+msgstr "yn llwytho…"
+
+msgid "no preview"
+msgstr "dim rhagolwg"
+
+msgid "The original could not be loaded"
+msgstr "Doedd dim modd llwytho'r gwreiddiol"
+
+msgid "Error {status}"
+msgstr "Gwall {status}"
+
+msgid "Search the web."
+msgstr "Chwiliwch y we."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} i ddewis peiriant"
+
+msgid "{bang} a category"
+msgstr "{bang} categori"
+
+msgid "{lang} a language"
+msgstr "{lang} iaith"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} terfyn amser"
+
+msgid "Your feed"
+msgstr "Eich ffrwd"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Ychwanegu ffrwd RSS neu Atom…"
+
+msgid "RSS or Atom feed URL"
+msgstr "URL ffrwd RSS neu Atom"
+
+msgid "Add"
+msgstr "Ychwanegu"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Dim ffrydiau eto. Gludwch gyfeiriad ffrwd RSS neu Atom."
+
+msgid "Recent searches"
+msgstr "Chwiliadau diweddar"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Llwybrau byr y peiriannau ({n})"
+
+msgid "Pages"
+msgstr "Tudalennau"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "Yr enghreifftiau cyhoeddus o SearXNG sydd ar-lein ar hyn o bryd (daw'r rhestr o {link}). Agorwch un i chwilio yno, neu defnyddiwch {bang} yma i miyami eu holi ar eich rhan."
+
+msgid "Instance"
+msgstr "Enghraifft"
+
+msgid "{seconds} s"
+msgstr "{seconds} eiliad"
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "Chwilio yno"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "Does dim modd cyrraedd catalog searx.space ar hyn o bryd. Rhowch gynnig arall arni ymhen munud."
+
+msgid "Categories"
+msgstr "Categorïau"
+
+msgid "Show details"
+msgstr "Dangos manylion"
+
+msgid "More facts"
+msgstr "Rhagor o ffeithiau"
+
+msgid "Official website"
+msgstr "Gwefan swyddogol"
+
+msgid "Found by"
+msgstr "Canfuwyd gan"
+
+msgid "Image results"
+msgstr "Canlyniadau delweddau"
+
+msgid "Format"
+msgstr "Fformat"
+
+msgid "View image: {title}"
+msgstr "Gweld y ddelwedd: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Dim delweddau ar gyfer “{query}”"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "Ni ddaeth y peiriannau delweddau o hyd i ddim. Rhowch gynnig ar eiriau eraill, neu chwiliwch yn"
+
+msgid "Video results"
+msgstr "Canlyniadau fideo"
+
+msgid "Play {title}"
+msgstr "Chwarae {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Dim fideos ar gyfer “{query}”"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "Ni ddaeth y peiriannau fideo o hyd i ddim. Rhowch gynnig ar eiriau eraill, neu chwiliwch yn"
+
+msgid "Search query"
+msgstr "Ymholiad chwilio"
+
+msgid "Sections"
+msgstr "Adrannau"
+
+msgid "Plugins"
+msgstr "Ategion"
+
+msgid "Preferences saved."
+msgstr "Cadwyd y dewisiadau."
+
+msgid "The tab a search starts in"
+msgstr "Y tab lle mae chwiliad yn dechrau"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Yn agor fersiwn mynediad agored papur pan fo un ar gael"
+
+msgid "Limit the results by their age"
+msgstr "Cyfyngu'r canlyniadau yn ôl eu hoed"
+
+msgid "Behaviour"
+msgstr "Ymddygiad"
+
+msgid "Leaks"
+msgstr "Gollyngiadau data"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Gall peiriant fod wedi'i ddiffodd mewn un categori ac ymlaen mewn un arall."
+
+msgid "Bangs"
+msgstr "Bangs"
+
+msgid "{bangs} pick engines for one search."
+msgstr "Mae {bangs} yn dewis peiriannau ar gyfer un chwiliad."
+
+msgid "pages"
+msgstr "tudalennau"
+
+msgid "{n} off"
+msgstr "{n} wedi'u diffodd"
+
+msgid "Supports"
+msgstr "Yn cefnogi"
+
+msgid "{engine} in {category}"
+msgstr "{engine} yn {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Ymlaen bob amser: gair cyntaf yr ymholiad sy'n eu galw."
+
+msgid "The same value, to paste below on another device"
+msgstr "Yr un gwerth, i'w ludo isod ar ddyfais arall"
+
+msgid "Paste a copied hash, then save"
+msgstr "Gludwch hash wedi'i gopïo, yna cadwch"
+
+msgid "Data"
+msgstr "Data"
+
+msgid "Show all {n} rows"
+msgstr "Dangos pob un o'r {n} rhes"
+
+msgid "Coordinates"
+msgstr "Cyfesurynnau"
+
+msgid "Package"
+msgstr "Pecyn"
+
+msgid "Results for “{query}”"
+msgstr "Canlyniadau ar gyfer “{query}”"
+
+msgid "Filters"
+msgstr "Hidlyddion"
+
+msgid "No engine answered"
+msgstr "Wnaeth dim un peiriant ateb"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "Wnaeth y peiriannau isod ddim ateb mewn pryd, neu fe wnaethon nhw ddychwelyd gwall."
+
+msgid "Try again"
+msgstr "Rhoi cynnig arall arni"
+
+msgid "Engine errors"
+msgstr "Gwallau peiriannau"
+
+msgid "No results for “{query}”"
+msgstr "Dim canlyniadau ar gyfer “{query}”"
+
+msgid "Check the spelling."
+msgstr "Gwiriwch y sillafu."
+
+msgid "Search all engines for “{query}”"
+msgstr "Chwilio am “{query}” ym mhob peiriant"
+
+msgid "Search in"
+msgstr "Chwilio yn"
+
+msgid "Engines: {n} answered"
+msgstr "Peiriannau: atebodd {n}"
+
+msgid "in {seconds} s"
+msgstr "mewn {seconds} eiliad"
+
+msgid "{n} failed"
+msgstr "methodd {n}"
+
+msgid "Status"
+msgstr "Statws"
+
+msgid "ok"
+msgstr "iawn"
+
+msgid "Page"
+msgstr "Tudalen"
+
+msgid "Pagination"
+msgstr "Tudalennu"
+
+msgid "About this search"
+msgstr "Ynghylch y chwiliad hwn"
+
+msgid "Since the last restart of this instance."
+msgstr "Ers ailgychwyn yr enghraifft hon ddiwethaf."
+
+msgid "Searches"
+msgstr "Chwiliadau"
+
+msgid "Success"
+msgstr "Llwyddiannus"
+
+msgid "Errors"
+msgstr "Gwallau"
+
+msgid "Empty"
+msgstr "Gwag"
+
+msgid "Total time"
+msgstr "Cyfanswm amser"
+
+msgid "Last call"
+msgstr "Galwad ddiwethaf"
+
+msgid "Last error"
+msgstr "Gwall diwethaf"
+
+msgid "{n} in a row"
+msgstr "{n} yn olynol"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Peiriannau a fethodd, sydd wedi'u hatal neu na ddaeth o hyd i ddim sawl gwaith yn olynol yn ystod y chwiliadau diwethaf."
+
+msgid "Empty in a row"
+msgstr "Gwag yn olynol"
+
+msgid "No errors recorded since the last restart."
+msgstr "Dim gwallau wedi'u cofnodi ers yr ailgychwyn diwethaf."
+
+msgid "{n} meanings"
+msgstr "{n} ystyr"
+
+msgid "Details"
+msgstr "Manylion"
+
+msgid "Forecast"
+msgstr "Rhagolygon"
+
+msgid "Time"
+msgstr "Amser"
+
+msgid "Random value generator"
+msgstr "Cynhyrchydd gwerthoedd ar hap"
+
+msgid "Statistics functions"
+msgstr "Ffwythiannau ystadegol"
+
+msgid "books"
+msgstr "llyfrau"
+
+msgid "shopping"
+msgstr "siopa"
+
+msgid "Stars"
+msgstr "Sêr"
+
+msgid "Downloads"
+msgstr "Lawrlwythiadau"
+
+msgid "Duration"
+msgstr "Hyd"
+
+msgid "Score"
+msgstr "Sgôr"
+
+msgid "This instance does not answer this request."
+msgstr "Nid yw'r enghraifft hon yn ateb y cais hwn."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Efallai bod y cyfeiriad wedi'i gamdeipio, neu fod y dudalen wedi symud. Chwiliwch am yr hyn roeddech yn chwilio amdano yn lle hynny."
+
+msgid "Something went wrong"
+msgstr "Aeth rhywbeth o'i le"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "Doedd dim modd i'r enghraifft greu'r dudalen hon. Rhowch gynnig arall arni ymhen eiliad."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Anfonodd y cyfeiriad hwn fwy o chwiliadau nag y mae'r enghraifft yn eu hateb. Rhowch gynnig arall arni ymhen {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Cyfyngir ar geisiadau awtomataidd er mwyn atal y peiriannau chwilio rhag blocio'r enghraifft hon."
+
+msgid "RSS feed: “{query}”"
+msgstr "Ffrwd RSS: “{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Ychwanegwch y cyfeiriad hwn at ddarllenydd ffrydiau i ddilyn y chwiliad."
+
+msgid "Feed address"
+msgstr "Cyfeiriad y ffrwd"
+
+msgid "Open in {instance}"
+msgstr "Agor yn {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} peiriant"
+msgstr[1] "{n} beiriant"
+msgstr[2] "{n} peiriant"
+msgstr[3] "{n} pheiriant"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "Mae {n} enghraifft ar-lein."
+msgstr[1] "Mae {n} enghraifft ar-lein."
+msgstr[2] "Mae {n} enghraifft ar-lein."
+msgstr[3] "Mae {n} enghraifft ar-lein."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} ffeil"
+msgstr[1] "{n} ffeil"
+msgstr[2] "{n} ffeil"
+msgstr[3] "{n} ffeil"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Tua {n} canlyniad"
+msgstr[1] "Tua {n} ganlyniad"
+msgstr[2] "Tua {n} canlyniad"
+msgstr[3] "Tua {n} chanlyniad"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "Methodd {n} peiriant"
+msgstr[1] "Methodd {n} beiriant"
+msgstr[2] "Methodd {n} peiriant"
+msgstr[3] "Methodd {n} pheiriant"

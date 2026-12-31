@@ -1,0 +1,412 @@
+# miyami's own interface texts in zh_Hant_TW (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: zh_Hant_TW\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Skip to content"
+msgstr "跳至內容"
+
+msgid "Menu"
+msgstr "選單"
+
+msgid "Main"
+msgstr "主要導覽"
+
+msgid "Switch theme"
+msgstr "切換主題"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "元搜尋引擎。不追蹤，不建立個人檔案，沒有廣告。"
+
+msgid "Footer"
+msgstr "頁尾"
+
+msgid "Search syntax"
+msgstr "搜尋語法"
+
+msgid "Previous image"
+msgstr "上一張圖片"
+
+msgid "Next image"
+msgstr "下一張圖片"
+
+msgid "Visit page"
+msgstr "前往頁面"
+
+msgid "Open image"
+msgstr "開啟圖片"
+
+msgid "Remove {host}"
+msgstr "移除 {host}"
+
+msgid "Loading more results…"
+msgstr "正在載入更多結果…"
+
+msgid "Page {n}"
+msgstr "第 {n} 頁"
+
+msgid "Page {n} loaded"
+msgstr "第 {n} 頁已載入"
+
+msgid "Retry"
+msgstr "重試"
+
+msgid "loading…"
+msgstr "載入中…"
+
+msgid "no preview"
+msgstr "沒有預覽"
+
+msgid "The original could not be loaded"
+msgstr "無法載入原始圖片"
+
+msgid "Error {status}"
+msgstr "錯誤 {status}"
+
+msgid "Search the web."
+msgstr "搜尋整個網路。"
+
+msgid "{bang} picks an engine"
+msgstr "{bang} 選擇搜尋引擎"
+
+msgid "{bang} a category"
+msgstr "{bang} 選擇類別"
+
+msgid "{lang} a language"
+msgstr "{lang} 選擇語言"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} 設定逾時"
+
+msgid "Your feed"
+msgstr "您的摘要"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "新增 RSS 或 Atom 摘要…"
+
+msgid "RSS or Atom feed URL"
+msgstr "RSS 或 Atom 摘要網址"
+
+msgid "Add"
+msgstr "新增"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "還沒有摘要。請貼上 RSS 或 Atom 摘要的網址。"
+
+msgid "Recent searches"
+msgstr "最近的搜尋"
+
+msgid "Engine shortcuts ({n})"
+msgstr "引擎快捷方式 ({n})"
+
+msgid "Pages"
+msgstr "頁面"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "目前在線的公開 SearXNG 站臺（清單來自 {link}）。開啟其中一個即可在那裡搜尋，或在此使用 {bang}，由 miyami 代您查詢。"
+
+msgid "Instance"
+msgstr "站臺"
+
+msgid "{seconds} s"
+msgstr "{seconds} 秒"
+
+msgid "{n} %"
+msgstr "{n}%"
+
+msgid "Search there"
+msgstr "在那裡搜尋"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "目前無法連線至 searx.space 的目錄。請一分鐘後再試。"
+
+msgid "Categories"
+msgstr "類別"
+
+msgid "Show details"
+msgstr "顯示詳細資訊"
+
+msgid "More facts"
+msgstr "更多資訊"
+
+msgid "Official website"
+msgstr "官方網站"
+
+msgid "Found by"
+msgstr "來源引擎："
+
+msgid "Image results"
+msgstr "圖片結果"
+
+msgid "Format"
+msgstr "格式"
+
+msgid "View image: {title}"
+msgstr "檢視圖片：{title}"
+
+msgid "No images for “{query}”"
+msgstr "沒有「{query}」的圖片"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "圖片引擎沒有找到任何內容。請換用其他字詞，或搜尋以下類別："
+
+msgid "Video results"
+msgstr "影片結果"
+
+msgid "Play {title}"
+msgstr "播放 {title}"
+
+msgid "No videos for “{query}”"
+msgstr "沒有「{query}」的影片"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "影片引擎沒有找到任何內容。請換用其他字詞，或搜尋以下類別："
+
+msgid "Search query"
+msgstr "搜尋字詞"
+
+msgid "Sections"
+msgstr "章節"
+
+msgid "Plugins"
+msgstr "外掛程式"
+
+msgid "Preferences saved."
+msgstr "偏好設定已儲存。"
+
+msgid "The tab a search starts in"
+msgstr "開始搜尋時所在的分頁"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "如果論文有開放取用版本，則開啟該版本"
+
+msgid "Limit the results by their age"
+msgstr "依時間限制結果"
+
+msgid "Behaviour"
+msgstr "行為"
+
+msgid "Leaks"
+msgstr "資訊外洩防護"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "同一個引擎可以在某個類別中關閉，而在另一個類別中保持開啟。"
+
+msgid "Bangs"
+msgstr "Bang"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} 為單次搜尋選擇引擎。"
+
+msgid "pages"
+msgstr "換頁"
+
+msgid "{n} off"
+msgstr "{n} 個已關閉"
+
+msgid "Supports"
+msgstr "支援"
+
+msgid "{engine} in {category}"
+msgstr "{category}中的 {engine}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "一律開啟：由搜尋字詞的第一個字觸發。"
+
+msgid "The same value, to paste below on another device"
+msgstr "相同的值，可在其他裝置上貼到下方"
+
+msgid "Paste a copied hash, then save"
+msgstr "貼上複製的雜湊值，然後儲存"
+
+msgid "Data"
+msgstr "資料"
+
+msgid "Show all {n} rows"
+msgstr "顯示全部 {n} 列"
+
+msgid "Coordinates"
+msgstr "座標"
+
+msgid "Package"
+msgstr "套件"
+
+msgid "Results for “{query}”"
+msgstr "「{query}」的搜尋結果"
+
+msgid "Filters"
+msgstr "篩選"
+
+msgid "No engine answered"
+msgstr "沒有引擎回應"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "以下引擎沒有及時回應或傳回了錯誤。"
+
+msgid "Try again"
+msgstr "再試一次"
+
+msgid "Engine errors"
+msgstr "引擎錯誤"
+
+msgid "No results for “{query}”"
+msgstr "找不到「{query}」的結果"
+
+msgid "Check the spelling."
+msgstr "請檢查拼字。"
+
+msgid "Search all engines for “{query}”"
+msgstr "在所有引擎中搜尋「{query}」"
+
+msgid "Search in"
+msgstr "搜尋類別："
+
+msgid "Engines: {n} answered"
+msgstr "引擎：{n} 個已回應"
+
+msgid "in {seconds} s"
+msgstr "費時 {seconds} 秒"
+
+msgid "{n} failed"
+msgstr "{n} 個失敗"
+
+msgid "Status"
+msgstr "狀態"
+
+msgid "ok"
+msgstr "正常"
+
+msgid "Page"
+msgstr "頁"
+
+msgid "Pagination"
+msgstr "分頁導覽"
+
+msgid "About this search"
+msgstr "關於此次搜尋"
+
+msgid "Since the last restart of this instance."
+msgstr "自此站臺上次重新啟動以來。"
+
+msgid "Searches"
+msgstr "搜尋次數"
+
+msgid "Success"
+msgstr "成功"
+
+msgid "Errors"
+msgstr "錯誤"
+
+msgid "Empty"
+msgstr "無結果"
+
+msgid "Total time"
+msgstr "總時間"
+
+msgid "Last call"
+msgstr "上次呼叫"
+
+msgid "Last error"
+msgstr "上次錯誤"
+
+msgid "{n} in a row"
+msgstr "連續 {n} 次"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "在最近的搜尋中失敗、被暫停或連續多次沒有找到任何內容的引擎。"
+
+msgid "Empty in a row"
+msgstr "連續無結果"
+
+msgid "No errors recorded since the last restart."
+msgstr "自上次重新啟動以來沒有記錄到錯誤。"
+
+msgid "{n} meanings"
+msgstr "{n} 個釋義"
+
+msgid "Details"
+msgstr "詳細資訊"
+
+msgid "Forecast"
+msgstr "天氣預報"
+
+msgid "Time"
+msgstr "時間"
+
+msgid "Random value generator"
+msgstr "隨機值產生器"
+
+msgid "Statistics functions"
+msgstr "統計函式"
+
+msgid "books"
+msgstr "書籍"
+
+msgid "shopping"
+msgstr "購物"
+
+msgid "Stars"
+msgstr "星號"
+
+msgid "Downloads"
+msgstr "下載次數"
+
+msgid "Duration"
+msgstr "長度"
+
+msgid "Score"
+msgstr "評分"
+
+msgid "This instance does not answer this request."
+msgstr "此站臺不回應此請求。"
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "網址可能有誤，或頁面已移動。您可以直接搜尋想找的內容。"
+
+msgid "Something went wrong"
+msgstr "發生錯誤"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "站臺無法產生此頁面。請稍後再試。"
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "此位址送出的搜尋次數超過了站臺的限制。請在 {time}後再試。"
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "為避免搜尋引擎封鎖此站臺，自動請求會受到限制。"
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS 摘要：「{query}」"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "將此網址加入摘要閱讀器即可訂閱此搜尋。"
+
+msgid "Feed address"
+msgstr "摘要網址"
+
+msgid "Open in {instance}"
+msgstr "在 {instance} 中開啟"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} 個引擎"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} 個站臺在線。"
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} 個檔案"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "約 {n} 項結果"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} 個引擎失敗"

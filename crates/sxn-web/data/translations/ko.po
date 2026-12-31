@@ -1,0 +1,1424 @@
+# Korean translations for PROJECT.
+# Copyright (C) 2022 ORGANIZATION
+# This file is distributed under the same license as the PROJECT project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2022.
+# Markus Heiser <markus.heiser@darmarit.de>, 2022.
+# Sangha Lee <totoriato@gmail.com>, 2022.
+# Soochaehwa <Soochaehwa@shwa.space>, 2022.
+# mystery-z <07juwonc@kakao.com>, 2023.
+# return42 <markus.heiser@darmarit.de>, 2023.
+# return42 <return42@users.noreply.translate.codeberg.org>, 2024, 2025.
+# eaglclaws <eaglclaws@users.noreply.translate.codeberg.org>, 2024, 2025.
+# seonghobae <seonghobae@users.noreply.translate.codeberg.org>, 2024, 2025.
+# Anonymous <anonymous@users.noreply.translate.codeberg.org>, 2025.
+# mystery-z <mystery-z@users.noreply.translate.codeberg.org>, 2025.
+# curtwheeler <curtwheeler@users.noreply.translate.codeberg.org>, 2025.
+# return42 <return42@noreply.codeberg.org>, 2025, 2026.
+# yoonhahwang <yoonhahwang@noreply.codeberg.org>, 2025.
+# choonarine <choonarine@noreply.codeberg.org>, 2025.
+# pywc <pywc@noreply.codeberg.org>, 2025.
+# daemul72 <daemul72@noreply.codeberg.org>, 2026.
+# lugged9922 <lugged9922@noreply.codeberg.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: PROJECT VERSION\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-10-09 19:03+0000\n"
+"PO-Revision-Date: 2026-10-28 05:27+0000\n"
+"Last-Translator: lugged9922 <lugged9922@noreply.codeberg.org>\n"
+"Language: ko\n"
+"Language-Team: Korean <https://translate.codeberg.org/projects/searxng/"
+"searxng/ko/>\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.18.0\n"
+"X-Generator: Weblate 2026.10.1\n"
+
+msgid "without further subgrouping"
+msgstr "미분류"
+
+msgid "other"
+msgstr "기타"
+
+msgid "apps"
+msgstr "앱"
+
+msgid "blogs"
+msgstr "블로그"
+
+msgid "dictionaries"
+msgstr "사전"
+
+msgid "files"
+msgstr "파일"
+
+msgid "general"
+msgstr "일반"
+
+msgid "icons"
+msgstr "아이콘"
+
+msgid "images"
+msgstr "이미지"
+
+msgid "it"
+msgstr "IT"
+
+msgid "lyrics"
+msgstr "가사"
+
+msgid "map"
+msgstr "지도"
+
+msgid "movies"
+msgstr "영화"
+
+msgid "music"
+msgstr "음악"
+
+msgid "news"
+msgstr "뉴스"
+
+msgid "onions"
+msgstr "어니언"
+
+msgid "packages"
+msgstr "패키지"
+
+msgid "q&a"
+msgstr "자주 묻는 질문"
+
+msgid "radio"
+msgstr "라디오"
+
+msgid "repos"
+msgstr "저장소"
+
+msgid "science"
+msgstr "과학"
+
+msgid "scientific publications"
+msgstr "과학 출판물"
+
+msgid "social media"
+msgstr "소셜 미디어"
+
+msgid "software wikis"
+msgstr "소프트웨어 위키"
+
+msgid "stock images"
+msgstr "스톡 이미지"
+
+msgid "translate"
+msgstr "번역"
+
+msgid "tv"
+msgstr "tv"
+
+msgid "videos"
+msgstr "비디오"
+
+msgid "weather"
+msgstr "날씨"
+
+msgid "web"
+msgstr "웹"
+
+msgid "auto"
+msgstr "자동"
+
+msgid "light"
+msgstr "라이트"
+
+msgid "dark"
+msgstr "다크"
+
+msgid "black"
+msgstr "블랙"
+
+msgid "Uptime"
+msgstr "가동 시간"
+
+msgid "About"
+msgstr "정보"
+
+msgid "Average temp."
+msgstr "평균 온도."
+
+msgid "Cloud cover"
+msgstr "운량"
+
+msgid "Condition"
+msgstr "날씨"
+
+msgid "Current condition"
+msgstr "현재 날씨"
+
+msgid "Evening"
+msgstr "저녁"
+
+msgid "Feels like"
+msgstr "체감"
+
+msgid "Humidity"
+msgstr "습도"
+
+msgid "Max temp."
+msgstr "최고 기온"
+
+msgid "Min temp."
+msgstr "최저 기온"
+
+msgid "Morning"
+msgstr "아침"
+
+msgid "Night"
+msgstr "밤"
+
+msgid "Noon"
+msgstr "정오"
+
+msgid "Pressure"
+msgstr "기압"
+
+msgid "Sunrise"
+msgstr "일출"
+
+msgid "Sunset"
+msgstr "일몰"
+
+msgid "Temperature"
+msgstr "기온"
+
+msgid "UV index"
+msgstr "자외선 지수"
+
+msgid "Visibility"
+msgstr "가시도"
+
+msgid "Wind"
+msgstr "풍속"
+
+msgid "Clear sky"
+msgstr "맑은 하늘"
+
+msgid "Partly cloudy"
+msgstr "약간 흐림"
+
+msgid "Cloudy"
+msgstr "흐림"
+
+msgid "Fair"
+msgstr "맑음"
+
+msgid "Fog"
+msgstr "안개"
+
+msgid "Light rain and thunder"
+msgstr "약한 비와 천둥번개"
+
+msgid "Light rain showers and thunder"
+msgstr "약한 소나기와 천둥번개"
+
+msgid "Light rain showers"
+msgstr "약한 소나기"
+
+msgid "Light rain"
+msgstr "약한 비"
+
+msgid "Rain and thunder"
+msgstr "비와 천둥번개"
+
+msgid "Rain showers and thunder"
+msgstr "소나기와 천둥번개"
+
+msgid "Rain showers"
+msgstr "소나기"
+
+msgid "Rain"
+msgstr "비"
+
+msgid "Heavy rain and thunder"
+msgstr "강한 비와 천둥번개"
+
+msgid "Heavy rain showers and thunder"
+msgstr "강한 소나기와 천둥번개"
+
+msgid "Heavy rain showers"
+msgstr "강한 소나기"
+
+msgid "Heavy rain"
+msgstr "강한 비"
+
+msgid "Light sleet and thunder"
+msgstr "약한 진눈깨비와 천둥번개"
+
+msgid "Light sleet showers and thunder"
+msgstr "약한 진눈깨비 소나기와 천둥번개"
+
+msgid "Light sleet showers"
+msgstr "약한 진눈깨비 소나기"
+
+msgid "Light sleet"
+msgstr "약한 진눈깨비"
+
+msgid "Sleet and thunder"
+msgstr "진눈깨비와 천둥번개"
+
+msgid "Sleet showers and thunder"
+msgstr "진눈깨비 소나기와 천둥번개"
+
+msgid "Sleet showers"
+msgstr "진눈깨비 소나기"
+
+msgid "Sleet"
+msgstr "진눈깨비"
+
+msgid "Heavy sleet and thunder"
+msgstr "강한 진눈깨비와 천둥번개"
+
+msgid "Heavy sleet showers and thunder"
+msgstr "강한 진눈깨비 소나기와 천둥번개"
+
+msgid "Heavy sleet showers"
+msgstr "강한 진눈깨비 소나기"
+
+msgid "Heavy sleet"
+msgstr "강한 진눈깨비"
+
+msgid "Light snow and thunder"
+msgstr "약한 눈과 천둥번개"
+
+msgid "Light snow showers and thunder"
+msgstr "약한 소나기눈과 천둥번개"
+
+msgid "Light snow showers"
+msgstr "약한 소나기눈"
+
+msgid "Light snow"
+msgstr "약한 눈"
+
+msgid "Snow and thunder"
+msgstr "눈과 천둥번개"
+
+msgid "Snow showers and thunder"
+msgstr "소나기눈과 천둥번개"
+
+msgid "Snow showers"
+msgstr "소나기눈"
+
+msgid "Snow"
+msgstr "눈"
+
+msgid "Heavy snow and thunder"
+msgstr "폭설과 천둥번개"
+
+msgid "Heavy snow showers and thunder"
+msgstr "강한 소나기눈과 천둥번개"
+
+msgid "Heavy snow showers"
+msgstr "강한 소나기눈"
+
+msgid "Heavy snow"
+msgstr "폭설"
+
+msgid "subscribers"
+msgstr "구독자"
+
+msgid "posts"
+msgstr "글"
+
+msgid "active users"
+msgstr "활동 사용자"
+
+msgid "comments"
+msgstr "댓글"
+
+msgid "user"
+msgstr "사용자"
+
+msgid "community"
+msgstr "커뮤니티"
+
+msgid "points"
+msgstr "점수"
+
+msgid "title"
+msgstr "제목"
+
+msgid "author"
+msgstr "작성자"
+
+msgid "open"
+msgstr "열기"
+
+msgid "closed"
+msgstr "닫힘"
+
+msgid "answered"
+msgstr "응답"
+
+msgid "No item found"
+msgstr "검색 결과가 없습니다"
+
+msgid "Source"
+msgstr "소스"
+
+msgid "Error loading the next page"
+msgstr "다음 페이지를 로드하는 동안 오류가 발생했습니다"
+
+msgid "close"
+msgstr "닫기"
+
+msgid "How to navigate SearXNG with hotkeys"
+msgstr "단축키로 SearXNG를 탐색하는 방법"
+
+msgid "Control"
+msgstr "제어"
+
+msgid "Results"
+msgstr "결과"
+
+msgid "Navigation"
+msgstr "탐색"
+
+msgid "Other"
+msgstr "기타"
+
+msgid "remove focus from the focused input"
+msgstr "입력란 포커스 해제"
+
+msgid "copy url of the selected result to the clipboard"
+msgstr "선택한 결과의 URL을 클립보드에 복사"
+
+msgid "toggle help window"
+msgstr "도움말 창 전환"
+
+msgid "focus on the search input"
+msgstr "검색창에 포커스"
+
+msgid "go to next page"
+msgstr "다음 페이지로"
+
+msgid "open search result"
+msgstr "검색 결과 열기"
+
+msgid "go to previous page"
+msgstr "이전 페이지로"
+
+msgid "reload page from the server"
+msgstr "서버에서 페이지 다시 불러오기"
+
+msgid "open the result in a new tab"
+msgstr "새 탭에서 결과 열기"
+
+msgid "select previous search result"
+msgstr "이전 검색 결과 선택"
+
+msgid "select next search result"
+msgstr "다음 검색 결과 선택"
+
+msgid "scroll one page up"
+msgstr "한 화면 위로 스크롤"
+
+msgid "scroll half a page down"
+msgstr "반 화면 아래로 스크롤"
+
+msgid "scroll one page down"
+msgstr "한 화면 아래로 스크롤"
+
+msgid "scroll to the top of the page"
+msgstr "맨 위로 스크"
+
+msgid "scroll half a page up"
+msgstr "반 화면 위로 스크롤"
+
+msgid "scroll to the bottom of the page"
+msgstr "맨 아래로 스크롤"
+
+msgid "Invalid settings, please edit your preferences"
+msgstr "잘못된 설정입니다, 설정을 수정하세요"
+
+msgid "Invalid settings"
+msgstr "잘못된 설정"
+
+msgid "search error"
+msgstr "검색 오류"
+
+msgid "timeout"
+msgstr "대기 시간"
+
+msgid "parsing error"
+msgstr "구문 분석 오류"
+
+msgid "HTTP protocol error"
+msgstr "HTTP 프로토콜 오류"
+
+msgid "network error"
+msgstr "네트워크 오류"
+
+msgid "SSL error: certificate validation has failed"
+msgstr "SSL 에러: 인증서 무효"
+
+msgid "unexpected crash"
+msgstr "예상치 못한 충돌"
+
+msgid "HTTP error"
+msgstr "HTTP 오류"
+
+msgid "HTTP connection error"
+msgstr "HTTP 연결 오류"
+
+msgid "proxy error"
+msgstr "프록시 오류"
+
+msgid "CAPTCHA"
+msgstr "CAPTCHA"
+
+msgid "too many requests"
+msgstr "너무 많은 요청"
+
+msgid "access denied"
+msgstr "액세스 거부"
+
+msgid "server API error"
+msgstr "서버 API 오류"
+
+msgid "Suspended"
+msgstr "중단됨"
+
+#, python-brace-format
+msgid "{minutes} minute(s) ago"
+msgstr "{minutes}분 전"
+
+#, python-brace-format
+msgid "{hours} hour(s), {minutes} minute(s) ago"
+msgstr "{hours}시간 {minutes}분 전"
+
+msgid "Generate different random values"
+msgstr "다른 난수 생성"
+
+#, python-brace-format
+msgid "Compute {func} of the arguments"
+msgstr "인수들의 {func}를 계산하세요"
+
+#, python-brace-format
+msgid "Posted by {author}"
+msgstr "작성자: {author}"
+
+msgid "Show route in map .."
+msgstr "지도에서 경로 표시 .."
+
+#, python-brace-format
+msgid "{title} (OBSOLETE)"
+msgstr "{title} (사용되지 않음)"
+
+msgid "This entry has been superseded by"
+msgstr "이 항목은 다음으로 대체되었습니다"
+
+msgid "Channel"
+msgstr "채널"
+
+msgid "bitrate"
+msgstr "비트 레이트"
+
+msgid "votes"
+msgstr "표"
+
+msgid "clicks"
+msgstr "클릭"
+
+#, python-brace-format
+msgid ""
+"{numCitations} citations from the year {firstCitationVelocityYear} to "
+"{lastCitationVelocityYear}"
+msgstr ""
+"{firstCitationVelocityYear}년부터 {lastCitationVelocityYear}년까지의 "
+"{numCitations}회 인용"
+
+msgid ""
+"Could not read that image url. This may be due to an unsupported file "
+"format. TinEye only supports images that are JPEG, PNG, GIF, BMP, TIFF or"
+" WebP."
+msgstr ""
+"이미지 주소를 읽을 수 없습니다. 파일 포맷을 지원하지 않아 발생하는 문제일 수도 있습니다. TinEye는 JPEG, PNG, "
+"GIF, BMP, TIFF 그리고 WebP 이미지만 지원합니다."
+
+msgid ""
+"The image is too simple to find matches. TinEye requires a basic level of"
+" visual detail to successfully identify matches."
+msgstr ""
+"이미지가 너무 단순해 일치하는 항목을 찾을 수 없습니다. TinEye가 일치하는 이미지를 성공적으로 식별하기 위해선 최소 수준의 "
+"시각적 정보가 필요합니다;."
+
+msgid "The image could not be downloaded."
+msgstr "다운로드할 수 없는 이미지입니다."
+
+msgid "Language"
+msgstr "언어"
+
+msgid "Book rating"
+msgstr "책 평점"
+
+msgid "File quality"
+msgstr "파일 품질"
+
+msgid "Ahmia blacklist"
+msgstr "Ahmia 블랙리스트"
+
+msgid "Filter out onion results that appear in Ahmia's blacklist."
+msgstr "Onion 검색 결과중 Ahmia 블랙리스트에 포함된 페이지를 제외합니다."
+
+msgid "Calculator"
+msgstr "계산기"
+
+msgid "Parses and solves mathematical expressions."
+msgstr "수식들을 분석하고 풀이합니다."
+
+msgid "Hash plugin"
+msgstr "해시 플러그인"
+
+msgid ""
+"Converts strings to different hash digests. Available functions: md5, "
+"sha1, sha224, sha256, sha384, sha512."
+msgstr "문자열을 해시값으로 변환합니다. 이용 가능한 함수: md5, sha1, sha224, sha256, sha384, sha512."
+
+msgid "hash digest"
+msgstr "해시 다이제스트"
+
+msgid "Hostnames plugin"
+msgstr "호스트 이름 플러그인"
+
+msgid "Rewrite hostnames and remove or prioritize results based on the hostname"
+msgstr "호스트명을 덮어씌우고 호스트명을 기준으로 결과를 제거하거나 우선순위를 지정합니다"
+
+msgid "Infinite scroll"
+msgstr "무한 스크롤"
+
+msgid ""
+"Automatically loads the next page when scrolling to bottom of the current"
+" page"
+msgstr "페이지 가장 밑으로 스크롤 시 자동으로 다음 페이지 로드하기"
+
+msgid "Open Access DOI rewrite"
+msgstr "오픈 액세스 DOI 재작성"
+
+msgid ""
+"Avoid paywalls by redirecting to open-access versions of publications "
+"when available"
+msgstr "가능한 경우 공개 액세스 버전의 출판물로 리디렉션하여 페이월 방지"
+
+msgid "Self Information"
+msgstr "본인 정보"
+
+msgid ""
+"Displays your IP if the query is \"ip\" and your user agent if the query "
+"is \"user-agent\"."
+msgstr "쿼리가 'ip'이면 사용자의 IP를 표시하고, 'user-agent'이면 사용자 에이전트를 표시합니다."
+
+msgid "Your IP is: "
+msgstr "당신의 IP는: "
+
+msgid "Your user-agent is: "
+msgstr "당신의 사용자 에이전트는: "
+
+msgid "Timezones plugin"
+msgstr "시간대역 (타임존) 플러그인"
+
+msgid "Display the current time on different time zones."
+msgstr "현재 시간을 다른 시간대로 표시합니다."
+
+msgid "Tor check plugin"
+msgstr "Tor 검사 플러그인"
+
+msgid ""
+"This plugin checks if the address of the request is a Tor exit-node, and "
+"informs the user if it is; like check.torproject.org, but from SearXNG."
+msgstr ""
+"이 플러그인은 요청의 주소가 토르 출구 노드 인지 확인하고 사용자에게 check.torproject.org와 같이 "
+"SearchXNG의 주소인지 알려줍니다."
+
+msgid "Could not download the list of Tor exit-nodes from"
+msgstr "Tor 출구 노드 목록을 다운로드할 수 없습니다"
+
+msgid "You are using Tor and it looks like you have the external IP address"
+msgstr "Tor를 사용 중이며 외부 IP 주소를 가진 것으로 보입니다"
+
+msgid "You are not using Tor and you have the external IP address"
+msgstr "Tor를 사용하고 있지 않으며 외부 IP 주소를 가지고 있습니다"
+
+msgid "Tracker URL remover"
+msgstr "추적기 URL 제거기"
+
+msgid "Remove trackers arguments from the returned URL"
+msgstr "반환된 URL에서 추적기 매개변수 제거"
+
+msgid "Unit converter plugin"
+msgstr "단위 변환 플러그인"
+
+msgid "Convert between units"
+msgstr "단위 환산"
+
+#, python-brace-format
+msgid "{location}: {temperature}, {condition}"
+msgstr "{location}: {temperature}, {condition}"
+
+msgid "Page not found"
+msgstr "페이지를 찾을 수 없음"
+
+#, python-format
+msgid "Go to %(search_page)s."
+msgstr "%(search_page)s로 이동합니다."
+
+msgid "search page"
+msgstr "검색 페이지"
+
+msgid "Donate"
+msgstr "기부"
+
+msgid "Preferences"
+msgstr "설정"
+
+msgid "Powered by"
+msgstr "Powered by"
+
+msgid "a privacy-respecting, open metasearch engine"
+msgstr "개인정보를 존중하는 개방형 메타 검색 엔진"
+
+msgid "Source code"
+msgstr "소스 코드"
+
+msgid "Issue tracker"
+msgstr "이슈 트래커"
+
+msgid "Engine stats"
+msgstr "검색 엔진 상태"
+
+msgid "Public instances"
+msgstr "공개 인스턴스"
+
+msgid "Privacy policy"
+msgstr "개인 정보 정책"
+
+msgid "Contact instance maintainer"
+msgstr "인스턴스 관리자에게 문의"
+
+msgid "Click on the magnifier to perform search"
+msgstr "돋보기를 클릭하여 검색을 시작하세요"
+
+msgid "Length"
+msgstr "길이"
+
+msgid "Views"
+msgstr "조회수"
+
+msgid "Author"
+msgstr "저자"
+
+msgid "cached"
+msgstr "캐시"
+
+msgid "No HTTPS"
+msgstr "HTTPS 없음"
+
+msgid "View error logs and submit a bug report"
+msgstr "오류 로그 보기 및 버그 보고서 제출"
+
+msgid "!bang for this engine"
+msgstr "이 검색 엔진을 사용하기 위해 !bang"
+
+msgid "!bang for its categories"
+msgstr "카테고리 사용을 위해 !bang"
+
+msgid "Median"
+msgstr "중앙값"
+
+msgid "P80"
+msgstr "P80"
+
+msgid "P95"
+msgstr "P95"
+
+msgid "Errors:"
+msgstr "오류:"
+
+msgid ""
+"This is a preview of the settings used by the 'Search URL' you used to "
+"get here."
+msgstr "이는 사용자가 이 페이지에 접속하기 위해 사용한 '검색 URL'에서 사용되는 설정의 미리보기입니다."
+
+msgid "Press save to copy these preferences to your browser."
+msgstr "이 설정을 브라우저에 복사하려면 '저장'을 누르세요."
+
+msgid "Click here to view your browser preferences instead:"
+msgstr "브라우저 설정을 확인하려면 여기를 클릭하세요:"
+
+msgid "General"
+msgstr "일반"
+
+msgid "Default categories"
+msgstr "기본 카테고리"
+
+msgid "User interface"
+msgstr "사용자 인터페이스"
+
+msgid "Privacy"
+msgstr "개인정보 보호"
+
+msgid "Engines"
+msgstr "검색엔진"
+
+msgid "Currently used search engines"
+msgstr "현재 사용중인 검색 엔진"
+
+msgid "Special Queries"
+msgstr "특수 쿼리"
+
+msgid "Cookies"
+msgstr "쿠키"
+
+msgid "Info"
+msgstr "정보"
+
+msgid "Back to top"
+msgstr "위로 돌아가기"
+
+msgid "Previous page"
+msgstr "이전 페이지"
+
+msgid "Next page"
+msgstr "다음 페이지"
+
+msgid "Display the front page"
+msgstr "첫 페이지 표시"
+
+msgid "Search for..."
+msgstr "다음을 검색..."
+
+msgid "clear"
+msgstr "지우기"
+
+msgid "search"
+msgstr "검색"
+
+msgid "There is currently no data available. "
+msgstr "데이터가 존재하지 않습니다. "
+
+msgid "Engine name"
+msgstr "검색엔진 이름"
+
+msgid "Scores"
+msgstr "점수"
+
+msgid "Result count"
+msgstr "결과 개수"
+
+msgid "Response time"
+msgstr "응답시간"
+
+msgid "Reliability"
+msgstr "신뢰성"
+
+msgid "Total"
+msgstr "합계"
+
+msgid "HTTP"
+msgstr "HTTP"
+
+msgid "Processing"
+msgstr "처리"
+
+msgid "Warnings"
+msgstr "경고"
+
+msgid "Errors and exceptions"
+msgstr "에러와 예외"
+
+msgid "Exception"
+msgstr "예외"
+
+msgid "Message"
+msgstr "메시지"
+
+msgid "Percentage"
+msgstr "백분율"
+
+msgid "Parameter"
+msgstr "매개변수"
+
+msgid "Filename"
+msgstr "파일명"
+
+msgid "Function"
+msgstr "함수"
+
+msgid "Code"
+msgstr "코드"
+
+msgid "Examples"
+msgstr "예시"
+
+msgid "Definitions"
+msgstr "정의"
+
+msgid "Synonyms"
+msgstr "동의어"
+
+msgid "Feels Like"
+msgstr "체감 온도"
+
+msgid "Answers"
+msgstr "답변"
+
+msgid "Download results"
+msgstr "검색결과 다운로드"
+
+msgid "Try searching for:"
+msgstr "다음을 검색 해보세요:"
+
+msgid "Messages from the search engines"
+msgstr "검색 엔진에서 발생한 메시지"
+
+msgid "seconds"
+msgstr "초단위"
+
+msgid "Search URL"
+msgstr "검색 URL"
+
+msgid "Copied"
+msgstr "복사됨"
+
+msgid "Copy"
+msgstr "복사하기"
+
+msgid "Suggestions"
+msgstr "제안"
+
+msgid "Search language"
+msgstr "검색 언어"
+
+msgid "Default language"
+msgstr "기본 언어"
+
+msgid "Auto-detect"
+msgstr "자동 감지"
+
+msgid "SafeSearch"
+msgstr "세이프서치"
+
+msgid "Strict"
+msgstr "엄격"
+
+msgid "Moderate"
+msgstr "보통"
+
+msgid "None"
+msgstr "없음"
+
+msgid "Time range"
+msgstr "기간"
+
+msgid "Anytime"
+msgstr "모든 날짜"
+
+msgid "Last day"
+msgstr "지난 1일"
+
+msgid "Last week"
+msgstr "지난 1주"
+
+msgid "Last month"
+msgstr "지난 1개월"
+
+msgid "Last year"
+msgstr "지난 1년"
+
+msgid "Information!"
+msgstr "알림!"
+
+msgid "currently, there are no cookies defined."
+msgstr "현재 정의된 쿠기가 없습니다."
+
+msgid "Sorry!"
+msgstr "죄송합니다!"
+
+msgid "No results were found. You can try to:"
+msgstr "검색 결과 없음. 다음을 시도해 보세요:"
+
+msgid "There are no more results. You can try to:"
+msgstr "더 이상 결과가 없습니다. 다음을 시도하십시오:"
+
+msgid "Refresh the page."
+msgstr "페이지를 새로고침 하세요."
+
+msgid "Search for another query or select another category (above)."
+msgstr "다른 검색어를 사용하거나 위에서 다른 카테고리를 선택해 주세요."
+
+msgid "Change the search engine used in the preferences:"
+msgstr "설정에서 사용할 검색엔진 바꾸기:"
+
+msgid "Switch to another instance:"
+msgstr "다른 인스터스를 사용해 주세요:"
+
+msgid "Search for another query or select another category."
+msgstr "새 검색어를 찾아보거나 다른 분류를 선택하십시오."
+
+msgid "Go back to the previous page using the previous page button."
+msgstr "이전 페이지 버튼으로 이전 페이지로 돌아가십시오."
+
+msgid "Allow"
+msgstr "허용"
+
+msgid "Keywords (first word in query)"
+msgstr "키워드 (쿼리의 첫 번째 단어)"
+
+msgid "Name"
+msgstr "이름"
+
+msgid "Description"
+msgstr "설명"
+
+msgid "This is the list of SearXNG's instant answering modules."
+msgstr "SearXNG의 즉각응답 모듈 목록입니다."
+
+msgid "This is the list of plugins."
+msgstr "플러그인 목록입니다."
+
+msgid "Autocomplete"
+msgstr "자동 완성"
+
+msgid "Show possible queries as you type"
+msgstr "입력하는 동안 검색어 예측"
+
+msgid "Center Alignment"
+msgstr "중앙 정렬"
+
+msgid "Display results in the center of the page (Oscar layout)."
+msgstr "결과를 페이지 중앙에 표시합니다 (Oscar 레이아웃)."
+
+msgid ""
+"This is the list of cookies and their values SearXNG is storing on your "
+"computer."
+msgstr "SearXNG이 컴퓨터에 저장하는 쿠키 목록입니다."
+
+msgid "With this list, you can assess the transparency of SearXNG."
+msgstr "이 목록을 이용하여, SearXNG의 투명성을 평가할 수 있습니다."
+
+msgid "Cookie name"
+msgstr "쿠키 이름"
+
+msgid "Value"
+msgstr "값"
+
+msgid "Search URL of the currently saved preferences"
+msgstr "현재 설정이 적용된 검색 URL"
+
+msgid ""
+"Note: specifying custom settings in the search URL can reduce privacy by "
+"leaking data to the clicked result sites."
+msgstr "검색 URL에 사용자 설정을 명시하면 결과 사이트에 데이터가 유출되어 사생활 보호가 약해질 수 있습니다."
+
+msgid "URL to restore your preferences in another browser"
+msgstr "다른 브라우저에서 설정을 복구하기 위한 URL"
+
+msgid ""
+"A URL containing your preferences. This URL can be used to restore your "
+"settings on a different device."
+msgstr "환경설정을 포함하고 있는 URL. 이 URL은 환경설정을 다른 기기에 적용하기 위해 사용할 수 있습니다."
+
+msgid "Copy preferences hash"
+msgstr "설정 해시 복사"
+
+msgid "Insert copied preferences hash (without URL) to restore"
+msgstr "(URL 제외하여) 설정 해시를 복사해 복원"
+
+msgid "Preferences hash"
+msgstr "설정 해시"
+
+msgid "DOI Resolver"
+msgstr "DOI 리졸버"
+
+msgid ""
+"This tab does not exist in the user interface, but you can search with "
+"these engines via !bangs."
+msgstr "이 탭은 사용자 인터페이스에 존재하지 않지만, !bangs를 통해 다음 엔진들로 검색할 수 있습니다."
+
+msgid "Enable all"
+msgstr "모두 적용"
+
+msgid "Disable all"
+msgstr "모두 해제"
+
+msgid "!bang"
+msgstr "!bang"
+
+msgid "Weight"
+msgstr "무게"
+
+msgid "Max time"
+msgstr "최대시간"
+
+msgid "Favicon Resolver"
+msgstr "파비콘 리졸버"
+
+msgid "Display favicons near search results"
+msgstr "검색 결과 옆에 파비콘 표시하기"
+
+msgid ""
+"These settings are stored in your cookies. This allows us not to store "
+"this data about you."
+msgstr "이 설정은 사용자의 쿠키에 저장되어 있습니다. 이것은 저희가 사용자의 데이터를 수집하지 않기 위함입니다."
+
+msgid "These cookies serve your sole convenience; we don't use them to track you."
+msgstr "이 쿠키는 사용자의 편의를 위하여 존재합니다. 이 쿠키는 사용자를 추적하기 위해 사용되지 않습니다."
+
+msgid "Save"
+msgstr "저장"
+
+msgid "Reset defaults"
+msgstr "기본값 복원"
+
+msgid "Back"
+msgstr "뒤로"
+
+msgid "Hotkeys"
+msgstr "단축키"
+
+msgid "Vim-like"
+msgstr "vim 형식"
+
+msgid ""
+"Navigate search results with hotkeys (JavaScript required). Press \"h\" "
+"key on main or result page to get help."
+msgstr ""
+"단축키를 이용해 검색결과를 탐색합니다 (Javascript 필요). 검색결과 페이지나 홈페이지에서 'h'를 눌러 도움말을 볼수 "
+"있습니다."
+
+msgid "Image proxy"
+msgstr "이미지 우회"
+
+msgid "Proxy image results through SearXNG"
+msgstr "SearXNG를 통해 중개된 이미지 검색결과"
+
+msgid "What language do you prefer for search?"
+msgstr "어떤 언어로 검색하시겠습니까?"
+
+msgid "Choose Auto-detect to let SearXNG detect the language of your query."
+msgstr "SearXNG가 검색 언어를 자동감지 할 수 있도록 자동감지를 선택해 주세요."
+
+msgid "HTTP Method"
+msgstr "HTTP 메소드"
+
+msgid "Change how forms are submitted"
+msgstr "요청이 전송되는 방법을 변경합니다"
+
+msgid "Query in the page's title"
+msgstr "페이지 제목에 검색어 표시"
+
+msgid ""
+"When enabled, the result page's title contains your query. Your browser "
+"can record this title"
+msgstr "활성화 할 경우, 결과 페이지 제목에 검색어가 표시 됩니다. 페이지 제목은 브라우저가 기록할 수 있습니다"
+
+msgid "Results in new tabs"
+msgstr "새 탭에 결과 표시하기"
+
+msgid "Open result links in new browser tabs"
+msgstr "새로운 탭에서 결과 링크 열기"
+
+msgid "Filter content"
+msgstr "콘텐츠 필터링"
+
+msgid "Search on category select"
+msgstr "특정 카테고리 검색"
+
+msgid ""
+"Perform a search immediately if a category is selected. Disable to select"
+" multiple categories"
+msgstr "카테고리 하나 선택 시 즉시 검색하기. 여러 카테고리를 선택하려면 비활성화하세요"
+
+msgid "Theme"
+msgstr "테마"
+
+msgid "Change the layout of SearXNG"
+msgstr "SearXNG의 레이아웃 변경"
+
+msgid "Theme style"
+msgstr "테마 스타일"
+
+msgid "Choose auto to follow your browser settings"
+msgstr "'자동'을 선택하면 브라우저 기본설정에 맞춥니다"
+
+msgid "Engine tokens"
+msgstr "엔진토큰"
+
+msgid "Access tokens for private engines"
+msgstr "사유 검색 엔진 엑세스 토큰"
+
+msgid "Interface language"
+msgstr "인터페이스 언어"
+
+msgid "Change the language of the layout"
+msgstr "레이아웃 언어 변경"
+
+msgid "URL formatting"
+msgstr "URL 형식"
+
+msgid "Pretty"
+msgstr "상당한"
+
+msgid "Full"
+msgstr "가득 찬"
+
+msgid "Host"
+msgstr "호스트"
+
+msgid "Change result URL formatting"
+msgstr "URL 포맷 변경"
+
+msgid "Repository"
+msgstr "저장소"
+
+msgid "show media"
+msgstr "미디어 표시"
+
+msgid "hide media"
+msgstr "미디어 숨기기"
+
+msgid "This site did not provide any description."
+msgstr "사이트에서 소개를 제공하지 않았습니다."
+
+msgid "Filesize"
+msgstr "파일 크기"
+
+msgid "Date"
+msgstr "날짜"
+
+msgid "Type"
+msgstr "분류"
+
+msgid "Download"
+msgstr "다운로드"
+
+msgid "Resolution"
+msgstr "해상도"
+
+msgid "Image formats"
+msgstr "이미지 형식"
+
+msgid "original format"
+msgstr "원본 형식"
+
+msgid "View source"
+msgstr "소스 보기"
+
+msgid "address"
+msgstr "주소"
+
+msgid "show map"
+msgstr "지도 표시"
+
+msgid "hide map"
+msgstr "지도 숨기기"
+
+msgid "Version"
+msgstr "버전"
+
+msgid "Maintainer"
+msgstr "관리자"
+
+msgid "Updated at"
+msgstr "갱신 시각"
+
+msgid "Tags"
+msgstr "태그"
+
+msgid "Popularity"
+msgstr "인기"
+
+msgid "License"
+msgstr "라이선스"
+
+msgid "Project"
+msgstr "프로젝트"
+
+msgid "Project homepage"
+msgstr "프로젝트 홈페이지"
+
+msgid "Published date"
+msgstr "발행일"
+
+msgid "Journal"
+msgstr "발행처"
+
+msgid "Editor"
+msgstr "편집자"
+
+msgid "Publisher"
+msgstr "발행자"
+
+msgid "DOI"
+msgstr "DOI"
+
+msgid "ISSN"
+msgstr "ISSN"
+
+msgid "ISBN"
+msgstr "ISBN"
+
+msgid "PDF"
+msgstr "PDF"
+
+msgid "HTML"
+msgstr "HTML"
+
+msgid "magnet link"
+msgstr "마그넷 링크"
+
+msgid "torrent file"
+msgstr "토렌트 파일"
+
+msgid "Seeder"
+msgstr "시드"
+
+msgid "Leecher"
+msgstr "리치"
+
+msgid "Number of Files"
+msgstr "파일 개수"
+
+msgid "show video"
+msgstr "비디오 표시"
+
+msgid "hide video"
+msgstr "비디오 숨기기"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

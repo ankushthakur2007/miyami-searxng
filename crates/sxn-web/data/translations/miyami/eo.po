@@ -1,0 +1,423 @@
+# miyami's own interface texts in eo (the msgids upstream's catalog does not have).
+# Machine translated: corrections and better wordings are welcome.
+# Keep the placeholders ({n}, {engine}) as they are and write no HTML.
+msgid ""
+msgstr ""
+"Language: eo\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+msgid "Skip to content"
+msgstr "Salti al la enhavo"
+
+msgid "Menu"
+msgstr "Menuo"
+
+msgid "Main"
+msgstr "Ĉefa navigado"
+
+msgid "Switch theme"
+msgstr "Ŝanĝi etoson"
+
+msgid "a metasearch engine. No tracking, no profile, no ads."
+msgstr "metaserĉilo. Sen spurado, sen profilo, sen reklamoj."
+
+msgid "Footer"
+msgstr "Piedlinio"
+
+msgid "Search syntax"
+msgstr "Serĉa sintakso"
+
+msgid "Previous image"
+msgstr "Antaŭa bildo"
+
+msgid "Next image"
+msgstr "Sekva bildo"
+
+msgid "Visit page"
+msgstr "Viziti la paĝon"
+
+msgid "Open image"
+msgstr "Malfermi bildon"
+
+msgid "Remove {host}"
+msgstr "Forigi {host}"
+
+msgid "Loading more results…"
+msgstr "Ŝargas pliajn rezultojn…"
+
+msgid "Page {n}"
+msgstr "Paĝo {n}"
+
+msgid "Page {n} loaded"
+msgstr "Paĝo {n} ŝargita"
+
+msgid "Retry"
+msgstr "Reprovi"
+
+msgid "loading…"
+msgstr "ŝargas…"
+
+msgid "no preview"
+msgstr "neniu antaŭrigardo"
+
+msgid "The original could not be loaded"
+msgstr "Ne eblis ŝargi la originalon"
+
+msgid "Error {status}"
+msgstr "Eraro {status}"
+
+msgid "Search the web."
+msgstr "Serĉu en la reto."
+
+msgid "{bang} picks an engine"
+msgstr "{bang} elektas serĉilon"
+
+msgid "{bang} a category"
+msgstr "{bang} kategorion"
+
+msgid "{lang} a language"
+msgstr "{lang} lingvon"
+
+msgid "{timeout} a timeout"
+msgstr "{timeout} tempolimon"
+
+msgid "Your feed"
+msgstr "Via fluo"
+
+msgid "Add an RSS or Atom feed…"
+msgstr "Aldoni RSS- aŭ Atom-fluon…"
+
+msgid "RSS or Atom feed URL"
+msgstr "URL de RSS- aŭ Atom-fluo"
+
+msgid "Add"
+msgstr "Aldoni"
+
+msgid "No feeds yet. Paste the address of an RSS or Atom feed."
+msgstr "Ankoraŭ neniu fluo. Algluu la adreson de RSS- aŭ Atom-fluo."
+
+msgid "Recent searches"
+msgstr "Lastaj serĉoj"
+
+msgid "Engine shortcuts ({n})"
+msgstr "Mallongigoj de serĉiloj ({n})"
+
+msgid "Pages"
+msgstr "Paĝoj"
+
+msgid "The public SearXNG instances that are online right now (the list comes from {link}). Open one to search there, or use {bang} here to let miyami ask them for you."
+msgstr "La publikaj SearXNG-instancoj, kiuj nun estas enretaj (la listo venas de {link}). Malfermu unu por serĉi tie, aŭ uzu {bang} ĉi tie por ke miyami demandu ilin por vi."
+
+msgid "Instance"
+msgstr "Instanco"
+
+msgid "{seconds} s"
+msgstr "{seconds} s"
+
+msgid "{n} %"
+msgstr "{n} %"
+
+msgid "Search there"
+msgstr "Serĉi tie"
+
+msgid "The catalogue of searx.space is not reachable right now. Try again in a minute."
+msgstr "La katalogo de searx.space nun ne estas atingebla. Reprovu post unu minuto."
+
+msgid "Categories"
+msgstr "Kategorioj"
+
+msgid "Show details"
+msgstr "Montri detalojn"
+
+msgid "More facts"
+msgstr "Pliaj faktoj"
+
+msgid "Official website"
+msgstr "Oficiala retejo"
+
+msgid "Found by"
+msgstr "Trovita de"
+
+msgid "Image results"
+msgstr "Bildaj rezultoj"
+
+msgid "Format"
+msgstr "Formato"
+
+msgid "View image: {title}"
+msgstr "Vidi bildon: {title}"
+
+msgid "No images for “{query}”"
+msgstr "Neniuj bildoj por “{query}”"
+
+msgid "The image engines found nothing. Try other words, or search in"
+msgstr "La bildoserĉiloj trovis nenion. Provu aliajn vortojn, aŭ serĉu en"
+
+msgid "Video results"
+msgstr "Videaj rezultoj"
+
+msgid "Play {title}"
+msgstr "Ludi {title}"
+
+msgid "No videos for “{query}”"
+msgstr "Neniuj videoj por “{query}”"
+
+msgid "The video engines found nothing. Try other words, or search in"
+msgstr "La videoserĉiloj trovis nenion. Provu aliajn vortojn, aŭ serĉu en"
+
+msgid "Search query"
+msgstr "Serĉopeto"
+
+msgid "Sections"
+msgstr "Sekcioj"
+
+msgid "Plugins"
+msgstr "Kromprogramoj"
+
+msgid "Preferences saved."
+msgstr "Agordoj konservitaj."
+
+msgid "The tab a search starts in"
+msgstr "La langeto, en kiu serĉo komenciĝas"
+
+msgid "Opens the open-access version of a paper when there is one"
+msgstr "Malfermas la libere alireblan version de artikolo, se ĝi ekzistas"
+
+msgid "Limit the results by their age"
+msgstr "Limigi la rezultojn laŭ ilia aĝo"
+
+msgid "Behaviour"
+msgstr "Konduto"
+
+msgid "Leaks"
+msgstr "Datumlikoj"
+
+msgid "An engine can be switched off in one category and stay on in another."
+msgstr "Serĉilo povas esti malŝaltita en unu kategorio kaj ŝaltita en alia."
+
+msgid "Bangs"
+msgstr "Bangoj"
+
+msgid "{bangs} pick engines for one search."
+msgstr "{bangs} elektas serĉilojn por unu serĉo."
+
+msgid "pages"
+msgstr "paĝoj"
+
+msgid "{n} off"
+msgstr "{n} malŝaltitaj"
+
+msgid "Supports"
+msgstr "Subtenas"
+
+msgid "{engine} in {category}"
+msgstr "{engine} en {category}"
+
+msgid "Always on: the first word of the query asks them."
+msgstr "Ĉiam ŝaltitaj: la unua vorto de la serĉopeto vokas ilin."
+
+msgid "The same value, to paste below on another device"
+msgstr "La sama valoro, por alglui ĉi-sube en alia aparato"
+
+msgid "Paste a copied hash, then save"
+msgstr "Algluu kopiitan haketaĵon kaj konservu"
+
+msgid "Data"
+msgstr "Datumoj"
+
+msgid "Show all {n} rows"
+msgstr "Montri ĉiujn {n} vicojn"
+
+msgid "Coordinates"
+msgstr "Koordinatoj"
+
+msgid "Package"
+msgstr "Pako"
+
+msgid "Results for “{query}”"
+msgstr "Rezultoj por “{query}”"
+
+msgid "Filters"
+msgstr "Filtriloj"
+
+msgid "No engine answered"
+msgstr "Neniu serĉilo respondis"
+
+msgid "The engines below did not answer in time or returned an error."
+msgstr "La ĉi-subaj serĉiloj ne respondis ĝustatempe aŭ redonis eraron."
+
+msgid "Try again"
+msgstr "Provu denove"
+
+msgid "Engine errors"
+msgstr "Eraroj de serĉiloj"
+
+msgid "No results for “{query}”"
+msgstr "Neniuj rezultoj por “{query}”"
+
+msgid "Check the spelling."
+msgstr "Kontrolu la literumadon."
+
+msgid "Search all engines for “{query}”"
+msgstr "Serĉi “{query}” en ĉiuj serĉiloj"
+
+msgid "Search in"
+msgstr "Serĉi en"
+
+msgid "Engines: {n} answered"
+msgstr "Serĉiloj: {n} respondis"
+
+msgid "in {seconds} s"
+msgstr "en {seconds} s"
+
+msgid "{n} failed"
+msgstr "{n} malsukcesis"
+
+msgid "Status"
+msgstr "Stato"
+
+msgid "ok"
+msgstr "bone"
+
+msgid "Page"
+msgstr "Paĝo"
+
+msgid "Pagination"
+msgstr "Paĝumado"
+
+msgid "About this search"
+msgstr "Pri ĉi tiu serĉo"
+
+msgid "Since the last restart of this instance."
+msgstr "Ekde la lasta restarto de ĉi tiu instanco."
+
+msgid "Searches"
+msgstr "Serĉoj"
+
+msgid "Success"
+msgstr "Sukcesoj"
+
+msgid "Errors"
+msgstr "Eraroj"
+
+msgid "Empty"
+msgstr "Malplenaj"
+
+msgid "Total time"
+msgstr "Suma tempo"
+
+msgid "Last call"
+msgstr "Lasta voko"
+
+msgid "Last error"
+msgstr "Lasta eraro"
+
+msgid "{n} in a row"
+msgstr "{n} sinsekve"
+
+msgid "Engines that failed, are suspended or found nothing several times in a row during the last searches."
+msgstr "Serĉiloj, kiuj dum la lastaj serĉoj malsukcesis, estas paŭzigitaj aŭ plurfoje sinsekve trovis nenion."
+
+msgid "Empty in a row"
+msgstr "Malplenaj sinsekve"
+
+msgid "No errors recorded since the last restart."
+msgstr "Neniuj eraroj registritaj ekde la lasta restarto."
+
+msgid "{n} meanings"
+msgstr "{n} signifoj"
+
+msgid "Details"
+msgstr "Detaloj"
+
+msgid "Forecast"
+msgstr "Prognozo"
+
+msgid "Time"
+msgstr "Tempo"
+
+msgid "Random value generator"
+msgstr "Generilo de hazardaj valoroj"
+
+msgid "Statistics functions"
+msgstr "Statistikaj funkcioj"
+
+msgid "books"
+msgstr "libroj"
+
+msgid "shopping"
+msgstr "aĉetado"
+
+msgid "Stars"
+msgstr "Steloj"
+
+msgid "Downloads"
+msgstr "Elŝutoj"
+
+msgid "Duration"
+msgstr "Daŭro"
+
+msgid "Score"
+msgstr "Poentaro"
+
+msgid "This instance does not answer this request."
+msgstr "Ĉi tiu instanco ne respondas ĉi tiun peton."
+
+msgid "The address may be mistyped, or the page has moved. Search for what you were looking for instead."
+msgstr "Eble la adreso estas mistajpita, aŭ la paĝo estas movita. Serĉu anstataŭe tion, kion vi volis trovi."
+
+msgid "Something went wrong"
+msgstr "Io misfunkciis"
+
+msgid "The instance could not build this page. Try again in a moment."
+msgstr "La instanco ne povis krei ĉi tiun paĝon. Reprovu post momento."
+
+msgid "This address sent more searches than the instance answers. Try again in {time}."
+msgstr "Ĉi tiu adreso sendis pli da serĉoj ol la instanco respondas. Reprovu post {time}."
+
+msgid "Automated requests are limited to keep the search engines from blocking this instance."
+msgstr "Aŭtomataj petoj estas limigitaj, por ke la serĉiloj ne bloku ĉi tiun instancon."
+
+msgid "RSS feed: “{query}”"
+msgstr "RSS-fluo: “{query}”"
+
+msgid "Add this address to a feed reader to follow the search."
+msgstr "Aldonu ĉi tiun adreson al flulegilo por sekvi la serĉon."
+
+msgid "Feed address"
+msgstr "Adreso de la fluo"
+
+msgid "Open in {instance}"
+msgstr "Malfermi en {instance}"
+
+msgid "{n} engine"
+msgid_plural "{n} engines"
+msgstr[0] "{n} serĉilo"
+msgstr[1] "{n} serĉiloj"
+
+msgid "{n} instance is online."
+msgid_plural "{n} instances are online."
+msgstr[0] "{n} instanco estas enreta."
+msgstr[1] "{n} instancoj estas enretaj."
+
+msgid "{n} file"
+msgid_plural "{n} files"
+msgstr[0] "{n} dosiero"
+msgstr[1] "{n} dosieroj"
+
+msgid "About {n} result"
+msgid_plural "About {n} results"
+msgstr[0] "Ĉirkaŭ {n} rezulto"
+msgstr[1] "Ĉirkaŭ {n} rezultoj"
+
+msgid "{n} engine failed"
+msgid_plural "{n} engines failed"
+msgstr[0] "{n} serĉilo malsukcesis"
+msgstr[1] "{n} serĉiloj malsukcesis"
+
+msgid "close"
+msgstr "fermi"
+
+msgid "Results"
+msgstr "Rezultoj"
