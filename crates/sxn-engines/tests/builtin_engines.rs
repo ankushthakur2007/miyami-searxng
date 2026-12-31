@@ -1143,6 +1143,7 @@ async fn youtube_continues_the_previous_page() {
     )
     .await;
     assert_eq!(search.requests[0].method, "POST");
+    assert_eq!(search.url(0), "https://www.youtube.com/youtubei/v1/search");
     let body: serde_json::Value = serde_json::from_str(&search.requests[0].body).unwrap();
     assert_eq!(body["continuation"], "next+page/token=");
     assert_eq!(search.first().title, "Second page video");

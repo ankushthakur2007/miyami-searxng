@@ -39,3 +39,6 @@ dist/
 
 # Local environment overrides and keys
 .env.*
+
+# Generated security scan reports
+*.sarif

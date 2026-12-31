@@ -4,7 +4,7 @@ set -eu
 
 PORT="${MIYAMI_PORT:-8080}"
 NAME="${MIYAMI_NAME:-miyami}"
-IMAGE="${MIYAMI_IMAGE:-miyami:1.0.0-rc.1}"
+IMAGE="${MIYAMI_IMAGE:-miyami:1.0.0}"
 SETTINGS="${MIYAMI_SETTINGS:-miyami-settings.yml}"
 PULL="${MIYAMI_PULL:-0}"
 BIND="${MIYAMI_BIND_ADDRESS:-127.0.0.1}"

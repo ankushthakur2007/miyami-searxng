@@ -1,6 +1,6 @@
 # miyami
 
-[![CI](https://github.com/ankushthakur2007/miyami-searxng/actions/workflows/ci.yml/badge.svg)](https://github.com/ankushthakur2007/miyami-searxng/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/ankushthakur2007/miyami-searxng?include_prereleases)](https://github.com/ankushthakur2007/miyami-searxng/releases) [![License](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue)](LICENSE)
+[![CI](https://github.com/ankushthakur2007/miyami-searxng/actions/workflows/ci.yml/badge.svg)](https://github.com/ankushthakur2007/miyami-searxng/actions/workflows/ci.yml) [![Release](https://img.shields.io/github/v/release/ankushthakur2007/miyami-searxng)](https://github.com/ankushthakur2007/miyami-searxng/releases) [![License](https://img.shields.io/badge/license-AGPL--3.0--or--later-blue)](LICENSE) [![Code Security](https://github.com/ankushthakur2007/miyami-searxng/actions/workflows/security.yml/badge.svg)](https://github.com/ankushthakur2007/miyami-searxng/actions/workflows/security.yml)
 
 **A self-hosted metasearch engine written in Rust, with a SearXNG-compatible API and a responsive web interface.**
 
@@ -25,6 +25,8 @@ umask 077
 printf 'SEARXNG_SECRET=%s\n' "$(openssl rand -hex 32)" > .env
 docker compose up -d --build
 ```
+
+The `-d` flag runs miyami in the background. Compose uses `restart: unless-stopped`, so the server starts again after Docker restarts unless you explicitly stop it with `docker compose stop`.
 
 Open **http://127.0.0.1:8081**. The default Compose configuration publishes the server on loopback. To expose it behind a reverse proxy, configure the binding, trusted proxies and public URL as described in [deployment](docs/DEPLOYMENT.md).
 

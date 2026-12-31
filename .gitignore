@@ -43,3 +43,6 @@ dist/
 # Local environment overrides and keys
 .env.*
 !.env.example
+
+# Generated security scan reports
+*.sarif

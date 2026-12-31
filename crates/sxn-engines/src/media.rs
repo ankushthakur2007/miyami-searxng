@@ -663,6 +663,7 @@ impl Engine for YouTube {
                 ("Content-Type", "application/json"),
                 ("Cookie", "CONSENT=YES+"),
             ];
+            // Web continuation requests work without an embedded API key.
             let body = ctx
                 .http
                 .request(
