@@ -26,6 +26,8 @@ printf 'SEARXNG_SECRET=%s\n' "$(openssl rand -hex 32)" > .env
 docker compose up -d --build
 ```
 
+The `-d` flag runs miyami in the background. Compose uses `restart: unless-stopped`, so the server starts again after Docker restarts unless you explicitly stop it with `docker compose stop`.
+
 Open **http://127.0.0.1:8081**. The default Compose configuration publishes the server on loopback. To expose it behind a reverse proxy, configure the binding, trusted proxies and public URL as described in [deployment](docs/DEPLOYMENT.md).
 
 ```bash

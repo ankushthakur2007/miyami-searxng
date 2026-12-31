@@ -14,6 +14,8 @@ For Prometheus access, configure `general.open_metrics` with a nonempty password
 
 ## Resource limits and operations
 
+The Compose service runs detached with `docker compose up -d` and uses the `unless-stopped` restart policy. It resumes after Docker restarts unless an operator has explicitly stopped it.
+
 The example Compose deployment has a 256 MiB memory limit, 2 CPU allocation, read-only filesystem, dropped capabilities and bounded container log storage. Adjust `MIYAMI_MEMORY_LIMIT` and `MIYAMI_CPUS` for expected concurrency and provider fan-out. Tune request timeouts, connection pool sizes and quotas according to application traffic and provider limits. Valkey configuration can provide shared rate-limit state for instances that need it. For several replicas, use a reverse proxy or load balancer and service discovery, with shared secrets and suitable shared limiter configuration. Avoid publishing the same fixed host port from multiple containers.
 
 ```bash
