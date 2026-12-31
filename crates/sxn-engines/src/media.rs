@@ -664,13 +664,16 @@ impl Engine for YouTube {
                 ("Cookie", "CONSENT=YES+"),
             ];
             // Web continuation requests work without an embedded API key.
-            let body = ctx.http.request(
-                Method::POST,
-                "https://www.youtube.com/youtubei/v1/search",
-                &headers,
-                Some(body.to_string()),
-                &[],
-            ).await?;
+            let body = ctx
+                .http
+                .request(
+                    Method::POST,
+                    "https://www.youtube.com/youtubei/v1/search",
+                    &headers,
+                    Some(body.to_string()),
+                    &[],
+                )
+                .await?;
             serde_json::from_str(&body).map_err(|error| EngineError::Parse(error.to_string()))?
         } else {
             let mut url = format!(
