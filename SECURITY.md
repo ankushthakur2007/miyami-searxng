@@ -6,4 +6,4 @@ Use a persistent randomly generated instance secret, keep rate limiting enabled 
 
 ## Automated scanning
 
-Advanced GitHub CodeQL analysis runs on Rust source, JavaScript and GitHub Actions workflows using the security-and-quality query suite. Trivy scans the repository for dependency vulnerabilities, configuration problems and embedded secrets and uploads results to GitHub code scanning. Scans run on pushes to main, pull requests, a weekly schedule and manual requests. GitHub secret scanning and push protection are enabled.
+Advanced GitHub CodeQL analysis runs on Rust source, JavaScript and GitHub Actions workflows using the security-and-quality query suite. Trivy scans the repository for dependency vulnerabilities, configuration problems and embedded secrets and uploads results to GitHub code scanning. The CI container build also scans its resulting image, including operating-system and runtime dependencies. Scans run on pushes to main, pull requests, a weekly schedule and manual requests. GitHub secret scanning and push protection are enabled.

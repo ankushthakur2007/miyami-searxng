@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Build helper for miyami.
 #
-# The host has no C toolchain, therefore cargo runs inside a container
+# Cargo runs inside a container
 # (tools/builder.Dockerfile: rust:1.99-alpine + rustfmt + clippy) and produces
 # a *statically linked* musl binary that runs directly on the host.
 #

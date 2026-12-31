@@ -20,6 +20,10 @@ jobs:
     name: Container build and configuration smoke test
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    permissions:
+      contents: read
+      actions: read
+      security-events: write
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,3 +44,19 @@ jobs:
         run: |
           docker run --rm --network none -e SEARXNG_SECRET=ci-only-secret-check miyami:ci --check
           docker run --rm miyami:ci --version
+      - name: Scan the built container image
+        uses: aquasecurity/trivy-action@ed142fd0673e97e23eac54620cfb913e5ce36c25 # v0.36.0
+        with:
+          version: v0.77.0
+          scan-type: image
+          image-ref: miyami:ci
+          scanners: vuln,misconfig,secret
+          format: sarif
+          output: trivy-container.sarif
+          exit-code: '0'
+      - name: Publish container scan to GitHub code scanning
+        if: always() && hashFiles('trivy-container.sarif') != ''
+        uses: github/codeql-action/upload-sarif@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4
+        with:
+          sarif_file: trivy-container.sarif
+          category: trivy-container
