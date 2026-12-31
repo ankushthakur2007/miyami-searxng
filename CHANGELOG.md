@@ -7,6 +7,7 @@ First stable public release of miyami, the self-hosted Rust metasearch engine.
 - Versioned Linux amd64 binary and Docker image archives, with SHA-256 checksums.
 - SearXNG-compatible search API and configurable providers, localized web interface, and deployment documentation.
 - Automated quality gates, dependency updates, vulnerability reporting, and protected release workflow.
+- YouTube pagination uses a verified key-free continuation endpoint; removed the embedded upstream client credential.
 
 The release preserves the search and configuration behavior of the release candidate.
 
