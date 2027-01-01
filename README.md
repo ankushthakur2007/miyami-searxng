@@ -14,6 +14,19 @@ miyami queries search providers concurrently, merges duplicate results and ranks
 - Configurable timeouts, engine suspension and retry handling, connection pooling, bot filtering and rate limits.
 - Non-root Docker container, health endpoints, engine statistics and optional Prometheus metrics.
 
+## Performance
+
+Same-host snapshot against the Python SearXNG service, measured January 2, 2027.
+
+| Metric | miyami | Python SearXNG |
+| --- | ---: | ---: |
+| Median search latency | **0.99 s** | 1.35 s |
+| 10 concurrent searches | **1.53 s** | 6.73 s |
+| Container memory after run | **16.9 MiB** | 264.6 MiB |
+| Docker image size | **55.9 MB** | 1.40 GB |
+
+See the [benchmark details](docs/BENCHMARKS.md) for the test setup and comparison limits. Search-provider availability affects live timings and result counts.
+
 ## Quick start
 
 Install Docker with Compose and OpenSSL. Clone the repository and create a persistent instance secret.
